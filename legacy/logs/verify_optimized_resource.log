@@ -1,0 +1,1 @@
+{"cmd": ["python", "-O", "-S", "src/verify.py"], "elapsed_seconds": 0.8635614029990393, "peak_RSS_KiB": 114040, "exit": 0}

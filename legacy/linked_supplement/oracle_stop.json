@@ -1,0 +1,53 @@
+{
+  "status": "certified",
+  "r": "1/5000",
+  "epsilon": "1/2500",
+  "all_periodic_tori_minimum_sufficient_L": 21,
+  "lower": "31498949929/10500000000",
+  "upper": "31501049929/10500000000",
+  "width": "1/5000",
+  "lower_record": {
+    "command_options": [
+      "--lower-u",
+      "31498949929/10500000000"
+    ],
+    "stage": 4,
+    "witness": {
+      "type": "lower",
+      "u": "31498949929/10500000000",
+      "r": "1/5000",
+      "order": 2,
+      "cells": 1
+    }
+  },
+  "upper_record": {
+    "command_options": [
+      "--lo",
+      "31498949929/10500000000",
+      "--hi",
+      "31501049929/10500000000",
+      "--height",
+      "1/10000",
+      "--kr",
+      "1/1000000"
+    ],
+    "stage": 4,
+    "witness": {
+      "type": "upper",
+      "r": "1/5000",
+      "k": [
+        "0",
+        "0",
+        "0"
+      ],
+      "k_radius": "1/1000000",
+      "order": 2,
+      "lo": "31498949929/10500000000",
+      "hi": "31501049929/10500000000",
+      "height": "1/10000",
+      "segments": 116,
+      "winding": 3
+    }
+  },
+  "stage": 0
+}

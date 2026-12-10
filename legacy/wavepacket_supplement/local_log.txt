@@ -1,0 +1,6 @@
+endpoint 1/5000; fourth order ceiling 972582.4114373174
+3x3 operator perturbation / r^4 <= 6758701/4 <1690000
+scalar and doublet signs: rigorous throughout the interval
+Dirichlet seed error upper 12/37 ; bare form / V >= 212/75 ; overlap > 3/10
+one-cell character weight >= r^3/1100 ; normalized W_p >= r^3/4400
+all rational tests, including three center displacement geometries: PASS

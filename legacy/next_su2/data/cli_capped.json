@@ -1,0 +1,25 @@
+{
+  "status": "incomplete",
+  "requested_width": "1/1000000000000000000000000000000000000000",
+  "r": "1/5000",
+  "search_record": {
+    "status": "incomplete",
+    "max_stage": 1
+  },
+  "available_enclosure": {
+    "status": "certified",
+    "method": "scalar fourth coefficient with sixth-order remainder",
+    "r": "1/5000",
+    "reference_coupling": "1/5000",
+    "physical_GNS_lower": "372465842910473743702890158213/124155281250000000000000000000",
+    "upper": "372465842910473805688342010537/124155281250000000000000000000",
+    "original_dual_floor": "744931685820947487405776343457/248310562500000000000000000000",
+    "certificate_width": "31203593/62500000000000000000000",
+    "eta": "1/1000000000000000000000000",
+    "c6": 3900449,
+    "L0": 65,
+    "min_reference_order": 13,
+    "transfer_error_ceiling": "24866655831/1862645149230957031250000000000000000",
+    "allowed_error": "1/10000000000000000000000000"
+  }
+}

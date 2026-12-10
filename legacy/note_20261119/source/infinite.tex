@@ -1,0 +1,360 @@
+\section{无限体积真空、物理生成元与第一带}\label{sec:gns}
+\subsection{有界局域代数与动力学}
+把一条边视为一个量子格点，单点空间为 $L^2(SU(2))$。
+令 $\mathfrak A_{\rm loc}$ 为有限边集上的有界、规范不变算符之并，
+$\mathfrak A$ 为其算符范数闭包。规范变换在区域边界的顶点也被施加；
+因此这里的局域物理可观测量不引入外荷。
+
+自由电场 $h$ 无界，但它的动力学逐边作用，保持支撑。
+进入相互作用绘景后，每个磁项仍有原支撑，范数仍不超过 $r$。
+有限范围的交换子路径估计因而适用。
+以面为源，将距离 $R$ 以外的相互作用删除，可得
+\begin{equation}\label{eq:physicalLR}
+ \|\tau_t^{G_L}(W_p)-\tau_t^{G_{B_R(p)}}(W_p)\|
+ \le\min\{2,\ 2\exp(32\mathrm e r|t|-R/2)\}.
+\end{equation}
+这里边以正轴锚点标记，距离为锚点的 $\ell^\infty$ 距离加不同朝向的单位距离。
+面内边的距离至多 2，每面至多与 16 张面相交。
+相互作用路径的第 $n$ 项因此由
+$2(32r|t|)^n/n!$ 控制，而走出 $R$ 邻域至少需要 $n>R/2$。
+交换子路径展开先吸收每一步的支撑内齐次演化，故这一计数没有把一般连通簇误当作单条路径。
+
+式\eqref{eq:physicalLR}给出 $\tau_t(A)$ 的热力学范数极限，
+收敛对紧时间区间一致。无界 onsite 项下的这一构造可与
+Nachtergaele--Sims--Young 的定理 3.5 对照\cite{NSY}。
+在整个 $B(L^2(SU(2)))$ 上，自由动力学不必范数连续；
+后面只使用有限区域的强连续性和局域正常态。
+
+\subsection{不借用待证 gap 的真空谱流}
+定理\ref{thm:maincoarse}的有限体积部分先给出
+整个路径 $0\le u\le r\le3/100$ 上的物理 gap $39/25$。
+据此选频率截断 $\delta=1$。令
+\begin{equation}\label{eq:filter}
+ a=\delta/40,\qquad
+ w_\delta(t)=Z^{-1}\operatorname{sinc}(at)^{40},\qquad
+ W_\delta(t)=\operatorname{sgn}(t)\int_{|t|}^{\infty}w_\delta(s)\,ds.
+\end{equation}
+$Z$ 使 $\int w_\delta=1$，$\operatorname{sinc}(0)=1$。
+Fourier 约定为 $\widehat f(\omega)=\int e^{i\omega t}f(t)\,dt$。
+由于 $\widehat w_\delta$ 支撑于 $[-\delta,\delta]$，
+$W_\delta'=\delta_0-w_\delta$ 给
+$\widehat W_\delta(\omega)=i/\omega$，当 $|\omega|\ge\delta$。
+定义强向量积分
+\begin{equation}\label{eq:spectralflow}
+ D_L(u)=\sum_p\int_{\mathbb R}W_\delta(t)
+       \tau_t^{G_L(u)}(-W_p)\,dt,\qquad
+ \mathcal U_L'(u)=iD_L(u)\mathcal U_L(u),\qquad \mathcal U_L(0)=I.
+\end{equation}
+
+每个积分有绝对可积范数包络，给出有界自伴算符。
+物理谱基中跨真空的矩阵元直接给
+$P_{0,L}'(u)=i[D_L(u),P_{0,L}(u)]$。
+因此 $\mathcal U_L(u)$ 把 Haar 真空送到真实物理真空，差一个无关相位。
+所有生成元都规范不变，物理与带色荷空间之间的矩阵元为零；
+谱流所需的隔离只在物理空间内使用。
+这一结构与准绝热谱流的一般构造一致\cite{BMNS,NSY}。
+
+为使热力学结论有明确的收敛模，可取
+\begin{align}
+ M_\delta&=(6/5)^{40}/a,\nonumber\\
+ D_*&=2M_\delta\{38!\,8^{38}+(1+24/a)^{38}+1\},\nonumber\\
+ J_\delta&=2^{40}D_*\,375^2\,3^{10}.\label{eq:flowconstants}
+\end{align}
+确实，$Z\ge2(5/6)^{40}/a$，故
+$\|W_\delta\|_1\le M_\delta$，且 $T\ge1/a$ 时
+\[
+ \int_{|t|>T}|W_\delta(t)|\,dt\le M_\delta(aT)^{-38}.
+\]
+在\eqref{eq:physicalLR}中用 $32\mathrm e r<3$，将时间在 $T=R/12$ 分开，
+得到单面谱流生成元的局域近似误差
+$d_R\le D_*(1+R)^{-38}$。
+逐半径作差得到相互作用壳 $\Phi_Z$，其加权和满足
+\begin{equation}\label{eq:flowinteraction}
+ \sup_x\sum_{Z\ni x}|Z|\,\|\Phi_Z\|
+          (1+\operatorname{diam}Z)^{10}\le J_\delta.
+\end{equation}
+源面数与球内边数各由 $375(1+R)^3$ 控制，
+两者与十次直径权相乘后，剩余的半径级数为可和的 $(1+R)^{-22}$。
+
+若一段参数演化的加权积分为 $f$，相应准局域自同构 $\beta$ 与只保留
+$B_R(X)$ 内完整相互作用壳的演化 $\beta^{B_R(X)}$ 满足
+\begin{equation}\label{eq:flowlocal}
+ \|\beta(A)-\beta^{B_R(X)}(A)\|
+ \le4|X|\|A\|\,f e^{2f}(1+R/2)^{-10}.
+\end{equation}
+证明可将 Duhamel 边界项分为距离 $X$ 超过 $R/2$ 的项和直径超过 $R/2$ 的项：
+前者由交换子路径的加权行和给衰减，后者由\eqref{eq:flowinteraction}直接给衰减。
+对正、反谱流均可用同一估计。
+注意这个有限区域谱流是完整相互作用壳的限制，未假设开放边界 Hamiltonian 有谱隙。
+
+令 $\alpha_r^{\rm v}=\lim_L\operatorname{Ad}\mathcal U_L(r)$，则
+\begin{equation}\label{eq:limitvacuum}
+ \omega_r(A)=\omega_{\rm H}((\alpha_r^{\rm v})^{-1}(A))
+            =\lim_{L\to\infty}\omega_{L,r}(A)
+ \qquad(A\in\mathfrak A).
+\end{equation}
+局域近似在足够大的奇、偶环面上相同，故该极限沿所有整数周期相同。
+对固定局域代数的整个单位球，\eqref{eq:flowlocal}给一致误差；
+有限区域近似的态正常，所以极限也局域正常。
+这里确立的是周期真空序列的同一极限。
+
+\subsection{正隙的谱测度传递}
+有限体积的真空不变性与紧时间区间的一致局域近似给
+$\omega_r\circ\tau_t=\omega_r$。
+在 GNS 中，先在稠密向量上定义
+$V_t\pi(A)\Omega_r=\pi(\tau_t(A))\Omega_r$。
+对局域 $A$，用同一个有限区域近似所有 $|t|\le1$。
+该区域的自伴 Hamiltonian 给强连续演化，局域正常态给
+$\|\pi(\tau_t(A)-A)\Omega_r\|\to0$。
+因而 $V_t$ 强连续，存在自伴生成元 $V_t=e^{itK_r}$。
+
+\begin{theorem}[有限体积正隙到物理 GNS]\label{thm:transfer}
+若所有充分大 $L$ 有唯一物理真空且 $\Delta_L\ge\gamma>0$，
+则周期真空 GNS 满足
+\begin{equation}\label{eq:gnsgap}
+ K_r\succeq\gamma(I-|\Omega_r\rangle\langle\Omega_r|).
+\end{equation}
+在 $0\le r\le3/100$，可取 $\gamma=39/25$。
+\end{theorem}
+\begin{proof}
+对有界局域规范不变 $A$，令
+$v_{A,L}=(A-\omega_{L,r}(A))\Omega_{L,r}$。
+它关于 $G_L-E_{0,L}$ 的谱测度 $\mu_{A,L}$ 支撑于 $[\gamma,\infty)$。
+二时关联函数及零时刻的总质量都有极限，极限关联函数在零点连续。
+有限正测度的连续性定理于是给 $\mu_{A,L}\Rightarrow\mu_A$，
+其中 $\mu_A$ 是 $(\pi(A)-\omega_r(A))\Omega_r$ 关于 $K_r$ 的谱测度。
+闭支撑条件传到极限，故 $\supp\mu_A\subset[\gamma,\infty)$。
+这些中心化局域向量在 $\Omega_r^\perp$ 稠密。
+对谱投影使用这一稠密性，得到负能谱和 $(0,\gamma)$ 内的谱均为空，
+且零能核只有 $\mathbb C\Omega_r$。
+\end{proof}
+整个论证使用有界局域算符，没有要求 loop／电场词先构成 $K_r$ 的图范数核心。
+无界词矩的额外要求见附录\ref{app:domains}。
+
+\subsection{第一带与无限体积谱底的相等}\label{sec:bandlimit}
+\begin{lemma}[供谱流使用的带隔离]\label{lem:bandisolation}
+对 $0\le r\le1/48$、每个 $L\ge6$，减去真实基态能后的物理谱在
+$[25/8,16/5]$ 无谱；其下的第一带恰有 $3L^3$ 个态，
+每个动量三个态。它与真空及更高谱的距离都大于 $1/16$。
+正谱还全部高于 $14/5$；这个低区排除也适用于 $M\ge2$ 的母算符。
+\end{lemma}
+\begin{proof}
+使用正轴定向的小根包络 $k\le253/1000$。
+按引理\ref{lem:parity}消去所有不超过 45 阶的奇返回，
+在 $z_{\rm lo}=j/400,z_{\rm hi}=(j+1)/400$，
+$j=1250,\ldots,1279$ 的 30 个格上，分别计算二阶项和完整剩余主控。
+每格验证
+$z_{\rm lo}-3-\|S^{(2)}\|_{\rm up}-\|\mathcal R\|_{\rm up}>1/100$；
+补块同时满足 $k<1-2z_{\rm hi}/9$。
+这是有限有理不等式检验，输入和独立复算见附录\ref{app:verification}。
+这些上界的系数非负，在端点核验即覆盖整条耦合路径。
+另一方面 $3(1-k)>2$ 排除真空上方的低区。
+为覆盖后文从 $14/5$ 开始的搜索，在同一正轴主控中取
+$r=1/48,z_{\rm cap}=14/5$。扣掉二阶和至 45 阶的零奇阶后，
+其余项记作 $R_{45}^{\rm ax}$。准确有理检验给
+\begin{equation}\label{eq:wideLowBridge}
+ 3-\frac{14}{5}
+ -\|S^{(2)}\|_{\rm up}-R_{45}^{\rm ax}>\frac3{20}.
+\end{equation}
+二阶列和的上包围为
+$\frac{r^2}{9}[\frac14+\frac4{8-z_{\rm cap}}+
+\frac{24\cdot3z_{\rm cap}}{16(9/2-z_{\rm cap})(13/2-z_{\rm cap})}]$。
+这对整个 $0<z\le14/5$ 同时成立。
+当 $M\ge2$ 时母算符有相同二阶，剩余绝对系数被同一主控支配，故也被覆盖。
+有限体积紧预解算子的谱连续性于是将 $r=0$ 的 $3L^3$ 维壳
+完整输运到第一带；平移动量也与谱投影对易。
+空区宽度 $3/40>1/16$，给所需的上隔离。
+\end{proof}
+
+现在把\eqref{eq:filter}的带宽取为 $\delta=1/16$。
+记这一谱流自同构为 $\alpha_r^{\rm b}$。它同时输运真空和整个第一带，带内交叉不影响构造。
+两种谱流在每个有限体积都得到唯一真实真空，因此它们在 Haar 态上诱导同一个 $\omega_r$。
+令 $\chi_p=2W_p$，
+\begin{equation}\label{eq:dressedstates}
+ O_p=\alpha_r^{\rm b}(\chi_p),\qquad \xi_p=O_p\Omega_r,\qquad
+ \langle\xi_p,\xi_q\rangle=\delta_{pq}.
+\end{equation}
+有限体积中 $\xi_{p,L}=\mathcal U_L(r)\chi_p\Omega_{\rm H}$ 是第一带的准确正交基。
+有界关联函数的谱测度极限保证每个 $\xi_p$ 的谱支撑仍在共同闭窗 $[2,25/8]$。
+它们也穷尽该窗内的 GNS 带子空间。
+确实，对局域 $A$，用一个在第一带上为 1、在其余物理谱上为 0 的连续滤波，
+有限体积 Parseval 恒等式给
+\[
+ \|P_{{\rm band},L}A\Omega_L\|^2
+ =\sum_p|\langle\chi_p\Omega_{\rm H},
+       (\alpha_{L,r}^{\rm b})^{-1}(A)\Omega_{\rm H}\rangle|^2.
+\]
+以固定支撑算子范数近似逆谱流后的 $A$，支撑外的面系数由 Haar 产品结构为零，
+其余系数平方和的误差由 Bessel 不等式统一控制。
+因此可交换 $L\to\infty$ 与求和，得
+$\overline{\operatorname{span}\{\xi_p\}}=\operatorname{Ran}P_{\rm band}$。
+取 $t_0=1/4$，定义短时矩阵
+\begin{equation}\label{eq:hopping}
+ V_{pq}=\langle\xi_p,e^{-it_0K_r}\xi_q\rangle.
+\end{equation}
+将反谱流、物理演化和正谱流合并，\eqref{eq:flowlocal}与
+Haar 产品态的支撑分离给
+\begin{equation}\label{eq:hoppingtail}
+ |V_{0i,xj}|\le H_*(1+\|x\|_\infty)^{-10},\qquad
+ H_*=4^{10}+64\,5^{10} f e^{2f},\quad
+ f=2rJ_{1/16}+t_0\,16r\,3^{10}.
+\end{equation}
+因此 Fourier 级数 $V(q)$ 绝对且一致收敛，是连续的 $3\times3$ 矩阵。
+有限周期的对应矩阵在允许动量上一致收敛到它。
+因为有限矩阵酉，允许动量网格变密，$V(q)$ 对每个连续 $q$ 也酉。
+第一带能量位于 $[2,25/8]$，短时间映射没有相位折叠，故
+\begin{equation}\label{eq:bandenergy}
+ {\cal E}(q)=i\,t_0^{-1}\log_{\rm short}V(q)
+\end{equation}
+是连续 Hermitian 矩阵。由正规矩阵的最小奇异值估计，
+能谱的 Hausdorff 距离受矩阵范数差控制；
+短弧上的相位差再转回真实能量差。
+这也将解析 Schur 根识别为同一个物理带：
+对任意 $q$ 取允许动量 $q_L\to q$，
+系数移植和可和尾给 $S_L(q_L,z)\to S_\infty(q,z)$ 在紧复能域一致，
+而短时矩阵给 $\mathcal E_L(q_L)\to\mathcal E(q)$。
+有限体积引理\ref{lem:schur}使二者有同一根集。
+在不触碰谱的各小轮廓上用 Rouché 计数，零点及重数随极限保持；
+$z=2$ 处由后述宽源界可逆，排除了行列式恒零。
+因此在第一带域内
+\begin{equation}\label{eq:infiniteSchurIdentification}
+ \det S_\infty(q,z)=0
+ \quad\Longleftrightarrow\quad z\in\spec{\cal E}(q).
+\end{equation}
+特别地，相关 Schur 根实且具有正确的物理重数。
+于是
+\begin{equation}\label{eq:bandminlimit}
+ \lim_{L\to\infty}\Delta_L
+ =m_*:=\min_{q\in[-\pi,\pi]^3}\lambda_{\min}({\cal E}(q)).
+\end{equation}
+
+\begin{proposition}[带底就是物理 GNS 谱底]\label{prop:bandgns}
+在 $0\le r\le1/48$，有 $m(r)=m_*$。
+\end{proposition}
+\begin{proof}
+任取 $\gamma<m_*$，式\eqref{eq:bandminlimit}保证所有充分大体积的 gap 至少为 $\gamma$。
+定理\ref{thm:transfer}于是给 $m(r)\ge m_*$。
+
+反向取 $\varepsilon>0$。连续性保证取得最小值的动量附近有正体积区域，
+每个动量至少有一个带能不超过 $m_*+\varepsilon/2$。
+有限体积一致收敛于是给固定闭窗 $I=[2,m_*+\varepsilon]$ 中
+与 $L^3$ 成比例的态数。
+平移和立方对称使每个 $\xi_{p,L}$ 在相应闭能窗内的谱重相同，
+等于该窗内带态数除以 $3L^3$，故下极限严格正。
+用\eqref{eq:flowlocal}以同一个有界局域算符近似 $O_p$，
+误差取小于这一下界平方根的一半，再传递其谱测度。
+闭集的 Portmanteau 不等式给 GNS 中该窗的严格正谱重。
+因此 $m(r)\le m_*+\varepsilon$；令 $\varepsilon\downarrow0$ 即得结论。
+\end{proof}
+这一步需要动量邻域的正体积谱重。
+单独一个零动量有限体积态的局域权重可以随 $L^{-3}$ 消失，
+不足以证明无限体积上界。
+本命题确定谱支集的底，未把阈值点解释为可归一化的孤立本征态。
+
+为给\eqref{eq:bandminlimit}一个有限停止模，选整数 $S,R\ge1$ 满足
+\begin{equation}\label{eq:hoppingmodulus}
+ E_{S,R}=
+ \frac{156H_*}{7(1+S)^7}
+ +384fe^{2f}(2S+1)^3(1+R/2)^{-10}\le d/16,
+\end{equation}
+并取
+\begin{equation}\label{eq:modulusL}
+ L_0\ge
+ \max\{8(R+S)+20,\ \lceil32000H_*/d\rceil+1\}.
+\end{equation}
+第一项是有限和无限的两条 hopping 尾，第二项控制有限位移内的共同开放近似。
+用动量 Lipschitz 常数 $500H_*$ 及 $\pi/L$ 的网格半径，得到
+\[
+ |\Delta_L-m(r)|\le2\pi E_{S,R}+1000\pi^2H_*/L<d
+ \qquad(L\ge L_0).
+\]
+这些常数很大，但每个参数均由有限规则给出；较窄耦合下使用
+第\ref{sec:transplant}节的局部系数移植可得到更小的 $L_0$。
+
+\section{任意精度规则与 Bootstrap 的实际位置}\label{sec:computability}
+\subsection{有限见证和终止}
+先给用于原全格生成的 Schur 搜索规则。
+在正轴比较源 $r'=1/47$、$\Rea z\le13/4$，小根可包围为
+$k\le259/1000$。记 $t=32r'/3$、$d=5/18$，逐项验证
+\begin{equation}\label{eq:wideSource}
+ \frac{k}{4}
+ +3\,\frac{(k-31t/32)(k-5t/8)}{d-k}<\frac45 .
+\end{equation}
+所以对 $0<r\le1/48$，截在 $n$ 阶后的完整 Schur 余项至多为
+\begin{equation}\label{eq:arbitrarytail}
+ \frac45(47r)^{n+1}
+\end{equation}
+（列和范数）。每个保留系数都是有限局部群多项式的 Haar 积分、
+Casimir 逆和有理能量分母，能够用附录\ref{app:coeff}的规则准确生成。
+
+搜索两个有限见证。下端见证在整个动量三环面及实能量条
+$[14/5,u]$ 上证明完整 $S(q,z)$ 可逆；条的下方由已认证的全物理下界排除。
+上端见证在一个非空动量盒上，给位于 $v$ 以下的复能量闭轮廓，
+证明 $\det S$ 沿轮廓不为零且绕数为正。
+每个见证使用有限动量／能量网格、区间运算、
+严格最小奇异值下界和\eqref{eq:arbitrarytail}。
+上端的绕数认证对整个动量盒成立，因而可传到无限体积谱重。
+对有限周期，足够大的网格必落入这个盒。
+
+把有理端点、保留阶数、网格精度和每次计算预算作公平的对角枚举。
+若 $u<m(r)<v$，紧致性给下端严格可逆裕量；
+在第一带最低点附近可选出与谱分离的窄复轮廓，
+其上下端均低于 $v$，并有正绕数。
+解析余项趋零，网格误差趋零，所以这样的严格见证会在有限阶段通过。
+有限阶载体稳定及两端的完整余项同时支付周期移植误差；
+同一估计也覆盖所有 $M\ge n$ 的母算符 $J_{F_M}$。
+从而一个下端见证产生所有充分大体积的母 gap 参数 $\tau=u$。
+这里直接以共同截断多项式 $S^{[n]}$ 作见证：
+\begin{equation}\label{eq:commonPolynomial}
+ \|S_X-S^{[n]}\|_1\le\varepsilon_n,\qquad
+ \varepsilon_n=\frac45(47r)^{n+1},\qquad
+ X=\infty\ \hbox{或}\ (L,M),
+\end{equation}
+其中 $L>4n+12,M\ge n$。若用二范数最小奇异值，网格下界须大于
+$\sqrt3\,\varepsilon_n$；若用列和范数逆判据，则直接使用 $\varepsilon_n$。
+这使同一见证分别支付各自的一条尾。
+先认证真实 $S_\infty$ 再比较两个完整算符时，差界则为 $2\varepsilon_n$。
+
+令 $\eta=\min\{1,\varepsilon\}/64$，
+继续枚举到 $v-u<\varepsilon/2$，并令
+\begin{equation}\label{eq:computableoutputs}
+ b_-=\min\{u-(10+2u)\eta,4-8\eta\},\qquad b_+=v.
+\end{equation}
+可限制 $14/5<u<v<16/5$，故 $b_+-b_-<\varepsilon$。
+定理\ref{thm:compiler}给每个 $L\ge L_0$ 的原两能级证书。
+这证明命题\ref{prop:computabilityintro}的量词。
+有理 $r$ 用准确算术；可计算实数用逐步收紧的有理区间，严格见证仍会终止。
+
+另一条实现使用\eqref{eq:hoppingmodulus}，把有界第一带短时矩阵变为有限 Fourier 和。
+有限区域的强积分先截时间尾，再在 Casimir 相互作用绘景中截 Dyson 阶数。
+范数为 $x$ 的时间积分其余项由 $e^x x^{n+1}/(n+1)!$ 控制。
+出发 Haar 态的每条边为 $j=0$，每次磁插入只把 $2j$ 改变一单位，
+故每个保留单项自动落在有限电窗口。
+最后用有限矩阵区间计算，不需把无界电场动力学假定为全局范数连续。
+这一算法证明可计算性，当前显式 Schur 规则的低阶分支给出更实用的常数。
+
+\subsection{本轮结果承担的工作}
+原全格对偶保留 $\tr\Gamma=2$ 和 $0\preceq\Gamma\preceq I$，
+全局秩一真空修正以一次迹费用排除双真空。
+这是 SDP 在本文证书中的实际作用。
+母算符 gap、完整补空间排除和所需耦合范围由解析定理提供，
+当前受限对偶计算没有独立扩大这些解析定理的适用范围。
+较早的条件块谱方案可为母 gap 提供另一组输入；
+若采用它，须额外认证全部外部配置上的条件谱及其拼接误差。
+本文列出的数值常数没有调用那组输入。
+现有有限 $N$ 格点 Bootstrap 用 loop 方程和正性约束认证 Wilson 期望等量\cite{Kazakov}。
+本文保留它的有限正性证书思想，并以全局两能级占据约束处理激发选择。
+
+准确有限群计算的作用是改变 Schur 的常数、确认能量移位的符号，
+并为原全格证书提供显式母下界。
+目前已运行的是四阶连通系数、六阶主控预算、全动量估计、
+体积参数和表\ref{tab:actual}的受限两能级对偶。
+一般阶的枚举器保留计算预算，预算耗尽时返回未完成；
+一般大体积的 $U,c_M$ 和完整窗矩阵尚未展开。
+这里的全体积结论来自生成规则及误差定理，有限尺寸扫描只核验它们的有限输入。
+
+局部低阶展开与既有 Hamiltonian 强耦合簇展开有直接方法联系\cite{Irving,Hormann}。
+具体低阶系数的文献优先性仍需逐项统一旧文的耦合、能量及迹归一化。
+本文已完成的可检查贡献是把完整电表示尾、全局激发选择、
+总能误差和无限体积谱重写入同一套证书。
+固定格距的结果不包含格距趋零时的参数控制。

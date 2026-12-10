@@ -1,0 +1,9 @@
+{
+  "snapshot_date": "2026-12-10",
+  "source_archive_sha256": "30805bb685cd00173ee6984dd8177dfbafd6ba58307b78785d671e183f30929d",
+  "source_archive_bytes": 894580,
+  "source_archive": "archive/note-and-audit-2026-11-19.zip",
+  "legacy_restored": true,
+  "sources_unedited": true,
+  "study": "SU2 fixed-spacing Hamiltonian excited-spectrum bootstrap"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "normalization": "G=H/kappa, W=Tr(U_p)/2",
+  "general_degree_commutator_coefficients": {
+    "x^n": "2",
+    "x^(n+2)": "-2"
+  },
+  "free_plaquette_upper": "3",
+  "invisible_direction_gap": "1/10",
+  "invisible_direction_Rayleigh": "3",
+  "trace_tail_counterexample": [
+    {
+      "j": 1,
+      "trace_distance": "1/4",
+      "first_energy_moment": "1",
+      "second_energy_moment": "8"
+    },
+    {
+      "j": 2,
+      "trace_distance": "1/12",
+      "first_energy_moment": "1",
+      "second_energy_moment": "24"
+    },
+    {
+      "j": 4,
+      "trace_distance": "1/40",
+      "first_energy_moment": "1",
+      "second_energy_moment": "80"
+    },
+    {
+      "j": 8,
+      "trace_distance": "1/144",
+      "first_energy_moment": "1",
+      "second_energy_moment": "288"
+    }
+  ],
+  "new_moment_SDP_solved": false,
+  "scope": "Exact algebra and finite counterexamples; no GNS or all-volume theorem verification"
+}

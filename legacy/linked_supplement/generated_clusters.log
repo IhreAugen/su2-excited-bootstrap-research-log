@@ -1,0 +1,4 @@
+same-face repeated reference: exact match 1852 monomials
+((1, 0, 0), 0, 1) two orientations/ordered splits: exact F2 match 5632 monomials
+((0, 0, 0), 0, 2) two orientations/ordered splits: exact F2 match 5632 monomials
+CPU wall seconds 1.645775715000127 process peak KiB 30732

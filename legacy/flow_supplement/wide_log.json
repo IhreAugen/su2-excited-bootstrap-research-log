@@ -1,0 +1,14 @@
+{
+  "interacting_gap_lower": "289/100",
+  "full_Ky_Fan_B_lower_at_endpoint": "75759591/26214400",
+  "low_margin_strictly_greater": "1/1500",
+  "r": "1/64",
+  "L0": 6,
+  "low": "81/25",
+  "high": "83/25",
+  "delta": "1/16",
+  "cells": 32,
+  "last_cancelled_odd": 45,
+  "margin_strictly_greater": "1/125",
+  "actual_min_margin_decimal": 0.009353341973986216
+}

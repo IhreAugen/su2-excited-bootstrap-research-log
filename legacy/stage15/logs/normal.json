@@ -1,0 +1,154 @@
+[
+  {
+    "script": "novelty_fourth/cluster.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.458,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "novelty_fourth/direct.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.796,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "novelty_fourth/verify_geometry.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.05,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "novelty_fourth/verify_periodic.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.571,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "novelty_fourth/symbol.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.837,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "novelty_band/verify_dispersion.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.382,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "novelty_bounds/extension48_independent.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.637,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/core/bulk.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.071,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/core/finite_example.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.051,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/sixth/independent_geometry.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.029,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/sixth/return_gain.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.166,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/tail/symmetric_exchange.py",
+    "arguments": [
+      "--first",
+      "64"
+    ],
+    "exit": 0,
+    "seconds": 0.183,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/tail/symmetric_exchange.py",
+    "arguments": [
+      "--first",
+      "64",
+      "--anchor-denominator",
+      "1800"
+    ],
+    "exit": 0,
+    "seconds": 0.184,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/tail/audit_return.py",
+    "arguments": [
+      "symmetric64.json"
+    ],
+    "exit": 0,
+    "seconds": 1.466,
+    "max_rss_KiB": 72408
+  },
+  {
+    "script": "stage15/tail/audit_return.py",
+    "arguments": [
+      "r1800.json"
+    ],
+    "exit": 0,
+    "seconds": 1.349,
+    "max_rss_KiB": 72396
+  },
+  {
+    "script": "stage15/audit/extended.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.087,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/audit/independent.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.082,
+    "max_rss_KiB": 10880
+  },
+  {
+    "script": "stage15/sixth/sixth_channels.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 1.38,
+    "max_rss_KiB": 12544
+  },
+  {
+    "script": "stage15/sixth/sixth_canonical.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 81.234,
+    "max_rss_KiB": 22352
+  },
+  {
+    "script": "stage15/sixth/audit_channels.py",
+    "arguments": [],
+    "exit": 0,
+    "seconds": 0.099,
+    "max_rss_KiB": 10880
+  }
+]

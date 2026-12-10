@@ -1,0 +1,275 @@
+\section{低能谱投影的电表示尾与有限压缩}\label{sec:tails}
+\subsection{移除单边磁项和 Sylvester 方程}
+固定边 $e$，它属于四个基本面。令
+\begin{equation}\label{eq:removeedge}
+ V_e=\sum_{p\ni e}W_p,\qquad G_e^{(0)}=G_L+rV_e=C_e+H_e^{\rm env},\qquad\|V_e\|\le4.
+\end{equation}
+对任意归一化\emph{运动学}环境态 $\xi$，该边的 Haar 常数使四项磁期望全为零，故
+\begin{equation}\label{eq:environment}
+ E_{0,L}\le\langle1_e\otimes\xi,G_L(1_e\otimes\xi)\rangle
+ =\langle\xi,H_e^{\rm env}\xi\rangle.
+\end{equation}
+因第\ref{sec:free}节已证明运动学与物理基态能相同，得 $H_e^{\rm env}\ge E_{0,L}$。
+$1_e\otimes\xi$ 一般不是物理态，这正是先作空间比较的原因。
+
+令整数标签 $a=2j_e$，定义
+\begin{equation}\label{eq:localcutoff}
+ c_a=\frac{a(a+2)}4,\quad Q_{e,a}=\one_{\{2j_e\ge a\}},\quad
+ \Pi_D=\one_{[E_{0,L},E_{0,L}+D]}(G_L)|_{\cH_L}.
+\end{equation}
+所有电投影均与规范群对易。
+在 $Q_{e,a}\cH_L$ 上的 $G_e^{(0)}-E_{0,L}$ 至少为 $c_a$，
+而 $K_D=(G_L-E_{0,L})|_{\operatorname{Ran}\Pi_D}$ 满足 $0\le K_D\le D$。
+
+\begin{lemma}[整个低能子空间的单边尾]\label{lem:sylvester}
+定义
+\begin{equation}\label{eq:tarec}
+ t_0(D)=1,\qquad
+ t_a(D)=\begin{cases}
+ 1,&c_a\le D,\\
+ \min\{1,4rt_{a-1}(D)/(c_a-D)\},&c_a>D.
+ \end{cases}
+\end{equation}
+则 $\|Q_{e,a}\Pi_D\|\le t_a(D)$。
+对真空还可单独使用
+\begin{equation}\label{eq:factorialtail}
+ \|Q_{e,a}\Omega_L\|\le f_a,\qquad
+ f_a=\frac{2(16r)^a}{a!(a+2)!}.
+\end{equation}
+这两个界都与 $L$ 和低能空间的维数无关。
+\end{lemma}
+\begin{proof}
+写 $X_a=Q_{e,a}\Pi_D$，并将 $G_e^{(0)}-E_{0,L}$ 限制在对应高块，记为 $A_a$。
+由\eqref{eq:removeedge}得
+\begin{equation}\label{eq:sylvester}
+ A_aX_a-X_aK_D=rQ_{e,a}V_e\Pi_D
+ =rQ_{e,a}V_eQ_{e,a-1}\Pi_D.
+\end{equation}
+最后一步利用一次 fundamental 磁插入最多改变整数标签一单位。
+当 $c_a>D$，左、右自伴算符的谱距至少 $c_a-D$，解为范数收敛积分
+\begin{equation}\label{eq:sylvesterint}
+ X_a=\int_0^\infty e^{-tA_a}
+ (rQ_{e,a}V_eQ_{e,a-1}\Pi_D)e^{tK_D}\,dt.
+\end{equation}
+故 $\|X_a\|\le4r\|Q_{e,a-1}\Pi_D\|/(c_a-D)$。
+这是两个算符之间的范数估计，未逐个本征向量求和。
+取 $D=0$ 连乘 $4r/c_a$ 即得\eqref{eq:factorialtail}。
+\end{proof}
+
+\subsection{完整低高能耦合}
+取有限电窗口
+\begin{equation}\label{eq:PN}
+ P_N=\prod_e(I-Q_{e,N+1}),\quad Q_N=I-P_N,\quad
+ A_{L,N}=P_NG_LP_N|_{P_N\cH_L}.
+\end{equation}
+$P_N\cH_L$ 是有限维的完整 Gauss 子空间。不同边的标签投影对易，因此
+\begin{equation}\label{eq:globaltail}
+ Q_N\le\sum_eQ_{e,N+1},\qquad
+ \|Q_N\Pi_D\|\le\sqrt{n_e}\,t_{N+1}(D).
+\end{equation}
+\begin{lemma}[全窗外空间的返回耦合]\label{lem:crosscoupling}
+ $\|P_NG_LQ_N\|\le2r\sqrt{n_e}$。
+\end{lemma}
+\begin{proof}
+电项与 $P_N$ 对易。对每张面 $p$，令 $D_p$ 选取至少有一条超窗边，
+且全部超窗边均在 $p$ 中的电标签。
+于是 $P_NW_pQ_N=P_NW_pD_p$。
+固定任一超窗配置，选择它的一条超窗边，所有可能修复它的面均须含这条边，故
+$\sum_pD_p\le4I$。
+Cauchy--Schwarz 给
+\begin{equation}\label{eq:couplingproof}
+ \left\|\sum_pP_NW_pD_pv\right\|^2
+ \le n_e\sum_p\|D_pv\|^2\le4n_e\|v\|^2.
+\end{equation}
+乘 $r$ 即得结论。
+\end{proof}
+
+\begin{proposition}[有限压缩的前两级误差]\label{prop:compression}
+记 $f=f_{N+1}$、$t=t_{N+1}(\Lambda)$。
+若 $n_ef^2<1$ 且 $n_et^2<1$，置
+\begin{equation}\label{eq:eps}
+ \epsilon_0=\frac{2rn_ef}{1-n_ef^2},\qquad
+ \epsilon_1=\frac{2\Lambda n_et^2+2rn_et}{1-n_et^2}.
+\end{equation}
+则压缩前两级满足
+\begin{equation}\label{eq:ritzerrors}
+ E_{0,L}\le a_{0,L}\le E_{0,L}+\epsilon_0,\qquad
+ E_{1,L}\le a_{1,L}\le E_{1,L}+\epsilon_1\quad\text{若 }\Delta_L\le\Lambda.
+\end{equation}
+\end{proposition}
+\begin{proof}
+令 $K=G_L-E_{0,L}$。取一个低能不变子空间 $V$，使 $0\le K|_V\le D$，
+并设 $\|Q_N|_V\|\le u<1$。
+对单位向量 $v\in V$ 和 $w=P_Nv$，有
+\begin{align}
+ \langle w,Kw\rangle
+ &=\langle v,Kv\rangle-\langle Q_Nv,Kv\rangle-\langle P_Nv,KQ_Nv\rangle,\label{eq:compressionidentity}\\
+ |\langle Q_Nv,Kv\rangle|&=|\langle Q_Nv,Q_NKv\rangle|\le Du^2,\qquad
+ |\langle P_Nv,KQ_Nv\rangle|\le2r\sqrt{n_e}\,u.\nonumber
+\end{align}
+若原 Rayleigh 商至多为 $\lambda\le D$，归一化后有
+\begin{equation}\label{eq:compressionestimate}
+ \frac{\langle w,Kw\rangle}{\|w\|^2}
+ \le\lambda+\frac{2Du^2+2r\sqrt{n_e}\,u}{1-u^2}.
+\end{equation}
+$P_N$ 在 $V$ 上单射，故可将整个子空间用于 min--max。
+真空取 $D=0,u=\sqrt{n_e}f$；低两级取 $D=\Lambda,u=\sqrt{n_e}t$。
+Ritz 单调性给其余方向的不等式。所有向量均在 $\Dom G_L$，相关无界二次型合法。
+\end{proof}
+本文的 $\Lambda=4$ 是选定的低能窗口；$\epsilon_1$ 只在\eqref{eq:ritzerrors}所指分支使用。
+
+\section{原全格两能级 SDP 与证书生成}\label{sec:compiler}
+\subsection{全局占据约束和两分支}
+有限窗上的准确 Ky Fan 表述为
+\begin{equation}\label{eq:KyFan}
+ a_0+a_1=\min\{\tr(A_{L,N}\Gamma):0\preceq\Gamma\preceq I,\ \tr\Gamma=2\}.
+\end{equation}
+在能量本征基中，每个本征态最多占据一单位，两单位总权重只能从最低两个能级取得。
+若 $\phi\in P_N\cH_L$ 归一化，$\tau\ge0$ 且
+\begin{equation}\label{eq:rankone}
+ A_{L,N}+\tau P_\phi\succeq yI,\qquad P_\phi=\ket\phi\bra\phi,
+\end{equation}
+则 $\tr(P_\phi\Gamma)\le1$，所以 $s_A=2y-\tau\le a_0+a_1$。
+这是一项全系统秩一修正，其迹费用为一次 $\tau$。
+
+\begin{theorem}[恢复原两能级和下界]\label{thm:branches}
+设有限压缩已认证 $s_A\le a_0+a_1$、$\ell_A\le a_0$，
+并有原 Hamiltonian 的归一化试探态上界 $U\ge E_0$。
+置
+\begin{align}
+ d_0&=U-\ell_A+\epsilon_0,\label{eq:d0}\\
+ s_L&=\min\{s_A-\epsilon_0-\epsilon_1, 2(\ell_A-\epsilon_0)+\Lambda\},\label{eq:sL}\\
+ B_L=s_L-2U&=\min\{s_A-2U-\epsilon_0-\epsilon_1, \Lambda-2d_0\}.\label{eq:BL}
+\end{align}
+则 $s_L\le E_0+E_1$ 且 $B_L\le\Delta_L$。
+\end{theorem}
+\begin{proof}
+由 $a_0\le E_0+\epsilon_0$，得 $E_0\ge\ell_A-\epsilon_0$。
+若 $\Delta_L\le\Lambda$，命题\ref{prop:compression}保证\eqref{eq:sL}第一支不超过 $E_0+E_1$。
+若 $\Delta_L>\Lambda$，第二支不超过 $2E_0+\Lambda<E_0+E_1$。
+取两支之最小，不需事先知道属于哪一支。减去 $2U$ 得结论。
+\end{proof}
+这样 $\Lambda-2d_0$ 的来源和原全格两能级目标完全一致。
+式\eqref{eq:totalerror}也因此对 $B_L$ 继续成立。
+
+\subsection{可归一化的有限试探态}
+设已经证明 $J_{F_M}\ge\tau(I-P_{F_M})$，并选 $M$ 使 $\|R_M\|\le\eta$。
+取一个总量上界 $S$，同时控制 $\|F_M\|_\infty$ 和 $\|\nabla F_M\|_\infty$。
+窄区可取 $S=n_ep_*$，宽区可取 $S=3n_eb'/2$。
+令 $s=\lceil S\rceil$，选择整数 $J$ 满足
+\begin{equation}\label{eq:Taylorchoice}
+ J\ge6s+16,\qquad 2^{2s-J}\le\eta,qquad2^{2+2s-2J}\le\eta,qquad0<\eta<1/2,
+\end{equation}
+并定义
+\begin{equation}\label{eq:trial}
+ T_J(x)=\sum_{a=0}^Jx^a/a!,\qquad
+ \phi=\frac{T_J(F_M)}{\|T_J(F_M)\|_2},\qquad U=\langle\phi,G_L\phi\rangle.
+\end{equation}
+$F_M$ 的 Haar 均值为零，Jensen 给 $\|e^{F_M}\|_2\ge1$。
+Taylor 余项与\eqref{eq:Taylorchoice}给投影距离
+\begin{equation}\label{eq:trialerrors}
+ \|P_\phi-P_{F_M}\|\le\eta,\qquad
+ \langle\phi,J_{F_M}\phi\rangle\le\eta.
+\end{equation}
+第二式直接由
+$(\nabla-\nabla F_M)T_J(F_M)=-(F_M^J/J!)\nabla F_M$
+得到。$\|T_J(F_M)\|_2\ge1/2$，$S^J/J!\le2^{-J}$、$S\le2^s$，
+即给\eqref{eq:Taylorchoice}的第二个误差幂。
+
+每个 $j$ 阶项的单边整数标签至多为 $j$，所以 $\phi\in P_N\cH_L$ 只需 $N\ge MJ$。
+再把 $N$ 增大至两个尾分母均正且 $\epsilon_0,\epsilon_1\le\eta$。
+这是在原模型中的合法多项式物理态，$U$ 由有限 Haar 积分定义。
+
+\begin{theorem}[体积一致的原对偶生成]\label{thm:compiler}
+在上述条件下，令
+\begin{equation}\label{eq:dualchoice}
+ \ell_A=c_M-\eta,\qquad y=c_M+\tau-(2+\tau)\eta,\qquad s_A=2y-\tau.
+\end{equation}
+则这些量满足定理\ref{thm:branches}的全部要求，且
+\begin{equation}\label{eq:compiledfloor}
+ B_L\ge\min\{\tau-(10+2\tau)\eta, 4-8\eta\}.
+\end{equation}
+若 $0<\tau\le3$，进一步有 $B_L\ge\tau-16\eta$。
+\end{theorem}
+\begin{proof}
+由 $G_L=J_{F_M}+c_M+R_M$、\eqref{eq:trialerrors}和母算符下界，
+\begin{equation}\label{eq:dualpositive}
+ G_L+\tau P_\phi
+ \succeq[c_M+\tau-(1+\tau)\eta]I\succeq(y+\eta)I.
+\end{equation}
+压缩保持此正性，得到\eqref{eq:rankone}。
+同时 $G_L\ge c_M-\eta$，故 $\ell_A\le a_0$；
+$E_0\le U\le c_M+2\eta$，于是 $d_0\le4\eta$。
+逐项代入\eqref{eq:BL}即得\eqref{eq:compiledfloor}。
+当 $\tau\le3$，第一支损失至多 $16\eta$，第二支更大。
+\end{proof}
+若一般精度搜索返回 $\tau>3$，保留\eqref{eq:compiledfloor}，不可直接套用 $16\eta$。
+这类证书的 $\tau$ 来自完整谱分析，SDP 认证的对象为原全格两能级和。
+
+\subsection{体积增长与实际完成的成员}
+固定 $r$ 和目标误差，\eqref{eq:residualnarrow}或\eqref{eq:residualbroad}给 $M=O(\log n_e)$。
+式\eqref{eq:Taylorchoice}给 $J=O(n_e)$，故 $N=O(n_e\log n_e)$。
+单边运动学窗的维数和全窗维数为
+\begin{equation}\label{eq:windowsize}
+ d_N=\sum_{a=0}^N(a+1)^2=\frac{(N+1)(N+2)(2N+3)}6,\qquad d_N^{n_e}.
+\end{equation}
+Gauss 投影进一步减少维数。窗口参数的增长阶并不提供多项式时间复杂度。
+
+\begin{table}[htbp]\centering
+\caption{首个充分尺寸的生成参数。高阶 $U,c_M$ 按公式定义，当前记录未展开它们。}\label{tab:plans}
+\begin{tabular}{ccccccc}\toprule
+ $r$&$L_0$&$n$&$M$&$J$&$N$&$N_{\rm tail}$\\\midrule
+ $1/2500$&69&14&15&38518&577770&9\\
+ $1/1800$&73&15&16&63772&1020352&9\\\bottomrule
+\end{tabular}
+\end{table}
+宽区端点 $r=3/100$ 则用\eqref{eq:residualbroad}。
+$L=6,\eta=10^{-6}$ 的预算生成 $M=11570,J=2878,N=33298460$，
+仅电尾所需 $N_{\rm tail}=7$。由 $\tau=39/25$ 代入\eqref{eq:compiledfloor}，
+所有 $L\ge6$ 共同得到\eqref{eq:coarseBTSP}。
+
+实际展开的低阶例取 $F_1=\alpha W$ 和 $T_2(F_1)$。
+此时 $G_L=J_{F_1}-\alpha^2\cG(W,W)$，且
+$0\le\alpha^2\cG(W,W)\le\nu=4n_e\alpha^2$。
+母算符 gap 可取 $\tau_1=3-32r$。
+记 $M_a=\int W^a d\mu$，中心筛选及单面 Haar 积分给
+\begin{equation}\label{eq:haarmoments}
+ M_1=M_3=M_5=0,\qquad M_2=n_e/4,\qquad M_4=(3n_e^2-n_e)/16.
+\end{equation}
+由 $hW=3W$ 分部积分，原试探态的准确能量为
+\begin{equation}\label{eq:actualU}
+ Z=1+2\alpha^2M_2+\alpha^4M_4/4,\qquad
+ U=\frac{(3\alpha^2-2r\alpha)M_2+(\alpha^4-r\alpha^3)M_4}{Z}.
+\end{equation}
+令 $S=n_e\alpha$，投影距离可取
+\begin{equation}\label{eq:zeta}
+ \zeta=\min\left\{1,
+ \frac{3^{\lceil S\rceil}S\alpha^2}{12}
+ (\lfloor\sqrt{3n_e^2-n_e}\rfloor+1)\right\}.
+\end{equation}
+于是原对偶的一个可准确求解的受限族为
+\begin{equation}\label{eq:restrictedLP}
+ \max_{u,y}(2y-u),\qquad
+ 0\le u\le\tau_1,\qquad y\le u(1-\zeta)-\nu-r^4,\qquad\ell_A=-\nu.
+\end{equation}
+目标沿上边界的斜率为 $1-2\zeta$，最优 $u$ 为 $\tau_1$ 或 0。
+它有两个变量、三个标量不等式，等价于三阶对角 PSD 约束。
+原全空间正性由 $G_L+uP_\phi\succeq[u(1-\zeta)-\nu]I$ 保证。
+
+\begin{table}[htbp]\centering\small
+\caption{本次独立重算的受限对偶。小数只供阅读，分数保存在配套 JSON。}\label{tab:actual}
+\begin{tabular}{lrr}\toprule
+ 参数或结果&$r=1/2500$&$r=1/1800$\\\midrule
+ $(L,N,\Lambda)$&$(6,6,4)$&$(6,6,4)$\\
+ $s_A$&2.987105263647488&2.982037553424592288\\
+ $\ell_A$&$-0.00004608$&$-0.000088888888888889$\\
+ $U$&$-0.000008639999974346428$&$-0.000016666666571022256$\\
+ $\epsilon_0$&$2.4932236458\times10^{-25}$&$3.4522422684\times10^{-24}$\\
+ $\epsilon_1$&$3.8044638749\times10^{-15}$&$1.9662148985\times10^{-14}$\\
+ $d_0$&0.000037440000025653572&0.000072222222317866632\\
+ $B_L$&2.987122543647432888&2.982070886757714670\\\bottomrule
+\end{tabular}
+\end{table}
+两例均为准确有理最优点，受限问题的原始约束违反量为零。
+本次独立程序不导入生成器，分别重建 Haar 矩、尾的闭式与递推、归一化试探能和全部对偶字段。
+较弱的 $B_6$ 主要由低阶真空和粗母 gap 决定；其电尾已远小于 $10^{-13}$。

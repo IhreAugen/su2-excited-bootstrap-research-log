@@ -1,0 +1,2 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python -O -B -S finite_witness.py upper --n 2 --r 1/5000 --cells 10000 --lower-u 29999/10000 --lo 29999/10000 --hi 30001/10000 --height 1/10000 --kr 1/1000000
+rc=0 wall_seconds=0.701 maxrss_children_cumulative_KiB=14428

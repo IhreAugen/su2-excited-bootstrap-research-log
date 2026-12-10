@@ -1,0 +1,122 @@
+[
+  {
+    "name": "inherited cubic ledger",
+    "exit": 0,
+    "wall_s": 0.8846,
+    "peak_rss_KiB": 113684
+  },
+  {
+    "name": "certificate",
+    "exit": 0,
+    "wall_s": 0.2051,
+    "peak_rss_KiB": 14216
+  },
+  {
+    "name": "independent",
+    "exit": 0,
+    "wall_s": 0.5953,
+    "peak_rss_KiB": 13372
+  },
+  {
+    "name": "ledgers",
+    "exit": 0,
+    "wall_s": 0.0612,
+    "peak_rss_KiB": 12648
+  },
+  {
+    "name": "fine interval",
+    "exit": 0,
+    "wall_s": 0.1419,
+    "peak_rss_KiB": 14920
+  },
+  {
+    "name": "wide interval",
+    "exit": 0,
+    "wall_s": 0.1441,
+    "peak_rss_KiB": 14932
+  },
+  {
+    "name": "wide isolation",
+    "exit": 0,
+    "wall_s": 0.209,
+    "peak_rss_KiB": 12552
+  },
+  {
+    "name": "spectral flow",
+    "exit": 0,
+    "wall_s": 0.0976,
+    "peak_rss_KiB": 13692
+  },
+  {
+    "name": "bare character",
+    "exit": 0,
+    "wall_s": 0.0552,
+    "peak_rss_KiB": 12724
+  },
+  {
+    "name": "complex contours",
+    "exit": 0,
+    "wall_s": 0.0706,
+    "peak_rss_KiB": 12680
+  },
+  {
+    "name": "bare refinement",
+    "exit": 0,
+    "wall_s": 0.0872,
+    "peak_rss_KiB": 13056
+  },
+  {
+    "name": "broad seed",
+    "exit": 0,
+    "wall_s": 0.0628,
+    "peak_rss_KiB": 12488
+  },
+  {
+    "name": "generic compiler",
+    "exit": 0,
+    "wall_s": 0.1649,
+    "peak_rss_KiB": 13904
+  },
+  {
+    "name": "two-face clusters",
+    "exit": 0,
+    "wall_s": 1.7988,
+    "peak_rss_KiB": 32916
+  },
+  {
+    "name": "Schur lower",
+    "exit": 0,
+    "wall_s": 0.1965,
+    "peak_rss_KiB": 14404
+  },
+  {
+    "name": "Schur upper",
+    "exit": 0,
+    "wall_s": 0.6826,
+    "peak_rss_KiB": 14368
+  },
+  {
+    "name": "any-precision oracle",
+    "exit": 0,
+    "wall_s": 1.0087,
+    "peak_rss_KiB": 14856
+  },
+  {
+    "name": "full matrix benchmark",
+    "exit": 0,
+    "wall_s": 6.3306,
+    "peak_rss_KiB": 16352
+  },
+  {
+    "name": "full matrix independent reconstruction",
+    "exit": 0,
+    "wall_s": 1.8864,
+    "peak_rss_KiB": 17284
+  },
+  {
+    "name": "capped high precision",
+    "exit": 2,
+    "wall_s": 3.6266,
+    "peak_rss_KiB": 15080
+  }
+]

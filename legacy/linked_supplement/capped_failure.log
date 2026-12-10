@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/f34b7049bcf0/linked_supplement/schur_compile.py", line 127, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/f34b7049bcf0/linked_supplement/schur_compile.py", line 122, in main
+    ans=[generic_column(args.order,z,ORIENTATIONS[i]) for i in ids]; mode="full linked polynomial recursion"
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f34b7049bcf0/linked_supplement/schur_compile.py", line 80, in generic_column
+    source=q.scale(q.plaquette(face),2)
+                   ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f34b7049bcf0/linked_supplement/quaternion.py", line 120, in plaquette
+    q=qmul(q,link)
+      ^^^^^^^^^^^^
+  File "/workspace/scratch/f34b7049bcf0/linked_supplement/quaternion.py", line 110, in qmul
+    return (add(times(a,e),scale(times(b,f),-1),scale(times(c,g),-1),scale(times(d,h),-1)),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f34b7049bcf0/linked_supplement/quaternion.py", line 20, in add
+    raise RuntimeError("resource guard: polynomial term count")
+RuntimeError: resource guard: polynomial term count

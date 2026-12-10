@@ -1,0 +1,13 @@
+{
+  "high_ratio_sq_bound": "9/16384",
+  "independent_support_cases": {
+    "both_heavy_plaquettes": "1/6561",
+    "a4_b6_or_more": "1/2916",
+    "b4_a6_or_more": "1/4374",
+    "a6_b6": "9/16384"
+  },
+  "low_rooted_factor": "1/24",
+  "high_rooted_factor": "1/18",
+  "all_order_factor": "1/12",
+  "first_order_factor": "1/64"
+}

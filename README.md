@@ -1,0 +1,36 @@
+# SU(2) excited-spectrum bootstrap research log
+
+固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
+
+- **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [结果与证据状态](docs/RESULTS.md)：完整二维证书、三维受限对偶、解析谱区间和失败实例。
+- [证明依赖与复核范围](docs/PROOF_STATUS.md)：区分有限有理核验、解析证明稿和未完成计算。
+- [历史日志](HISTORY.md)：保留路线选择、失败原因和版本演化。
+- [复跑说明](REPLAY.md)：一条命令运行关键检查，另一条重放完整有限核验。
+- [精确证书账本](results/finite_certificates.json)、[二维完整矩阵证书](legacy/full_backend/torus_2d_L2_certificate.json)与[验证源码](reproduce/)。
+- [两能级证书接口](docs/CERTIFICATE_INTERFACE.md)与[真空矩给出的激发上界](docs/MOMENT_GAP_UPPER_BOUND.md)。
+- [2026-11-19 论文式 note](paper/research-note-2026-11-19.pdf)及[可编辑 LaTeX](legacy/note_20261119/source/note.tex)。旧稿原样保存，当前结果状态以本页和研究总览为入口。
+- [文献关系](docs/LITERATURE.md)、[2026-12-10 整理日志](research/2026-12-10-release-audit.md)和[上传说明](PUBLISH.md)。
+
+## 已经实际算到什么
+
+二维周期格的完整 63 维物理电窗口已有有理矩阵、两能级对偶及独立重建，恢复完整电表示后的下界约为 **1.49373869245**。三维保存了两变量受限对偶的正结果与负结果，以及 Gauss 约束下的低阶连通系数和余项预算。三维大体积的完整矩阵尚未展开。
+
+全体积正 gap、无限体积 GNS 谱识别及可计算性规则在 note 中有解析证明稿；有限程序验证其中的系数和预算，不代替这些分析论证。本文研究固定格距，不包含连续极限的 Yang–Mills 质量隙结论。
+
+## 快速复现
+
+Python 3.11 或更新版本。以下正式入口只用标准库：
+
+```sh
+python -O -B -S reproduce/verify_all.py
+python -O -B -S reproduce/verify_all.py --full
+```
+
+默认检查归档完整性、有限证书数据、单方格上界恒等式、两个 note 核验器和完整二维环面的独立重建。`--full` 追加历史 20 项重放和完整基底基准。程序在临时副本运行，原始研究文件保持原样。
+
+## 阅读与维护
+
+`legacy/` 保存恢复后的历史源文件和原始数据，`archive/` 保留原交付包。历史 TeX 公式可在[论文式 note 的 PDF](paper/research-note-2026-11-19.pdf)中阅读。新结果进入 `research/YYYY-MM-DD-*.md`，同时更新 `RESEARCH_PLAN.md`、结果表和复跑记录。对已有结论的修订要指出受影响的命题与证据，并保留旧记录。
+
+本仓库整理日：**2026-12-10**。本轮是成果清点、复算和发布组织，未新增真空矩 SDP 求解。

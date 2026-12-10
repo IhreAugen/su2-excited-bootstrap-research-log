@@ -1,0 +1,192 @@
+\section{有根 Fourier 估计与对数真空}\label{sec:vacuum}
+\subsection{固定的支撑分解与范数}
+对有限边集的紧群 Fourier 展开写
+\begin{equation}\label{eq:Fourier}
+ f(U)=\sum_{\pi}\tr(T_\pi\pi(U)),\qquad
+ \|f\|_{\cA}=\sum_\pi\|T_\pi\|_1,\qquad
+ E_\pi=\sum_ej_e(j_e+1),\quad d_\pi=\prod_e(2j_e+1).
+\end{equation}
+这里 $\|\cdot\|_1$ 是矩阵迹范数。Plancherel 与迹不等式给
+\begin{equation}\label{eq:plancherel}
+ \|f_\pi\|_2=\|T_\pi\|_{\rm HS}/\sqrt{d_\pi}
+ \le\|f_\pi\|_{\cA}/\sqrt{d_\pi},\qquad
+ \|f\|_\infty\le\|f\|_{\cA}.
+\end{equation}
+张量积表示作不可约分解后，对重数取部分迹。这个变换在迹范数中收缩，
+故 $\|fg\|_{\cA}\le\|f\|_{\cA}\|g\|_{\cA}$。
+Haar 去常数及自由电壳投影均为删去 Fourier 块，范数不增。
+
+计算中使用一个\emph{带支撑标签的相互作用族} $\symbf f=(f_X)_X$，
+每项规范不变、Haar 均值为零，$X$ 为相接面簇的边并集。
+实际 Fourier 支撑可以严格小于 $X$。
+定义
+\begin{equation}\label{eq:rootnorm}
+ p(\symbf f)=\sup_e\sum_{X\ni e}\|hf_X\|_{\cA}.
+\end{equation}
+这个量依赖所保留的分解。以后每次乘法保留并集标签，去常数和取 $h^{-1}$ 后也保留标签。
+如此，远处互不相接的两项不会因形式合并而改变计数。
+
+令 $X_e^a$ 为与 $C_e=-\sum_a(X_e^a)^2$ 一致的实左不变导数，记
+\begin{equation}\label{eq:carre}
+ \cG(f,g)=\sum_{e,a}(X_e^af)(X_e^ag),\qquad
+ h(fg)=(hf)g+f(hg)-2\cG(f,g).
+\end{equation}
+它在复函数上为双线性；对于实函数 $f$，$\cG(f,f)=|\nabla f|^2$。
+
+\begin{lemma}[Gauss 约束的电能分配]\label{lem:gauss}
+每个非平凡物理 Fourier 标签满足
+\begin{equation}\label{eq:gaussbounds}
+ \max_e\sqrt{j_e(j_e+1)}\le\frac{E_\pi}{2\sqrt3},\qquad
+ \sum_e\sqrt{j_e(j_e+1)}\le\frac{2E_\pi}{\sqrt3}.
+\end{equation}
+因而对上述带标签相互作用族
+\begin{align}
+ p\bigl(h^{-1}\Pi\cG(\symbf f,\symbf g)\bigr)
+ &\le\tfrac23 p(\symbf f)p(\symbf g),\label{eq:bilinear}\\
+ \|2\Pi\cG(f,\cdot)h^{-1}\|_{\Pi\cA\to\Pi\cA}
+ &\le\tfrac23p(\symbf f),\qquad f=\sum_Xf_X.\label{eq:drift}
+\end{align}
+\end{lemma}
+\begin{proof}
+对一条自旋为 $j\ge1$ 的边，Gauss singlet 要求两端的其他边分别至少提供总自旋 $j$。
+两组边互不重复，且 $j_f(j_f+1)\ge3j_f/2$。
+故 $E_\pi\ge j(j+1)+3j=j(j+4)\ge2\sqrt{3j(j+1)}$。
+$j=1/2$ 时由 $E_\pi\ge3$ 得首式。
+逐非零边使用 $\sqrt{c_e}\le2c_e/\sqrt3$ 得第二式。
+
+写 $D_e(f)=\sum_\pi\sqrt{c_e(\pi)}\|T_\pi\|_1$。
+总角动量的 Casimir 分解给
+$\|\sum_aJ_a^{(j)}\otimes J_a^{(k)}\|\le\sqrt{j(j+1)k(k+1)}$，
+从而 $\|\cG_e(f,g)\|_{\cA}\le D_e(f)D_e(g)$。
+固定并集的一条根边 $e_0$，先计 $e_0\in X$ 的项。
+对交边 $e$，式\eqref{eq:gaussbounds}给
+$\sum_{Y\ni e}D_e(g_Y)\le p(\symbf g)/(2\sqrt3)$，
+而 $\sum_eD_e(f_X)\le2\|hf_X\|_{\cA}/\sqrt3$。
+这一部分至多为 $p(\symbf f)p(\symbf g)/3$；交换两族后再加一次，得到\eqref{eq:bilinear}。
+对无根的任意输入 $u$，只求 $u$ 的实际非零边，得到
+$2\sum_eD_e(u)\sum_{X\ni e}D_e(f_X)\le(2/3)p(\symbf f)\|hu\|_{\cA}$，
+即\eqref{eq:drift}。
+\end{proof}
+
+\subsection{真空递推和两种定向}
+对实规范不变函数 $F$，定义
+\begin{equation}\label{eq:parent}
+ J_F=(\nabla-\nabla F)^*(\nabla-\nabla F)
+ =h-hF+\cG(F,F).
+\end{equation}
+$J_F\ge0$，核恰由 $e^F$ 张成。真空方程的非恒定部分为
+\begin{equation}\label{eq:vacuumrec}
+ hF=\Pi\{rW+\cG(F,F)\},\qquad
+ f_1=\tfrac r3W,\qquad
+ f_j=h^{-1}\Pi\sum_{i=1}^{j-1}\cG(f_i,f_{j-i}),\qquad F_M=\sum_{j=1}^{M}f_j.
+\end{equation}
+这里 $f_j$ 已包含 $r^j$。导数收缩要求两项共享一条边，因此递推从基本面只生成共边相连的簇。
+
+Fourier 迹范数受边定向影响。在所有边沿正坐标轴的定向下
+$\|W_p\|_{\cA}=4$；在偶顶点指向奇顶点的棋盘定向下为 2。
+后者在无限格和偶周期上可用。算符 $G_L$ 经对应 Haar 保测度坐标变换保持谱不变。
+令 $\alpha=r/3$，两种定向的低阶界为表\ref{tab:orientations}。
+\begin{table}[htbp]\centering
+\caption{有根真空递推的输入。$k_j$ 主控 $2p_j/3$。}\label{tab:orientations}
+\begin{tabular}{ccccc}\toprule
+ 定向&$p_1$&$p_2/\alpha^2$ 的上界&$t=k_1$&$k_2/t^2=u$\\\midrule
+ 正轴&$16r$&480&$32r/3$&$5/16$\\
+ 棋盘&$8r$&135&$16r/3$&$45/128$\\\bottomrule
+\end{tabular}
+\end{table}
+
+为直接核查二阶，取相邻面 $p,q$ 的外六边归一化迹 $z$，写
+$W_pW_q=z/4+Y$，其中 $Y$ 在共边上为 spin 1。
+令 $S_p=W_p^2-1/4$，则
+\begin{equation}\label{eq:secondvacuum}
+ hf_2=\alpha^2\left[-\sum_pS_p+
+ \tfrac12\sum_{\{p,q\}:p\sim q}(3z/4-Y)\right].
+\end{equation}
+归一化 Haar 范数为 $\|S_p\|_2=1/4$、$\|z\|_2=1/2$、$\|Y\|_2=\sqrt3/8$。
+相关 Fourier 维数为 $81,64,192$。
+二价和三价 singlet 的矩阵化非零奇异值相等，若矩阵秩为 $R$，则
+$\|f_\pi\|_{\cA}=\sqrt{Rd_\pi}\|f_\pi\|_2$。
+棋盘定向的秩均为 1。固定根边上有四个同面项和 42 个无序邻面对，故
+$p_2/\alpha^2\le4(9/4)+42(3)=135$。
+正轴定向的 $S_p$ 秩为 9；42 对中有 28 对的 $(R_z,R_Y)=(16,16)$，
+14 对为 $(4,12)$。因此
+\begin{equation}\label{eq:secondaxis}
+ p_2/\alpha^2\le27+28\cdot12+21(2+\sqrt{12})<480.
+\end{equation}
+这些几何只涉及根边附近两个面，$L\ge6$ 时不受绕行影响。
+
+\begin{proposition}[连续小根和对数真空]\label{prop:vacuum}
+取表\ref{tab:orientations}中的 $t,u$。令 $k_1=t,k_2=ut^2$，
+$k_j=\sum_{i=1}^{j-1}k_ik_{j-i}$（$j\ge3$），则 $2p_j/3\le k_j$。
+若存在 $b<1/2$，使
+\begin{equation}\label{eq:smallroot}
+ t\le b,\qquad t-(1-u)t^2\le b(1-b),
+\end{equation}
+则正系数级数收敛，且
+\begin{equation}\label{eq:kroot}
+ k(t)=\sum_{j\ge1}k_j
+ =\frac{1-\sqrt{1-4[t-(1-u)t^2]}}2\le b.
+\end{equation}
+对每个固定 $L$，$F_M,hF_M,\nabla F_M$ 一致收敛。
+极限 $F$ 使 $G_L-E_{0,L}=J_F$，真空为归一化 $e^F$。
+\end{proposition}
+\begin{proof}
+二阶直接由表\ref{tab:orientations}核验，其余由\eqref{eq:bilinear}归纳。
+记 $K_M=\sum_{j\le M}k_j$。$M\ge2$ 时
+$K_M\le t-(1-u)t^2+K_{M-1}^2\le b$，从而单调收敛。
+零点附近的级数连续地选中小根，整个区间没有跳到大根的自由。
+从有根范数去根求和至多乘 $n_e$，对固定 $L$ 仍有限。
+每个非平凡块的 $E_\pi\ge3$，故函数、$h$ 作用与梯度都受同一个可和级数控制。
+将递推求和代入\eqref{eq:parent}，得 $G_L=J_F+c$。
+$e^F$ 严格正且属于 $\Dom h$，所以 $c=E_{0,L}$。
+\end{proof}
+
+\subsection{全补空间的正隙与总残差}
+\begin{proposition}[全物理正能谱的排除]\label{prop:coarse}
+若\eqref{eq:smallroot}以 $b<1$ 成立，则所有 $J_{F_M}$ 及 $G_L$ 均有唯一真空，
+其正谱至少为 $3(1-b)$。
+正轴取 $r\le3/100$ 时可选 $b=12/25$，因此得到\eqref{eq:coarsegap}。
+\end{proposition}
+\begin{proof}
+乘以 $e^{-F_M}$ 并商去常数后，$J_{F_M}$ 对应
+\begin{equation}\label{eq:driftquotient}
+ h-B_M,\qquad B_M=2\Pi\cG(F_M,\cdot),\qquad\|B_Mh^{-1}\|_{\cA\to\cA}\le b.
+\end{equation}
+若 $0<\lambda<3(1-b)$ 是物理本征值，有限体积椭圆正则性使其共轭本征函数 $f$
+及 $hf$ 属于 $\cA$。该性质只需对当前固定维数成立。
+由
+\begin{equation}\label{eq:neumann}
+ (I-\lambda h^{-1}-B_Mh^{-1})hf=0,\qquad
+ \|(I-\lambda h^{-1})^{-1}\|\le(1-\lambda/3)^{-1}
+\end{equation}
+和 Neumann 级数可逆性得到 $hf=0$，矛盾。
+$J_{F_M}$ 的零核由一阶方程确定为 $\mathbb Ce^{F_M}$。
+固定 $L$ 的有界势在 $M\to\infty$ 时范数收敛，min--max 将此谱排除传给极限。
+
+正轴端点 $t=8/25,u=5/16$ 满足
+$t-(1-u)t^2=156/625=(12/25)(13/25)$。
+较小耦合的每项系数同步减小，因此整段区间共用 $b=12/25$。
+\end{proof}
+这里直接估计 Fourier 空间中的相对漂移。证明没有将待证的 $L^2$ 谱隙用于反推梯度的上确界。
+
+定义
+\begin{equation}\label{eq:residual}
+ c_M=-\int\cG(F_M,F_M)d\mu,\qquad
+ R_M=G_L-J_{F_M}-c_M
+ =-\Pi\sum_{\substack{i+j>M\\i,j\le M}}\cG(f_i,f_j).
+\end{equation}
+当 $\rho=128r/3<1$，旧 Catalan 主控即给
+\begin{equation}\label{eq:residualnarrow}
+ \|R_M\|\le n_ep_*\rho^M,\qquad p_*=16r/(1-\rho).
+\end{equation}
+为了覆盖 $r=3/100$，改取比较源
+\begin{equation}\label{eq:broadsource}
+ r'=601/20000,\qquad b'=49/100,\qquad
+ b'(1-b')-[t'-(11/16)(t')^2]=43/28125000>0.
+\end{equation}
+在此源上 $\sum_jp_j\le3b'/2$。
+式\eqref{eq:residual}各项总阶超过 $M$，逐项获得 $(r/r')^{M+1}$，故
+\begin{equation}\label{eq:residualbroad}
+ \|R_M\|\le\tfrac32 n_e(b')^2(r/r')^{M+1}.
+\end{equation}
+两个式子都控制总算符范数，体积因子 $n_e$ 显式保留。第\ref{sec:compiler}节据此选 $M=M(L,\eta)$。

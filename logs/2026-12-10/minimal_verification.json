@@ -1,0 +1,26 @@
+{
+  "files": [
+    "note_20261119/verify_dual_entries.py",
+    "note_20261119/verify_note_additions.py",
+    "stage15/core/finite_example.json",
+    "stage15/core/rows.json",
+    "novelty_fourth/coeff.json",
+    "novelty_bounds/independent.py"
+  ],
+  "total_input_bytes": 31309,
+  "commands": [
+    {
+      "script": "note_20261119/verify_dual_entries.py",
+      "exit": 0,
+      "seconds": 0.16292381200003092,
+      "stderr": ""
+    },
+    {
+      "script": "note_20261119/verify_note_additions.py",
+      "exit": 0,
+      "seconds": 0.438763879000021,
+      "stderr": ""
+    }
+  ],
+  "status": "PASS"
+}

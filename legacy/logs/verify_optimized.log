@@ -1,0 +1,3 @@
+periodic 6 faces 648 pair signatures 209628 bare and transformed -71/420
+periodic 7 faces 1029 pair signatures 528906 bare and transformed -71/420
+PASS: 4 interval rows, 9 finite dual witnesses, 9 volume plans, local probe; 8 injected faults rejected

@@ -1,0 +1,28 @@
+{
+  "r": "1/48",
+  "L0": 6,
+  "separation": [
+    "25/8",
+    "16/5"
+  ],
+  "cells": 30,
+  "low_vacuum_separation": ">2",
+  "kernel_perturbation_k": "253/1000",
+  "minimum_margin_lower": "1/100",
+  "minimum_margin_measured": 0.015265142662065611,
+  "spectral_flow_frequency": "1/16",
+  "rho": "8/9",
+  "gap_enclosure": {
+    "den": 48,
+    "mode": "signed",
+    "lower_C": 372310,
+    "lower_true": "272169599/92897280",
+    "Ky_Fan_lower": "272169319/92897280",
+    "lower": "2.92978781510072",
+    "upper_C": 519190,
+    "upper": "287770849/92897280",
+    "upper_ceiling": "3.09773169892596",
+    "energy_cap": "31/10",
+    "width": "74293/442368"
+  }
+}

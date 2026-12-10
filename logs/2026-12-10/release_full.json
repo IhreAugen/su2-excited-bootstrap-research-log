@@ -1,0 +1,243 @@
+{
+  "created_utc": "2026-12-10T10:28:16.141127+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "mode": "full",
+  "legacy_files_verified": 215,
+  "python_files_without_assert": 70,
+  "jobs": [
+    {
+      "name": "interfaces",
+      "script": "reproduce/check_interfaces.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.111522,
+      "peak_rss_KiB": 17176.0
+    },
+    {
+      "name": "finite_ledger",
+      "script": "reproduce/build_result_tables.py",
+      "arguments": [
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.216156,
+      "peak_rss_KiB": 17176.0
+    },
+    {
+      "name": "note_dual",
+      "script": "legacy/note_20261119/verify_dual_entries.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.158367,
+      "peak_rss_KiB": 17176.0
+    },
+    {
+      "name": "note_additions",
+      "script": "legacy/note_20261119/verify_note_additions.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.390188,
+      "peak_rss_KiB": 17176.0
+    },
+    {
+      "name": "complete_torus",
+      "script": "legacy/full_backend/independent.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 2.248947,
+      "peak_rss_KiB": 17176.0
+    },
+    {
+      "name": "earlier_restricted_duals",
+      "script": "legacy/infinite_su2/finite_examples.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.091923,
+      "peak_rss_KiB": 17176.0
+    },
+    {
+      "name": "initial_nine_witnesses",
+      "script": "legacy/src/verify.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 1.104201,
+      "peak_rss_KiB": 113784.0
+    },
+    {
+      "name": "historical_20",
+      "script": "legacy/stage15/replay.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 119.475069,
+      "peak_rss_KiB": 75612.0
+    },
+    {
+      "name": "basis_benchmark",
+      "script": "legacy/full_backend/benchmark.py",
+      "arguments": [
+        "--torus2"
+      ],
+      "exit_code": 0,
+      "seconds": 7.25213,
+      "peak_rss_KiB": 17176.0
+    }
+  ],
+  "status": "PASS",
+  "scope": "Finite algebra, stored coefficients, exact matrices and budgets; not an automated proof of analytic infinite-volume theorems",
+  "historical_jobs": [
+    {
+      "script": "novelty_fourth/cluster.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.682,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "novelty_fourth/direct.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.842,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "novelty_fourth/verify_geometry.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.186,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "novelty_fourth/verify_periodic.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.678,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "novelty_fourth/symbol.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.89,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "novelty_band/verify_dispersion.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.508,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "novelty_bounds/extension48_independent.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.954,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/core/bulk.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.305,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/core/finite_example.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.226,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/sixth/independent_geometry.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.196,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/sixth/return_gain.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.338,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/tail/symmetric_exchange.py",
+      "arguments": [
+        "--first",
+        "64"
+      ],
+      "exit": 0,
+      "seconds": 0.333,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/tail/symmetric_exchange.py",
+      "arguments": [
+        "--first",
+        "64",
+        "--anchor-denominator",
+        "1800"
+      ],
+      "exit": 0,
+      "seconds": 0.327,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/tail/audit_return.py",
+      "arguments": [
+        "symmetric64.json"
+      ],
+      "exit": 0,
+      "seconds": 1.498,
+      "max_rss_KiB": 75332
+    },
+    {
+      "script": "stage15/tail/audit_return.py",
+      "arguments": [
+        "r1800.json"
+      ],
+      "exit": 0,
+      "seconds": 2.168,
+      "max_rss_KiB": 75612
+    },
+    {
+      "script": "stage15/audit/extended.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.162,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/audit/independent.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.177,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/sixth/sixth_channels.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 1.387,
+      "max_rss_KiB": 15224
+    },
+    {
+      "script": "stage15/sixth/sixth_canonical.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 107.212,
+      "max_rss_KiB": 23148
+    },
+    {
+      "script": "stage15/sixth/audit_channels.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.156,
+      "max_rss_KiB": 15224
+    }
+  ],
+  "seconds_total": 131.286956
+}

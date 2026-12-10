@@ -1,0 +1,116 @@
+[
+  {
+    "name": "inherited cubic ledger",
+    "exit": 0,
+    "wall_s": 0.7257,
+    "peak_rss_KiB": 110928
+  },
+  {
+    "name": "certificate",
+    "exit": 0,
+    "wall_s": 0.1126,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "independent",
+    "exit": 0,
+    "wall_s": 0.5302,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "ledgers",
+    "exit": 0,
+    "wall_s": 0.0211,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "fine interval",
+    "exit": 0,
+    "wall_s": 0.0412,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "wide interval",
+    "exit": 0,
+    "wall_s": 0.0443,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "wide isolation",
+    "exit": 0,
+    "wall_s": 0.2016,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "spectral flow",
+    "exit": 0,
+    "wall_s": 0.0244,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "bare character",
+    "exit": 0,
+    "wall_s": 0.0177,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "complex contours",
+    "exit": 0,
+    "wall_s": 0.0182,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "bare refinement",
+    "exit": 0,
+    "wall_s": 0.0214,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "broad seed",
+    "exit": 0,
+    "wall_s": 0.016,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "generic compiler",
+    "exit": 0,
+    "wall_s": 0.067,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "two-face clusters",
+    "exit": 0,
+    "wall_s": 1.6761,
+    "peak_rss_KiB": 31296
+  },
+  {
+    "name": "Schur lower",
+    "exit": 0,
+    "wall_s": 0.0725,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "Schur upper",
+    "exit": 0,
+    "wall_s": 0.5527,
+    "peak_rss_KiB": 12288
+  },
+  {
+    "name": "any-precision oracle",
+    "exit": 0,
+    "wall_s": 0.9282,
+    "peak_rss_KiB": 14596
+  },
+  {
+    "name": "full matrix benchmark",
+    "exit": 0,
+    "wall_s": 6.5517,
+    "peak_rss_KiB": 13312
+  },
+  {
+    "name": "full matrix independent reconstruction",
+    "exit": 0,
+    "wall_s": 1.6939,
+    "peak_rss_KiB": 14720
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "L": 6,
+    "r": "1/500",
+    "improved": false,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.006399855001291144,
+    "peak_RSS_KiB": 59448,
+    "tau_opt": 2.936,
+    "y_opt": 2.795936659814986,
+    "sA_opt": 2.655873319629972,
+    "sA_archived": 2.655873319629972,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 9.005271316077105e-17
+  },
+  {
+    "L": 7,
+    "r": "1/500",
+    "improved": false,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.0013406470006884774,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 2.936,
+    "y_opt": 1.92798646153814,
+    "sA_opt": 0.9199729230762799,
+    "sA_archived": 0.9199729230762802,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 4.8344224034104056e-18
+  },
+  {
+    "L": 6,
+    "r": "1/280",
+    "improved": false,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.0010479459997441154,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 0.0,
+    "y_opt": -0.00367346955044773,
+    "sA_opt": -0.00734693910089546,
+    "sA_archived": -0.9855451898297585,
+    "solver_slacks": [
+      2.8857142857142857,
+      0.0
+    ],
+    "primal_residual": 3.885231148009772e-20
+  },
+  {
+    "L": 7,
+    "r": "1/400",
+    "improved": false,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.0011125030014227377,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 0.0,
+    "y_opt": -0.0028583333723958336,
+    "sA_opt": -0.005716666744791667,
+    "sA_archived": -5.699205880195084,
+    "solver_slacks": [
+      2.92,
+      0.0
+    ],
+    "primal_residual": 0.0
+  },
+  {
+    "L": 6,
+    "r": "1/280",
+    "improved": true,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.001045141998474719,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 2.8857142857142857,
+    "y_opt": 2.8811550680380567,
+    "sA_opt": 2.8765958503618276,
+    "sA_archived": 2.8765958503618285,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 0.0
+  },
+  {
+    "L": 7,
+    "r": "1/400",
+    "improved": true,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.0010466740004630992,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 2.92,
+    "y_opt": 2.916367022565104,
+    "sA_opt": 2.9127340451302084,
+    "sA_archived": 2.9127340451302084,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 1.1733123583905341e-16
+  },
+  {
+    "L": 6,
+    "r": "1/200",
+    "improved": true,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.001073143999747117,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 2.84,
+    "y_opt": 2.8256240293749997,
+    "sA_opt": 2.8112480587499995,
+    "sA_archived": 2.81124805875,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 0.0
+  },
+  {
+    "L": 7,
+    "r": "1/200",
+    "improved": true,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.0008388919995923061,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 2.84,
+    "y_opt": 2.810484563541667,
+    "sA_opt": 2.780969127083334,
+    "sA_archived": 2.7809691270833334,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 9.747348707265053e-17
+  },
+  {
+    "L": 6,
+    "r": "1/100",
+    "improved": true,
+    "variables": 2,
+    "scalar_conic_inequalities": 3,
+    "solver": "scipy.optimize.linprog/HiGHS 1.17.0",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "elapsed_seconds": 0.0008364680015802151,
+    "peak_RSS_KiB": 59576,
+    "tau_opt": 2.68,
+    "y_opt": 2.4886794300000004,
+    "sA_opt": 2.2973588600000006,
+    "sA_archived": 2.29735886,
+    "solver_slacks": [
+      0.0,
+      0.0
+    ],
+    "primal_residual": 1.2322475505361216e-16
+  }
+]

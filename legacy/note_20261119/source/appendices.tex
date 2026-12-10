@@ -1,0 +1,250 @@
+\section{准确有限系数的重建}\label{app:coeff}
+\subsection{群多项式、Casimir 与 Haar 积分}
+令 $U=x_0I+i\sum_{a=1}^3x_a\sigma_a$，$x\in S^3$。
+对每条独立边使用一组四元数坐标，反向边取逆。
+归一化 Haar 积分的单边规则为
+\begin{equation}\label{eq:quaternionhaar}
+ \int\prod_{\mu=0}^3x_\mu^{2a_\mu}\,d\mu
+ =\frac{\prod_{\mu=0}^3(2a_\mu)!}
+ {4^{A}(A+1)!\prod_{\mu=0}^3a_\mu!},\qquad A=\sum_\mu a_\mu,
+\end{equation}
+有任一奇指数时积分为零。
+群乘法、Wilson 迹和左／右不变微分均给有限多项式运算。
+某一固定 perturbative 阶数涉及的每条边表示有有限上界；
+可在这一有限表示集上用谱插值构造 Casimir 的逆与投影。
+这个表示上界由插入次数推出，故计算该阶系数时没有丢弃允许的中间态。
+独立实现分别用几何微分和 Casimir 分块构造电算符，最后按
+\eqref{eq:quaternionhaar}比对准确分数。
+
+\subsection{四阶连通簇的完整表}\label{app:fourth}
+以下 $p_{ij}(x)$ 表示锚点 $x$、平面方向 $i,j\in\{0,1,2\}$ 的基本面。
+每行均包含固定根面 $p_{01}(000)$，表中只写其余面。
+$m(C)$ 是含固定根的嵌入数除以簇内面数，
+$w(C)$ 是式\eqref{eq:Kato}的总标量行和减去所有真子簇后的权重。
+重复面部分为 $\sum_Cm(C)w(C)$。
+
+\begin{longtable}{@{}L{0.48\textwidth}cl@{}}
+\caption{重复面通道的 12 种连通几何。}\label{tab:fourthclusters}\\
+\toprule 其余面 & $m(C)$ & $w(C)$\\\midrule
+\endfirsthead
+\toprule 其余面 & $m(C)$ & $w(C)$\\\midrule
+\endhead
+无 & $1$ & $-1259/432000$\\
+$p_{02}(000)$ & $4$ & $2442607/577886400$\\
+$p_{01}(010)$ & $2$ & $2442607/577886400$\\
+$p_{02}(000),p_{12}(000)$ & $8/3$ & $-435343/26486460$\\
+$p_{02}(000),p_{01}(001)$ & $4$ & $-209/515970$\\
+$p_{02}(000),p_{02}(001)$ & $8$ & $-209/515970$\\
+$p_{02}(000),p_{01}(100)$ & $16$ & $-209/515970$\\
+$p_{01}(010),p_{02}(010)$ & $4$ & $11251/2407860$\\
+$p_{01}(010),p_{01}(020)$ & $2$ & $-209/515970$\\
+$p_{01}(010),p_{01}(100)$ & $4$ & $-209/515970$\\
+$p_{02}(010),p_{12}(010)$ & $8$ & $-209/515970$\\
+$p_{02}(010),p_{01}(011)$ & $4$ & $-209/515970$\\
+\bottomrule
+\end{longtable}
+
+\begin{table}[htbp]\centering
+\caption{根面一侧立方体的 120 条有序路径。每路径 Haar 权重为 $1/256$；
+最后乘根面两侧的因子 2。}\label{tab:cubepaths}
+\begin{tabular}{cc}\toprule
+ 三个 $3-h$ 分母 & 路径数\\\midrule
+ $(-3,-3,-3)$ & 8\\
+ $(-3,-3,-3/2)$ & 16\\
+ $(-3/2,-3,-3)$ & 16\\
+ $(-3/2,-3,-3/2)$ & 32\\
+ $(-3/2,-3/2,-3/2)$ & 48\\\bottomrule
+\end{tabular}
+\end{table}
+每条路径的贡献为 $1/256$ 除以三个分母的积。
+这些表和断连簇的逐项抵消共同给式\eqref{eq:e4sum}。
+文件\pathref{novelty_fourth/cluster.py}与\pathref{novelty_fourth/direct.py}
+使用两种电算符实现，\pathref{verify_geometry.py}核验嵌入重数，
+\pathref{verify_periodic.py}核验周期映射。
+两套实现共享四元数和簇编码，不能把它们描述为毫无共同输入的验证。
+
+\section{局部电矩与算符定义域}
+\input{electric_moments.tex}
+\subsection{矩常数的有限有理包围}
+若需要完全有理的矩证书，可用 $3^a$ 代替式\eqref{eq:momentenvelope}中的指数权。
+置
+\[
+ v_a=(3^a-3^{a-1})t_a(D)^2,\qquad
+ \theta=3\left[\frac{4r}{c_{K+1}-D}\right]^2.
+\]
+取 $K$ 使 $c_{K+1}>D$ 且 $\theta<1$。
+分母随 $a$ 递增，所以 $a\ge K+1$ 时 $v_{a+1}/v_a\le\theta$。
+于是
+\begin{equation}\label{eq:rationalmoments}
+ Z_D(r)\le\overline Z_D:=
+ 1+\sum_{a=1}^{K}v_a+\frac{v_{K+1}}{1-\theta},\qquad
+ M_p(D,r)\le3\overline Z_D\,\frac{(2p)!}{4^p}.
+\end{equation}
+当 $r,D$ 为有理数时右侧仅含有限有理数据。
+对真空取 $D=0$，结合局域正常态的预对偶范数收敛和
+\eqref{eq:weightedtail}，可将固定区域的电能矩传到 $\omega_r$。
+
+仅有 trace-norm 收敛和一阶平均电能有界不能完成这一步。
+在单面字符空间令 $T|j\rangle=c_j|j\rangle$、$c_j=4j(j+1)$，
+并取 $\rho_j=(1-c_j^{-1})|0\rangle\langle0|+c_j^{-1}|j\rangle\langle j|$。
+则 $\|\rho_j-|0\rangle\langle0|\|_1=2/c_j\to0$，
+而 $\tr(\rho_jT)=1$、$\tr(\rho_jT^2)=c_j\to\infty$。
+命题\ref{prop:localmoments}供应的正是这个反例所缺的统一高阶矩。
+
+\subsection{图范数核心的准确范围}\label{app:domains}
+Poincaré 形式不等式的自然核心拓扑是 $K_r^{1/2}$ 的二次型范数。
+若测试 $K_r^2-\gamma K_r$ 的二次型，则需 $\Dom K_r$ 上的图范数
+$\|\psi\|+\|K_r\psi\|$；无需预先令每个测试向量属于 $\Dom K_r^2$。
+
+\begin{proposition}[时间平滑的有界局域核心]\label{prop:timecore}
+设 $A$ 遍历有界局域规范不变算符，$g\in C_c^\infty(\mathbb R)$。
+强向量积分
+\begin{equation}\label{eq:smoothvector}
+ \Psi_{A,g}=\int_{\mathbb R}g(t)e^{itK_r}\pi(A)\Omega_r\,dt
+\end{equation}
+的线性张成是 $K_r$ 的图范数核心，也为其二次型核心。
+\end{proposition}
+\begin{proof}
+谱演算及分部积分给
+$K_r^n\Psi_{A,g}=i^n\int g^{(n)}(t)e^{itK_r}\pi(A)\Omega_r\,dt$。
+等价地，它是 $\widehat g(K_r)$ 作用于局域循环向量；
+$\widehat g(K_r)$ 和 $K_r\widehat g(K_r)$ 都有界。
+取光滑近恒等族 $g_\varepsilon$，$\int g_\varepsilon=1$。
+对任意 $\psi\in\Dom K_r$，支配收敛给
+$\widehat g_\varepsilon(K_r)\psi\to\psi$，收敛在图范数中成立。
+固定 $\varepsilon$ 后，用局域循环向量在 Hilbert 范数中逼近 $\psi$；
+两个有界算符同时控制向量误差和 $K_r$ 作用后的误差。
+对角选取完成图范数逼近。二次型核心由图范数收敛及谱截断得到。
+\end{proof}
+
+有限体积中，光滑规范不变函数是各有限微分词的共同不变域。
+真实真空光滑，因此对保持规范不变性的有限电场／Wilson 微分词 $A$，
+\[
+ (G_L-E_{0,L})A\Omega_L=[G_L,A]\Omega_L
+\]
+在这个域上成立。
+若 $A$ 的微分阶为 $m$、系数光滑，局部 Sobolev 估计控制
+$\|A\psi\|$ 所需的 $h_S$ 矩阶为 $m$，
+而 $[G_L,A]$ 至多有 $m+1$ 阶，区域只增加相邻面。
+命题\ref{prop:localmoments}对任意固定阶均提供相应界。
+这是定义域与矩的控制；对某一指定的有限 loop／电场词族，
+仍需另证它能在图范数中逼近\eqref{eq:smoothvector}。
+本文的直接压缩与有界谱测度路线没有调用该项完备性。
+
+\section{有限验证、尝试记录与复现索引}\label{app:verification}
+\subsection{有理主控怎样计算}
+根边主控不以浮点求根为证书。
+给定有理上包围 $b$，检查
+$0<b<1/2$、$t\le b$ 和 $b(1-b)\ge t-(1-u)t^2$。
+所有主控级数系数非负，有限阶系数通过卷积递推。
+将所需的准确低阶和几何上必为零的阶数从闭式主控中减去，
+剩下的是正系数尾的有理上界。
+
+例如式\eqref{eq:Vmajorant}中的商可写为
+$Y=[t/64+(k-t)/12][27t/64+(k-t)]/(d-k)$。
+已知 $k$ 的 Taylor 系数后，由 $(d-k)Y$ 的逐阶恒等式求 $Y$，
+不用对小差作浮点相减。
+复圆的半径和能量 cap 也取有理数；
+$\sqrt3$ 用 $1733/1000$ 向上包围。
+标量 $q=0$ 的不变行直接由列和控制，所以表\ref{tab:tailbudget}不再乘 $\sqrt3$。
+一般三朝向矩阵与空间加权估计则包含此转换因子。
+
+\subsection{尝试及其结果}
+\begin{longtable}{@{}L{0.23\textwidth}L{0.34\textwidth}L{0.35\textwidth}@{}}
+\caption{与当前结论直接相关的尝试。更早的逐轮原记录保留在复现包。}\label{tab:attempts}\\
+\toprule 尝试 & 动机与做法 & 结果和使用范围\\\midrule
+\endfirsthead
+\toprule 尝试 & 动机与做法 & 结果和使用范围\\\midrule
+\endhead
+无结构漂移余项 &
+先用完整补块的绝对范数排谱 &
+$r=1/2500$ 的旧 $C_6=3900646$ 太大，不能确定四阶移位的负号。\\
+逐边 Gauss 返回 &
+利用输入高壳与输出基本面的共同中心标签 &
+先得到 $1/6$、再 $1/9$ 的返回界，分别降低预算至 1134459、950046。\\
+交换输入与源块 &
+将两个高块与低高混合情形共同计入根边费用 &
+一般返回系数改为 $1/12$；保留旧首返回时 $C_6=857840$。\\
+首返回单独优化 &
+对固定基本面源重算完整返回而非套一般界 &
+首返回 $1/64$，最终 $C_6=592303$，在 $1/2500$ 确认负移位。\\
+扩大耦合端点 &
+以同一预算核验 $1/1800$ 和 $1/1100$ &
+前者仍有严格负移位；后者全动量最低点仍可认证，但移位符号跨零。\\
+六阶有符号子通道 &
+尝试保留更多抵消，缩小全六阶包络 &
+两类局部通道有准确分数；尚非全部六阶系数，未用于主定理。\\
+固定阶数直接扫体积 &
+检查数值和截断瓶颈 &
+电尾很小，低阶真空总能误差随体积累积；改用 $M,J,N$ 的体积规则。\\
+用有界局域谱测度 &
+将已在完整有限空间证明的 gap 传到 GNS &
+绕开指定无界词族的核心完备性；上界另需正体积动量谱重。\\
+从投影尾推高阶矩 &
+补齐电尾概率到无界矩的连接 &
+命题\ref{prop:localmoments}给所有固定阶矩及 $R^{-1}$ 加权尾。\\
+\bottomrule
+\end{longtable}
+
+在已正交于真实真空的有限激发子空间上，最小 Rayleigh 商给 gap 上界。
+本文下界排除未测试方向的依据依次为完整物理 Fourier 漂移界、
+完整 $Q$ 补块逆和全窗外空间的尾／耦合控制。
+若改用局部反对称或局部双副本结构，还要重新证明约化后排除双真空。
+现有全局秩一修正避免了这项局部激发不可见性，但导致很大的变分多项式。
+
+\subsection{计算状态与资源}
+表\ref{tab:actual}由准确有理算术求解，三项标量约束无违反，
+目标最优性由一维斜率符号判定，不调用浮点 SDP 求解器。
+配套 \pathref{note_20261119/verify_dual_entries.py}不导入原生成器，
+重新构造两组 $L=6$ 数据并逐字段比较；校验用显式异常，优化模式也不会移除。
+这个检查覆盖数值恒等式和标量正性，解析输入由正文各命题承担。
+
+原研究归档的 20 项复算在普通模式总计 90.112 秒，
+最大子进程 RSS 为 72408 KiB；优化模式总计 91.819 秒，
+最大子进程 RSS 为 75540 KiB。
+这些是归档运行的测量值，完整逐项状态保留于
+\pathref{stage15/logs/normal.json}和\pathref{optimized.json}。
+本次成稿又独立复算了两组有限对偶、根边几何、端点和体积预算；
+三份复核意见与新的对偶输出随 note 保存。
+没有将一般大体积全窗矩阵实际建出，也没有报告其不存在的求解时间。
+
+\subsection{建议的逐项复核路径}
+先检查式\eqref{eq:ham}的归一化和引理\ref{lem:freeshell}的自由壳，
+再检查有根范数和小根分支。
+随后可分成两条彼此相接的路径：
+一条沿命题\ref{prop:return}、四阶表和六阶预算核验精细能窗；
+另一条沿引理\ref{lem:sylvester}、命题\ref{prop:compression}
+和定理\ref{thm:branches}核验原全格两能级证书。
+最后由定理\ref{thm:compiler}接合总能预算，
+并检查定理\ref{thm:transfer}与命题\ref{prop:bandgns}的无限体积量词。
+
+\begin{longtable}{@{}L{0.31\textwidth}L{0.61\textwidth}@{}}
+\caption{正文对象与重建入口。路径相对于恢复后的研究根目录。}\label{tab:files}\\
+\toprule 检查对象 & 文件\\\midrule
+\endfirsthead
+\toprule 检查对象 & 文件\\\midrule
+\endhead
+四阶表与几何 &
+\pathref{novelty_fourth/cluster.py}、\pathref{direct.py}、
+\pathref{verify_geometry.py}、\pathref{coeff.json}\\
+完整返回与六阶尾 &
+\pathref{stage15/tail/symmetric_exchange.py}、
+\pathref{audit_return.py}、\pathref{symmetric64.json}\\
+全动量与充分体积 &
+\pathref{stage15/core/bulk.py}、\pathref{rows.json}；
+\pathref{stage15/audit/independent.py}、\pathref{extended.py}\\
+实际两能级对偶 &
+\pathref{stage15/core/finite_example.py}、\pathref{finite_example.json}；
+\pathref{note_20261119/verify_dual_entries.py}\\
+宽区带隔离 &
+\pathref{novelty_bounds/extension48_independent.py}、
+\pathref{extension48.json}\\
+一般阶见证与谱流 &
+\pathref{novelty_bounds/wide48.py}；
+\pathref{linked_supplement/finite_witness.py}；
+\pathref{flow_supplement/spectral_flow.md}\\
+完整归档复算 &
+\pathref{stage15/restore.py}、\pathref{stage15/replay.py}；
+普通与优化模式的输出均保留于 \pathref{stage15/logs/}\\
+\bottomrule
+\end{longtable}

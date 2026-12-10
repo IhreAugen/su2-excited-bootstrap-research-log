@@ -1,0 +1,1 @@
+{"cmd": ["python", "src/generate.py"], "elapsed_seconds": 0.035542847001124755, "peak_RSS_KiB": 9472, "exit": 0}

@@ -1,0 +1,29 @@
+{
+  "python_file_count": 66,
+  "assert_count": 0,
+  "assertions": [],
+  "nonstdlib_import_names": [
+    "audit_return",
+    "bound_compare",
+    "certificate",
+    "certify",
+    "cluster",
+    "cube",
+    "finite_examples",
+    "finite_witness",
+    "flow_constants",
+    "gap6",
+    "gap_oracle",
+    "geometry",
+    "independent",
+    "independent_geometry",
+    "independent_root",
+    "quaternion",
+    "return_certificate",
+    "schur_compile",
+    "scipy",
+    "su2_exact",
+    "symbol",
+    "wide48"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "certified",
+  "method": "all-period connected Schur",
+  "r": "1/48",
+  "physical_GNS_lower": "557018753/185794560",
+  "original_dual_floor": "185672731/61931520",
+  "upper": "69715741/23224320",
+  "certificate_width": "20221/5308416",
+  "L0": 2873,
+  "min_reference_order": 715,
+  "eta": "1/5308416",
+  "search_record": {
+    "status": "certified",
+    "method": "fourth-order remainder",
+    "r": "1/48",
+    "epsilon": "1/250",
+    "original_dual_floor": "185672731/61931520",
+    "upper": "69715741/23224320",
+    "eta": "1/5308416",
+    "L0": 2873,
+    "min_reference_order": 715,
+    "width": "20221/5308416"
+  },
+  "finite_member_plan": {
+    "L": 2873,
+    "m": 715,
+    "J": 1280562081334,
+    "N": 915601888153810,
+    "N_tail": 10,
+    "Lambda": 4,
+    "eps0_ceiling": "128720812474201248031610880000/956030443504333244384431424982220659679807",
+    "eps1_ceiling": "615269688916683312246280/21842644517265938973059279151679",
+    "U_expanded": false,
+    "mode": "integer exponents only; sufficient sizes"
+  }
+}

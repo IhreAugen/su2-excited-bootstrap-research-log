@@ -1,0 +1,10 @@
+{
+  "r_source": "1/63",
+  "r": "1/64",
+  "majorant_at_k_11_over_50": "33/5",
+  "desired_operator_remainder": "1/1000000000000",
+  "least_order_for_this_majorant": 1878,
+  "operator_tail_bound": "7*(63/64)^1879",
+  "schur_coefficients_at_that_order_executed": false,
+  "z_derivative_bound": 71
+}

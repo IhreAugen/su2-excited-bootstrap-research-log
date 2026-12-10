@@ -1,0 +1,42 @@
+{
+  "absolute_one_face": {
+    "2": {
+      "vac": "-1/12",
+      "symmetric_excited": "1/30",
+      "scalar_sum": "7/60"
+    },
+    "4": {
+      "vac": "5/3456",
+      "symmetric_excited": "-317/216000",
+      "scalar_sum": "-1259/432000"
+    },
+    "6": {
+      "vac": "-289/4976640",
+      "symmetric_excited": "10049/170100000",
+      "scalar_sum": "2550647/21772800000"
+    }
+  },
+  "absolute_dimer": {
+    "2": {
+      "vac": "-1/6",
+      "symmetric_excited": "-31/420",
+      "scalar_sum": "13/70"
+    },
+    "4": {
+      "vac": "187/67392",
+      "symmetric_excited": "146239/74088000",
+      "scalar_sum": "-72322/45147375"
+    },
+    "6": {
+      "vac": "-767713/7569469440",
+      "symmetric_excited": "-93259015931/431281065600000",
+      "scalar_sum": "-100421486619943/437319000518400000"
+    }
+  },
+  "one_plus_dimer_contribution": {
+    "2": "-71/420",
+    "4": "1601417/71344000",
+    "6": "-777381320642881/291546000345600000"
+  },
+  "full_sixth_coefficient": null
+}

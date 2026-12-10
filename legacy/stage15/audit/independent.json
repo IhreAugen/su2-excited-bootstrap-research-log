@@ -1,0 +1,8 @@
+{
+  "odd_positive": "Counter({(16, 16): 28, (4, 12): 14})",
+  "even_positive": "Counter({(16, 16): 28, (4, 12): 14})",
+  "even_checker": "Counter({(1, 1): 42})",
+  "tamper_rejections": 5,
+  "all_periods_analytic_lower": "4874959/3125000",
+  "passed": true
+}

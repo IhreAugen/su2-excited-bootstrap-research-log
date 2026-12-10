@@ -1,0 +1,14 @@
+{
+  "example_r": "1/5000",
+  "half_cell_width": "1/5000",
+  "scalar_center": "31499999929/10500000000",
+  "doublet_center": "31499999989/10500000000",
+  "contour_radius": "17/6250000000",
+  "scalar_roots": 1,
+  "doublet_roots": 2,
+  "full_zone_cluster_roots": 3,
+  "E4_certificate": "575365486700671001354176960000/591586267916851235090577",
+  "frame_drift_lipschitz": 0.30978874093927794,
+  "doubled_root": "1/225",
+  "all_order_bound": "2/147"
+}

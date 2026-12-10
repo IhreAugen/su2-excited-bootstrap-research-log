@@ -1,0 +1,72 @@
+\subsection{从低能投影尾到局部电能矩}\label{app:electricmoments}
+本节直接使用引理\ref{lem:sylvester}，固定 $D\ge0$ 与 $r$。
+下列常数允许依赖 $D,r$ 和有限边集 $S$，与总体积无关。
+对整数 $p\ge1$ 定义
+\begin{equation}\label{eq:momentenvelope}
+ M_p(D,r)=\sum_{a=1}^\infty(c_a^p-c_{a-1}^p)t_a(D)^2,\qquad
+ Z_D(r)=1+\sum_{a=1}^\infty(e^a-e^{a-1})t_a(D)^2.
+\end{equation}
+两个级数都有限。事实上，取整数 $a_0\ge\max\{1,\sqrt{8D}\}$，
+对 $a>a_0$ 有 $c_a-D\ge a(a+2)/8$，故
+\begin{equation}\label{eq:factoriallowtail}
+ t_a(D)\le t_{a_0}(D)(32r)^{a-a_0}
+ \frac{a_0!(a_0+2)!}{a!(a+2)!}.
+\end{equation}
+这也说明任意固定指数权均可求和。
+
+\begin{proposition}[低能子空间的局部矩与加权尾]\label{prop:localmoments}
+令 $h_S=\sum_{e\in S}C_e$，$S$ 为固定有限非空边集。
+对每个整数 $p\ge1$，有
+\begin{equation}\label{eq:localmoment}
+ \|C_e^{p/2}\Pi_D\|^2\le M_p(D,r),\qquad
+ \|h_S^{p/2}\Pi_D\|^2\le |S|^pM_p(D,r),
+\end{equation}
+且阶数增长可以取
+\begin{equation}\label{eq:momentgrowth}
+ M_p(D,r)\le eZ_D(r)\frac{(2p)!}{4^p}.
+\end{equation}
+对整数 $s\ge0$ 和 $R\ge0$，进一步有
+\begin{equation}\label{eq:weightedtail}
+ \sup_{\substack{L\ge L_0(S),\,v\in\operatorname{Ran}\Pi_D\\\|v\|=1}}
+ \langle v,(1+h_S)^s\one_{(R,\infty)}(h_S)v\rangle
+ \le\frac{2^s[1+|S|^{s+1}M_{s+1}(D,r)]}{1+R}.
+\end{equation}
+这里 $L_0(S)$ 只保证有限边集在环面中有固定的嵌入。
+特别地，真空态的同一加权尾一致趋于零。
+\end{proposition}
+\begin{proof}
+谱演算给单调二次型恒等式
+\[
+ C_e^p=\sum_{a\ge1}(c_a^p-c_{a-1}^p)Q_{e,a}.
+\]
+对 $\Pi_Dv$ 使用 $\|Q_{e,a}\Pi_D\|\le t_a(D)$，再取单调极限，
+得到 $\operatorname{Ran}\Pi_D\subset\Dom C_e^{p/2}$ 和
+式\eqref{eq:localmoment}的第一项。因此写作
+$\Pi_DC_e^p\Pi_D\preceq M_p\Pi_D$ 时，最初的含义是二次型压缩；
+使用 $2p$ 阶界后，该算符积本身也有定义且有界。
+
+递推\eqref{eq:tarec}使 $t_a(D)$ 单调不增并趋于零。
+于是 $w_q=t_q(D)^2-t_{q+1}(D)^2$ 是非负概率权重，
+且求和分部给
+\[
+ M_p=\sum_{q\ge0}c_q^pw_q,\qquad Z_D=\sum_{q\ge0}e^qw_q.
+\]
+由 $c_q\le(q+1)^2/4$ 和
+$(q+1)^{2p}\le(2p)!e^{q+1}$，立即得到\eqref{eq:momentgrowth}。
+这一步给出了所有矩的共同阶数增长，而不需分别假设真空高阶导数界。
+
+不同边的 $C_e$ 强对易，其物理限制仍有同一个联合谱测度。
+标量凸性不等式 $(\sum_{e\in S}x_e)^p\le|S|^{p-1}\sum_ex_e^p$
+于是给出式\eqref{eq:localmoment}的第二项。
+最后在 $x>R$ 上使用
+\[
+ (1+x)^s\le\frac{(1+x)^{s+1}}{1+R},\qquad
+ (1+x)^{s+1}\le2^s(1+x^{s+1}),
+\]
+并取 $p=s+1$ 即得\eqref{eq:weightedtail}。
+\end{proof}
+若同时考虑 $0\le r\le r_*$，以 $r_*$ 计算所有尾包络即可。
+本命题给出有限区域电能矩传递所需的一致可积性。
+实际无界算符词仍须按其微分阶数和系数检查相应的定义域；
+图范数核心的要求由所选择的 GNS 证明路线单独处理。
+

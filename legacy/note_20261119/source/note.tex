@@ -1,0 +1,100 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,amsmath,amssymb,amsthm,unicode-math}
+\usepackage{geometry,booktabs,longtable,array,graphicx,xcolor,hyperref,fancyhdr,enumitem}
+\setmainfont{Noto Serif CJK SC}[BoldFont={Noto Serif CJK SC Bold},ItalicFont={Noto Serif CJK SC}]
+\setsansfont{Noto Sans CJK SC}
+\setmonofont{DejaVu Sans Mono}[Scale=0.86]
+\setmathfont{Latin Modern Math}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\geometry{left=25mm,right=25mm,top=25mm,bottom=25mm,headheight=15pt,headsep=7mm}
+\linespread{1.13}
+\setlength{\parindent}{1.8em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.22}
+\allowdisplaybreaks[2]
+\numberwithin{equation}{section}
+\definecolor{linkblue}{RGB}{30,62,88}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue,
+ pdftitle={固定格距 SU(2) 格点规范理论的激发谱 Bootstrap},
+ pdfauthor={研究 note},bookmarksnumbered=true,bookmarksdepth=2}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily SU(2) 激发谱 Bootstrap}
+\fancyhead[R]{\small\sffamily 三空间维 · 固定格距}
+\fancyfoot[C]{\small\thepage}
+\newtheoremstyle{cn}{7pt}{7pt}{\normalfont}{0pt}{\bfseries}{.}{0.6em}{}
+\theoremstyle{cn}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{proposition}[theorem]{命题}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{remark}[theorem]{说明}
+\renewcommand{\proofname}{证明}
+\renewcommand{\contentsname}{目录}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\tablename}{表}
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand*\l@section[2]{%
+ \addvspace{0.25em}%
+ \begingroup\bfseries
+ \@dottedtocline{1}{0em}{1.8em}{#1}{#2}%
+ \endgroup}
+\makeatother
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Dom}{\operatorname{Dom}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\cH}{\mathcal H}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cG}{\mathcal G}
+\newcommand{\one}{\mathbf1}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\pathref}[1]{\nolinkurl{#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\eqtag}{\tag}
+\setlist[itemize]{topsep=4pt,itemsep=3pt,leftmargin=1.7em}
+\setlist[enumerate]{topsep=4pt,itemsep=3pt,leftmargin=2em}
+\begin{document}
+\begin{center}
+ {\LARGE\bfseries 固定格距 SU(2) 格点规范理论\\[5pt]的激发谱 Bootstrap\par}
+ \vspace{7pt}
+ {\large 三空间维周期格、全局两能级证书与无限体积极限}\par
+ \vspace{9pt}
+ 研究 note · 供逐项复核 · 2026 年 11 月 19 日
+\end{center}
+\begin{abstract}
+本文整理三空间维纯 SU(2) Hamiltonian 格点规范理论的低激发谱认证方法。
+在完整电表示及无外荷 Gauss 子空间中，先以有根 Fourier 范数构造对数真空，
+再对自由电能为 3 的基本面壳作完整补空间消元。
+逐边融合规则给出高电能返回基本面壳的统一界，允许以严格六阶余项认证四阶能量移位。
+有限电窗口的谱投影尾界把这些解析估计接回原全格 Ky Fan 两能级 SDP，
+归一化多项式试探态同时提供原 Hamiltonian 的总基态能量上界。
+对周期真空的无限体积极限，下界由有界局域关联函数的谱测度传递，上界由隔离第一带的正体积动量谱重传递。
+本文给出命题、证明、准确有限求和和可复现证书之间的对应，明确已实算的受限对偶与一般体积生成规则。
+在 $r=1/2500$，共享的原全格与无限体积能窗宽为 $4.8521472\times10^{-15}$，
+并覆盖每个整数 $L\ge69$。全文固定格距；谱生成元指周期真空物理 GNS 表示中的时间平移生成元。
+\end{abstract}
+\vspace{3pt}
+\noindent\textbf{阅读说明。} 核心论证按逻辑依赖组织。定理的证明可沿交叉引用逐步追踪，
+有限有理计算的输入与验证文件集中在附录。
+本稿把现有研究推导写成可检查形式，外部文献提供通用工具；本文的具体常数由列出的计算和不等式给出。
+\tableofcontents
+\clearpage
+\input{model.tex}
+\input{vacuum.tex}
+\input{schur.tex}
+\input{precision.tex}
+\input{certificates.tex}
+\input{infinite.tex}
+\clearpage
+\appendix
+\input{appendices.tex}
+\input{references.tex}
+\end{document}

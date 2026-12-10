@@ -1,0 +1,2 @@
+PASS on 0<r<=1/200: 3 roots; Dirichlet event lower bound; finite probe basis.
+s8 = 2413071   m = 2413091   Z=(7/(64*66^2))*4^{-s8}

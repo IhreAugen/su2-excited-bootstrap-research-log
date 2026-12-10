@@ -1,0 +1,2 @@
+{'type': 'lower', 'u': '29/10', 'r': '1/10000', 'order': 2, 'cells': 1}
+{'type': 'upper', 'r': '1/10000', 'k': ['0', '0', '0'], 'k_radius': '1/100000000', 'order': 2, 'lo': '29/10', 'hi': '31/10', 'height': '1/10', 'segments': 60, 'winding': 3}

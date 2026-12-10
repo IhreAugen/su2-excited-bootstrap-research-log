@@ -1,0 +1,144 @@
+\section{问题、归一化与主要结论}\label{sec:setup}
+\subsection{模型和目标}
+取三维周期立方格 $\mathbb T_L^3=(\mathbb Z/L\mathbb Z)^3$，每条无向边只选择一个独立方向。
+记顶点、边和基本面集为 $\mathcal V_L,\mathcal E_L,\mathcal P_L$，于是
+$n_e=|\mathcal E_L|=|\mathcal P_L|=3L^3$。
+反向边使用同一群元的逆，Haar 测度归一化为 1。运动学和物理空间分别为
+\begin{equation}\label{eq:spaces}
+ \cH_L^{\rm kin}=L^2(SU(2)^{\mathcal E_L},d\mu),\qquad
+ \cH_L=(\cH_L^{\rm kin})^{SU(2)^{\mathcal V_L}}.
+\end{equation}
+每个顶点分别投到 singlet，表示没有外部色荷。本文采用
+\begin{equation}\label{eq:ham}
+ \begin{aligned}
+ G_L&=H_L/\kappa=h-rW,\qquad h=\sum_eC_e,\quad W=\sum_pW_p,\\
+ W_p&=\tfrac12\tr U_p,\qquad C_e|_{j_e}=j_e(j_e+1),\qquad r\ge0.
+ \end{aligned}
+\end{equation}
+$W_p$ 为实有界乘法算子，$\|W_p\|\le1$，每个基本面计一次。
+所有能量区间均针对 $G_L$；恢复能量单位时乘 $\kappa$。
+这是固定空间格距、连续时间的 Hamiltonian 模型。
+
+令 $E_{0,L}<E_{1,L}\le\cdots$ 为物理能级，$\Delta_L=E_{1,L}-E_{0,L}$。
+周期基态的局域极限记为 $\omega_r$，其物理 GNS 时间平移生成元为 $K_r$，
+按 $K_r\Omega_r=0$ 归一化，定义
+\begin{equation}\label{eq:mass}
+ m(r)=\inf\bigl(\spec K_r\setminus\{0\}\bigr).
+\end{equation}
+第\ref{sec:gns}节构造该状态与生成元，并证明真空核一维。
+
+原全格两能级 Bootstrap 的验收量是
+\begin{equation}\label{eq:target}
+ s_L\le E_{0,L}+E_{1,L},\qquad U_L\ge E_{0,L},\qquad
+ s_L-2U_L\ge\gamma>0\quad(L\ge L_0).
+\end{equation}
+其误差有直接的总能含义
+\begin{equation}\label{eq:totalerror}
+ \Delta_L-(s_L-2U_L)
+ =(E_{0,L}+E_{1,L}-s_L)+2(U_L-E_{0,L}).
+\end{equation}
+两项均非负。后面的真空阶数、电窗口和变分精度均按总能误差选择。
+
+\subsection{主结论和证明依赖}
+\begin{theorem}[固定格距的统一正隙]\label{thm:maincoarse}
+对所有整数 $L\ge6$ 及 $0\le r\le3/100$，有
+\begin{equation}\label{eq:coarsegap}
+ \Delta_L\ge39/25.
+\end{equation}
+周期真空有同一局域正常极限，且相应物理 GNS 满足
+$\ker K_r=\mathbb C\Omega_r$ 与 $m(r)\ge39/25$。
+选取总误差参数 $\eta=10^{-6}$，第\ref{sec:compiler}节的有限生成规则给出
+原全格合法证书 $s_L,U_L$，对每个 $L\ge6$ 保证
+\begin{equation}\label{eq:coarseBTSP}
+ s_L-2U_L\ge\frac{4874959}{3125000}=1.55998688.
+\end{equation}
+\end{theorem}
+有限体积部分由引理\ref{lem:gauss}、命题\ref{prop:vacuum}与命题\ref{prop:coarse}推出。
+证书的正性与总能误差见定理\ref{thm:compiler}，无限体积部分见定理\ref{thm:transfer}。
+
+\begin{theorem}[第一支的位置及四阶能量]\label{thm:mainsharp}
+在 $0<r\le1/1100$，第一物理带的最低能量位于零动量立方标量支，
+\begin{equation}\label{eq:momentumclaim}
+ E_{\min}(q)\ge m(r)+\frac{r^2}{4000}|q|^2,\qquad q\in[-\pi,\pi]^3.
+\end{equation}
+设
+\begin{equation}\label{eq:e24}
+ e_2=-\frac{71}{420},\qquad
+ e_4=-\frac{12097402853}{63567504000},\qquad z_c(r)=3+e_2r^2+e_4r^4.
+\end{equation}
+对表\ref{tab:sharpconstants}的每一行，在整个 $0<r\le r_*$ 上有
+$|m(r)-z_c(r)|\le C_6r^6$。
+原全格证书再付 $r^6/4$ 的总能预算，可在整段 $0<r\le r_*$ 上覆盖该行所列的全部周期尺寸。
+\end{theorem}
+\begin{table}[htbp]\centering
+\caption{精细证书的参数。$L_0$ 对整段 $0<r\le r_*$ 都充分。}\label{tab:sharpconstants}
+\begin{tabular}{cccc}\toprule
+ $r_*$&$C_6$&整段 $L_0$&相对二阶预测的符号\\\midrule
+ $1/5000$&592275&65&负\\
+ $1/2500$&592303&69&负\\
+ $1/1800$&592338&73&负\\
+ $1/1100$&592457&81&当前界跨零\\\bottomrule
+\end{tabular}
+\end{table}
+最低点的证明见命题\ref{prop:minmomentum}，六阶预算见命题\ref{prop:remainder}，
+全部奇偶尺寸的延拓见命题\ref{prop:transplant}。
+例如 $r=1/2500$，原全格证书的下端和真实谱的上端向外舍入给出
+\begin{equation}\label{eq:exampleinterval}
+ 2.99999997295237365442\ \le m(r),\ \Delta_L
+ \le 2.99999997295237850657\qquad(L\ge69).
+\end{equation}
+下端稍低于单独 GNS 估计，因为已包含构造 $s_L,U_L$ 的费用。
+
+\begin{proposition}[可计算性的量词]\label{prop:computabilityintro}
+给定可计算实数 $0<r\le1/48$ 及正有理数 $\varepsilon$，
+存在可终止规则输出有理数 $b_-<b_+$、整数 $L_0$ 及有限描述的原全格证书族，使
+\begin{equation}\label{eq:computability}
+ b_+-b_-<\varepsilon,\qquad
+ b_-\le m(r)\le b_+,\qquad
+ b_-\le s_L-2U_L\le\Delta_L\le b_+\quad(L\ge L_0).
+\end{equation}
+所用时间与存储可随精度和体积急剧增长。
+\end{proposition}
+第\ref{sec:computability}节给规则与终止论证。当前实际运行覆盖低阶系数、
+端点预算与少量受限对偶；一般阶的全规模计算按该规则定义。
+
+\subsection{三个容易混用的对象}
+本文分别使用完整有限体积算符 $G_L$、有限电窗压缩 $A_{L,N}$ 和无限体积生成元 $K_r$。
+它们的能量零点与定义域不同。有限窗的前两级记作 $a_{0,L},a_{1,L}$，
+第\ref{sec:tails}节逐项支付它们相对 $E_{0,L},E_{1,L}$ 的误差。
+Schur 矩阵来自真空共轭后的 Haar 常数商空间，通常非自伴；
+第\ref{sec:momentum}节只对其实部二次型作正性估计。
+第四阶的规范 Hermitian 有效矩阵用于求真实 Taylor 系数，
+转换成能量依赖的 Schur 系数时还需式\eqref{eq:feedback}。
+
+\section{物理空间的自由谱与有限体积算符}\label{sec:free}
+\subsection{自伴性、真空与 Gauss 约束}
+在有限乘积紧群上，$h$ 是非负椭圆算符，Peter--Weyl 有限线性组合构成其算符核心。
+因磁势有界，$G_L$ 在 $\Dom h$ 上自伴且有紧预解算子。
+局部规范群的平均投影与 $h,W$ 对易，所以物理子空间为约化子空间。
+热核严格正的椭圆算符加有界实势具有唯一严格正基态。
+规范变换把这个基态送到同能量的正基态，唯一性迫使它规范不变。
+因此完整运动学空间和物理空间的基态能量相同。
+这一事实在移除一条边的磁项时尤为必要。
+
+\begin{lemma}[第一电壳]\label{lem:freeshell}
+若 $L\ge6$，则物理空间中 $h$ 的核由 Haar 常数 $1$ 张成，
+第一正电壳的能量为 $3$。令
+\begin{equation}\label{eq:PQ}
+ P_{\rm H}=\ket1\bra1,\qquad\Pi=I-P_{\rm H},\qquad
+ P=\one_{\{3\}}(h),\qquad Q=\Pi-P.
+\end{equation}
+则 $\{\chi_p=2W_p:p\in\mathcal P_L\}$ 是 $P\cH_L$ 的正交归一基，
+$\dim P\cH_L=3L^3$，且 $h_Q\ge9/2$。
+\end{lemma}
+\begin{proof}
+自旋网络对每条边赋不可约表示，对每个顶点赋 invariant intertwiner\cite{Baez}。
+若顶点只有一条非零自旋边，顶点张量积没有 singlet，故非平凡支撑无叶。
+每个有限无叶非空图含闭路。$L\ge6$ 时最短闭路长四，长度四者为基本面。
+四边回路上的二价顶点迫使四个自旋相同，最小能量为 $4(1/2)(3/2)=3$。
+五边无叶图不存在。四边支撑的较高自旋至少给 8，其他非平凡支撑至少六边，能量至少 $6(3/4)=9/2$。
+字符正交性和每面私有边的 Haar 积分给 $\langle\chi_p,\chi_q\rangle=\delta_{pq}$。
+长度六的绕行回路已被 $Q$ 包含，且在 $L=6$ 达到 $9/2$。
+\end{proof}
+若 $L=2$，两边绕行已经给能量 $3/2$；若 $L=5$，五边绕行给 $15/4$。
+因此自由壳分解的尺寸条件进入后面所有定理。

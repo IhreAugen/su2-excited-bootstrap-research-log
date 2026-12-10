@@ -1,0 +1,131 @@
+\section{全动量最低点与所有充分大周期}\label{sec:momentum}
+\subsection{保留位移的余项估计}
+以基本面中心作为 Bloch 原点，三个朝向用法向 $i=1,2,3$ 标记。
+对 $\{i,j,l\}=\{1,2,3\}$，定义
+\begin{equation}\label{eq:adjacency}
+ u_i=\cos(q_i/2),\quad
+ \mathsf A_{ii}(q)=2\cos q_j+2\cos q_l,\quad
+ \mathsf A_{ij}(q)=4u_iu_j\ (i\ne j),\quad L(q)=12I-\mathsf A(q).
+\end{equation}
+令 $s=(1,1,1)^{\mathsf T}/\sqrt3$、$P_d=I-ss^*$。
+三顶点图的边权 $4u_iu_j$ 非负，$L$ 等于其图 Laplacian 加对角行和缺损。
+由 $1-u_iu_j\ge[(1-u_i^2)+(1-u_j^2)]/2$，得到
+\begin{align}
+ L(q)&\succeq12(7/8)^2P_d+(23/24)^2|q|^2I,\qquad |q|\le1,\label{eq:Lnear}\\
+ L(q)&\succeq(4/\pi^2)|q|^2I,\qquad q\in[-\pi,\pi]^3.\label{eq:Lfar}
+\end{align}
+
+写 $S=S_2+R$。在比较源 $R_*=1/250$、$\Rea z\le3.01$，
+式\eqref{eq:Vmajorant}的四阶及以上允许项除以 $R_*^4$ 的和小于 1544。
+三种朝向从列和范数换到二范数至多乘 $\sqrt3$。
+一般 $n$ 阶从源面到终面的中心距至多 $n+1$。
+四阶可加强到 2，因为六因子的非零几何要么只有三张共边连通面，要么是完整立方体。
+这个支撑论证对 Schur 项的任意允许复能量成立。
+
+空间反演使每种朝向的位移 $\delta$ 与 $-\delta$ 成对，线性动量项相消。
+对 $r\le1/1100$ 及 $n\ge6$，有
+$(n+1)^2(r/R_*)^{n-4}\le4$。
+应用 $|\cos(q\cdot\delta)-1|\le|q|^2|\delta|^2/2$ 得
+\begin{equation}\label{eq:weightedR}
+ \|R(q,z)\|_2\le H_4(r),\qquad
+ \|R(q,z)-R(0,z)\|_2\le2H_4(r)|q|^2,\qquad
+ H_4(r)=\sqrt3\,1544r^4.
+\end{equation}
+这一步使余项与极小动量的二阶色散具有同一个 $|q|^2$ 因子。
+
+\begin{proposition}[整个 Brillouin 区的最低点]\label{prop:minmomentum}
+对 $0<r\le1/1100$，在第一带中有
+\begin{equation}\label{eq:minimum}
+ E_{\min}(q)\ge E_s(0)+r^2|q|^2/4000.
+\end{equation}
+零动量的最低支为立方标量；在 $|q_i|\le1/10$ 的盒内，其余两支与该支相距至少 $9r^2/112$。
+\end{proposition}
+\begin{proof}
+先在 $|z-3|=10^{-3}$ 上比较 $S$ 与 $(3-z)I$。
+准确二阶和\eqref{eq:weightedR}的范数和小于圆半径，
+故行列式的 Rouché 计数在每个动量保留三个零点。
+在 $q=0$，立方对称迫使
+$R(0,z)=R_s(z)ss^*+R_d(z)P_d$，标量行 $g_s$ 满足
+\begin{equation}\label{eq:scalarSlope}
+ |\partial_zg_s+1|<10^{-6},\qquad |z-3|\le10^{-3}.
+\end{equation}
+其二阶部分直接对\eqref{eq:s2}求导，余项在半径 $1/200$ 的复圆上由\eqref{eq:weightedR}估计。
+因此标量根 $E_s(0)$ 唯一。
+
+以下 $z\in[2.999,3.001]$ 为实数。
+在近区 $|q|\le1$，把 $S$ 写成
+\begin{equation}\label{eq:Sdecomposition}
+ S=g_s I+\frac{r^2c(z)}9L(q)+(R_d-R_s)P_d+[R(q,z)-R(0,z)].
+\end{equation}
+二阶的 $P_d$ 正项支付 $|R_d-R_s|\le2H_4$。
+径向系数除以 $r^2$ 的下界为
+$\frac{21}{1800}(23/24)^2-2(1.733)(1544)r^2>0.00629$。
+远区 $|q|\ge1$ 时使用\eqref{eq:Lfar}和
+$\|R(q,z)-R_sI\|\le2H_4$，对应系数大于 $0.000301$。
+这里 $c(z)>21/200$，$\sqrt3<1.733$，$\pi<22/7$，均在有理端点核验。
+两个系数都大于 $(1+10^{-6})/4000$。
+对任何真实零向量 $v$ 取 $\Rea\langle v,Sv\rangle=0$，再用\eqref{eq:scalarSlope}，
+即得\eqref{eq:minimum}。此处所用正性为 Schur 矩阵的 Hermitian 部分。
+
+低动量盒内，二阶标量中心与双态中心相距 $r^2/7$。
+两条半径 $r^2/32$ 的能量圆上的完整扰动均小于半径，
+故绕数分别为 1 和 2，分离至少为 $(1/7-1/16)r^2=9r^2/112$。
+相应严格有理检验在\pathref{stage15/core/bulk.py}的动量部分。
+\end{proof}
+
+为连接这个能量邻域与全部低能方向，还要排除 $0<z<2.999$。
+在正轴比较源 $r'=1/60$ 上，旧 Catalan 小根满足 $k'<29/125$，且
+\begin{equation}\label{eq:coarseSchursource}
+ 3k'+\frac{3(k')^2}{d-k'}<3,\qquad d=1-2(3.01)/9.
+\end{equation}
+扣掉准确二阶及消失的一、三阶后，任意 $L\ge6,M\ge3$ 都有
+$\|S-S_2\|_{1\to1}\le3(60r)^4$。
+由\eqref{eq:S2inverse}和单调性，在 $r\le1/1100$，
+\begin{equation}\label{eq:lowbridge}
+ 3-\frac{71}{420}r^2-3(60r)^4
+ \ge\frac{184474958449}{61492200000}>2.999.
+\end{equation}
+因此整个低区已被排除。结合第一带的隔离、命题\ref{prop:minmomentum}及第\ref{sec:bandlimit}节的谱传递，
+才得到 $m(r)=E_s(0)$。
+
+\subsection{奇偶周期的系数移植}\label{sec:transplant}
+\begin{proposition}[有限阶稳定与全体积端点]\label{prop:transplant}
+若保留阶为 $n$，母算符阶数 $M\ge n$，且 $L>4n+12$，
+则有限周期 Schur 核的所有不超过 $n$ 阶系数与无限格一致。
+在 $r\le1/1100$ 及 $\Rea z\le3.01$，高阶差满足
+\begin{equation}\label{eq:transplanttail}
+ \|S_{L,M}(q,z)-S_\infty(q,z)\|_2
+ \le6\sqrt3(60r)^{n+1}
+\end{equation}
+（$q$ 取环面允许动量）。这也适用于 $M=\infty$ 的真实有限体积真空。
+\end{proposition}
+\begin{proof}
+总阶不超过 $n$ 的载体由源面出发至多延伸 $n$ 次共边连接。
+$h^{-1}$、自由谱投影与自由补块逆均不扩大支撑。
+$L>4n+12$ 保证所有这些载体及比较路径可同时放在无绕行盒内。
+因此有限与无限的局部 Haar 收缩、能量分母和位移系数完全相同。
+奇周期在此只使用正轴定向。
+比较源\eqref{eq:coarseSchursource}对每个有限母阶和真实极限均控制全部系数绝对和，
+舍去超过 $n$ 阶后各剩 $3(60r)^{n+1}$。
+相加并换为三朝向二范数给\eqref{eq:transplanttail}。
+\end{proof}
+
+选 $n\ge6$ 使
+\begin{equation}\label{eq:nchoice}
+ 6(1.733)(60r_*)^{n+1}
+ <\frac1{10}\min\{C_6-\mathcal B_*,1/64\}\,r_*^6,\qquad L_0=4n+13.
+\end{equation}
+在 $z_-$，命题\ref{prop:minmomentum}的证明给所有动量的严格实部正裕量；
+在 $z_+$，零动量标量行有严格负裕量。
+式\eqref{eq:nchoice}同时支付两个端点的有限体积误差，
+再由\eqref{eq:lowbridge}排掉下方全部能区。
+因为 $n+1>6$，在端点验证后同一 $n,L_0$ 对每个更小正耦合也成立。
+这给所有 $L\ge L_0$ 的真实谱两端，以及 $J_{F_M}$ 的 gap 参数 $\tau=z_-$。
+
+后者正是第\ref{sec:compiler}节构造原两能级对偶所需的母算符下界。
+取 $\eta=r^6/64$ 后，证书的共享区间为
+\begin{equation}\label{eq:sharedinterval}
+ z_--r^6/4\le s_L-2U_L\le\Delta_L\le z_+,\qquad
+ z_--r^6/4\le m(r)\le z_+.
+\end{equation}
+这个结论保留了每个有限奇环面的真实绕行态；它们的高阶影响包含在\eqref{eq:transplanttail}中。

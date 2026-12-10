@@ -1,0 +1,6 @@
+{
+  "cube_orders": 240,
+  "coefficient": "-73/432",
+  "enumerated_connected_partial_sets": 64,
+  "disconnected_or_vertex_touching_tests": 3
+}

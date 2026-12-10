@@ -1,0 +1,3 @@
+Restored SU2_无限格点标量激发_四阶系数与六阶余项_复现包.zip
+Restored SU2_无限格点激发谱可计算性_证明与证书.zip
+Restored SU2_三空间维全格BTSP_四阶余项与全体积证书_20261114.zip

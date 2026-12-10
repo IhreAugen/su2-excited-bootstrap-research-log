@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "max_r": "1/2500",
+      "global_dispersion_floor": "1/20000",
+      "hessian_normalized_lower": "11/500",
+      "hessian_normalized_upper": "41/1000",
+      "hessian_leading": "2/63",
+      "cube_half_width_rad": "1/10",
+      "scalar_disk_radius_over_r_squared": "1/32",
+      "lower_fiber_separation_over_r_squared": "9/112",
+      "probe_residue_lower": "1/3000",
+      "bound_polarization_l2": 0.03963751761568983,
+      "computed_probe_amplitude_lower": 0.019105167402603495,
+      "near_coercivity_r2": 0.006208344514074074,
+      "far_coercivity_r2": 0.00021816334633608815,
+      "hessian_enclosure_r2": [
+        0.022733318433363788,
+        0.04075874748652066
+      ]
+    },
+    {
+      "max_r": "1/5000",
+      "global_dispersion_floor": "1/20000",
+      "hessian_normalized_lower": "29/1000",
+      "hessian_normalized_upper": "7/200",
+      "hessian_leading": "2/63",
+      "cube_half_width_rad": "1/10",
+      "scalar_disk_radius_over_r_squared": "1/32",
+      "lower_fiber_separation_over_r_squared": "9/112",
+      "probe_residue_lower": "1/100",
+      "bound_polarization_l2": 0.024496021968488522,
+      "computed_probe_amplitude_lower": 0.10552409785446996,
+      "near_coercivity_r2": 0.009588110434074074,
+      "far_coercivity_r2": 0.0035979292663360883,
+      "hessian_enclosure_r2": [
+        0.029492853590624892,
+        0.03399920999225566
+      ]
+    }
+  ],
+  "directional_neighbor_squared": [
+    "8",
+    "8",
+    "8"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "created": "2026-11-19",
+  "model": "SU(2), 3 spatial dimensions, fixed spacing",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "de4e3ed7922f24e431d5426f7c1bf144188de662993601d050d1023986f8a377",
+      "bytes": 3177
+    },
+    {
+      "path": "archive/previous_research.zip",
+      "sha256": "64ed24184b9ff6da99aabaa59ed07e13494ee9191dd42388685c8fa9fb45ba0e",
+      "bytes": 385387
+    },
+    {
+      "path": "note_20261119/paper.pdf",
+      "sha256": "dfe859172dbe6888caaaa3ea10912f84aeb244fc1ca78f9df394128a1b7cafcd",
+      "bytes": 437183
+    },
+    {
+      "path": "note_20261119/verify_dual_entries.py",
+      "sha256": "76f98b3fb271b802e6292e770290fdbb93c88f6d83b6de585e533a6d1dc82486",
+      "bytes": 3882
+    },
+    {
+      "path": "note_20261119/verify_note_additions.py",
+      "sha256": "00f92f14368f01e2a935771aa0d791db89f9dc26586ef84ee8cd7e7510b2d9a7",
+      "bytes": 9665
+    },
+    {
+      "path": "note_20261119/audit_spectral.md",
+      "sha256": "79a4c66926530d7071c4ba1684735e7e8dc7879a88f89d0d5f33a7f4c7b3b394",
+      "bytes": 12611
+    },
+    {
+      "path": "note_20261119/audit_tail_dual.md",
+      "sha256": "084b814a395d9b0701c5dce9bd8b0060caafc36f8930c69bcd2f872a8d27ea95",
+      "bytes": 13917
+    },
+    {
+      "path": "note_20261119/dual_entries_rechecked.json",
+      "sha256": "37dc9e17c8c35bcd153de108649e107721620a0b6f5c1615b4c69e9bcc737b9b",
+      "bytes": 2246
+    },
+    {
+      "path": "note_20261119/audit_foundations.md",
+      "sha256": "a600f64f2e05e232afebaed9efae284cb68e5ad06cbde303b4eb8af1be67b40b",
+      "bytes": 13634
+    },
+    {
+      "path": "note_20261119/README.md",
+      "sha256": "de4e3ed7922f24e431d5426f7c1bf144188de662993601d050d1023986f8a377",
+      "bytes": 3177
+    },
+    {
+      "path": "note_20261119/logs/note_additions.json",
+      "sha256": "ae03ef4ffb62d6fd82c695532ebf9ae929a601be8a2a9f6f36bfa0240e3515a7",
+      "bytes": 9277
+    },
+    {
+      "path": "note_20261119/logs/latex_build.txt",
+      "sha256": "25522fcd52408cd678d4b541213d71045673ac9bd1a4a8a42ccad77e581f0201",
+      "bytes": 6067
+    },
+    {
+      "path": "note_20261119/logs/layout_checks.json",
+      "sha256": "eb2d9fe1192a239f259ca66cea70d7e772451b74e1aedd01d08150c51caa3fee",
+      "bytes": 3019
+    },
+    {
+      "path": "note_20261119/source/note.tex",
+      "sha256": "c73ec7a8364294713cb0458362e99089a0e0fbb817a6f2ee6a00cefc7f1bdb6f",
+      "bytes": 4485
+    },
+    {
+      "path": "note_20261119/source/schur.tex",
+      "sha256": "ef60b436e51555410db686849021aff72bd017c19ea073a8afc009aadb442e3e",
+      "bytes": 13602
+    },
+    {
+      "path": "note_20261119/source/electric_moments.tex",
+      "sha256": "b31ca7c9c76700d57127fdca0b672daef36dcd100bf4acb22ead1773bb4ab476",
+      "bytes": 3054
+    },
+    {
+      "path": "note_20261119/source/precision.tex",
+      "sha256": "2a2254e81a794dd2d14c6bfffdab0f9581990e45fd8e116052935d5d95b99108",
+      "bytes": 6511
+    },
+    {
+      "path": "note_20261119/source/references.tex",
+      "sha256": "0759c2ab02d7e116145d7dc513130aa4a89cc36b4ef382f71786bf4ce29a40d8",
+      "bytes": 2292
+    },
+    {
+      "path": "note_20261119/source/appendices.tex",
+      "sha256": "3fcedfb20a311ad95ee1561528a35275a52c473002732d0a0ed5812e7f4f05b5",
+      "bytes": 12401
+    },
+    {
+      "path": "note_20261119/source/vacuum.tex",
+      "sha256": "07cfc1f2e0c12cd5ff9a5f89fa0e91fec9423efdd67808223156faff7592b504",
+      "bytes": 8773
+    },
+    {
+      "path": "note_20261119/source/infinite.tex",
+      "sha256": "95a36327eaa271feb4b3c7e4c1b0640da6d31ca58b0446462a7b296e53c40b9f",
+      "bytes": 19063
+    },
+    {
+      "path": "note_20261119/source/model.tex",
+      "sha256": "8a0b78b9dadaba4d1d900fb2e3f50ba3c764d637fbf32ad4b6a98ad74312cabf",
+      "bytes": 7486
+    },
+    {
+      "path": "note_20261119/source/certificates.tex",
+      "sha256": "447247bd0608c88e4035a6318518982b88d6ba8e6a26fa98771b4b9eddd2e134",
+      "bytes": 12375
+    },
+    {
+      "path": "note_20261119/logs/package_replay.json",
+      "sha256": "40b54ca6b4f95d5f78d242c9c5778894bd389e98587cab578e1e3de2a6db9879",
+      "bytes": 424
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "exact_perturbation_comparisons": 7,
+  "finite_geometry": {
+    "4": {
+      "no_leaf_count": 4,
+      "max_overlap": 4,
+      "excluding_identical": 1
+    },
+    "5": {
+      "no_leaf_count": 0,
+      "max_overlap": 0,
+      "excluding_identical": 0
+    },
+    "6": {
+      "no_leaf_count": 44,
+      "max_overlap": 3,
+      "excluding_identical": 3
+    }
+  },
+  "sixth_bound": 950046,
+  "higher_return_norm": "1/9",
+  "all_L0": 69
+}

@@ -1,0 +1,80 @@
+# 复跑说明
+
+[研究总览](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
+
+## 1. 环境与入口
+
+使用 Python 3.11 或更新版本。正式复核入口仅依赖 Python 标准库及随包附带模块，不需要安装 SDP 求解器。完整历史资源重放使用 POSIX 的 `wait4`，支持 Linux/macOS；Windows 请在 WSL 中运行。
+
+在仓库根目录运行：
+
+```sh
+python -O -B -S reproduce/verify_all.py
+```
+
+它检查原始快照哈希，创建临时副本，然后运行：
+
+1. 单方格双对易子的一般次数多项式恒等式、自由端与三个有限反例。
+2. 从原始分数重建 16 行有限证书账本，保留 4 行未得到正下界的结果。
+3. 两组三维受限对偶的独立重算。
+4. note 中新增的有限几何、四阶系数和误差预算检查。
+5. 完整二维 63 维物理矩阵的独立 Haar/配对基底验证。
+6. 早期三维受限对偶的重新计算。
+7. 更早的 9 组固定参数秩一见证及其原始有限预算。
+
+复算在临时目录进行，结果写入 `run_outputs/latest/`。每项都有 stdout、stderr、退出码、用时和可用的进程峰值 RSS。关键检查均用显式异常，`-O` 不会移除。
+
+完整模式追加历史 20 项重放和包含完整二维矩阵装配的基准：
+
+```sh
+python -O -B -S reproduce/verify_all.py --full
+```
+
+本轮历史 20 项重放约 113 秒，其中完整局部六阶规范计算占主要时间。运行时间依硬件而变；这不是三维大体积矩阵 SDP 的求解时间。
+
+## 2. 本轮实际复核结果
+
+| 工作 | 结果 | 时间/资源 |
+| --- | --- | --- |
+| 原交付包的 manifest | 24 个条目长度和哈希一致 | 原 ZIP SHA-256 保存在 [provenance](results/provenance.json) |
+| 三个历史归档恢复 | PASS | 0.081 秒 |
+| note 两组受限对偶 | PASS | 0.126 秒 |
+| note 新增有限输入 | PASS | 0.394 秒 |
+| 20 项有限重放 | 全部 PASS | 113.407 秒；最高进程 RSS 75440 KiB |
+| 完整二维独立重建 | PASS | 1.947 秒；RSS 17184 KiB |
+| 单面、交织子重数、三维枚举预检 | PASS | 五项基准；预检按资源上限退出属于预期结果 |
+
+这张表是独立恢复原归档时的实测。统一发布入口的验收记录另外放在 [release_core.json](logs/2026-12-10/release_core.json)，避免把历史和新运行混成一条数据。
+
+当前统一入口的完整模式也已运行通过：[release_full.json](logs/2026-12-10/release_full.json)。它包含 9 个顶层作业，其中历史重放展开为 20 项；本次总用时约 131.287 秒，最高顶层作业记录的进程 RSS 为 113784 KiB。
+
+GitHub 首次发布前，在 macOS arm64、Python 3.13.8 下再次运行完整模式。9 个顶层作业全部通过，历史重放的 20 项均通过，用时 47.82 秒。复跑前后核对了 215 个历史文件的哈希。
+
+二维重建有独立的矩阵积分和物理基底检查，但与主后端共用惯性算法。20 项重放不包含全部可能分析命题；具体列表保存在 JSON 中。
+
+## 3. 数据、依赖与修改规则
+
+- `legacy/` 是恢复后的历史快照，其每个文件的哈希在 [legacy_manifest.json](results/legacy_manifest.json) 中。
+- `results/finite_certificates.json` 保留准确分数。Markdown 的小数仅用于阅读。
+- `legacy/src/lp_audit.py` 是旧的可选浮点 LP 审计，需要 SciPy；不在以上正式入口里。因此不能把整份历史档案的所有脚本都说成零第三方依赖。
+- 旧脚本有的会写同目录数据，所以统一入口始终复制到临时目录执行。
+- 若要修改算法，保留旧快照并建立新版本；同步更新数据、结果状态和研究计划。不要只更新显示的小数。
+
+要重建当前结果表，可以运行：
+
+```sh
+python -O -B -S reproduce/build_result_tables.py
+python -O -B -S reproduce/build_result_tables.py --check
+```
+
+文档与目录的检查入口：
+
+```sh
+python -O -B -S reproduce/check_release.py
+```
+
+## 4. 验证成功意味着什么
+
+它确认列明的有理恒等式、矩阵入口、有限正性、几何、尾部扣除和预算与存盘记录一致。它不自动证明有根 Fourier 范数的所有估计、无限体积动力学、GNS 谱识别或任意精度终止性。这些证明稿按 [PROOF_STATUS](docs/PROOF_STATUS.md) 的依赖逐项阅读。
+
+原始 note 和嵌套研究包仍在 [archive](archive/)，便于比对来源；正常复现无需手动解开多层压缩包。

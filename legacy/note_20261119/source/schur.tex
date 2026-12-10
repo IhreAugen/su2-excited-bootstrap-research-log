@@ -1,0 +1,285 @@
+\section{完整补空间消元与 Gauss 返回估计}\label{sec:schur}
+\subsection{Schur 方程及其谱含义}
+以下 $F$ 可以是真对数真空，也可以是给定的 $F_M$。
+在 Haar 常数商空间中置 $B=2\Pi\cG(F,\cdot)$，并定义
+\begin{equation}\label{eq:blocks}
+ A_{PQ}=PBQh_Q^{-1},\quad D_{QP}=QBP/3,\quad C_Q=QBQh_Q^{-1},
+ \quad R_Q(z)=(I-zh_Q^{-1}-C_Q)^{-1}.
+\end{equation}
+若 $0\le z_{\max}<9/2$ 且 $\Rea z\le z_{\max}$，令 $d=1-2z_{\max}/9$。
+当 $k<d$ 时，先对自由补块求逆，再作 Neumann 展开，得到
+\begin{equation}\label{eq:Qinverse}
+ \|R_Q(z)\|_{\cA\to\cA}\le\frac1{d-k}.
+\end{equation}
+这个逆作用于\emph{所有}允许的高电表示和 intertwiner。
+
+\begin{lemma}[完整谱与低壳零点]\label{lem:schur}
+在\eqref{eq:Qinverse}成立的区域，$z\ne0$ 是母算符 $J_F$ 的物理本征值，
+当且仅当低壳矩阵
+\begin{equation}\label{eq:Schur}
+ S_L(z)=(3-z)I-PBP-3A_{PQ}R_Q(z)D_{QP}
+\end{equation}
+有非零零向量。$P$ 分量为零的本征向量不存在。
+\end{lemma}
+\begin{proof}
+对 $(h-B-z)f=0$ 的 $Q$ 方程求解，得
+$f_Q=h_Q^{-1}R_Q(z)QBPf_P$。代回 $P$ 方程即得\eqref{eq:Schur}。
+若 $f_P=0$，完整逆迫使 $f_Q=0$。
+反向重建满足 $f_Q,h_Qf_Q\in\cA\subset L^2$，所以 $f\in\Dom h$。
+商空间方程最多留下一个常数残差 $c$；将 $f$ 换成 $f+c/z$ 即消去它。
+最后乘 $e^F$ 得到原自伴母算符的本征向量。
+该消元的一般原理见\cite{DSS}；此处的函数空间和逆界由\eqref{eq:Qinverse}明确给出。
+\end{proof}
+平移分解把每个允许动量上的 $P$ 空间化为三个面朝向。
+在无限格，绝对可和的系数核定义连续的 $3\times3$ 符号 $S(q,z)$。
+它和真实第一带的对应在第\ref{sec:bandlimit}节完成。
+
+\subsection{直接项、发射项与首阶融合}
+乘积法则与输入输出电能相同给出
+\begin{equation}\label{eq:PBP}
+ PB_jP=P M_{hf_j}P,\qquad \|PB_jP\|_{\cA\to\cA}\le p_j/6\le k_j/4.
+\end{equation}
+其中 $M_v$ 表示乘以函数 $v$。
+证明固定入射面 $p$ 和一个 $hf_{j,X}$ 的 Fourier 块。
+中心奇偶标签唯一确定可能的出射面 $q$。
+所有非恒定贡献都在 $p$ 的至少三条边上非平凡，表示维数至少 64，
+而 $\|\operatorname{proj}_{\pi}(\chi_p\chi_q)\|_2\le1$。
+于是每项至多为其 Fourier 范数的 $1/8$。
+按 $p$ 的四条边均摊三条必需边，总代价为 $(4/3)(1/8)=1/6$。
+
+棋盘定向下，式\eqref{eq:secondvacuum}还给
+\begin{equation}\label{eq:emit}
+ B_1\chi_p=\alpha\left[-4S_p+\sum_{q\sim p}(3z/4-Y)\right],\qquad
+ \|QB_1P/3\|\le\frac{27}{64}t,\quad t=16r/3.
+\end{equation}
+每面有 12 个邻面，分子范数至多 $9+12\cdot6=81$，
+分母为 $3\|\chi_p\|_{\cA}=12$，故为 $81\alpha/12=27t/64$。
+
+\begin{proposition}[完整高壳的返回界]\label{prop:return}
+在棋盘定向下，对所有递推阶 $j\ge1$，有
+\begin{equation}\label{eq:return}
+ \|PB_jQh_Q^{-1}\|_{\cA\to\cA}\le k_j/12,\qquad
+ \|PB_1Qh_Q^{-1}\|_{\cA\to\cA}\le t/64.
+\end{equation}
+常数与输入支撑大小、总体积和 intertwiner 重数无关。
+\end{proposition}
+\begin{proof}
+固定高输入块 $u_\pi$ 与系数块 $f_{j,X,\lambda}$。写
+$a=|\supp\pi|,b=|\supp\lambda|,s=|\supp\pi\cap\supp\lambda|$。
+乘积法则给
+\begin{equation}\label{eq:returnmatrix}
+ \left\langle\chi_p,2\cG(f_{j,X,\lambda},u_\pi/E_\pi)\right\rangle
+ =\frac{E_\pi+E_\lambda-3}{E_\pi E_\lambda}
+ \langle\chi_p,(hf_{j,X,\lambda})u_\pi\rangle.
+\end{equation}
+中心标签固定 $\partial p$，至多有一张可能的输出面。
+在 $p$ 外，要融合到平凡表示必须有相同自旋，因此
+\begin{equation}\label{eq:symmetricdifference}
+ a+b-2s\le4.
+\end{equation}
+
+先取两个标签都在 $Q$。由 $E_\pi,E_\lambda\ge9/2$，能量因子至多 $8/27$。
+用 $\|\chi_p\|_\infty=2$、两次 Plancherel 和输出范数 $\|\chi_p\|_{\cA}=4$，
+单项输出被
+\begin{equation}\label{eq:highpair}
+ \frac{8(8/27)}{\sqrt{d_\pi d_\lambda}}
+ \|hf_{j,X,\lambda}\|_{\cA}\|u_\pi\|_{\cA}
+\end{equation}
+控制。图形与表示维数给出
+\begin{equation}\label{eq:dimensioncharge}
+ \frac{a}{s\sqrt{d_\pi d_\lambda}}\le\frac3{128}.
+\end{equation}
+若 $a,b\ge6$，左端至多 $2a\,2^{-(a+b)/2}/(a+b-4)$，
+对 $a,b$ 分别递减，最大在 $a=b=6$。
+若 $a=4$，输入是自旋至少 1 的四边面。
+另一标签在这四条边必非平凡，故 $s=4,d_\pi\ge81$。
+若 $b=4$，同理有 $s=4,a\le8,d_\lambda\ge81$，逐个 $a=6,7,8$ 即得同一界。
+两个四边高块的支撑必须相同。
+
+再取 $\lambda$ 位于 $P$，对应面 $q$。
+此时式\eqref{eq:returnmatrix}中的能量因子为 $1/3$。
+输出与系数的基本面范数相消，单项与\eqref{eq:highpair}相应的系数为
+\begin{equation}\label{eq:lowpair}
+ \frac{\|\operatorname{proj}_{\pi}(\chi_p\chi_q)\|_2}{3\sqrt{d_\pi}}.
+\end{equation}
+共边时 $\chi_p\chi_q=z+4Y$，两块的 $L^2$ 范数为 $1/2,\sqrt3/2$，
+维数为 $64,192$，所以两次 $L^2/\sqrt d$ 都为 $1/16$。
+不共边时也为 $1/16$，同面非恒定块为 $1/9$。
+前两种 $a/s\le2$，同面 $a/s=1$，故均摊后的系数至多 $1/24$。
+高块的相应系数为 $8(8/27)(3/128)=1/18$。
+
+现在把每项写成 $1/18$ 乘 $s/a$，统一对输入边求和
+\begin{equation}\label{eq:rootcharge}
+ \sum_{X,\lambda}\frac{s}{a}\|hf_{j,X,\lambda}\|_{\cA}
+ \le\frac1a\sum_{e\in\supp\pi}\sum_{X\ni e,\lambda}
+ \|hf_{j,X,\lambda}\|_{\cA}\le p_j.
+\end{equation}
+高、低系数块共同使用这一次根预算，得到 $p_j/18\le k_j/12$。
+
+首阶还有 $PB_1Qh_Q^{-1}=\alpha P M_WQ$。
+固定输入的非零中心标签最多对应一对无序面，因四个不同面不能形成非空闭二链。
+所以最多有两个有序输出；同面输入只有一个。
+$W_q=\chi_q/2$ 把上述比率再除二，得到
+$4\alpha\max\{2/32,1/18\}=\alpha/4=t/64$。
+\end{proof}
+
+\paragraph{正轴定向的宽区常数。}
+全奇偶周期的宽区估计使用较保守的一组常数。
+此时 $\|\chi_p\|_{\cA}=8$，固定面 12 个邻面中，
+8 个具有秩 $(16,16)$，4 个具有秩 $(4,12)$。
+由式\eqref{eq:emit}相同的输出展开及 $\sqrt{12}<7/2$，
+\begin{equation}\label{eq:axialemit}
+ \|QB_1P/3\|
+ \le\frac{27+8\cdot24+4\cdot3(2+7/2)}{3\cdot8}\alpha
+ <12\alpha=\frac38t,\qquad t=32r/3.
+\end{equation}
+首返回的最多两出射面规则不变，输出 Fourier 范数变为 8。
+相应界至多 $\alpha/2$，因而可保守取
+\begin{equation}\label{eq:axialreturn}
+ \|PB_1Qh_Q^{-1}\|\le\alpha=t/32.
+\end{equation}
+高阶返回和发射均用通用的 $k_j$，直接项仍用 $k_j/4$。
+因此正轴的完整修正主控为
+\begin{equation}\label{eq:axialmajorant}
+ V_d^{\rm ax}(t)=\frac{k}{4}
+ +3\,\frac{(k-31t/32)(k-5t/8)}{d-k},
+ \qquad k=t-\frac{11}{16}t^2+k^2.
+\end{equation}
+
+\subsection{非负系数主控与中心奇偶}
+由\eqref{eq:PBP}、\eqref{eq:emit}和\eqref{eq:return}，
+Schur 修正的各阶绝对系数可由
+\begin{equation}\label{eq:Vmajorant}
+ V_d(t)=\frac{k(t)}4+
+ 3\frac{[t/64+(k(t)-t)/12]\,[27t/64+k(t)-t]}{d-k(t)},
+ \qquad k=t-\frac{83}{128}t^2+k^2
+\end{equation}
+逐项支配。这个估计允许保留每项的平移位移，因此也能用于空间加权范数。
+
+\begin{lemma}[奇数返回的消失范围]\label{lem:parity}
+无限立方格及偶周期上，$S-(3-z)I$ 的所有奇数耦合阶消失。
+对所有整数 $L\ge6$，可共同消去的奇阶至少包括 $1,3,\ldots,45$。
+\end{lemma}
+\begin{proof}
+$n$ 阶返回含源面、终面及 $n$ 次磁插入。
+逐边中心变换迫使奇重数面组成模二闭二链。
+无限格的有限闭二链为有限三链边界，每个立方体有六面，故面数为偶。
+偶周期的额外二同调生成元有 $L^2$ 个面，也为偶。
+奇周期上的奇面积闭链必须有非零二同调；投影到相应二维环面至少覆盖 $L^2$ 张面。
+最小奇 $L\ge6$ 为 7。因此 $n+2<49$ 时奇阶不可能返回，得到至 45 阶。
+\end{proof}
+程序从非负主控级数中扣除已处理的准确阶数以及这些零奇阶。
+其余高阶继续保留。这个步骤的对象是逐阶上界级数。
+
+\section{准确低阶系数与非零耦合的能窗}\label{sec:precision}
+\subsection{二阶 Schur 矩阵}
+记 $\mathsf A$ 为共边基本面邻接矩阵，每行度数为 12。
+利用\eqref{eq:secondvacuum}以及 $S_p,z,Y$ 的电能 $8,9/2,13/2$，得到
+\begin{align}
+ S_2(z)&=\left(3-z+\frac{\alpha^2}{4}+\frac{4\alpha^2}{8-z}\right)I
+ -\alpha^2 c(z)(12I+\mathsf A),\label{eq:S2}\\
+ c(z)&=\frac{27/64}{9/2-z}-\frac{39/64}{13/2-z}
+ =\frac{3z}{16(9/2-z)(13/2-z)},\label{eq:cz}\\
+ S_2(z)&=g_2(z)I+\frac{r^2c(z)}9(12I-\mathsf A),\quad
+ g_2(z)=3-z+r^2s_2(z),\label{eq:S2positive}\\
+ s_2(z)&=\frac19\left[\frac14+\frac4{8-z}-24c(z)\right].\label{eq:s2}
+\end{align}
+特别地 $s_2(3)=e_2=-71/420$，$s_2'(3)=-3854/11025$。
+对 $0\le z\le3.01$，$c(z)\ge0$，$s_2$ 单调减。
+$12I-\mathsf A$ 的随机游走半群在列和范数中收缩，故当 $g_2>0$ 时
+\begin{equation}\label{eq:S2inverse}
+ \|S_2(z)^{-1}\|_{1\to1}\le1/g_2(z).
+\end{equation}
+
+\subsection{四阶有限求和}\label{sec:fourth}
+为求真实能量的四阶 Taylor 系数，在裸 $G_L$ 上使用规范 Hermitian 有效算符。
+本节仅令 $R=(1-P)(3-h)^{-1}(1-P)$，它包含真空中间态。
+定义 $A_2=PWRWP$、$D_2=PWR^2WP$。
+减去真实真空四阶能量 $e_{04,L}$ 后，四阶核为
+\begin{equation}\label{eq:Kato}
+ T_4=PWRWRWRWP-\tfrac12\{D_2,A_2\}-e_{04,L}P.
+\end{equation}
+设 $E$ 为尚未减去真空能的有限体积带能，$u$ 为其低壳分量。
+展开能量依赖的方程先得到
+$(E-3)(I+r^2D_2)u=[r^2A_2+r^4PWRWRWRWP+O(r^6)]u$。
+两边乘 $(I+r^2D_2)^{-1/2}$ 给出反对易项。
+真空项用同样公式将 $3,P$ 换成 $0,P_{\rm H}$ 独立计算。
+
+每个矩阵元共有六个面因子。中心筛选把它们归为两类。
+若每个面均出现偶数次，至多含三张不同面；
+若存在奇重数面，则六张不同面必须组成一个立方体边界。
+前一类在共边连通条件下共有 12 种几何，其坐标、嵌入重数及子簇扣除后的权重
+完整列于附录\ref{app:fourth}。
+彼此边不相交的簇在相关 Haar 变量上分解。
+四阶可能出现的断连类型只有 $1+1$、$1+1+1$、$1+$共边双面（平直或折角）；
+式\eqref{eq:Kato}对这些类型逐矩阵元等于分量的真空相对直和，故它们的连通权重为零。
+这只使用当前阶数的穷尽分类。更高阶的规范正交化需重新检验簇可加性\cite{Hormann}。
+
+固定根面两侧各有一个立方体，每侧有 $5!=120$ 条路径。
+六个归一化面迹的 Haar 积分为 $1/1024$；
+两个端点换成归一化字符后每路径为 $1/256$。
+表\ref{tab:cubepaths}给三处分母的全部计数，合计 $-73/432$。
+12 类重复面通道合计 $-1355671853/63567504000$，因此
+\begin{equation}\label{eq:e4sum}
+ e_4=-\frac{1355671853}{63567504000}-\frac{73}{432}
+ =-\frac{12097402853}{63567504000}.
+\end{equation}
+这里 $e_4$ 是零动量立方标量方向的列和。
+它由原 Hamiltonian 的有限有理运算获得，后面的误差估计负责把该系数接到真实非零耦合。
+
+\subsection{能量反馈和六阶余项}
+零动量立方标量的 Schur 行写成
+\begin{equation}\label{eq:scalarSchur}
+ g_s(z,r)=3-z+r^2s_2(z)+r^4s_4(z)+R_6(z,r).
+\end{equation}
+将其真实根 $z=3+e_2r^2+e_4r^4+O(r^6)$ 代入，四阶系数相消给
+\begin{equation}\label{eq:feedback}
+ s_4(3)=e_4-e_2s_2'(3).
+\end{equation}
+后文只在这个值使用裸有效核的计算结果，$z$ 的其余依赖由复圆估计控制。
+
+\begin{proposition}[有理端点判据]\label{prop:remainder}
+固定 $r_\ast\le1/1100$，在 $|z-3|\le10^{-3}$ 选常数使
+\begin{equation}\label{eq:remainderinputs}
+ |R_6(z,r)|\le V_6r^6,\qquad |s_4'(z)|\le D_4,
+ \qquad |s_2''(z)|/2\le100.
+\end{equation}
+令 $J_*=|e_2|+|e_4|r_*^2+C_6r_*^4$。
+若 $J_*r_*^2<10^{-3}$ 且
+\begin{equation}\label{eq:budget}
+ \mathcal B_*:=V_6+D_4J_*+
+ |s_2'(3)|(|e_4|+C_6r_*^2)+100J_*^2<C_6,
+\end{equation}
+则对每个 $0<r\le r_*$，$g_s(z_-,r)>0>g_s(z_+,r)$，其中
+\begin{equation}\label{eq:endpoints}
+ z_\pm=3+e_2r^2+e_4r^4\pm C_6r^6.
+\end{equation}
+\end{proposition}
+\begin{proof}
+在 $z_\pm$ 处展开 $s_2$ 到一阶、$s_4$ 到零阶，
+用\eqref{eq:feedback}消去二、四阶，剩下的主项为 $\mp C_6r^6$。
+$R_6$、$s_4$ 的漂移、$s_2'$ 乘四阶能移及 $s_2$ 的二阶 Taylor 余项
+分别被\eqref{eq:budget}的四项乘 $r^6$ 控制。
+所有界在端点最坏，严格裕量至少 $(C_6-\mathcal B_*)r^6$。
+\end{proof}
+
+具体算法在 $\Rea z\le3.001$ 使用\eqref{eq:Vmajorant}，
+扣掉 2、4 阶以及至 45 阶的零奇阶，将剩余正尾除以 $r_*^6$ 得 $V_6$。
+在外扩半径 $1/4$ 的复能量域用 Cauchy 界给 $D_4$。
+$s_2$ 的显式有理式在同一圆上绝对值小于 2，因此其二阶 Taylor 余项可取常数 100。
+\begin{table}[htbp]\centering
+\caption{六阶端点的独立有理预算。上取整仅用于展示。}\label{tab:tailbudget}
+\begin{tabular}{cccc}\toprule
+ $r_*$&$\lceil V_6\rceil$&$\lceil D_4\rceil$&所取 $C_6$\\\midrule
+ $1/2500$&590880&8383&592303\\
+ $1/1800$&590915&8383&592338\\
+ $1/1100$&591034&8383&592457\\\bottomrule
+\end{tabular}
+\end{table}
+表中每行均检验\eqref{eq:budget}的严格分数不等式及两端的直接符号。
+最低点身份由下一节给出后，才可将标量根记为 $m(r)$。
+在 $r=1/2500$ 有
+\begin{equation}\label{eq:defect}
+ -0.28507646<\frac{m(r)-3+(71/420)r^2}{r^4}<-0.09553949.
+\end{equation}
+在 $0<r\le1/1800$ 整段区间，上端仍严格为负；$1/1100$ 行的误差尚不能决定该符号。

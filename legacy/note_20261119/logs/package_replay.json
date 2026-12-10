@@ -1,0 +1,21 @@
+{
+  "manifest": "all file hashes verified",
+  "isolated_restore": "passed",
+  "commands": [
+    {
+      "script": "stage15/restore.py",
+      "exit_code": 0,
+      "seconds": 0.1994
+    },
+    {
+      "script": "note_20261119/verify_dual_entries.py",
+      "exit_code": 0,
+      "seconds": 0.1092
+    },
+    {
+      "script": "note_20261119/verify_note_additions.py",
+      "exit_code": 0,
+      "seconds": 0.323
+    }
+  ]
+}

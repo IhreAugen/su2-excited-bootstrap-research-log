@@ -1,0 +1,2 @@
+optional center C = 1686000 ; quartic perturbation ceiling 1685485.6285905575
+character mass /r^3 >= 1/1010; W=trace/2 >=1/4040; checked ratio 0.0010238697962787994

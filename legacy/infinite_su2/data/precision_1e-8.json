@@ -1,0 +1,28 @@
+{
+  "status": "certified",
+  "source": "45-order parity selection and global Schur bound",
+  "r": "1/5000",
+  "physical_GNS_lower": "19687499945594917/6562500000000000",
+  "upper": "3937499993130983/1312500000000000",
+  "original_dual_floor": "19687499945594917/6562500000000000",
+  "certificate_width": "477619/156250000000000",
+  "L0": 6,
+  "eta": "1/625000000000000",
+  "uniform_tau": "3937499989119017/1312500000000000",
+  "local_weight": "1/505000000000000",
+  "one_member": {
+    "L": 6,
+    "m": 8,
+    "K": 56,
+    "N": 448,
+    "N_tail": 6,
+    "Lambda": 4,
+    "tau": "3937499989119017/1312500000000000",
+    "eta": "1/625000000000000",
+    "eps0_ceiling": "106456875801086425781250/109308125051388316251177457161247730255126953124999",
+    "eps1_ceiling": "70637695313148/594145804643630981445312499919",
+    "B_lower": "175781249514240330357144411569/58593750000000000000000000000",
+    "construction": "c_m=-Haar(Gamma(F_m)); phi=T_K(F_m)/norm; U=<phi,G phi>; ell_A=c_m-eta; y=c_m+tau-(2+tau)*eta; s_A=2y-tau",
+    "status": "symbolic finite construction; high-order U not expanded"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "original_compiler": {
+    "r": "3/100",
+    "L": 6,
+    "source": "601/20000",
+    "Kstar": "49/100",
+    "ratio": "600/601",
+    "tau": "39/25",
+    "eta": "1/1000000",
+    "m": 11570,
+    "J": 2878,
+    "N_tail": 7,
+    "N": 33298460,
+    "eps0": "1308142089843750000/873478711582720279693602675817",
+    "eps1": "164783653888752/2433621215820307717031",
+    "B_all_periods": "4874959/3125000",
+    "full_matrix_alternative_floor": "1559997/1000000",
+    "U_expanded": false
+  },
+  "even_cap": "13603/148000",
+  "even_source_amplitude": "11797433/108032000",
+  "even_source": "1/32",
+  "even_high_tail_ratio": "24/25",
+  "even_L_and_selected_GNS_lower": "2092208949/700000000",
+  "even_L_and_selected_GNS_upper": "526990761/175000000",
+  "bare_enclosure_precision_note": "same tight bounds only transferred from even L",
+  "even_Ky_Fan_with_eta_r4": "2092199877/700000000"
+}

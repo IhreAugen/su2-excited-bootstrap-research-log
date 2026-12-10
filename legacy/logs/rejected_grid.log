@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/f34b7049bcf0/cubic_su2_20261114/src/generate.py", line 125, in <module>
+    finite=[finite_witness(L,den) for den in [500,280] for L in [6,7]],
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/f34b7049bcf0/cubic_su2_20261114/src/generate.py", line 90, in finite_witness
+    raise ValueError("This finite witness uses the proof for S<1")
+ValueError: This finite witness uses the proof for S<1

@@ -1,0 +1,307 @@
+{
+  "created_utc": "2026-12-10T10:15:40.034388+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "source_archive": "SU2_激发谱Bootstrap_note与复核材料_20261119.zip",
+  "archive_sha256": "30805bb685cd00173ee6984dd8177dfbafd6ba58307b78785d671e183f30929d",
+  "commands": [
+    {
+      "name": "restore",
+      "arguments": [
+        "stage15/restore.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.08136,
+      "peak_rss_KiB": 12820
+    },
+    {
+      "name": "dual_optimized",
+      "arguments": [
+        "-O",
+        "-B",
+        "-S",
+        "note_20261119/verify_dual_entries.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.126324,
+      "peak_rss_KiB": 13176
+    },
+    {
+      "name": "note_optimized",
+      "arguments": [
+        "-O",
+        "-B",
+        "-S",
+        "note_20261119/verify_note_additions.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.393938,
+      "peak_rss_KiB": 14036
+    },
+    {
+      "name": "replay_optimized",
+      "arguments": [
+        "-O",
+        "-B",
+        "-S",
+        "stage15/replay.py"
+      ],
+      "exit_code": 0,
+      "seconds": 113.406848,
+      "peak_rss_KiB": 75440
+    }
+  ],
+  "manifest_files_verified": 24,
+  "replayed_jobs": [
+    {
+      "script": "novelty_fourth/cluster.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.609,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "novelty_fourth/direct.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.909,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "novelty_fourth/verify_geometry.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.146,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "novelty_fourth/verify_periodic.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.629,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "novelty_fourth/symbol.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.914,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "novelty_band/verify_dispersion.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.428,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "novelty_bounds/extension48_independent.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.925,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/core/bulk.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.221,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/core/finite_example.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.151,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/sixth/independent_geometry.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.103,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/sixth/return_gain.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.293,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/tail/symmetric_exchange.py",
+      "arguments": [
+        "--first",
+        "64"
+      ],
+      "exit": 0,
+      "seconds": 0.29,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/tail/symmetric_exchange.py",
+      "arguments": [
+        "--first",
+        "64",
+        "--anchor-denominator",
+        "1800"
+      ],
+      "exit": 0,
+      "seconds": 0.358,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/tail/audit_return.py",
+      "arguments": [
+        "symmetric64.json"
+      ],
+      "exit": 0,
+      "seconds": 1.439,
+      "max_rss_KiB": 75440
+    },
+    {
+      "script": "stage15/tail/audit_return.py",
+      "arguments": [
+        "r1800.json"
+      ],
+      "exit": 0,
+      "seconds": 1.278,
+      "max_rss_KiB": 75272
+    },
+    {
+      "script": "stage15/audit/extended.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.146,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/audit/independent.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.155,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/sixth/sixth_channels.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 1.355,
+      "max_rss_KiB": 15332
+    },
+    {
+      "script": "stage15/sixth/sixth_canonical.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 102.622,
+      "max_rss_KiB": 23132
+    },
+    {
+      "script": "stage15/sixth/audit_channels.py",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.19,
+      "max_rss_KiB": 15332
+    }
+  ],
+  "status": "PASS: original manifest, clean restoration, exact dual reconstruction, note additions, 20-job replay",
+  "additional_checks": [
+    {
+      "script": "full_backend/independent.py",
+      "arguments": [
+        "-O",
+        "-B",
+        "-S"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "seconds": 1.9467320329999893,
+      "peak_rss_KiB": 17184,
+      "dimension": 63,
+      "matrix_entries_verified": 3969,
+      "dual_PSD_inertia": [
+        0,
+        0,
+        63
+      ],
+      "B_L": "6891923013880687639840895770267779707/4613874601155709235121659102003200000",
+      "matches_archived_periodic_json_except_resources": true
+    },
+    {
+      "script": "full_backend/benchmark.py",
+      "arguments": [
+        "-O",
+        "-B",
+        "-S"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "cases": 5,
+      "case_names": [
+        "open_square",
+        "open_square",
+        "open_square",
+        "four_parallel_oriented_edges",
+        "cubic_periodic_L6_preflight"
+      ],
+      "measured_case_seconds_sum": 0.07804218500001525
+    }
+  ],
+  "assert_scan": {
+    "python_file_count": 66,
+    "assert_count": 0,
+    "assertions": [],
+    "nonstdlib_import_names": [
+      "audit_return",
+      "bound_compare",
+      "certificate",
+      "certify",
+      "cluster",
+      "cube",
+      "finite_examples",
+      "finite_witness",
+      "flow_constants",
+      "gap6",
+      "gap_oracle",
+      "geometry",
+      "independent",
+      "independent_geometry",
+      "independent_root",
+      "quaternion",
+      "return_certificate",
+      "schur_compile",
+      "scipy",
+      "su2_exact",
+      "symbol",
+      "wide48"
+    ]
+  },
+  "minimal_verification": {
+    "files": [
+      "note_20261119/verify_dual_entries.py",
+      "note_20261119/verify_note_additions.py",
+      "stage15/core/finite_example.json",
+      "stage15/core/rows.json",
+      "novelty_fourth/coeff.json",
+      "novelty_bounds/independent.py"
+    ],
+    "total_input_bytes": 31309,
+    "commands": [
+      {
+        "script": "note_20261119/verify_dual_entries.py",
+        "exit": 0,
+        "seconds": 0.16292381200003092,
+        "stderr": ""
+      },
+      {
+        "script": "note_20261119/verify_note_additions.py",
+        "exit": 0,
+        "seconds": 0.438763879000021,
+        "stderr": ""
+      }
+    ],
+    "status": "PASS"
+  }
+}

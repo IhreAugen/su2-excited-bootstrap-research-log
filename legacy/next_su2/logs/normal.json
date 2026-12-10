@@ -1,0 +1,237 @@
+[
+  {
+    "script": "novelty_bounds/geometry.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.057,
+    "max_rss_KiB": 11904
+  },
+  {
+    "script": "novelty_bounds/bound_compare.py",
+    "arguments": [
+      "--denoms",
+      "5000",
+      "2380",
+      "1000",
+      "800",
+      "500",
+      "219",
+      "218",
+      "200",
+      "100",
+      "64"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.601,
+    "max_rss_KiB": 12032
+  },
+  {
+    "script": "novelty_bounds/independent.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.382,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/odd_transplant.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.223,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/cube.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.019,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/cluster.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.46,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/symbol.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.692,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/check.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 1.515,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/direct.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.626,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/verify_geometry.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.041,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/verify_periodic.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.44,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/curvature.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.028,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_fourth/sixth.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.085,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/kato_audit.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.237,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_band/verify_dispersion.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.309,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "next_su2/gap6.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.451,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "next_su2/independent_root.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.116,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/sixth_transplant.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.023,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/extension48.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.504,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/budget48.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.16,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/wide48.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.128,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/extension48_independent.py",
+    "arguments": [],
+    "returncode": 0,
+    "wall_seconds": 0.496,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "next_su2/certify.py",
+    "arguments": [
+      "--r",
+      "1/5000",
+      "--epsilon",
+      "1e-12",
+      "--plan-L",
+      "first"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.533,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "next_su2/certify.py",
+    "arguments": [
+      "--r",
+      "1/48",
+      "--epsilon",
+      "1/250",
+      "--plan-L",
+      "first"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.119,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "next_su2/certify.py",
+    "arguments": [
+      "--r",
+      "13/1000000000000000000000000000000000000000000000000000000000000000000",
+      "--plan-L",
+      "first"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.536,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "next_su2/certify.py",
+    "arguments": [
+      "--r",
+      "1/5000",
+      "--epsilon",
+      "1e-39",
+      "--max-stage",
+      "1"
+    ],
+    "returncode": 2,
+    "wall_seconds": 0.478,
+    "max_rss_KiB": 12160
+  },
+  {
+    "script": "novelty_bounds/wide48.py",
+    "arguments": [
+      "--r",
+      "1/48",
+      "--epsilon",
+      "1e-12",
+      "--force-generic",
+      "--max-stage",
+      "1"
+    ],
+    "returncode": 2,
+    "wall_seconds": 0.032,
+    "max_rss_KiB": 12160
+  }
+]

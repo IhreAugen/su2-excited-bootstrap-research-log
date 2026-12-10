@@ -1,0 +1,1 @@
+{"L": 2, "d": 2, "r": "1/200", "N": 1, "edges": 8, "faces": 4, "dimension": 63, "ell_A": "-1/50", "s_A": "147/100", "U_original": 0, "eigenvalue_ranges": [["-1/50", "23/6400"], ["149/100", "9687/6400"]], "method": "exact rational inertia of complete physical generalized pencil", "wall_sec": 2.927990939002484, "peak_rss_kib": 15500}
