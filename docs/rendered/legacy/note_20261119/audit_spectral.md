@@ -49,7 +49,7 @@ a+b-2s\le4.
 
 对低真空系数块 $`\lambda=q\in P`$，写 $`hf_{j,X,\lambda}=3c\chi_q`$。能量因子恰为 $`1/3`$，输出与系数的面范数 4 抵消，单项预算是
 ```math
-\frac{\|\operatorname{proj}_{\pi}(\chi_p\chi_q)\|_2}{3\sqrt{d_\pi}}\,
+\frac{\|\mathrm{proj}_{\pi}(\chi_p\chi_q)\|_2}{3\sqrt{d_\pi}}\,
 \|hf_{j,X,\lambda}\|_{\mathcal A}\|u_\pi\|_{\mathcal A}.
 ```
 共边面有 $`\chi_p\chi_q=z+4Y`$，两块维数 $`64,192`$，$`L^2`$ 范数 $`1/2,\sqrt3/2`$，两比值均为 $`1/16`$。不共边面仍为 $`1/16`$。同面去常数只余伴随字符，商为 $`1/9`$。前两种的 $`a/s\le2`$，同面为 1，因此低块的收费上界为 $`1/24`$，高块为 $`8(8/27)(3/128)=1/18`$。

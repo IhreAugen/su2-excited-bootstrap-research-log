@@ -2,7 +2,7 @@
 
 # 电窗口、两能级对偶与总能预算的独立审计
 
-本稿为 2026 年 11 月 19 日论文式 note 的证明补篇。审查对象为三空间维、周期边长 $`L\ge6`$、$`W_p=\operatorname{Tr}U_p/2`$ 的原 Hamiltonian。记 $`n=3L^3`$，物理能量均除以 $`\kappa`$。以下证明在完整电表示中进行，最终的有限压缩只是一个被明确控制的步骤。
+本稿为 2026 年 11 月 19 日论文式 note 的证明补篇。审查对象为三空间维、周期边长 $`L\ge6`$、$`W_p=\mathrm{Tr}\,U_p/2`$ 的原 Hamiltonian。记 $`n=3L^3`$，物理能量均除以 $`\kappa`$。以下证明在完整电表示中进行，最终的有限压缩只是一个被明确控制的步骤。
 
 本次未发现需要修改两组 $`L=6`$ 数值的错误。需要在论文中写清的三点是环境能量比较的所在空间、两分支必须先构造两能级和下界、以及完整算符正性与受限对偶求解的不同职责。末节给出不导入原生成器的有理重算结果。
 
@@ -28,7 +28,7 @@
 这些投影与 Gauss 约束、$`G_e^{(0)}`$ 对易。设
 ```math
  \Pi_D=\mathbf1_{[E_0,E_0+D]}(G)\big|_{\mathcal H^{\rm phys}},\qquad
- K_D=(G-E_0)\big|_{\operatorname{Ran}\Pi_D},\quad 0\le K_D\le D.
+ K_D=(G-E_0)\big|_{\mathrm{Ran}\,\Pi_D},\quad 0\le K_D\le D.
 ```
 令 $`X_q=Q_{e,q}\Pi_D`$，并将 $`G_e^{(0)}-E_0`$ 限制在 $`Q_{e,q}`$ 的物理像上，得到自伴算符 $`A_q\ge c_qI`$。直接由 $`G=G_e^{(0)}-rV_e`$ 有
 ```math
@@ -44,7 +44,7 @@
 ```math
  \|X_q\|\le\frac{4r}{c_q-D}\|Q_{e,q-1}\Pi_D\|.          \tag{2}
 ```
-这里的积分范数收敛，且不含 $`\operatorname{rank}\Pi_D`$。逐阶取
+这里的积分范数收敛，且不含 $`\mathrm{rank}\,\Pi_D`$。逐阶取
 ```math
  t_0(D)=1,\qquad
  t_q(D)=\begin{cases}
@@ -67,7 +67,7 @@
 令
 ```math
  P_N=\prod_{e\in\mathcal E}(I-Q_{e,N+1}),\qquad Q_N=I-P_N,\qquad
- A_N=P_NGP_N\big|_{\operatorname{Ran}P_N\cap\mathcal H^{\rm phys}}.
+ A_N=P_NGP_N\big|_{\mathrm{Ran}\,P_N\cap\mathcal H^{\rm phys}}.
 ```
 $`P_N`$ 保持 Gauss 约束，并有有限秩。由于不同边的标签投影对易，
 ```math
@@ -119,7 +119,7 @@ $`Kv\in V`$ 给出
  \epsilon_0=\frac{2rnf}{1-nf^2},\qquad
  \epsilon_1=\frac{2\Lambda nt^2+2rnt}{1-nt^2}.           \tag{7}
 ```
-真空单独使用 $`D=0`$，低能子空间使用 $`D=\Lambda`$。必须分别验证 $`nf^2<1`$ 与 $`nt^2<1`$。对本文 $`\Lambda=4`$，式 (7) 就是原记录中的 $`8nt^2`$ 公式。所有有关 $`G`$ 的二次型在这些向量上合法，因为低能谱子空间属于 $`\operatorname{Dom}G`$，$`P_N`$ 的有限 Peter–Weyl 像属于同一定义域。
+真空单独使用 $`D=0`$，低能子空间使用 $`D=\Lambda`$。必须分别验证 $`nf^2<1`$ 与 $`nt^2<1`$。对本文 $`\Lambda=4`$，式 (7) 就是原记录中的 $`8nt^2`$ 公式。所有有关 $`G`$ 的二次型在这些向量上合法，因为低能谱子空间属于 $`\mathrm{Dom}\,G`$，$`P_N`$ 的有限 Peter–Weyl 像属于同一定义域。
 
 ## 4. 原两能级下界为何有两个分支
 
@@ -156,17 +156,17 @@ $`Kv\in V`$ 给出
 
 有限物理窗维数至少为二时，Ky Fan 原问题为
 ```math
- a_0+a_1=\min\{\operatorname{Tr}(A_N\Gamma):
- 0\preceq\Gamma\preceq I,\ \operatorname{Tr}\Gamma=2\}.
+ a_0+a_1=\min\{\mathrm{Tr}(A_N\Gamma):
+ 0\preceq\Gamma\preceq I,\ \mathrm{Tr}\,\Gamma=2\}.
 ```
-取归一化物理向量 $`\phi\in\operatorname{Ran}P_N`$ 及 $`u\ge0`$。若
+取归一化物理向量 $`\phi\in\mathrm{Ran}\,P_N`$ 及 $`u\ge0`$。若
 ```math
  A_N+uP_\phi\succeq yI,\qquad P_\phi=|\phi\rangle\langle\phi|,
 ```
 则每个原问题可行 $`\Gamma`$ 满足
 ```math
- \operatorname{Tr}(A_N\Gamma)
- \ge2y-u\operatorname{Tr}(P_\phi\Gamma)
+ \mathrm{Tr}(A_N\Gamma)
+ \ge2y-u\mathrm{Tr}(P_\phi\Gamma)
  \ge2y-u.
 ```
 因此 $`s_A=2y-u`$ 是合法两能级和下界。$`\Gamma\preceq I`$ 与 $`P_\phi`$ 的全系统秩一性质使该步骤只支付一次迹。完整算符不等式可以通过解析形式估计证明，无需在计算机中展开全部矩阵元；其数学结论与逐矩阵元检验同样作用于所有窗内物理方向。但这是一个构造得到的对偶可行点，不能据此声称已优化过完整 SDP。

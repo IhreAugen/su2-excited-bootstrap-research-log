@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
-      "bytes": 21344,
-      "sha256": "b67fdef456459416091eb9c667636176fb211cd75e8cd86d3ad40bb9c9e0f2e1"
+      "bytes": 21316,
+      "sha256": "7a2521ebc7dca9582207a7907ed6c15ea54f40d412d79c61ba1ece6cc20c370f"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/wide_band.md",
@@ -80,13 +80,13 @@
     },
     {
       "path": "docs/rendered/legacy/full_backend/README.md",
-      "bytes": 8677,
-      "sha256": "2ed87158ba64d273111ce6cd0d3f61663628bca7028f7be22762e0827ecf4bc6"
+      "bytes": 8647,
+      "sha256": "40145dff9b80dad948a34e622ebf061d97b61e85896339a618ffce9044501b59"
     },
     {
       "path": "docs/rendered/legacy/infinite_su2/研究报告.md",
-      "bytes": 26155,
-      "sha256": "4321f8a34e8ac55b170e5627e2f07fd5fe8c84cea377ac4828641af3f636b0a4"
+      "bytes": 26113,
+      "sha256": "fce9b5d942a03510baaf0071f0fa2a13c953539ed4cd243b2202ea151d425507"
     },
     {
       "path": "docs/rendered/legacy/linked_supplement/README.md",
@@ -95,23 +95,23 @@
     },
     {
       "path": "docs/rendered/legacy/next_su2/研究报告.md",
-      "bytes": 18069,
-      "sha256": "ca5c17c5400268936502c3e3b4d98e3a525dec71caa892afa873202405b5dde7"
+      "bytes": 18047,
+      "sha256": "513bddbcf7bbebe4baa8ebfa40ecf6cf060035293401080e60da288d9700642e"
     },
     {
       "path": "docs/rendered/legacy/note_20261119/audit_foundations.md",
-      "bytes": 14215,
-      "sha256": "d88f8a6c70677f95810e0a878737e777b0d8288ee192dd11754038ce176ecb65"
+      "bytes": 14183,
+      "sha256": "1b2d9fdd50f5faa91599f1f0fa192bb6445e5e1b1eb380cc988893895c6956e9"
     },
     {
       "path": "docs/rendered/legacy/note_20261119/audit_spectral.md",
-      "bytes": 13275,
-      "sha256": "734aabd0be5bb31eb481a3f4d41aed44bceaf74402dad881880d706ba620a417"
+      "bytes": 13269,
+      "sha256": "0b1e4197ef33e3ac2bd332918886028cc1b9f0c36167e5dfa3d87d25d7868d79"
     },
     {
       "path": "docs/rendered/legacy/note_20261119/audit_tail_dual.md",
-      "bytes": 14362,
-      "sha256": "f4ca10f12764061cc69c66804f80ca00eb907eb276b98e3a1ccaa59e771a1527"
+      "bytes": 14316,
+      "sha256": "60dd79583a955e7f2372ea3d9ffed15b55f0f9d8b3e5917474d6c09b7b2d0cee"
     },
     {
       "path": "docs/rendered/legacy/novelty_band/标量谱支与有效质量.md",
@@ -125,13 +125,13 @@
     },
     {
       "path": "docs/rendered/legacy/novelty_bounds/proof.md",
-      "bytes": 29098,
-      "sha256": "e2904c183b7e4b2b18b6458922276d939b28cb7b01b995112ad0b70ab64c3b88"
+      "bytes": 29092,
+      "sha256": "f3a07504a423214aa421348f19d8332231ef3712db2d52f5200422129b06a1d9"
     },
     {
       "path": "docs/rendered/legacy/novelty_fourth/四阶连通计算.md",
-      "bytes": 11667,
-      "sha256": "65a468e2e0f143541b724efcc85820224a58d8075a017f12739fd94adf3c35a9"
+      "bytes": 11659,
+      "sha256": "8e7bf04d348ed13d088147d881483242ba172cd03bf28ed3b4d7c228e53b173f"
     },
     {
       "path": "docs/rendered/legacy/novelty_fourth/对动量极小值与极点的独立复核.md",
@@ -145,8 +145,8 @@
     },
     {
       "path": "docs/rendered/legacy/stage15/audit/从全空间到GNS的独立审计.md",
-      "bytes": 13665,
-      "sha256": "b530c95ba9a6eca0a523933a01db438c21060a600ca2ff20289a9cc27d38c625"
+      "bytes": 13647,
+      "sha256": "3f2127ca84cf343b1979223b073767e6a0768144294487cecce7ba5b3bd97762"
     },
     {
       "path": "docs/rendered/legacy/stage15/core/推导.md",
@@ -155,18 +155,18 @@
     },
     {
       "path": "docs/rendered/legacy/stage15/lecture/讲稿.md",
-      "bytes": 27009,
-      "sha256": "403156fdc655f53ed6549af30820cb30d680269472bfabaae7e02a8b68ec2284"
+      "bytes": 26983,
+      "sha256": "4f852f355d3074c7202e43d3ce3474a9ca160159dfd85157d715b93ec0660b7f"
     },
     {
       "path": "docs/rendered/legacy/stage15/sixth/独立复核.md",
-      "bytes": 6804,
-      "sha256": "b7f01a60747d0b003af742c6b0e18b6627df920ba774bf235faf23312de4511e"
+      "bytes": 6800,
+      "sha256": "6a890f1e453b802b45eaceeae4b35783ab0f72abb6dc26afa0330de417fb96f7"
     },
     {
       "path": "docs/rendered/legacy/stage15/tail/补空间返回与六阶余项.md",
-      "bytes": 12161,
-      "sha256": "a16b62cf0527cf43e9eb0a4f33bdece3429f705292d715bde57b96020ab95cc3"
+      "bytes": 12157,
+      "sha256": "6beaed94bc27272051c52c9aeb1e64c128d8cfb2375b89e7c64af2fd84c466dd"
     },
     {
       "path": "docs/rendered/legacy/wavepacket_supplement/局域种子延伸至1_200.md",

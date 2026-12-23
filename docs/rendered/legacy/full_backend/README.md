@@ -2,7 +2,7 @@
 
 # 完整有限全格 Ky Fan 后端与独立周期实例
 
-整个目录仅依赖 Python 标准库。所有决定证书是否通过的判断都是显式异常，在优化模式下执行。几何可取有限有向图及不重复边的有向闭合面，命令入口支持方形和立方周期格。截断是对每条边的两倍自旋标签作限制 $`0\le n_e\le N`$。以下实例的能量均按 $`G=H/\kappa`$ 归一化，$`W_p=\tfrac12\operatorname{tr}U_p`$。
+整个目录仅依赖 Python 标准库。所有决定证书是否通过的判断都是显式异常，在优化模式下执行。几何可取有限有向图及不重复边的有向闭合面，命令入口支持方形和立方周期格。截断是对每条边的两倍自旋标签作限制 $`0\le n_e\le N`$。以下实例的能量均按 $`G=H/\kappa`$ 归一化，$`W_p=\tfrac12\mathrm{tr}\,U_p`$。
 
 ## 复现
 
@@ -18,7 +18,7 @@ python -O run_torus.py --d 2 --L 2 --N 1 --r 1/200 --steps 19
 
 ## 从原图算符到有理矩阵
 
-在 $`V_n=\operatorname{Sym}^{n}\mathbb C^2`$ 取单项式基 $`v_i=e_0^{n-i}e_1^i`$，其范数平方为 $`1/\binom ni`$。在矩阵元 $`D^n_{ij}`$ 的系数空间中，每个源顶点作用 $`X^t`$、每个靶顶点作用 $`-X`$，来自 $`D(u_s g u_t^{-1})`$ 的微分。边行列两端分别参加对应顶点的 Gauss 约束。先限定 $`H`$ 总权为零，再精确消去 $`E,F`$ 的联立方程。紧连通群 $`SU(2)`$ 的不变性等价于这三个复化生成元湮灭。顶点的群是直积，故所选标签的全物理空间是这些局部不变子空间的张量积。把所有标签直和即得到该窗口的全部物理空间，包括非平凡绕行扇区和交织子重数。给定图的 spin-network 完备性与 Baez 的有限图论述一致。[Baez, Spin Network States in Gauge Theory](https://arxiv.org/abs/gr-qc/9411007)
+在 $`V_n=\mathrm{Sym}^{n}\mathbb C^2`$ 取单项式基 $`v_i=e_0^{n-i}e_1^i`$，其范数平方为 $`1/\binom ni`$。在矩阵元 $`D^n_{ij}`$ 的系数空间中，每个源顶点作用 $`X^t`$、每个靶顶点作用 $`-X`$，来自 $`D(u_s g u_t^{-1})`$ 的微分。边行列两端分别参加对应顶点的 Gauss 约束。先限定 $`H`$ 总权为零，再精确消去 $`E,F`$ 的联立方程。紧连通群 $`SU(2)`$ 的不变性等价于这三个复化生成元湮灭。顶点的群是直积，故所选标签的全物理空间是这些局部不变子空间的张量积。把所有标签直和即得到该窗口的全部物理空间，包括非平凡绕行扇区和交织子重数。给定图的 spin-network 完备性与 Baez 的有限图论述一致。[Baez, Spin Network States in Gauge Theory](https://arxiv.org/abs/gr-qc/9411007)
 
 Schur 正交性在上述基中给出每个矩阵元的 Haar 范数平方 $`\binom ni/[(n+1)\binom nj]`$。电项按标签乘以 $`\sum_e n_e(n_e+2)/4`$。Wilson 乘法由 $`V_n\otimes V_1=V_{n+1}\oplus V_{n-1}`$ 得到。总指标 $`m=i+a`$ 的内部二维权空间中，以 $`(v_m\otimes e_0,v_{m-1}\otimes e_1)`$ 为行，以两个不可约成分为列，变基为
 
@@ -27,7 +27,7 @@ S_m=\begin{pmatrix}(n+1-m)/(n+1)&-1\\m/(n+1)&1\end{pmatrix},\qquad
 S_m^{-1}=\begin{pmatrix}1&1\\-m/(n+1)&(n+1-m)/(n+1)\end{pmatrix}.
 ```
 
-第一列来自对称张量嵌入，第二列来自反对称行列式。两端单权空间只保留高标签。逐边使用 $`S_mD_{n\pm1}S_l^{-1}`$，对 Wilson 路径的基本指标闭合求迹；逆向边用 $`U^{-1}=\operatorname{adj}U`$。窗口丢去 $`n'>N`$ 的输出，这一步产生的恰是 $`P_N G P_N`$。用 $`H,G_m`$ 分别表示有理 Hamiltonian 和 Gram，检验 $`G_m>0`$ 且 $`H=H^t`$。精确有理对称合同消元（含无对角主元时的二阶主元）给出 $`H-tG_m`$ 的惯性，二分包围前两个广义特征值。完整 SDP 为 $`\min\operatorname{Tr}(A\Gamma)`$，$`0\le\Gamma\le I,\operatorname{Tr}\Gamma=2`$。在能量本征基中，$`\Gamma`$ 的对角元取值于 $`[0,1]`$ 且总和为二，因此最小值为前两本征值之和。这里并列核对 Ky Fan 变分原理。[Fan, Maximum Properties and Inequalities for the Eigenvalues of Completely Continuous Operators](https://pmc.ncbi.nlm.nih.gov/articles/PMC1063464/)
+第一列来自对称张量嵌入，第二列来自反对称行列式。两端单权空间只保留高标签。逐边使用 $`S_mD_{n\pm1}S_l^{-1}`$，对 Wilson 路径的基本指标闭合求迹；逆向边用 $`U^{-1}=\mathrm{adj}\,U`$。窗口丢去 $`n'>N`$ 的输出，这一步产生的恰是 $`P_N G P_N`$。用 $`H,G_m`$ 分别表示有理 Hamiltonian 和 Gram，检验 $`G_m>0`$ 且 $`H=H^t`$。精确有理对称合同消元（含无对角主元时的二阶主元）给出 $`H-tG_m`$ 的惯性，二分包围前两个广义特征值。完整 SDP 为 $`\min\mathrm{Tr}(A\Gamma)`$，$`0\le\Gamma\le I,\mathrm{Tr}\,\Gamma=2`$。在能量本征基中，$`\Gamma`$ 的对角元取值于 $`[0,1]`$ 且总和为二，因此最小值为前两本征值之和。这里并列核对 Ky Fan 变分原理。[Fan, Maximum Properties and Inequalities for the Eigenvalues of Completely Continuous Operators](https://pmc.ncbi.nlm.nih.gov/articles/PMC1063464/)
 
 ## 实际认证实例
 
@@ -51,7 +51,7 @@ S_m^{-1}=\begin{pmatrix}1&1\\-m/(n+1)&(n+1-m)/(n+1)\end{pmatrix}.
 H-yG_m+z\,G_m v v^t G_m/(v^tG_m v)>0
 ```
 
-的惯性是 $`(0,0,63)`$，$`v`$ 是 $`\phi`$ 的未经归一化系数。由 $`0\le\Gamma\le I`$ 得 $`\operatorname{Tr}(Z\Gamma)\le z`$，从而 $`s_A=2y-z`$。$`H-\ell_A G_m`$ 的惯性也是 $`(0,0,63)`$。全部等式有理残差为零。二分 19 步给出的端点见日志，第一激发包围的上端有三个严格较小本征值，保留了重数。此处用广义矩阵铅笔的精确惯性来解 SDP 并提取可行下界，记录不包含浮点原始/对偶求解器指标。
+的惯性是 $`(0,0,63)`$，$`v`$ 是 $`\phi`$ 的未经归一化系数。由 $`0\le\Gamma\le I`$ 得 $`\mathrm{Tr}(Z\Gamma)\le z`$，从而 $`s_A=2y-z`$。$`H-\ell_A G_m`$ 的惯性也是 $`(0,0,63)`$。全部等式有理残差为零。二分 19 步给出的端点见日志，第一激发包围的上端有三个严格较小本征值，保留了重数。此处用广义矩阵铅笔的精确惯性来解 SDP 并提取可行下界，记录不包含浮点原始/对偶求解器指标。
 
 ### 有限窗到完整电表示
 

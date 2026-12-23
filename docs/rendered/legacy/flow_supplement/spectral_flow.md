@@ -10,8 +10,8 @@
 
 记 a=1/80、sinc x=sin(x)/x，令
 ```math
-w(t)=Z^{-1}\operatorname{sinc}(at)^{40},\quad Z=\int_{\mathbb R}\operatorname{sinc}(at)^{40}\,dt,\qquad
-W_\delta(t)=\operatorname{sgn}(t)\int_{|t|}^\infty w(s)\,ds.
+w(t)=Z^{-1}\mathrm{sinc}(at)^{40},\quad Z=\int_{\mathbb R}\mathrm{sinc}(at)^{40}\,dt,\qquad
+W_\delta(t)=\mathrm{sgn}(t)\int_{|t|}^\infty w(s)\,ds.
 ```
 
 Fourier 约定为 ∫e^{iωt}f(t)dt。w 的变换支撑在 [−40a,40a]（矩形带宽的 40 次卷积），ŵ(0)=1。分布导数 Wδ′=δ₀−w，故频差 |ω|≥1/2 时其变换恰为 i/ω。对有限体积定义
@@ -44,7 +44,7 @@ R≥1 的指数项用 exp(R/4)≥(R/4)^{38}/38!。R<4/a 的滤波尾用 M，其�
 
 对任意 x，源 p 的 X_n 包含 x 的数量≤3(2n+5)^3，同一界也控每个 X_n 的 link 数，1+diam X_n≤3+2n。定义权阶 P=10。由上式
 ```math
-\sup_x\sum_{Z\ni x}|Z|\,\|\Phi_Z\|(1+\operatorname{diam}Z)^{10}
+\sup_x\sum_{Z\ni x}|Z|\,\|\Phi_Z\|(1+\mathrm{diam}\,Z)^{10}
  \le J,\qquad J=2^{40}D_*\,375^2\,3^{10}.
 ```
 
@@ -90,7 +90,7 @@ V_{pq}=\langle\Phi_p,e^{-it_0(H-E_{0,L})}\Phi_q\rangle
 
 若已知所有 L 的 k=0 物理对称标量本征值 E_s≤U_s（例如上次证明在 0<r≤1/5000 的 3−(71/420)r²+975002r⁴；0<r≤1/200 用 1270002 代），另有真实全物理 gap≥B(r)，则令闭窗口 I=[B(r),U_s+ε]。Cubic 对称性使所有 Φ_p 对 I 的权重相同，带内取迹得
 ```math
-\mu_{p,L}(I)=\frac{\operatorname{rank}\left(\mathbf{1}_I(H-E_{0,L})|_{\mathrm{band}}\right)}{3L^3}
+\mu_{p,L}(I)=\frac{\mathrm{rank}\left(\mathbf{1}_I(H-E_{0,L})|_{\mathrm{band}}\right)}{3L^3}
  \ \ge \frac{(2\lfloor L\kappa_0/(2\pi)\rfloor+1)^3}{3L^3}.
 ```
 

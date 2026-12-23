@@ -2,7 +2,7 @@
 
 # Improved SU(2) block bounds from elementary spin-network coefficients
 
-This supplement uses the Casimir, Fourier algebra, Haar normalization, recursive reference vacuum, complete Schur complement and rank-one Ky Fan compiler of the preceding cubic report. The estimates apply to the original Hamiltonian and its physical subspace with every admissible link label and intertwiner. $`L\ge6`$. Write $`x_p=\operatorname{Tr}(U_p)/2`$, $`\chi_p=2x_p`$, $`\alpha=r/3`$ and $`P=1_{h=3}`$. Define $`p_j=\sup_e\sum_{X\ni e}\|h f_{j,X}\|_{\cal A}`$ and the root majorant $`k_j\ge 2p_j/3`$ as in the preceding report. The uniform row results are obtained by two independent orientation choices.
+This supplement uses the Casimir, Fourier algebra, Haar normalization, recursive reference vacuum, complete Schur complement and rank-one Ky Fan compiler of the preceding cubic report. The estimates apply to the original Hamiltonian and its physical subspace with every admissible link label and intertwiner. $`L\ge6`$. Write $`x_p=\mathrm{Tr}(U_p)/2`$, $`\chi_p=2x_p`$, $`\alpha=r/3`$ and $`P=1_{h=3}`$. Define $`p_j=\sup_e\sum_{X\ni e}\|h f_{j,X}\|_{\cal A}`$ and the root majorant $`k_j\ge 2p_j/3`$ as in the preceding report. The uniform row results are obtained by two independent orientation choices.
 
 ## Fourier blocks as matrices
 
