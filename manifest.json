@@ -20,8 +20,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3053,
-      "sha256": "e6475017d806a742a12b82d3f9107e1c31e103d1c0a4dc59852602a99234e15c"
+      "bytes": 3204,
+      "sha256": "8759987846dda5ab258bf0b920945161c3732228ac9f5ff00e7726fe258edecf"
     },
     {
       "path": "REPLAY.md",
@@ -59,9 +59,129 @@
       "sha256": "0854e96e92e1289fcfe5eb5bbf0572818f7018f3962d5c4f0312aff474af5fe8"
     },
     {
+      "path": "docs/RENDERED_REPORTS.md",
+      "bytes": 3828,
+      "sha256": "b0c2ad85557a1d4569a2144e81c5769e248135cded59d4f256fe874acfb88ab3"
+    },
+    {
       "path": "docs/RESULTS.md",
       "bytes": 5471,
       "sha256": "c015dd3c275d97e8d96fe36f7b4226327f2f57b787bed5785ac9babdaf80117a"
+    },
+    {
+      "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
+      "bytes": 21344,
+      "sha256": "b67fdef456459416091eb9c667636176fb211cd75e8cd86d3ad40bb9c9e0f2e1"
+    },
+    {
+      "path": "docs/rendered/legacy/flow_supplement/wide_band.md",
+      "bytes": 6109,
+      "sha256": "3eb98ab76089f1e2b852f996cc6dea62018f01eddb8dd55eca83a937dafdb16c"
+    },
+    {
+      "path": "docs/rendered/legacy/full_backend/README.md",
+      "bytes": 8677,
+      "sha256": "2ed87158ba64d273111ce6cd0d3f61663628bca7028f7be22762e0827ecf4bc6"
+    },
+    {
+      "path": "docs/rendered/legacy/infinite_su2/研究报告.md",
+      "bytes": 26155,
+      "sha256": "4321f8a34e8ac55b170e5627e2f07fd5fe8c84cea377ac4828641af3f636b0a4"
+    },
+    {
+      "path": "docs/rendered/legacy/linked_supplement/README.md",
+      "bytes": 4401,
+      "sha256": "d452da2f54d755b02c012abb4fe99650bb7fa93fcd8c2c53d9ba1ef11caa3436"
+    },
+    {
+      "path": "docs/rendered/legacy/next_su2/研究报告.md",
+      "bytes": 18069,
+      "sha256": "ca5c17c5400268936502c3e3b4d98e3a525dec71caa892afa873202405b5dde7"
+    },
+    {
+      "path": "docs/rendered/legacy/note_20261119/audit_foundations.md",
+      "bytes": 14215,
+      "sha256": "d88f8a6c70677f95810e0a878737e777b0d8288ee192dd11754038ce176ecb65"
+    },
+    {
+      "path": "docs/rendered/legacy/note_20261119/audit_spectral.md",
+      "bytes": 13275,
+      "sha256": "734aabd0be5bb31eb481a3f4d41aed44bceaf74402dad881880d706ba620a417"
+    },
+    {
+      "path": "docs/rendered/legacy/note_20261119/audit_tail_dual.md",
+      "bytes": 14362,
+      "sha256": "f4ca10f12764061cc69c66804f80ca00eb907eb276b98e3a1ccaa59e771a1527"
+    },
+    {
+      "path": "docs/rendered/legacy/novelty_band/标量谱支与有效质量.md",
+      "bytes": 13096,
+      "sha256": "02727840a992b3a507260fb6ee72f87a9b12b9df09c4b871a226479562aca9bc"
+    },
+    {
+      "path": "docs/rendered/legacy/novelty_bounds/compiler_audit.md",
+      "bytes": 5549,
+      "sha256": "3ad748b870e18d222fc7874c390031640832bb1cd80265de71d22718d621252a"
+    },
+    {
+      "path": "docs/rendered/legacy/novelty_bounds/proof.md",
+      "bytes": 29098,
+      "sha256": "e2904c183b7e4b2b18b6458922276d939b28cb7b01b995112ad0b70ab64c3b88"
+    },
+    {
+      "path": "docs/rendered/legacy/novelty_fourth/四阶连通计算.md",
+      "bytes": 11667,
+      "sha256": "65a468e2e0f143541b724efcc85820224a58d8075a017f12739fd94adf3c35a9"
+    },
+    {
+      "path": "docs/rendered/legacy/novelty_fourth/对动量极小值与极点的独立复核.md",
+      "bytes": 4646,
+      "sha256": "4061fc3dbafe880adca67a1cd3f850e7d152e4fffd2e04634890e58dc5f3c0f1"
+    },
+    {
+      "path": "docs/rendered/legacy/oracle_supplement/Schur精度判定.md",
+      "bytes": 10886,
+      "sha256": "9a2adde9a23d878c805532f65a841b7f5fed6441560c7c1ddc12bff072c3ab4f"
+    },
+    {
+      "path": "docs/rendered/legacy/stage15/audit/从全空间到GNS的独立审计.md",
+      "bytes": 13665,
+      "sha256": "b530c95ba9a6eca0a523933a01db438c21060a600ca2ff20289a9cc27d38c625"
+    },
+    {
+      "path": "docs/rendered/legacy/stage15/core/推导.md",
+      "bytes": 4775,
+      "sha256": "f558dde44aea0ffc2d03f583311de4e7a9a37810565d8a9a34847a8a12677012"
+    },
+    {
+      "path": "docs/rendered/legacy/stage15/lecture/讲稿.md",
+      "bytes": 27009,
+      "sha256": "403156fdc655f53ed6549af30820cb30d680269472bfabaae7e02a8b68ec2284"
+    },
+    {
+      "path": "docs/rendered/legacy/stage15/sixth/独立复核.md",
+      "bytes": 6804,
+      "sha256": "b7f01a60747d0b003af742c6b0e18b6627df920ba774bf235faf23312de4511e"
+    },
+    {
+      "path": "docs/rendered/legacy/stage15/tail/补空间返回与六阶余项.md",
+      "bytes": 12161,
+      "sha256": "a16b62cf0527cf43e9eb0a4f33bdece3429f705292d715bde57b96020ab95cc3"
+    },
+    {
+      "path": "docs/rendered/legacy/wavepacket_supplement/局域种子延伸至1_200.md",
+      "bytes": 6294,
+      "sha256": "0e5ce4e0e21f92735bdee0d924cbe4868700b25878dfd244feb228faf29abffa"
+    },
+    {
+      "path": "docs/rendered/legacy/wavepacket_supplement/局域谱重的独立证明.md",
+      "bytes": 12487,
+      "sha256": "3bd09ff12e58bde6a3846c3cba27adc1c6d7b95b33d75f426b78da7685d2ef25"
+    },
+    {
+      "path": "docs/rendered/legacy/研究报告.md",
+      "bytes": 24851,
+      "sha256": "73f06fb68ce56480626ea5e590e0ba3e0ec0e3ad9c885039d10424bdd32a764c"
     },
     {
       "path": "legacy/README.md",

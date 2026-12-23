@@ -34,3 +34,7 @@ python -O -B -S reproduce/verify_all.py --full
 `legacy/` 保存恢复后的历史源文件和原始数据，`archive/` 保留原交付包。历史 TeX 公式可在[论文式 note 的 PDF](paper/research-note-2026-11-19.pdf)中阅读。新结果进入 `research/YYYY-MM-DD-*.md`，同时更新 `RESEARCH_PLAN.md`、结果表和复跑记录。对已有结论的修订要指出受影响的命题与证据，并保留旧记录。
 
 本仓库整理日：**2026-12-10**。本轮是成果清点、复算和发布组织，未新增真空矩 SDP 求解。
+
+## 历史文档公式显示
+
+[适合 GitHub 在线阅读的公式修订副本](docs/RENDERED_REPORTS.md)。原始归档和校验数据保持不变。
