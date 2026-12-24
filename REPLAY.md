@@ -78,3 +78,7 @@ python -O -B -S reproduce/check_release.py
 它确认列明的有理恒等式、矩阵入口、有限正性、几何、尾部扣除和预算与存盘记录一致。它不自动证明有根 Fourier 范数的所有估计、无限体积动力学、GNS 谱识别或任意精度终止性。这些证明稿按 [PROOF_STATUS](docs/PROOF_STATUS.md) 的依赖逐项阅读。
 
 原始 note 和嵌套研究包仍在 [archive](archive/)，便于比对来源；正常复现无需手动解开多层压缩包。
+
+## 2026-12-24 补充复跑
+
+[本次独立探索/协作研究归档](research/free-exploration/2026-12-24-collected/README.md)：固定方格扩基、动量分辨原型、体积能隙及矩形四静态源的整理与复跑，以及有限转移矩阵负回归；不将有外荷或单方格结论视为全谱定理。

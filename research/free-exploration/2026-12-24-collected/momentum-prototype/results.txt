@@ -1,0 +1,24 @@
+3D geometry: 36 oriented neighbors of 3 origin plaquettes; gradient max error 7.83e-12; Fourier residual 2.2e-15; all free blocks = 3
+exact low-band r^2 coefficients (finite-volume perturbation):
+  Gamma: -0.169047619, -0.026190476, -0.026190476
+  X: -0.073809524, -0.073809524, 0.021428571
+  M: -0.026190476, -0.026190476, 0.021428571
+  R: 0.021428571, 0.021428571, 0.021428571
+open two plaquettes: even/odd relative Ritz spectrum, vacuum-moment quotient, certified quotient upper bounds
+  r=0 N=4 E0=-0.0000000000 sector ED=[3. 3.] plaquette=[3. 3.] enriched=[3. 3.] fixed=[3. 3.]
+  r=0 N=7 E0=0.0000000000 sector ED=[3. 3.] plaquette=[3. 3.] enriched=[3. 3.] fixed=[3. 3.]
+    rational residual angle <= 0; certified upper (rounded UP) [3.0, 3.0]; fixed enriched certified [3.0, 3.0]
+  r=0.05 N=4 E0=-0.0004166493 sector ED=[3.00023214 3.00029165] plaquette=[3.0003472 3.0003472] enriched=[3.00023214 3.00029165] fixed=[3.00023214 3.00029165]
+  r=0.05 N=7 E0=-0.0004166493 sector ED=[3.00023214 3.00029165] plaquette=[3.0003472 3.0003472] enriched=[3.00023214 3.00029165] fixed=[3.00023214 3.00029165]
+    rational residual angle <= 1e-10; certified upper (rounded UP) [3.000347208, 3.000347205]; fixed enriched certified [3.000232152, 3.000291659]
+  r=0.1 N=4 E0=-0.0016663893 sector ED=[3.00092849 3.00116639] plaquette=[3.00138856 3.00138851] enriched=[3.00092859 3.00116642] fixed=[3.00092859 3.00116642]
+  r=0.1 N=7 E0=-0.0016663893 sector ED=[3.00092849 3.00116639] plaquette=[3.00138856 3.00138851] enriched=[3.00092859 3.00116642] fixed=[3.00092859 3.00116642]
+    rational residual angle <= 1.33e-10; certified upper (rounded UP) [3.001388568, 3.001388521]; fixed enriched certified [3.000928601, 3.001166429]
+  r=0.5 N=4 E0=-0.0414948085 sector ED=[3.02316251 3.0289928 ] plaquette=[3.03451706 3.03448919] enriched=[3.02322216 3.02901317] fixed=[3.02322531 3.02901418]
+  r=0.5 N=7 E0=-0.0414948085 sector ED=[3.02316251 3.0289928 ] plaquette=[3.03451706 3.03448919] enriched=[3.02322216 3.02901317] fixed=[3.02322531 3.02901418]
+    rational residual angle <= 2.23e-10; certified upper (rounded UP) [3.034517079, 3.034489207]; fixed enriched certified [3.023225335, 3.029014198]
+  r=1 N=4 E0=-0.1639889975 sector ED=[3.09195905 3.11395772] plaquette=[3.1356544 3.1352447] enriched=[3.09280976 3.11426229] fixed=[3.09299073 3.11432523]
+  r=1 N=7 E0=-0.1639889976 sector ED=[3.09195902 3.11395772] plaquette=[3.13565429 3.1352447 ] enriched=[3.09280977 3.11426229] fixed=[3.09299075 3.11432523]
+    rational residual angle <= 1.07e-09; certified upper (rounded UP) [3.135654377, 3.135244771]; fixed enriched certified [3.092990896, 3.114325342]
+  small-r coefficients exactish even/odd: [0.09285682 0.11666554] plaquette: [0.13888757 0.13888739] enriched: [0.09285722 0.11666568] fixed: [0.09285722 0.11666568]
+exact SDP dual checker: S >= 1/4 ; D-3S <= 0

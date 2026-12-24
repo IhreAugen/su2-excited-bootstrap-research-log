@@ -1,0 +1,6 @@
+d=3, Lambda=1, one link, operator norm <= 1e-6, J=first excluded spin
+r=    1  old J=  13/2  new J= 13/2  s= 2837/500  certified squared norm <= 5.00893e-15 (display rounded)
+r=   10  old J=  27/2  new J=   10  s=3543/1000  certified squared norm <= 4.30400e-14 (display rounded)
+r=  100  old J=  65/2  new J=   16  s=2033/1000  certified squared norm <= 9.97446e-13 (display rounded)
+r= 1000  old J=    85  new J=   28  s=  119/100  certified squared norm <= 5.03217e-13 (display rounded)
+r=10000  old J=   238  new J=   49  s=  169/250  certified squared norm <= 7.55939e-13 (display rounded)

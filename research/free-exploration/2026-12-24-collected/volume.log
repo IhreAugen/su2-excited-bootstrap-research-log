@@ -1,0 +1,15 @@
+1024 ordered spin pairs through j=16 passed. Universal high-spin scalar comparison passed.
+Four sources: 4096 exact quaternion tuples, <H|W|V> = 1/8
+Four- and two-source remainder constants 40, 14 passed. Splitting and static energy difference passed.
+d = 2  plaquettes/edge = 1/2  unordered adjacent pairs/edge = 1  u = 187/312
+d = 3  plaquettes/edge = 1  unordered adjacent pairs/edge = 6  u = 161/208
+d=3 r=    3/100 N= 2 b=  21/500  sum=0.041238461538  C=0.039638461538  margin=0.00059753846  gap=687/250
+d=3 r=     1/16 N= 2 b=   9/100  sum=0.088708600427  C=0.081764155983  margin=0.00013584402  gap=123/50
+d=3 r=     1/10 N= 2 b=  31/200  sum=0.147094017094  C=0.129316239316  margin=0.0016587607  gap=207/100
+d=3 r=     3/20 N= 2 b=   13/50  sum=0.230961538462  C=0.190961538462  margin=0.0014384615  gap=36/25
+d=3 r=     3/16 N= 2 b=  77/200  sum=0.298377403846  C=0.235877403846  margin=0.00089759615  gap=69/100
+d=3 r=      1/5 N=20 b=   19/40  sum=0.436744268420  C=0.249373804732  margin=1.1952676e-06  gap=3/20
+d=3 r=2001/10000 N=20 b=   12/25  sum=0.437337430024  C=0.249488454434  margin=0.00011154557  gap=3/25
+d=2 r=    21/50 N=20 b=    9/20  sum=0.428955437112  C=0.247490617883  margin=9.3821166e-06  gap=3/10
+3D first band at r <= 1/16: 123/50 177/50 next shell >= 369/100
+All finite checks passed. The analytic operator estimates require the proof in the note.

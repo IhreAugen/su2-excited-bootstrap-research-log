@@ -1,0 +1,287 @@
+{
+  "model": "infinite one-plaquette SU(2) class-function operator h-rW",
+  "r": "1",
+  "normalization": "h_n=n(n+2); W_(n,n+1)=1/2",
+  "source_commit": "5dcf736de14a2001aaab8cbc532b6f4091b1f204",
+  "max_degree": 12,
+  "dps": 90,
+  "reference_gap_60_digits": "3.11386381150635923232493391874926191920435101504702725240753",
+  "reference_gap_interval": [
+    "6615565498993022595705114772376090733406276967790525755024110557725696396572314180944917791741786273318821077177647679125889708747221780687218429598273460580729466583503725452139347585/2124551971267068394758352826209874509318372470908127692797776552801614239443408970956650009060917142675557317944986004061386317350610828957638079915066349407775325083341572876126912512",
+    "3307782749496511297852557386188045366703138483895262877512055278862848198286157090472458895870893136659410538588823839562944854373610890343609214799136730290364753420662260001302472503/1062275985633534197379176413104937254659186235454063846398888276400807119721704485478325004530458571337778658972493002030693158675305414478819039957533174703887662541670786438063456256"
+  ],
+  "moment_radius": "3931601510076601726608443723520734458962880954619583540243959570663029161805442473237194173022917619156612739061049641905265911155765142944227686842496929187628687334679582212384274219649699164120895400243361130065305489321754216743869939522977657885141897480679232280808401418345736322186209684329247673945925587034969787995708439794952682651140541134171708824430808459141962126966224079897348167118806834329556016611379609549708632438988843904294519668701182218215381618023974134293553217536/21807718751714549944503467765069878515846148453710596967001933297854321670357157849737375651441976986631711642065947286046804122743227504900006300506551223634689957849025859744026473952052908879256030253629121482087994251847578756722403349047425418537472374248881242704642161435928099322196840851811463024718947986317927886157556003332451637442835006964769619752879131646426058957904597208703263089842088711018620133009597386923968305482581367422313711902066161048963800076418017904643443206408365677976993017572748811971905524842441082000732421875",
+  "independent_diagonalizations": [
+    {
+      "N": 24,
+      "scipy_gap": 3.1138638115063597,
+      "mpmath_gap": "3.1138638115063592323249339187492619192043510150470272524075274819805000156106409"
+    },
+    {
+      "N": 32,
+      "scipy_gap": 3.1138638115063597,
+      "mpmath_gap": "3.1138638115063592323249339187492619192043510150470272524075274819805000156106409"
+    }
+  ],
+  "checks": {
+    "algebra": {
+      "double_commutator_pairs": 144,
+      "character_eigenfunctions": 13,
+      "status": "PASS"
+    },
+    "sdp_adapter": {
+      "status": "passed",
+      "haar_upper": "3",
+      "correlated_adapter_check": true
+    },
+    "direct_state_comparison": {
+      "gram_error": "1.534091708e-91",
+      "dirichlet_error": "7.363640198e-91"
+    }
+  },
+  "rows": [
+    {
+      "degree": 1,
+      "moments": 2,
+      "ritz": "3.13506648610068048369221603440512571556192",
+      "certified_ritz_lower": "3.1350664861006804836922160344051257155617",
+      "certified_probe_upper": "3.13506648610068048369221603440512571557",
+      "excess_lower": "0.021202674594321",
+      "excess_upper": "0.021202674594321",
+      "relative_excess": "0.006809120719",
+      "condition_monomial": "1.0",
+      "condition_character": "1.0",
+      "ritz_seconds_90dps": 0.00045980899994901847,
+      "two_dense_float64_matrices_bytes": 16,
+      "moment_lmi_order": 2,
+      "localizing_lmi_order": 1
+    },
+    {
+      "degree": 2,
+      "moments": 4,
+      "ritz": "3.11412235709847347206554472250700422861904",
+      "certified_ritz_lower": "3.1141223570984734720655447225070042286188",
+      "certified_probe_upper": "3.11412235709847347206554472250700422862",
+      "excess_lower": "0.00025854559211424",
+      "excess_upper": "0.00025854559211424",
+      "relative_excess": "8.303047524e-5",
+      "condition_monomial": "4.29724770395",
+      "condition_character": "1.93146544607",
+      "ritz_seconds_90dps": 0.0009117059998970944,
+      "two_dense_float64_matrices_bytes": 64,
+      "moment_lmi_order": 3,
+      "localizing_lmi_order": 2
+    },
+    {
+      "degree": 3,
+      "moments": 6,
+      "ritz": "3.11386627486972646580009882519454565934156",
+      "certified_ritz_lower": "3.1138662748697264658000988251945456593413",
+      "certified_probe_upper": "3.11386627486972646580009882519454565935",
+      "excess_lower": "0.0000024633633672335",
+      "excess_upper": "0.0000024633633672335",
+      "relative_excess": "7.910954095e-7",
+      "condition_monomial": "26.925872871",
+      "condition_character": "2.54235144935",
+      "ritz_seconds_90dps": 0.002442174998577684,
+      "two_dense_float64_matrices_bytes": 144,
+      "moment_lmi_order": 4,
+      "localizing_lmi_order": 3
+    },
+    {
+      "degree": 4,
+      "moments": 8,
+      "ritz": "3.11386383227825690489164471120609009890576",
+      "certified_ritz_lower": "3.1138638322782569048916447112060900989055",
+      "certified_probe_upper": "3.11386383227825690489164471120609009891",
+      "excess_lower": "2.0771897672567E-8",
+      "excess_upper": "2.0771897672567E-8",
+      "relative_excess": "6.670779112e-9",
+      "condition_monomial": "138.372615744",
+      "condition_character": "2.91195705666",
+      "ritz_seconds_90dps": 0.004836129999603145,
+      "two_dense_float64_matrices_bytes": 256,
+      "moment_lmi_order": 5,
+      "localizing_lmi_order": 4
+    },
+    {
+      "degree": 5,
+      "moments": 10,
+      "ritz": "3.11386381166893047439174740426562679087487",
+      "certified_ritz_lower": "3.1138638116689304743917474042656267908746",
+      "certified_probe_upper": "3.11386381166893047439174740426562679088",
+      "excess_lower": "1.6257124206681E-10",
+      "excess_upper": "1.6257124206681E-10",
+      "relative_excess": "5.220884788e-11",
+      "condition_monomial": "792.888517395",
+      "condition_character": "3.14206567907",
+      "ritz_seconds_90dps": 0.008060321999437292,
+      "two_dense_float64_matrices_bytes": 400,
+      "moment_lmi_order": 6,
+      "localizing_lmi_order": 5
+    },
+    {
+      "degree": 6,
+      "moments": 12,
+      "ritz": "3.11386381150756802716810697371098251732569",
+      "certified_ritz_lower": "3.1138638115075680271681069737109825173254",
+      "certified_probe_upper": "3.11386381150756802716810697371098251733",
+      "excess_lower": "1.2087948431731E-12",
+      "excess_upper": "1.2087948431731E-12",
+      "relative_excess": "3.881977236e-13",
+      "condition_monomial": "4291.25290321",
+      "condition_character": "3.29212400079",
+      "ritz_seconds_90dps": 0.012275115001102677,
+      "two_dense_float64_matrices_bytes": 576,
+      "moment_lmi_order": 7,
+      "localizing_lmi_order": 6
+    },
+    {
+      "degree": 7,
+      "moments": 14,
+      "ritz": "3.11386381150636788891537793258747621819187",
+      "certified_ritz_lower": "3.1138638115063678889153779325874762181916",
+      "certified_probe_upper": "3.1138638115063678889153779325874762182",
+      "excess_lower": "8.6565904440138E-15",
+      "excess_upper": "8.6565904440138E-15",
+      "relative_excess": "2.780015752e-15",
+      "condition_monomial": "24353.0026816",
+      "condition_character": "3.3944125573",
+      "ritz_seconds_90dps": 0.019098119999398477,
+      "two_dense_float64_matrices_bytes": 784,
+      "moment_lmi_order": 8,
+      "localizing_lmi_order": 7
+    },
+    {
+      "degree": 8,
+      "moments": 16,
+      "ritz": "3.11386381150635929256172865363106414466287",
+      "certified_ritz_lower": "3.1138638115063592925617286536310641446626",
+      "certified_probe_upper": "3.11386381150635929256172865363106414467",
+      "excess_lower": "6.0236794734882E-17",
+      "excess_upper": "6.0236794734882E-17",
+      "relative_excess": "1.934471075e-17",
+      "condition_monomial": "134508.208387",
+      "condition_character": "3.46687049854",
+      "ritz_seconds_90dps": 0.0257564210005512,
+      "two_dense_float64_matrices_bytes": 1024,
+      "moment_lmi_order": 9,
+      "localizing_lmi_order": 8
+    },
+    {
+      "degree": 9,
+      "moments": 18,
+      "ritz": "3.11386381150635923273468584717874909084511",
+      "certified_ritz_lower": "3.1138638115063592327346858471787490908449",
+      "certified_probe_upper": "3.11386381150635923273468584717874909085",
+      "excess_lower": "4.0975192842949E-19",
+      "excess_upper": "4.0975192842949E-19",
+      "relative_excess": "1.31589547e-19",
+      "condition_monomial": "762758.554033",
+      "condition_character": "3.51989672191",
+      "ritz_seconds_90dps": 0.050725738999972236,
+      "two_dense_float64_matrices_bytes": 1296,
+      "moment_lmi_order": 10,
+      "localizing_lmi_order": 9
+    },
+    {
+      "degree": 10,
+      "moments": 20,
+      "ritz": "3.11386381150635923232767042474701918622819",
+      "certified_ritz_lower": "3.1138638115063592323276704247470191862279",
+      "certified_probe_upper": "3.11386381150635923232767042474701918623",
+      "excess_lower": "2.7365059977573E-21",
+      "excess_upper": "2.7365059977573E-21",
+      "relative_excess": "8.788136423e-22",
+      "condition_monomial": "4259330.34936",
+      "condition_character": "3.55978619748",
+      "ritz_seconds_90dps": 0.0448398989992711,
+      "two_dense_float64_matrices_bytes": 1600,
+      "moment_lmi_order": 11,
+      "localizing_lmi_order": 10
+    },
+    {
+      "degree": 11,
+      "moments": 22,
+      "ritz": "3.11386381150635923232495191862818474042649",
+      "certified_ritz_lower": "3.1138638115063592323249519186281847404262",
+      "certified_probe_upper": "3.11386381150635923232495191862818474043",
+      "excess_lower": "1.7999878922821E-23",
+      "excess_upper": "1.7999878922821E-23",
+      "relative_excess": "5.780560748e-24",
+      "condition_monomial": "24182497.6745",
+      "condition_character": "3.59050440137",
+      "ritz_seconds_90dps": 0.059266199999910896,
+      "two_dense_float64_matrices_bytes": 1936,
+      "moment_lmi_order": 12,
+      "localizing_lmi_order": 11
+    },
+    {
+      "degree": 12,
+      "moments": 24,
+      "ritz": "3.11386381150635923232493403564236171197954",
+      "certified_ritz_lower": "3.1138638115063592323249340356423617119793",
+      "certified_probe_upper": "3.11386381150635923232493403564236171198",
+      "excess_lower": "1.1689309979277E-25",
+      "excess_upper": "1.1689309979278E-25",
+      "relative_excess": "3.75395672e-26",
+      "condition_monomial": "135982137.55",
+      "condition_character": "3.61463930691",
+      "ritz_seconds_90dps": 0.0882139229997847,
+      "two_dense_float64_matrices_bytes": 2304,
+      "moment_lmi_order": 13,
+      "localizing_lmi_order": 12
+    }
+  ],
+  "truncation": [
+    {
+      "N": 8,
+      "E0_truncation_upper": "2.08262767825E-25",
+      "E1_truncation_upper": "6.78382930383E-23",
+      "gap_interval_width": "6.80465558062E-23",
+      "moment_radius": "2.60653750586E-12",
+      "spectral_seconds": 0.3776870629990299
+    },
+    {
+      "N": 12,
+      "E0_truncation_upper": "2.07214546656E-44",
+      "E1_truncation_upper": "8.39709665385E-42",
+      "gap_interval_width": "8.41781810851E-42",
+      "moment_radius": "1.19509653588E-21",
+      "spectral_seconds": 0.8530606849999458
+    },
+    {
+      "N": 16,
+      "E0_truncation_upper": "1.34114542429E-65",
+      "E1_truncation_upper": "6.09246513502E-63",
+      "gap_interval_width": "6.10587658926E-63",
+      "moment_radius": "3.98538712763E-32",
+      "spectral_seconds": 1.5909724979992461
+    },
+    {
+      "N": 24,
+      "E0_truncation_upper": "1.26448268513E-112",
+      "E1_truncation_upper": "6.46407628650E-110",
+      "gap_interval_width": "6.47672111335E-110",
+      "moment_radius": "1.80284859450E-55",
+      "spectral_seconds": 4.163004386000466
+    },
+    {
+      "N": 32,
+      "E0_truncation_upper": "3.48231638862E-164",
+      "E1_truncation_upper": "1.89140288007E-161",
+      "gap_interval_width": "1.89488519646E-161",
+      "moment_radius": "3.95180573078E-81",
+      "spectral_seconds": 8.171208411999032
+    }
+  ],
+  "physical_full_lattice_vacuum_SDP_run": false,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "elapsed_seconds_before_plot": 26.12586099500004
+}

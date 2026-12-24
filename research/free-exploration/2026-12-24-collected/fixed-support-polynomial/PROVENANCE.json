@@ -1,0 +1,14 @@
+{
+  "source_url": "https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/main/docs/MOMENT_GAP_UPPER_BOUND.md",
+  "source_commit": "5dcf736de14a2001aaab8cbc532b6f4091b1f204",
+  "source_file_blob_sha": "c3c2bacd59fd2014c5691007262dd9680ff42afe",
+  "accessed_on": "2026-12-11",
+  "source_modified": "2026-12-10T12:59:32Z",
+  "normalization": "G_L=sum_e C_e-r sum_p W_p; gap physical=κ times normalized gap",
+  "existing_notebook": {
+    "name": "KS_SU2_Hamiltonian.nb",
+    "version": "0",
+    "read_scope": "normalization, momentCount, rawAt equations/ground/extra, dual congruence and unsvec recovery; no external data arrays or solver execution"
+  },
+  "remote_mutations": false
+}

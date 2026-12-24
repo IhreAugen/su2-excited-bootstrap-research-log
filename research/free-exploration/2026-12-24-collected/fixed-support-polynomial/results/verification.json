@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "exact_arithmetic": "fractions.Fraction",
+  "spectral_truncations_verified": [
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "polynomial_degrees_verified": 12,
+  "infinite_gap_interval_outward_rounded": [
+    "3.11386381150635923232493391874926191920435101504702",
+    "3.11386381150635923232493391874926191920435101504703"
+  ],
+  "physical_full_lattice_vacuum_SDP_run": false,
+  "seconds": 0.454763510999328
+}

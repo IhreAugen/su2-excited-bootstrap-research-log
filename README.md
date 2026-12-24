@@ -38,3 +38,8 @@ python -O -B -S reproduce/verify_all.py --full
 ## 历史文档公式显示
 
 [适合 GitHub 在线阅读的公式修订副本](docs/RENDERED_REPORTS.md)。原始归档和校验数据保持不变。
+
+## 2026-12-24 补充研究记录
+
+[本次独立探索/协作研究归档](research/free-exploration/2026-12-24-collected/README.md)：固定方格扩基、动量分辨原型、体积能隙及矩形四静态源的整理与复跑，以及有限转移矩阵负回归；不将有外荷或单方格结论视为全谱定理。
+[GitHub 数学公式阅读副本](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md)。

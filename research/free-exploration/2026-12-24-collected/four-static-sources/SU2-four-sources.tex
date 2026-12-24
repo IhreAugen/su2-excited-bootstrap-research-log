@@ -1,0 +1,466 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amssymb,geometry,xcolor,fontspec,booktabs,fancyhdr}
+\usepackage{hyperref}
+\geometry{a4paper,left=19mm,right=19mm,top=22.8mm,bottom=21.7mm,headheight=20pt,headsep=13pt,footskip=27pt}
+\setmainfont{Noto Serif CJK SC}[BoldFont={Noto Serif CJK SC Bold}]
+\setsansfont{Noto Sans CJK SC}[BoldFont={Noto Sans CJK SC Bold}]
+\setmonofont{DejaVu Sans Mono}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 0.75pt
+\definecolor{marine}{HTML}{113753}
+\definecolor{teal}{HTML}{00645F}
+\definecolor{slate}{HTML}{45636C}
+\definecolor{ink}{HTML}{182F40}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={矩形四静态源的强耦合展开 | SU(2)}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{teal}\sffamily\bfseries\small SU(2)　/　四个静态源}
+\fancyhead[R]{\sffamily\small\color{slate}\pagetop}
+\fancyfoot[L]{\color{slate}\sffamily\footnotesize 固定格距　·　研究笔记　　 2026.12.22}
+\fancyfoot[R]{\color{slate}\sffamily\footnotesize \thepage\quad / \quad 13}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height .8pt\hfill}}
+\renewcommand{\footrulewidth}{.3pt}
+\newcommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{2pt}}
+\newcommand{\hFirst}[1]{\noindent{\sffamily\bfseries\color{marine}\fontsize{18.6}{24.5}\selectfont #1\par}\vskip4pt}
+\newcommand{\hSecond}[1]{\par\vskip3pt\noindent{\sffamily\bfseries\color{teal}\fontsize{12.4}{18.0}\selectfont #1\par}\nopagebreak}
+\newsavebox{\mybox}
+\newcommand{\startsheet}[3]{\def\pagetop{#1}\begin{lrbox}{\mybox}\begin{minipage}{\textwidth}\color{ink}\fontsize{#2}{#3}\selectfont
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\abovedisplayskip}{5.8pt}\setlength{\belowdisplayskip}{6.0pt}\setlength{\abovedisplayshortskip}{4.6pt}\setlength{\belowdisplayshortskip}{4.6pt}\setlength{\emergencystretch}{1.3em}
+\let\mybf\textbf\renewcommand{\textbf}[1]{{\sffamily\color{marine}\mybf{##1}}}
+\everydisplay\expandafter{\the\everydisplay\color{marine}}}
+\newcommand{\finishsheet}{\end{minipage}\end{lrbox}\typeout{SPARE-\thepage: \the\dimexpr\textheight-\ht\mybox-\dp\mybox\relax}\noindent\usebox{\mybox}\par\newpage}
+\begin{document}
+\startsheet{结论与适用条件}{11.5}{18.7}
+\hFirst{矩形四静态源的强耦合展开}
+
+\textbf{SU(2) 哈密顿量　｜　文献核查与解析推导　｜　2026 年 12 月 22 日}
+
+两个静态色单态可以相互作用，同时仍保持原来的配对。只测量基态相对两条独立弦的能量差，会把这种作用和配对重组混在一起。两者在 \(3\times3\) 正方形上已经出现在不同的微扰阶。
+
+\hSecond{模型与两个可观测量}
+
+取 \(d=2,3\) 维空间的周期超立方格，\(L\ge6\)，连续时间，无动力学物质。四个固定基本表示源在沿坐标轴的 \(m\times n\) 矩形四角，\(1\le m\le n\)，\(2n<L\)。只取最短路唯一的边长。每边保留完整的 \(L^2(SU(2))\)，每个基本面计一次。本笔记所有能量都已除以 \(\kappa\)。
+
+\[
+G=H/\kappa=h-rW,\qquad h=\sum_e C_e,\quad C_e|_j=j(j+1),\quad
+W=\sum_p \tfrac12\operatorname{Tr}U_p .
+\]
+
+\(V_4,V_2\) 是各自带源基态能减无源基态能。令 \(D_{mn}=V_4(m,n)-2V_2(m)\)，负值表示相对两条独立短弦能量降低。\(\Delta_{mn}\) 是四源扇区内部最低两能级之差。固定几何后取 \(r\to0^+\)，下表的余项可取为与 \(L\) 无关。
+
+\par\begingroup\fontsize{10.5}{16.5}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+几何 & \(D_{mn}\) 的首项 & \(\Delta_{mn}\) 的首项 \\
+\midrule
+
+\(1\times1\) & \(-r/8\) & \(r/4\) \\
+\(m<n\) & \(-m B_n r^{2n}\) & \(3/2\)，一阶修正见第 11 页 \\
+\(2\times2\) & \(-(2 B_2+5/432)r^4\) & \((5/216)r^4\) \\
+\(n\times n,\ n\ge3\) & \(-n B_n r^{2n}\) & \(2 C_{nn}r^{n^2}\) \\
+\bottomrule\end{tabular*}\endgroup\par
+
+\(B_n>0\) 是宽一格的连通窄条的系数，\(C_{mn}>0\) 是配对互换的最低阶系数。除左上角能量差 \(D_{11}\) 有二阶项外，表中各个正幂首项的余项至少高两阶。第 5 页给出显式保守误差。相对误差会依赖边长。固定短边时，完整相互作用还有对长边一致的指数上界，见第 12 页。
+
+\begingroup\setlength{\unitlength}{1pt}\sffamily\fontsize{9.2}{11}\selectfont
+\noindent\begin{picture}(474,84)
+\newcommand{\mesh}[1]{%
+\put(#1,0){\begin{picture}(0,0)
+\color{slate!48}\linethickness{0.45pt}
+\multiput(0,19)(0,18){4}{\line(1,0){54}}\multiput(0,19)(18,0){4}{\line(0,1){54}}
+\end{picture}}}
+\newcommand{\hStrings}[1]{\put(#1,0){\begin{picture}(0,0)\color{teal}\linethickness{2.5pt}\multiput(0,19)(0,54){2}{\line(1,0){54}}\end{picture}}}
+\newcommand{\sites}[1]{\put(#1,0){\begin{picture}(0,0)\color{marine}\multiput(0,19)(0,54){2}{\makebox(0,0){\rule{5pt}{5pt}}}\multiput(54,19)(0,54){2}{\makebox(0,0){\rule{5pt}{5pt}}}\end{picture}}}
+\put(173,19){\color{teal!14}\rule{18pt}{54pt}}\put(301,19){\color{teal!14}\rule{54pt}{54pt}}
+\mesh{21}\mesh{155}\mesh{301}\mesh{398}
+\hStrings{21}\hStrings{155}\hStrings{301}
+\put(398,0){\begin{picture}(0,0)\color{teal}\linethickness{2.5pt}\multiput(0,19)(54,0){2}{\line(0,1){54}}\end{picture}}
+\sites{21}\sites{155}\sites{301}\sites{398}
+\put(146,6){\makebox(72,10){窄条　$3\times 2$ 次插入}}
+\put(0,6){\makebox(96,10){两条水平弦}}
+\put(350,6){\makebox(56,10){整面换向　$3\times 3$ 次插入}}
+\put(376,45){\makebox(0,0){\color{marine}\large$\longrightarrow$}}
+\end{picture}\par\endgroup
+\hSecond{如何判断贡献}
+
+四源混合、近简并增强吸引以及面积因子都已有明确先例。最值得复核的是两个不同的阶数、\(B_n\) 的正核表示及其与 \(C_{nn}\) 的竞争。第 2--3 页列出已有工作和未排除的重复风险。第 4--12 页是本次研究推导，有限检查随附，尚未独立审稿或形式化验证。静态能量差本身不足以判定带运动夸克的束缚态。
+
+\finishsheet
+\startsheet{文献 · 强耦合}{12.2}{22.2}
+\hFirst{文献核查　已有的物理机制}
+
+\textbf{范围}　按 static four-quark potentials、strong-coupling expansion、flux-tube rearrangement、gluon overlap、Wilson loop correlators、dipole interaction 等词检索，沿关键文献的引文前后追踪。下列链接通向论文或书目页。特别区分各向同性欧氏展开和连续时间的电哈密顿量展开。
+
+\hSecond{强耦合与重组}
+
+\textbf{1983，Dosch。} \href{https://doi.org/10.1103/PhysRevD.28.412}{Phys. Rev.~D 28, 412} 已考察两对静态源平行传播的矩形几何，在强耦合下比较分离的膜和重新连接的膜。文中先用 U(1) 说明机制，再讨论非阿贝尔情形。第 413 页也提到更早的 Gross 未刊报告 EFI 81/01。不能把最短配对主导或静态多体作用当作新发现。
+
+\textbf{1986，Matsuoka 与 Sivers。} \href{https://doi.org/10.1103/PhysRevD.33.1441}{Phys. Rev.~D 33, 1441} 在强耦合、淬火近似下讨论构型混合降低静态重夸克组成的两个介子的能量。这里核到了摘要，后续 Furui 等人的式 (4) 明确回引该文。
+
+\textbf{1988，Miller。} \href{https://doi.org/10.1103/PhysRevD.37.2431}{Phys. Rev.~D 37, 2431} 使用强耦合格点 QCD 哈密顿量研究通量管重组诱导的介子间吸引。摘要可核；其具体局域矩阵元与本工作的归一化尚未逐式比对。单面一阶颜色因子应视为标准基准。
+
+\textbf{1989--1990。} \href{https://doi.org/10.1016/0375-9474(89)90036-5}{Morimatsu，NPA 505, 655} 和 \href{https://doi.org/10.1016/0375-9474(90)90249-L}{Green、Liu、Wycech，NPA 509, 687} 是最需补查的两篇。后一篇标题就涉及多 plaquette 相互作用。另有 \href{https://doi.org/10.1016/0375-9474(90)90188-R}{Alexandrou 等，NPA 518, 723} 的夸克弦模型散射。前两篇未取得可逐式核对的全文，不能据此排除首阶系数重合。
+
+\hSecond{与本文最接近的公式}
+
+\href{https://doi.org/10.1143/PTP.137.21}{Koike、Morimatsu、Yazaki 的综述} 第 3.3 节式 (3.38)--(3.40) 回顾了双配对矩阵。非对角元按最小面积指数抑制，非简并情形的能移包含重叠因子的平方及未扰动能差的倒数。该项刻画了换向路径。第 7--9 页追踪保留原配对的连通项，能量分母来自连续时间演化。
+
+\href{https://arxiv.org/pdf/hep-lat/9409006}{Furui、Green、Masud} 第 5--6 页式 (3)--(8) 直接把矩形空间 plaquette 的铺面与跃迁联系起来，继而引入面积、周长参数拟合。该文式 (4) 已经解释了面积抑制。第 6 页的 \(C_{mn}\) 进一步区分每一种铺面顺序的中间电能。
+
+\finishsheet
+\startsheet{文献 · 数值与约束}{12.4}{22.5}
+\hFirst{文献核查　已有的数值与约束}
+
+\hSecond{SU(2) 的直接对照}
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://doi.org/10.1016/0375-9474(93)90253-T}{Green、Michael、Paton，NPA 554, 701} 对边长至 7 格的矩形做了静态淬火模拟。\href{https://doi.org/10.1142/S0218301393000194}{1993 年后续研究} 比较矩形与共线几何、尺寸依赖和胶场重叠。此处依据书目摘要与后续论文。
+\item
+  \href{https://arxiv.org/abs/hep-lat/9404004}{Green、Michael、Sainio，1995} 比较六种几何，指出两种配对能量相近时结合增强。\href{https://arxiv.org/pdf/hep-lat/9508002}{Green 等，1996} 研究三种等价配对和四面体，回顾了方形上的双重简并。
+\item
+  \href{https://arxiv.org/pdf/hep-lat/9608147}{Pennanen，1997} 讨论连续外推和重叠模型，尤其可读第 15--16 页。\href{https://arxiv.org/pdf/hep-lat/9804004}{Pennanen、Green、Michael，1998} 比较两源、四源的通量分布，并减掉两条独立弦的贡献。我们的 \(D_{mn}\) 采取同类能量减法。模拟耦合及各向异性需先匹配才可比较数值。
+\item
+  \href{https://arxiv.org/pdf/hep-lat/9804003}{Green、Pennanen} 已考虑激发的双体通量态。\href{https://arxiv.org/pdf/hep-ph/9508315}{Lang、Paton、Green} 研究的是耦合常数小的微扰展开，不能与这里的电项主导极限混用。
+\end{itemize}
+
+\hSecond{力的符号、激发谱与不同规范群}
+
+\href{https://arxiv.org/pdf/quant-ph/0611082}{Bachas} 的镜像共轭探针吸引论证给出了反射正性的先例。第 12 页用带源热迹直接处理有限周期几何的基态能量，避免试探态重叠的假设。\href{https://arxiv.org/abs/1507.07215}{Giordano、Meggiolaro} 研究有隙理论中静态偶极的大距离作用。第 9 页计算的是先取强耦合级数首项、再看该系数随距离的变化，这两种极限须分开。
+
+\href{https://www.andrew.cmu.edu/user/cmorning/static_potentials/SU2_3D/SC/strong_coupling.pdf}{CMU 的 SU(2) 哈密顿量谱笔记} 式 (50)--(52) 已给出单弦弯折态及跳跃矩阵。四源时需另查简并和换向。SU(3) 的相关研究有 \href{https://arxiv.org/abs/hep-lat/0412012}{Okiharu 等}、\href{https://arxiv.org/pdf/hep-lat/0508006}{Bornyakov 等} 与 \href{https://arxiv.org/pdf/1702.07789}{Bicudo 等}，涉及 flip-flop、两态近似、基态与激发态。SU(2) 基本表示的伪实性使本题的端点配对更简单。
+
+\textbf{优先权判断。} 在已核对的公式中没有找到第 9 页的正核或第 1 页的完整分情况公式。上份笔记中单面劈裂的一阶值宜作归一化检验，对全格点余项给出显式体积一致常数则有单独的技术价值。这个结论只报告检索覆盖范围。尤其需要排查 1980--1990 年代早期哈密顿量计算的全文。
+
+\finishsheet
+\startsheet{基础 · 真空变换}{12.0}{20.7}
+\hFirst{用无源真空控制带源谱}
+
+本页压缩重述上份笔记第 4--7、11 页的估计，说明下一页的误差为何不随 \(L\) 增长。先在任意固定体积工作。无源真空 \(\Omega>0\) 唯一且规范不变，可将带源波函数逐分量除以它。
+
+\hSecond{逐边范数}
+
+用未归一化的 \(D^j(U_e)\) 和各顶点单位不变张量定义自旋网络。固定边自旋标记 \(\sigma\)，对单位网络分解的系数绝对值之和取下确界，再对所有标记求和，记为 \(\|\cdot\|_v\)。带源时在源顶点多一条开放基本表示腿。\(E_\sigma=\sum_e c_{j_e}\)，\(c_j=j(j+1)\)。自由电壳投影在这个范数下收缩。
+
+设 \(X_{ea}\) 沿 \(i\sigma_a/2\) 作用，\(\Gamma_e(f,u)=\sum_a(X_{ea}f)(X_{ea}u)\)，\(\Gamma=\sum_e\Gamma_e\)。两个单位网络相乘时逐边作 Clebsch--Gordan 分解。每个顶点按相邻输出自旋投影后的张量范数平方和为 1。对所有边指标求和，逐边在两个端点作 Cauchy--Schwarz，乘积范数至多为 1。标记一条边微分后，输出 \(\ell\) 多乘 \((c_j+c_k-c_\ell)/2\)。把绝对值平方根分摊给端点，单腿约化态由 Schur 引理为均匀分布，故范数至多
+
+\[
+\sum_{\ell=|j-k|}^{j+k}
+\frac{2\ell+1}{(2j+1)(2k+1)}\frac{|c_j+c_k-c_\ell|}{2}
+\le \tfrac23 w_jw_k,\qquad
+w_0=0,\quad w_{1/2}=3/4,\quad w_{j\ge1}=2c_j/3 .
+\]
+
+\(j=1/2\) 时左侧为 \(c_k/(2k+1)\)。两者至少为 1 时用均方根 \(\sqrt{c_jc_k/3}\) 即可。开放腿一并取迹，结论不变。
+
+\hSecond{复参数下的解析延拓}
+
+对真空对称的 \(f\) 定义 \(q(f)=\frac23\sum_\sigma w_{j_e}\|f_\sigma\|_v\)，任选一条边。按受微分边求和得到 \(\|\Gamma(f,u)\|_v\le q(f)\|hu\|_v\)。把输出电壳的 \(w\) 求和，用 \(\sum_e w_{j_e}\le E_\sigma\)，再按总边数平均，得 \(q(h^{-1}\Pi\Gamma(f,g))\le q(f)q(g)\)。这里 \(g\) 也有真空对称性，\(\Pi\) 去 Haar 常数。
+
+解 \(F=(r/3)W+h^{-1}\Pi\Gamma(F,F)\)。因 \(\|W_p\|_v=2\)、每边至多属四个面，\(q(F)\) 的绝对级数受小根 \(b=4|r|/3+b^2\) 控制。固定体积上 \(\|hF\|_v\) 也绝对收敛。乘积法则给 \(G e^F=E_0 e^F\)，实参数时由正性知 \(e^F\propto\Omega\)。带源无 Haar 常数，故共轭后
+
+\[
+e^{-F}(G-E_0)e^F=h+B,\qquad B=-2\Gamma(F,\cdot),\qquad
+\|Bu\|_v\le2b\|hu\|_v .
+\]
+
+\finishsheet
+\startsheet{基础 · 一致余项}{12.1}{21.0}
+\hFirst{体积一致的解析半径和余项}
+
+\hSecond{最低自由壳}
+
+记横向双短弦为 \(H\)，纵向双长弦为 \(V\)。各条路径波函数取基本表示矩阵除以 \(\sqrt2\)，用反对称不变张量转化对偶指标。Gauss 律迫使半整数边构成以四角为边界的模二链，可分解成两条配对路径和闭圈。最短总长是 \(2m\)，仅 \(H\) 达到，正方形还有 \(V\)。每个最短标记只有一个不变张量方向。增加一条半整数边至少花 \(3/4\)，加整数非平凡边或升自旋更贵。故最低壳 \(e=3m/2\) 与其余壳至少相隔 \(3/4\)。正方形按交换坐标轴及外腿的反射奇偶性分块，各有一条简单分支。
+
+\hSecond{避开体积正比的扰动范数}
+
+置 \(\beta_m=1/[2(4m+3)]\)，\(R_m=3\beta_m(1-\beta_m)/4\)。在 \(|r|\le R_m\)，\(b\le\beta_m\)。沿 \(|z-e|=3/8\) 有
+
+\[
+\|B(h-z)^{-1}\|_v\le2\beta_m\sup_\sigma E_\sigma/|E_\sigma-z|
+\le(4m+2)/(4m+3)<1 .
+\]
+
+因此围道投影解析且各块秩为一。固定图上 \(h\) 有紧预解式。光滑本征函数属于该范数的 \(h\) 定义域，因为固定图上各标记的表示维数和顶点基底项数至多按自旋多项式增长。反向从范数空间进入 \(L^2\) 后由椭圆正则性恢复光滑性。实轴上每条分支确为原谱，其他壳不能越过围道。随 \(r\) 取复值时只用解析延拓，不对非酉共轭后的算符使用极小极大原理。
+
+同样的预解式测试给 \(|\lambda-e|\le2\beta_m e\)。对双源单弦用 \(e/2\) 和同一半径。于是能量差 \(D\) 的各解析分支、方形两支之差在该圆盘上均以 \(M_m=3m/(4m+3)\) 为界。这里按反射标签延拓，在正实轴再按高低排序。若已知余项从 \(q\) 次起，Cauchy 估计给
+
+\[
+|\mathcal R_q(r)|\le M_m\,\frac{(|r|/R_m)^q}{1-|r|/R_m}\qquad(|r|<R_m).
+\]
+
+对于每个固定矩形，有限阶系数还会在 \(L\) 足够大后稳定。\(F\) 的每个非零阶由共边相连的面簇生成，作用于路径的每次 \(\Gamma\) 必须与已有支撑共边。自由预解式不扩大支撑，固定阶只看到有限邻域。于是固定几何的能量分支在较小圆盘内有热力学极限。这里没有把四源扇区的激发解释成无源胶球。
+
+\finishsheet
+\startsheet{机制一 · 整面换向}{12.2}{21.7}
+\hFirst{配对互换需要整块面积}
+
+令 \(A=mn\)。在原哈密顿量上投影到 \(H,V\) 两个自由态，以它们以外的自由态为中间态，作 Feshbach 消元。取能量参数为较低的自由能 \(e=3m/2\)。长方形时这只定义一个指定基底、指定能量处的矩阵元。正方形时其首项给出两支物理劈裂的一半。
+
+\hSecond{为什么不会有更低阶}
+
+在任意一条边上令 \(U_e\mapsto-U_e\)，自由预解式不变。每个插入的 \(W_p\) 翻转其边界的奇偶性。从 \(H\) 到 \(V\)，插入的面链模二边界必须等于矩形周边。投影到矩形所在平面后，只可能填充内部或它在环面上的补集。补集更大。所以至少需要 \(A\) 次，取等时没有垂直面，且每个面必须在原平面恰用一次。三维中不同层面片若要拼合就需要额外侧面。
+
+已填面集 \(S\) 的当前半整数边集是 \(H\triangle\partial S\)，记长度为 \(\ell(S)\)。所有已经被两次使用且以后不再出现的边只能是自旋零，否则末态投影将其消去。仅被翻转一次的原空边只能为 \(1/2\)。故中间能量完全由 \(\ell(S)\) 决定，即使顶点有多个 intertwiner 也不改变。非空真子集不落回 \(H,V\)。
+
+\hSecond{颜色因子与递推}
+
+选相位使 \(v_V^\dagger v_H=\tfrac12 W_{\partial R}\)。每一顺序分母抽走后，剩余 Haar 积分相同。逐面沿树收缩，用 \(\int W(AU)W(U^{-1}B)dU=W(AB)/4\)，或在平面树规范下用独立面变量，得到 \(\tfrac12\int W_{\partial R}\prod_p W_p=1/(2\,4^A)\)。因此消元后的非对角首项为 \(-C_{mn}r^A\)，其中
+
+\[
+C_{mn}=\frac1{2\,4^A}\sum_{\pi\in S_A}
+\prod_{k=1}^{A-1}\frac{1}{(3/4)[\ell(S_{\pi,k})-2m]} >0 .
+\]
+
+\(S_{\pi,k}\) 是该顺序的前 \(k\) 个面。按最后一个面分组，只需 \(O(A2^A)\) 步。\(C_{11}=1/8\)，\(C_{12}=1/24\)，\(C_{22}=5/432\)，\(C_{33}=6694399/46438023168\)。
+
+正方形两个对角元由对称性相等。一次插入的对角元为零，且比最小铺面多一次会产生奇数面积的闭面链，因 \(2A+1<L^2\) 不可能。能量参数回代也不产生 \(A+1\) 阶劈裂，单面情形在二阶只有共同位移。由此 \(\Delta_{nn}=2C_{nn}r^{n^2}+O(r^{n^2+2})\)，这里和下文的余项上界统一于各 \(L\)。
+
+\finishsheet
+\startsheet{机制二 · 连通几何}{12.1}{20.8}
+\hFirst{原配对下的两弦作用从哪里来}
+
+取归一化自由态 \(v_X\)，其中 \(X\) 取双短弦 \(H\)、下弦 \(b\)、上弦 \(t\) 或无源 \(0\)。在每个面上引入独立的展开变量 \(r_p\)，构造
+
+\[
+Z_X(T)=e^{e_X T}\langle v_X,e^{-T(h-\sum_p r_pW_p)}v_X\rangle,\qquad
+\mathcal L(T)=\log Z_H-\log Z_b-\log Z_t+\log Z_0 .
+\]
+
+\(e_X\) 是相应的自由能级。没有简并时，\(-T^{-1}\mathcal L\) 的逐阶大时间极限给出 \(D_{mn}\) 的级数。此步骤只在固定有限盒、固定阶进行。简单本征值的解析投影使振幅等于一项非零解析前因子乘基态指数，加上带隙压低的余项。自由谱孤立且固定体积扰动有界，在充分小复圆盘内可以用 Cauchy 公式逐阶取极限。最后的体积一致估计使用第 5 页。
+
+\hSecond{正方形的次序问题}
+
+先令所有 \(r_p=r\)。\(Z_H\) 是两个反射通道振幅的平均。两通道之差是 \(H\to V\) 振幅的两倍，故从 \(A\) 阶开始。平均值的对数与两个对数的平均值相差从 \(2A\) 阶开始，后者逐阶取大时间极限得到两支平均能量。因此在 \(k<2A\) 时仍可在 \(\log Z_H\) 中逐面分类来计算共同位移。对 \(n\ge2\) 有 \(2n<2A\)。单面二阶另算。
+
+\hSecond{哪些面集能在四项减法中存活}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  若插入面按共边连通性分组后，没有一组同时碰到上下两条短弦，系数在 \(\mathcal L\) 中为零。把不属于该单项式的面耦合设为零，可把含下弦、含上弦和其余边分成独立的边变量组。自由热核逐边分解，原配对态也是两条开线的乘积。即使同一条弦上的若干段通过颜色指标相关，整条弦仍在同一组。取对数再相减即得结论。
+\item
+  对角过程要求每边的面插入次数为偶数。逐层穿过两弦之间的半整数高度，横截面中被穿过的面形成偶度多重图。有面就至少有两次插入。连接两弦至少经过 \(n\) 层，绕背面更远，故总阶至少为 \(2n\)。
+\item
+  在 \(2n\) 阶，每层恰有两次。横截面格图没有重边和自环，只能把同一面重复两次。相邻层要共边必须上下对齐，首尾各贴一条短弦。故只剩 \(m\) 条宽一格的直带。这个最小过程不能拐入第三维。闭面链若总次数为奇数，必须有非平凡绕行，至少用 \(L^2\) 个面，故对角的 \(2n+1\) 次也消失。
+\end{enumerate}
+
+\finishsheet
+\startsheet{机制二 · 窄条积分}{11.8}{20.3}
+\hFirst{窄条的系数和符号}
+
+用自由热核的平稳过程表示 Dyson 展开。各边独立，基本表示随时间 \(s\) 的衰减为 \(e^{-cs}\)，\(c=3/4\)。窄条从下到上编号 \(i=1,\ldots,n\)，每个面出现两次，时间为 \(t_i,t_i+s_i\)，\(s_i>0\)，记该区间为 \(I_i\)。每对内部已排序，跨面的全体顺序由时间积分覆盖，没有额外阶乘。
+
+\hSecond{单边积分}
+
+每个面的左右两条竖边只被该面用两次。用基本表示正交关系积分，得到因子 \(e^{-2cs_i}/4\)，以及上、下横边各一条归一化增量迹 \(W(U(t_i)^\dagger U(t_i+s_i))\)。方向反转不改变 SU(2) 迹。若区间独立，每条横边贡献 \(e^{-cs_i}\)，合计每面因子 \(e^{-3s_i}/4\)。
+
+两个相邻面在公共边上的区间若重叠 \(u\)，先积分不重叠的独立增量。公共部分用 \(W^2=(1+\chi_1)/4\)。相对独立传播的修正为
+
+\[
+1+K(u)= e^{2cu}\frac{1+3e^{-2u}}4
+=\tfrac14 e^{3u/2}+\tfrac34 e^{-u/2}.
+\]
+
+若外侧贴着静态弦，先对弦上其余未碰到的边作 Haar 积分，剩余的边上多一个横跨 \([0,T]\) 的基本表示增量迹。除以自由弦传播后，端点因子也是 \(1+K(s_i)\)。\(K(0)=K'(0)=0\)，\(K''>0\)，故每个非零重叠都给正贡献。
+
+\hSecond{取对数再减去单弦}
+
+在直带上，各面次数只要给定为 0、1、2 中之一，非零矩就要求每个次数为 0 或 2，因为每个面有独占的侧边。故取对数正好是以区间为顶点的连通累积量。展开相邻因子 \(1+K\) 后，任何断开的图都被对数消掉。一条链只有一种全连通子图，所有内部边都必须选 \(K\)。外端四项减法留下 \(K(s_1)K(s_n)\)。
+
+整体时间平移给出 \(T\)。其余相对起点的积分可沿链逐个作，令 \(u=\min(s,t)\)，
+
+\[
+J(s,t)=|s-t|K(u)+2\int_0^u K(x)\,dx,\qquad
+B_n=\int \prod_{i=1}^n\frac{e^{-3s_i}ds_i}4\,
+K(s_1)K(s_n)\prod_{i=1}^{n-1}J(s_i,s_{i+1}).
+\]
+
+积分在正半轴上，\(n\ge2\)。由于 \(\sum_i\min(s_i,s_{i+1})\le\sum_i s_i-\max_i s_i\)，被积函数受多项式乘 \(e^{-3\sum_i s_i/4}\) 控制，可用支配收敛去除时间边界。故 \(0<B_n<\infty\)，能量差中的贡献是 \(-mB_nr^{2n}\)。
+
+\finishsheet
+\startsheet{正算符与系数递推}{11.9}{20.4}
+\hFirst{一个正算符生成所有窄条系数}
+
+利用 \(K(0)=K'(0)=0\) 及两区间相交长度的积分，可把第 8 页的 \(J\) 写成 Gram 核。记 \(x_+=\max(x,0)\)。
+
+\[
+J(s,t)=\int_0^\infty (s-u)_+(t-u)_+\,d\nu(u),\qquad
+d\nu(u)=\left(\tfrac9{16}e^{3u/2}+\tfrac3{16}e^{-u/2}\right)du .
+\]
+
+例如固定 \(u\)，把 \((|I\cap I'|-u)_+\) 对两区间的相对位置积分，就在两个区间里分别选择一段长 \(u\) 的子区间，所得为 \((s-u)_+(t-u)_+\)。在 \(L^2(d\nu)\) 中引入
+
+\[
+\begin{aligned}
+g(u)&=\int_u^\infty (s-u)K(s)e^{-3s}ds/4
+=\tfrac1{36}e^{-3u/2}+\tfrac3{196}e^{-7u/2}-\tfrac1{36}e^{-3u},\\
+\mathcal H(u,v)&=\int_0^\infty (s-u)_+(s-v)_+ e^{-3s}ds/4\\
+&=e^{-3\max(u,v)}(2+3|u-v|)/108 .
+\end{aligned}
+\]
+
+于是 \(B_n=\langle g,\mathcal H^{n-2}g\rangle_\nu\)。选择这个空间是因为原始端点函数 \(K(s)\) 在 \(e^{-3s}ds\) 下并不平方可积。新函数 \(g\) 平方可积，\(\mathcal H\) 是正的迹类算符，由上述 Gram 分解以及 \(\int\mathcal H(u,u)d\nu=1/126\) 直接得到。
+
+\hSecond{可检验的后果}
+
+对任意有限阶，Hankel 矩阵 \((B_{i+j+2})_{i,j\ge0}\) 及移一位的矩阵均半正定。谱测度非负，\(B_{n+1}/B_n\) 单调不减。核逐点严格正，最大本征函数可取严格正，且与 \(g\) 有非零重叠。故该比值收敛到最大本征值 \(\rho\)。
+
+令 \(\eta=B_{13}/B_{12}\) 为 \(\mathcal H^5g\) 的 Rayleigh 商。第二大本征值不超过 \(1/126-\eta\)。用 Temple 不等式和有理数递推得到
+
+\[
+\eta\le\rho\le\eta+\frac{B_{14}/B_{12}-\eta^2}{2\eta-1/126},
+\qquad
+0.00628734370<\rho<0.00628734372 .
+\]
+
+程序每步只需对多项式乘指数函数积分。这个数是首项系数的相邻距离比极限。若要把它用于固定 \(r\) 的空间关联长度，必须另控所有高阶项对 \(n\) 的增长。不能把 \(\rho r^2\) 直接认作物理传播因子，更不能从这里读出胶球质量。
+
+\finishsheet
+\startsheet{最小算例 · 四阶复核}{11.5}{18.5}
+\hFirst{四个基准算例与独立检查}
+
+\hSecond{单面和两个相邻面}
+
+\(1\times1\) 有精确一阶简并混合。二阶中，只有同一中心面分别碰到上下两弦的部分在减法后保留。两条外边都带荷时，\(e^{-3s}(1+K(s))^2/4\) 中的常数 \(1/64\) 属于另一简并态，先将其剔除。剩余二阶系数为 \(-21/256\)。一条外边带荷时为 \(-2/21\)，没有外荷时为 \(-1/12\)。得到
+
+\[
+D_{11}=-r/8+(45/1792)r^2+O(r^3).
+\]
+
+在 \(1\times2\) 上还可独立用普通四阶电哈密顿量微扰。每条外边若无源，面作用后能量增量 \(x=c=3/4\)。有源则 \(x=-c,2-c\)，权重 \(1/4,3/4\)。另一外边同理记 \(y\)。双面都插入一次时公共边自旋为 \(0,1\)，相应 Casimir 为 \(z=0,2\)，权重也是 \(1/4,3/4\)。这些权重可先在独占侧边积分再逐边取迹。记 \(a=3c+x,\ b=3c+y,\ f=4c+x+y+z\)。
+
+\[
+E_{12}^{(4)}=\frac1{16}\,\mathbb E
+\left[\frac1{a^2b}+\frac1{b^2a}-\frac{(1/a+1/b)^2}{f}\right].
+\]
+
+前两项来自归一化减项。后项合并了前两次插入各用一面的四种次序。若先用同一面两次，中间只有公共边可能额外带电，其余独占边必须投回初态，单条孤立非平凡边又受 Gauss 律禁止。返回初态由约化预解式排除。双源边、单源边、无源边三种结果分别为 \(-268/509355,-23/98784,-1/8424\)。四项减法给 \(-56957/317837520=-B_2\)，与连续时间积分一致。
+
+还可用这一结果检验最简双态模型。若只保留两条独立弦的对角能和 \(-r^2/24\) 的非对角元，则 \(1\times2\) 的四阶能移为 \(-r^4/864\)，绝对值约为实算值的 6.46 倍。\(B_2\) 已包含虚换向过程，不能再加一次这个双态贡献。
+
+\hSecond{让两种机制在同一个例子中竞争}
+
+\par\begingroup\fontsize{10.5}{16}\selectfont\renewcommand{\arraystretch}{1.19}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llr@{}}\toprule 量 & 精确值 & 近似值 \\\midrule
+
+\(B_2\) & \(56957/317837520\) & \(1.79201625\times10^{-4}\) \\
+\(B_3\) & \(671419211549/662725708214169600\) & \(1.01311780\times10^{-6}\) \\
+\(2B_2+C_{22}\) & \(3792589/317837520\) & \(0.0119324773\) \\
+\(2C_{33}\) & \(6694399/23219011584\) & \(0.0002883154\) \\
+\bottomrule\end{tabular*}\endgroup\par
+
+\(2\times2\) 的共同位移和半劈裂同阶，相对两单弦基线，两支四阶系数是 \(-2B_2\mp5/432\)。\(3\times3\) 时两支先共同下降 \(3B_3r^6\)，随后才在九阶分开。保留两个未修正的单弦能量作对角元、只拟合非对角元，会漏掉首个共同下降项。
+
+\finishsheet
+\startsheet{谱 · 长方形激发}{11.8}{20.2}
+\hFirst{长方形的第一激发究竟是什么}
+
+只取 \(m<n\)。横弦态之上最近的自由壳能量为 \(e_1=3(m+1)/2\)。若 \(n>m+1\)，纵弦能量已经高于该壳。若 \(n=m+1\)，纵弦才进入这一壳，且还要与许多弯折态一起处理。
+
+\hSecond{自由壳的完整计数}
+
+加一个整数非平凡表示至少花 2，升高半整数自旋更贵。故在多花 \(3/2\) 的预算下只能多两条半整数边。最短闭圈要四边，绕行也不合预算。按端点拆成路径后，一条短弦保持不动，另一条在 \(0\le i<j\le m\) 处离开原直线、横向偏移一格后返回。另一种可能为 \(n=m+1\) 时的两条直纵弦。路径互不相交，没有额外 intertwiner 自由度。总重数为
+
+\[
+N_1=2(d-1)m(m+1)+\mathbf1_{\{n=m+1\}} .
+\]
+
+在每个固定弯折方向上，单个基本面只能使 \(i\) 或 \(j\) 移动一步，且不能重合。颜色收缩为 \(W_p\)，再乘磁项并积分得到 \(1/4\)。这正是开放链上两粒不可重叠粒子的跳跃矩阵。取单粒子正弦模的二阶行列式，最大本征值由最低两个波数给出。
+
+只有 \(1\times2\) 的纵弦与两种向内弯折各差一个面，矩阵元绝对值各为 \(1/8\)，得到三点星图。其余 \(n=m+1\) 情形纵向态一阶孤立。于是
+
+\[
+\Delta_{mn}=\tfrac32-\mu_{mn}r+O_{m,d}(r^2),\quad
+\mu_{mn}=
+\begin{cases}
+\sqrt2/8,&(m,n)=(1,2),\\
+\tfrac12[\cos(\pi/(m+2))+\cos(2\pi/(m+2))],&\text{其余长方形}.
+\end{cases}
+\]
+
+\hSecond{如何保证这个余项与体积无关}
+
+电壳间隔至少 \(1/4\)。取第 4 页的 \(b\) 使 \(d_0=1/(6m+7)-4b>0\)。把共轭本征函数分解为壳内 \(p\) 和壳外 \(v\)，由 \(|\lambda-e_1|\le2be_1\) 得 \(d_0\|hv\|_v\le2be_1\|p\|_v\)。一阶壳内漂移就是 \(-rPWP\)，其余漂移相对界至多 \(2b^2\)。代回壳内，能量至一阶谱集的距离至多 \(\sqrt{N_1}\,e_1(2+4/d_0)b^2\)。各标记的归一化网络具有相同范数，故只损失有限维的 \(\ell^1\) 到 \(\ell^2\) 因子。取 \(r\) 充分小使不同斜率的区间分离，按连续性及一阶简并微扰保重数。最低壳的一阶斜率为零，余项见第 5 页。
+
+\finishsheet
+\startsheet{反射正性与静态势}{11.35}{17.7}
+\hFirst{任意耦合下的非严格符号}
+
+先用带源热迹证明符号。反射正性与镜像吸引的经典论证见 \href{https://doi.org/10.1016/0003-4916(78)90039-8}{Osterwalder、Seiler} 及 \href{https://arxiv.org/abs/quant-ph/0611082}{Bachas}。
+
+\hSecond{直接投影到外荷扇区}
+
+固定有限格，逆温 \(T\)。以 \(Z_A^{\rm th}\) 表示包含外部颜色腿并投影到总 singlet 的热迹。按顶点积分规范变换 \(g_x\) 得
+
+\[
+Z_A^{\rm th}=\int\prod_x dg_x\,\prod_{x\in A}\chi_{1/2}(g_x)\,
+\operatorname{Tr}_{\rm kin}\big[\mathcal U(g)e^{-TG}\big].
+\]
+
+这里用未归一化字符。把时间对称 Trotter 分割，电项给热核面权，磁项给 \(\exp(\delta t\,r W_p)\)。把投影变换分布到时间链上，\(\chi_{1/2}(g_x)\) 变成时间绕行线的迹。各向异性无碍，两种面权都是非负的中心正型函数。前者的字符系数由热核谱给出，后者可用指数级数和 SU(2) 张量积分解。有限图上用热核桥和有界势的支配收敛即可传回连续时间热迹。
+
+\hSecond{在长边方向作空间转移}
+
+对每个时间分割，把相邻空间切片之间的面权写成各切片内边变量的正卷积算符。横向连接边的 Haar 积分给规范投影，与中心卷积对易。左右再各乘切片内部权重的平方根，得到正转移算符 \(\mathcal T\)。令 \(P\) 是一个切片上相隔 \(m\) 的两条时间绕行迹的乘积，实值且有界。四源、双源和无源对应
+
+\[
+\operatorname{Tr}(\mathcal T^nP\mathcal T^{L-n}P),\qquad
+\operatorname{Tr}(\mathcal T^L P),\qquad \operatorname{Tr}(\mathcal T^L).
+\]
+
+第一项在转移本征基中是 \(\sum_{ij}\lambda_i^n\lambda_j^{L-n}|P_{ij}|^2\)。保留对角项再用 Cauchy--Schwarz，得 \(Z_4^{\rm th} Z_0^{\rm th}\ge(Z_2^{\rm th})^2\)。先取连续时间，再令 \(T\to\infty\)，交换两边重复可得 \(V_4(m,n)\le2\min\{V_2(m),V_2(n)\}\)。
+
+同一和式关于 \(n\) 对数凸，且在 \(n\leftrightarrow L-n\) 下不变，故固定 \(m\) 时 \(V_4\) 在半盒内随分离单调不减、离散凹。整个论证允许 \(L\) 为奇数。对热迹取零温极限可能失去严格性。第 8 页的正系数另外保证固定几何在充分小非零 \(r\) 下严格吸引。
+
+\hSecond{固定短边时的指数上界}
+
+对 \(m<n\)，第 5 页的 \(R_m,M_m\) 均与 \(n,L\) 无关，第 7 页说明 \(D_{mn}\) 在原点至少有 \(2n\) 阶零点。将 \(D_{mn}(r)/r^{2n}\) 延拓过零点，在半径 \(R_m\) 的圆上用最大模原理，再结合本页的符号，得
+
+\[
+0\le 2V_2(m)-V_4(m,n)\le M_m(r/R_m)^{2n},\qquad 0\le r<R_m.
+\]
+
+此界允许固定 \(r\)，先取热力学极限再增大 \(n\)。最优衰减率仍然未知。
+
+\finishsheet
+\startsheet{复现与证据边界}{11.7}{19.4}
+\hFirst{可复算范围与下一步}
+
+\hSecond{有限程序证明了哪些算术事实}
+
+\begin{itemize}
+\tightlist
+\item
+  运行 \textbf{python3 rectangles.py}。只需 Python 3.10 以上标准库。程序用整数位集计算当前边界，枚举面子集得到 \(C_{mn}\)。对不超过六面的若干小图，另以全部顺序直接核对。四阶电壳检查与第 10 页对应。
+\item
+  \(B_n\) 的第一套算法迭代第 9 页的 \(\mathcal H\)，每一步只对多项式乘指数作分段积分。第二套按 \(2n\) 个时间端点的先后次序递推，展开 \(K\) 后逐时间隙积分。相邻区间没相交的次序贡献为零。两法对 \(n=2,3,4\) 给出相同分数。\(\rho\) 的区间使用精确有理不等式向外取整。
+\item
+  运行 \textbf{python3 shells.py}。在无限方格和立方格的有限邻域，枚举所有配对的短路径，与第 11 页的弯折基及相差一面的邻接规则交叉检查。覆盖 \(m=1,\ldots,6\) 及 \(n=m+1,m+2,m+4\)。程序验证了 36 组，任意尺寸靠路径分类证明。
+\item
+  输出小数只为阅读。\(C_{mn}\) 的朴素算法按面积指数增长。\(B_n\) 的积分算符递推适合较远分离。没有用有限尺寸拟合证明余项，也没有运行新的 Monte Carlo 或 Bootstrap 求解。
+\end{itemize}
+
+\hSecond{偏保守的严格符号区间}
+
+若首项是 \(\pm c r^k\)，余项从 \(k+2\) 次起，则令 \(x=r/R_m\le1/2\) 并要求 \(x^2\le cR_m^k/(4M_m)\)，第 5 页保证余项不超过首项一半。\(D_{11}\) 改用 \(x\le cR_1/(4M_1)\)。表中取比程序界更小的便于书写的值，给出 \(D<0\) 或 \(\Delta>0\) 的充分端点。
+
+\par\begingroup\fontsize{10.5}{16.5}\selectfont\renewcommand{\arraystretch}{1.16}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+几何 & \(D\) 的 \(r\) 端点 & 正方形 \(\Delta\) 的 \(r\) 端点 \\
+\midrule
+
+\(1\times2\) & \(10^{-6}\) & --- \\
+\(2\times2\) & \(2\times10^{-6}\) & \(3\times10^{-6}\) \\
+\(3\times3\) & \(3\times10^{-10}\) & \(10^{-11}\) \\
+\bottomrule\end{tabular*}\endgroup\par
+
+这些很小的数反映全局 Cauchy 估计在高阶首项上的损失，不能用作物理转变位置。
+
+\hSecond{最有辨识力的复现}
+
+在 \(3\times3\) 上同时取沿反射对称和反对称的两组四源算符。先减去两条单弦能量，分开求两支平均与两支之差。建议优先用独立的连通簇递推检验六阶系数和九阶系数。有限 \(r\) 的 Bootstrap 若要分辨两者，能量误差必须低于相应阶的信号。
+
+\finishsheet
+
+\end{document}
