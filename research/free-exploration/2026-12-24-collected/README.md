@@ -2,6 +2,8 @@
 
 这是已完成的 AI 协作研究和 Dot 独立探索的归档，独立于原完整 SU(2) 谱隙主线。用户提供研究问题和既有工程基线；各独立推导与复算按原证据标明，不将工作归为用户单独完成的论文结果。没有声称四维连续质量间隙已经解决。
 
+**[公式阅读目录](GITHUB_MATH.md)** · [单方格完整报告](fixed-support-polynomial/REPORT.github.md) · [体积与谱隙](volume-gap-checks/SU2-volume-gap.github.md) · [四静态源](four-static-sources/SU2-four-sources.github.md)
+
 - [固定支撑多项式](fixed-support-polynomial/GITHUB_UPDATE.md)：单方格的完整矩及认证 Ritz 上界，重复验证五种角色截断/十二种次数。完整格点上界未重新优化。
 - [动量分辨原型](momentum-prototype/README.md)：真空矩 Fourier 拼装的固定探针证书及两方格检查；自由/合成与实际相互作用分开。
 - [体积一致低隙与四源核验](volume-gap-checks/README.md)：条件、强耦合解析推导和有理复核，不把有限检查当完整无限维证明。

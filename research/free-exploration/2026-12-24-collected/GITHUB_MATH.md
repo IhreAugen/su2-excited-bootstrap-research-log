@@ -1,6 +1,6 @@
 # GitHub 公式阅读副本
 
-保留原始 Markdown 与证据哈希，下列是只调整公式分隔符的阅读副本；完成分隔符和块闭合检查，未执行 GitHub 在线渲染。
+保留原始 Markdown 与证据哈希，以下阅读副本调整了公式分隔符、算符排版与矩阵换行。各页顶端均可返回原件。
 
 - [spectral_notes.github](fixed-support-polynomial/spectral_notes.github.md)
 - [sdp_notes.github](fixed-support-polynomial/sdp_notes.github.md)

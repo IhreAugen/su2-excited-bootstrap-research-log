@@ -1,4 +1,4 @@
-> GitHub 阅读副本；原始归档和证明内容见 [SU2-four-sources.md](SU2-four-sources.md)。仅处理公式分隔符，不改变命题。
+> GitHub 阅读副本；原始归档和证明内容见 [SU2-four-sources.md](SU2-four-sources.md)。仅调整公式排版，保留原命题。
 
 # 矩形四静态源的强耦合展开
 
@@ -12,7 +12,7 @@
 
 ```math
 G=H/\kappa=h-rW,\qquad h=\sum_e C_e,\quad C_e|_j=j(j+1),\quad
-W=\sum_p \tfrac12\operatorname{Tr}U_p .
+W=\sum_p \tfrac12\mathrm{Tr}\,U_p .
 ```
 
 $`V_4,V_2`$ 是各自带源基态能减无源基态能。令 $`D_{mn}=V_4(m,n)-2V_2(m)`$，负值表示相对两条独立短弦能量降低。$`\Delta_{mn}`$ 是四源扇区内部最低两能级之差。固定几何后取 $`r\to0^+`$，下表的余项可取为与 $`L`$ 无关。
@@ -219,8 +219,8 @@ d\nu(u)=\left(\tfrac9{16}e^{3u/2}+\tfrac3{16}e^{-u/2}\right)du .
 ```math
 \begin{aligned}
 g(u)&=\int_u^\infty (s-u)K(s)e^{-3s}ds/4
-=\tfrac1{36}e^{-3u/2}+\tfrac3{196}e^{-7u/2}-\tfrac1{36}e^{-3u},\\
-\mathcal H(u,v)&=\int_0^\infty (s-u)_+(s-v)_+ e^{-3s}ds/4\\
+=\tfrac1{36}e^{-3u/2}+\tfrac3{196}e^{-7u/2}-\tfrac1{36}e^{-3u},\\[2pt]
+\mathcal H(u,v)&=\int_0^\infty (s-u)_+(s-v)_+ e^{-3s}ds/4\\[2pt]
 &=e^{-3\max(u,v)}(2+3|u-v|)/108 .
 \end{aligned}
 ```
@@ -295,7 +295,7 @@ N_1=2(d-1)m(m+1)+\mathbf1_{\{n=m+1\}} .
 \Delta_{mn}=\tfrac32-\mu_{mn}r+O_{m,d}(r^2),\quad
 \mu_{mn}=
 \begin{cases}
-\sqrt2/8,&(m,n)=(1,2),\\
+\sqrt2/8,&(m,n)=(1,2),\\[2pt]
 \tfrac12[\cos(\pi/(m+2))+\cos(2\pi/(m+2))],&\text{其余长方形}.
 \end{cases}
 ```
@@ -315,7 +315,7 @@ N_1=2(d-1)m(m+1)+\mathbf1_{\{n=m+1\}} .
 
 ```math
 Z_A^{\rm th}=\int\prod_x dg_x\,\prod_{x\in A}\chi_{1/2}(g_x)\,
-\operatorname{Tr}_{\rm kin}\big[\mathcal U(g)e^{-TG}\big].
+\mathrm{Tr}_{\rm kin}\big[\mathcal U(g)e^{-TG}\big].
 ```
 
 这里用未归一化字符。把时间对称 Trotter 分割，电项给热核面权，磁项给 $`\exp(\delta t\,r W_p)`$。把投影变换分布到时间链上，$`\chi_{1/2}(g_x)`$ 变成时间绕行线的迹。各向异性无碍，两种面权都是非负的中心正型函数。前者的字符系数由热核谱给出，后者可用指数级数和 SU(2) 张量积分解。有限图上用热核桥和有界势的支配收敛即可传回连续时间热迹。
@@ -325,8 +325,8 @@ Z_A^{\rm th}=\int\prod_x dg_x\,\prod_{x\in A}\chi_{1/2}(g_x)\,
 对每个时间分割，把相邻空间切片之间的面权写成各切片内边变量的正卷积算符。横向连接边的 Haar 积分给规范投影，与中心卷积对易。左右再各乘切片内部权重的平方根，得到正转移算符 $`\mathcal T`$。令 $`P`$ 是一个切片上相隔 $`m`$ 的两条时间绕行迹的乘积，实值且有界。四源、双源和无源对应
 
 ```math
-\operatorname{Tr}(\mathcal T^nP\mathcal T^{L-n}P),\qquad
-\operatorname{Tr}(\mathcal T^L P),\qquad \operatorname{Tr}(\mathcal T^L).
+\mathrm{Tr}(\mathcal T^nP\mathcal T^{L-n}P),\qquad
+\mathrm{Tr}(\mathcal T^L P),\qquad \mathrm{Tr}(\mathcal T^L).
 ```
 
 第一项在转移本征基中是 $`\sum_{ij}\lambda_i^n\lambda_j^{L-n}|P_{ij}|^2`$。保留对角项再用 Cauchy–Schwarz，得 $`Z_4^{\rm th} Z_0^{\rm th}\ge(Z_2^{\rm th})^2`$。先取连续时间，再令 $`T\to\infty`$，交换两边重复可得 $`V_4(m,n)\le2\min\{V_2(m),V_2(n)\}`$。

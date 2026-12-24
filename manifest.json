@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 5137,
-      "sha256": "e04c45cf1368cb755ff634da2287804183f74f769d1b4cb65c2b346a8ad0cae4"
+      "bytes": 5453,
+      "sha256": "cb6ce9f2f73596e7de34d231539d4af412553cf24c71c0d801f24076b0eac8a7"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 3204,
-      "sha256": "8759987846dda5ab258bf0b920945161c3732228ac9f5ff00e7726fe258edecf"
+      "bytes": 3626,
+      "sha256": "af5c4b3aa121d333341f5a349a65348cab3260152c9670897c5360f438199ed8"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 4502,
-      "sha256": "e6998e5de2f5e3ee90d9ae4dfa9a55a91449eadf9bd3df0616848842583aa083"
+      "bytes": 4818,
+      "sha256": "839b1f729f4548bec2ccaefffc869f2b1f961c8ce3bd052578fc29dc7898928a"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 8419,
-      "sha256": "a49e469370329b58d444b1956f66ba3a86dd903e5a2da23088cd1b8553c1d018"
+      "bytes": 9700,
+      "sha256": "9a2f04387cfdea0dfa8d88e38f7c000220fd649b086eefb40877f3ecb387868d"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -1562,7 +1562,343 @@
       "path": "results/provenance.json",
       "bytes": 352,
       "sha256": "560b943d5030d053a53c087652ac40d8e3e74d53437a84fd36d97d4626914ac2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/GITHUB_MATH.md",
+      "bytes": 672,
+      "sha256": "dc6fbcf0da1db21ba7934ca1e992045cf76a8a47a5e21bc623efb337b3a17e5d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/README.md",
+      "bytes": 2270,
+      "sha256": "4baba5ca1aa2beee86f5c4bd1640e788379250efc70f1146120c023e518b549d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/GITHUB_UPDATE.md",
+      "bytes": 1245,
+      "sha256": "2d463d0c167c96a1a1c89591cddfe495ceb4939818295bcc5678a86a51dbd6d3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/PROVENANCE.json",
+      "bytes": 697,
+      "sha256": "8483d479554c0a43b8e4807a8d8b128f90a90b4dc39fe1a4e34932e71893f0c3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/README.md",
+      "bytes": 3865,
+      "sha256": "259d245900980ee69041f36e441e4772cb1cfa372e60117cc1e6d1704c5e5284"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/REPORT.github.md",
+      "bytes": 19020,
+      "sha256": "b19c962ae8a6792f039eb4bcea443c4561987d058ae46956c20a8b96f5676290"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/REPORT.md",
+      "bytes": 18641,
+      "sha256": "f01ebe00a94a9d279844282c1a098e2ce4e10593bc91b41bedbabe58e0ec5bb5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/SDP_EXPORT.github.md",
+      "bytes": 5975,
+      "sha256": "c52a3e7a4b3b7eb52e0b5c5e6097582396b51afe09bf01e396611a0f8e7680c5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/SDP_EXPORT.md",
+      "bytes": 5791,
+      "sha256": "c323ad4b94f7b126246b9a4354e67bfa2056fc83bb717f513af9ee44e13164cd"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/SHA256SUMS",
+      "bytes": 2495,
+      "sha256": "90764159b3c641410e225904cc7ac26ff007e0acaa2899a01badbca97c8cc286"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/certify_export.py",
+      "bytes": 1354,
+      "sha256": "cec36e48273e0ebabccc277c401ad7ab0d23994fbb9694701a100172dc8768e9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/examples/moments_k3.json",
+      "bytes": 2293,
+      "sha256": "b715d9f2bd69e943abdc31ad873e480cfbdd688de7bf61485edd1d98bb8ac215"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/model.py",
+      "bytes": 6200,
+      "sha256": "8d7b814e3621ad25379f182d75d074fbbb843d9eb281e8a12fd9af62cd05af50"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/moment_cert.py",
+      "bytes": 19889,
+      "sha256": "9de1900c9bcade9f1c2b885a4355bef5000d645cfe943212dc118f29513773e8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/reproduce.py",
+      "bytes": 12300,
+      "sha256": "f192d27c2eef4c2f37943a93861a5d6ea6654f99680c7d7c30a695f7ce8b6f67"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/requirements.txt",
+      "bytes": 52,
+      "sha256": "a88d7b38dbc5c4d97c3f9e19c345d06226a5894e8f6d2339d59b61767882c734"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/adapter_k3.json",
+      "bytes": 2593,
+      "sha256": "ebd12afb471d0e5a71085900562c21bd2e09ad8489e9c4bfae394ea15a062c8b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/certificate.json",
+      "bytes": 60012,
+      "sha256": "fc57d22f64916d6d401d6dd500687a25d0a021cd730b21d2d7581e80c83e0a2f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/coupling_scan.csv",
+      "bytes": 5398,
+      "sha256": "3e8df45a53628b0fd6d407842ab56afaf0704d2339714cb450c53c073302487a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/degree_scan.csv",
+      "bytes": 3173,
+      "sha256": "af0a776df4680b75745bdf747cc5d6819194a44d09df433ec54c62ca2f75499d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/moment_uncertainty.csv",
+      "bytes": 6268,
+      "sha256": "1f60454b669222498ebb6e648322d1e3736a4540e9c63f819b3f5e07fcbc7134"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/precision_cost.pdf",
+      "bytes": 23483,
+      "sha256": "d5c0b7143ef0bcb057a5d5fe7b0987bcc5a72b3b209f1fe6f1c043ca55f7ec38"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/precision_cost.png",
+      "bytes": 170485,
+      "sha256": "c3849046c24f8a5a8ee84d9a2d9c4018d7781b4d7eec4f273732df4179633eb7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/sparse_adapter_verification.json",
+      "bytes": 1767,
+      "sha256": "bc4c6a4270b932c836851aaecec643c347699a560bbcd363937b13b2a9a62534"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/summary.json",
+      "bytes": 12331,
+      "sha256": "36002e09508bf095d99c7afe8619b86444fb125176f59e8d22161bba0a0f4989"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/truncation.csv",
+      "bytes": 571,
+      "sha256": "e37f31c72b242455923bc293dcba3a1820a5171a1b667847eb48cdd64d487a41"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/verification.json",
+      "bytes": 434,
+      "sha256": "991c0712017212442b04bba5d60982cb659f23ad6165d3ede774ccb37b1f4bd7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/sdp_notes.github.md",
+      "bytes": 9781,
+      "sha256": "2574762ec8917a162854a6dccdf4e7f5f16e0366626fc9123b0a55bf841dc2e5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/sdp_notes.md",
+      "bytes": 9524,
+      "sha256": "d0edbf07c68c4707da034d97144a73fa5988063704ac53188a18deef9ff544a0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/sparse_dual.py",
+      "bytes": 7574,
+      "sha256": "a9f1a7647ff7c92957b07ee63d939f3e594dc5a0002b82ea2a77681762d1bbf3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/sparse_dual_example.json",
+      "bytes": 1443,
+      "sha256": "8371822c9c65c0138292d1b8c2e568557290c56f0b29e2918ffd1664875c9807"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/spectral_cert.py",
+      "bytes": 12606,
+      "sha256": "6b1a3fc4c4cec59ba13b947df5b299beb18a081493d231f3db28b8836d3b60e9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/spectral_notes.github.md",
+      "bytes": 7943,
+      "sha256": "44f89a6c739f1f4987afc61a0a5cf9973f0008ef5ba28cd0b7d8f9e2c3dcada8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/spectral_notes.md",
+      "bytes": 7653,
+      "sha256": "1f3f9618a188b30ed028a4ef3950b039551980f5142085d1de64f33b7add8c06"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/theory_audit.github.md",
+      "bytes": 11622,
+      "sha256": "8a705eb2d2e65531eb68a735fb2adb4a431e93d9cbe3e10bfbb22216b0d66f74"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/theory_audit.md",
+      "bytes": 11322,
+      "sha256": "d32c1afa1e1175247c9812b1c0562579cc232707a375279b10c3ddbea99994ea"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support-polynomial/verify_results.py",
+      "bytes": 4141,
+      "sha256": "1d07eab16479a222fb8a28f457db92e198c9c37dfd9b55feb4b71821bdbd7d5b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/fixed-support.log",
+      "bytes": 434,
+      "sha256": "9470e0189fd91c85244ab2940a1cfae4356d0b366fb7671cf466fa185f99c7db"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-source.log",
+      "bytes": 2260,
+      "sha256": "0fb2272eee7f622e9ffec4e9fa9f2e798a8e4057604d19b4153d8f3300bac1cc"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/README.md",
+      "bytes": 1816,
+      "sha256": "9e4847e800d2cf77265a670240ec491ff12ab7d647d0a3400d3b92eabd921955"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/SU2-four-sources.github.md",
+      "bytes": 30697,
+      "sha256": "de88b972df338494998aa39a51aaec9f1cea9df22f87acd4b79ff241e167be2a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/SU2-four-sources.md",
+      "bytes": 29810,
+      "sha256": "5de2ad7e7f54a1d824a3f4d6295aedd2a891ab657dcdb7ca90200d8c80de7463"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/SU2-four-sources.tex",
+      "bytes": 35755,
+      "sha256": "737f1725d6ec46f6014317c14216ba0b36acba900df1cbc1ba6d8e18c3e48b58"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/checks.txt",
+      "bytes": 2260,
+      "sha256": "0fb2272eee7f622e9ffec4e9fa9f2e798a8e4057604d19b4153d8f3300bac1cc"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/rectangles.py",
+      "bytes": 8810,
+      "sha256": "ac67f4096b4c82812b8e27b0f1811ca3581da91a7cc8fa59380ce13025e0cf0b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/shells.py",
+      "bytes": 3635,
+      "sha256": "c9b612e37346a32022c2d9d3927fceef2ffab0eac0926ff450354c4aacf8ec61"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/four-static-sources/shells.txt",
+      "bytes": 2315,
+      "sha256": "b7a69c73ef93f862274f740c697e86a6a664087d0011bbc8971cc9e7fc8d74d2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/momentum-cert.log",
+      "bytes": 45,
+      "sha256": "35059bb24c113346ae69038491a939cd648d1d1286cfc8f1af5499ef838aaad5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/momentum-prototype/README.md",
+      "bytes": 3832,
+      "sha256": "9ca56c9462f2a4ca7923078918e2e1badb634fe100fb097ea11cc69164d711b7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/momentum-prototype/results.txt",
+      "bytes": 2867,
+      "sha256": "7715d3486e05fa7e095e148471ea4c4eeb077f6ee12f4224f7af957d53a9f6b2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/momentum-prototype/sdp_certificate.py",
+      "bytes": 3035,
+      "sha256": "6905ac82e52dd97afa00871b6eb608a2d478e7665f144f54e3f051fcda485c38"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/momentum-prototype/su2_momentum.py",
+      "bytes": 14307,
+      "sha256": "c0e436130645f6d8cd4eb95b63fad718f7a569e93ac27b10d6eeb97bf50ac8e0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/momentum.log",
+      "bytes": 2822,
+      "sha256": "7827a89011c3ffa7909634c2b1da04f7c9dfa58624fe63fc9e5e59e26048249a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/shells.log",
+      "bytes": 2315,
+      "sha256": "b7a69c73ef93f862274f740c697e86a6a664087d0011bbc8971cc9e7fc8d74d2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/transfer-contraction-regression/README.md",
+      "bytes": 2231,
+      "sha256": "f2578aa53055ce1654d87ba9a35d952b5ef445b453c77b8e4bd57e77afc92c42"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/transfer-contraction-regression/check.py",
+      "bytes": 715,
+      "sha256": "c4a9fb43fbff282cc5cdba0df62d93b9322b16d621654d85d235dd45943e42ba"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/transfer.log",
+      "bytes": 117,
+      "sha256": "36bdc9a466b77c8c096b11925a3b24b49a9cc0709d3ab73603e1f20b32b6aeb1"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/README.md",
+      "bytes": 2452,
+      "sha256": "98c961761c440a2dfe18f8673d98896cc82326cbbe19e8c7d46234116fd9e002"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/SU2-volume-gap.github.md",
+      "bytes": 33036,
+      "sha256": "ff3f43dbbd886388b127cc57faa149a37a21a72b504078181c750e41c992230b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/SU2-volume-gap.md",
+      "bytes": 31999,
+      "sha256": "492ef512ec80acd6f089b2bf333130e2eb0e42bfd6830728663d1dde4bc6c3d4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/SU2-volume-gap.tex",
+      "bytes": 36431,
+      "sha256": "69b5dc39e23ab2c3c5428bc4e4e4e567a736675cc9cdd0be17d5c4997e5b3cb2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/check.py",
+      "bytes": 6090,
+      "sha256": "be3365aecf6ae7f616e5e2959ec573cecc0a7e4709ad3750098fcfcece83caf4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/check.txt",
+      "bytes": 1383,
+      "sha256": "a3f2b136405afb7d59ced9c03e05d7e1c0e4f9aabfbf290be42bb0da8a5cd64f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/tail.py",
+      "bytes": 2233,
+      "sha256": "1bfadf22fcb7880740c4dc8c68d13009368641eb3b4b43682bb0799193455ba8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-gap-checks/tail.txt",
+      "bytes": 595,
+      "sha256": "7bc1ef7c3fd63bb17236c1b846a9e70423c9d7d5b70cecb895936ef405696486"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume-tail.log",
+      "bytes": 595,
+      "sha256": "7bc1ef7c3fd63bb17236c1b846a9e70423c9d7d5b70cecb895936ef405696486"
+    },
+    {
+      "path": "research/free-exploration/2026-12-24-collected/volume.log",
+      "bytes": 1383,
+      "sha256": "a3f2b136405afb7d59ced9c03e05d7e1c0e4f9aabfbf290be42bb0da8a5cd64f"
     }
   ],
-  "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished"
+  "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
+  "updated_date": "2026-12-24"
 }

@@ -1,6 +1,6 @@
 # SU(2) 激发谱 Bootstrap：研究计划与当前结果
 
-**最近更新：2026-12-10** · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
+**最近更新：2026-12-24** · [本次推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。下一步的计算重点是把真空关联函数的 bootstrap 接入激发能上界，使上下两侧都具有可量化的计算贡献。
 
@@ -106,3 +106,7 @@ e_4=-\frac{12097402853}{63567504000}.
 ## 2026-12-24 补充研究记录
 
 [本次独立探索/协作研究归档](research/free-exploration/2026-12-24-collected/README.md)：固定方格扩基、动量分辨原型、体积能隙及矩形四静态源的整理与复跑，以及有限转移矩阵负回归；不将有外荷或单方格结论视为全谱定理。
+
+**固定空间支撑能把上界推近多少？** 在 r=1 的单方格模型中，把一次探针扩到三次，上界由约 3.13506649 降至 3.11386627，参考值约为 3.11386381。[有理证书](research/free-exploration/2026-12-24-collected/fixed-support-polynomial/results/certificate.json)覆盖 5 种角色截断和 1 至 12 次多项式。下一步先检验全格真空矩能否控制四阶矩及方差下界，再判断二次探针能否实际改善上界。
+
+**有限时间数据漏掉什么？** [精确反例](research/free-exploration/2026-12-24-collected/transfer-contraction-regression/README.md)中，两种正测度的零至五阶矩完全相同，其中一种却含有权重仅为 1/6000 的低能态。因此有限阶正性不足以认证全谱下界。还需控制未覆盖的态及体积依赖。四静态源计算单独约束有外荷扇区。

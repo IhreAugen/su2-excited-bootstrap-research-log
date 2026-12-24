@@ -1,4 +1,4 @@
-> GitHub 阅读副本；原始归档和证明内容见 [theory_audit.md](theory_audit.md)。仅处理公式分隔符，不改变命题。
+> GitHub 阅读副本；原始归档和证明内容见 [theory_audit.md](theory_audit.md)。仅调整公式排版，保留原命题。
 
 # 不扩大空间支撑的 SU(2) 多项式激发：独立理论审计
 
@@ -13,7 +13,7 @@ D_{ij}=ij(m_{i+j-2}-m_{i+j}),\qquad i,j\ge1.
 ```
 
 
-这里 $`W=\tfrac12\operatorname{Tr}U_p`$，基本方格的四条边互不相同，电项归一化使 $`[W,[G,W]]=2(1-W^2)`$，磁项与 $`W`$ 对易；$`m_s=\omega(W^s)`$，$`m_0=1`$。这不是有限角色截断矩阵的精确恒等式，而是无限物理算符的恒等式。真空矩可以来自任何包含这个方格的完整有限格点；无需把磁势限制成单方格势。
+这里 $`W=\tfrac12\mathrm{Tr}\,U_p`$，基本方格的四条边互不相同，电项归一化使 $`[W,[G,W]]=2(1-W^2)`$，磁项与 $`W`$ 对易；$`m_s=\omega(W^s)`$，$`m_0=1`$。这不是有限角色截断矩阵的精确恒等式，而是无限物理算符的恒等式。真空矩可以来自任何包含这个方格的完整有限格点；无需把磁势限制成单方格势。
 
 参考起点：[原始接口文档](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/main/docs/MOMENT_GAP_UPPER_BOUND.md)。以下证明与审计独立完成。
 
@@ -33,7 +33,7 @@ D_{ij}=ij(m_{i+j-2}-m_{i+j}),\qquad i,j\ge1.
 ```math
 [G,W^j]=\sum_{a=0}^{j-1}W^a C W^{j-1-a}
 =jW^{j-1}C-j(j-1)\Gamma W^{j-2}.
-\tag{1}
+\qquad(1)
 ```
 
 
@@ -44,7 +44,7 @@ D_{ij}=ij(m_{i+j-2}-m_{i+j}),\qquad i,j\ge1.
 
 ```math
 \omega(W^{s-1}C)=(s-1)\omega(\Gamma W^{s-2}).
-\tag{2}
+\qquad(2)
 ```
 
 
@@ -54,9 +54,9 @@ D_{ij}=ij(m_{i+j-2}-m_{i+j}),\qquad i,j\ge1.
 ```math
 \begin{aligned}
 D_{ij}
-&=\omega((W^i-m_i)[G,W^j])\\
+&=\omega((W^i-m_i)[G,W^j])\\[2pt]
 &=j\omega(W^{i+j-1}C)
--j(j-1)\omega(\Gamma W^{i+j-2})\\
+-j(j-1)\omega(\Gamma W^{i+j-2})\\[2pt]
 &=ij\omega(\Gamma W^{i+j-2}).
 \end{aligned}
 ```
@@ -87,7 +87,7 @@ S(p,q)=\omega(\overline{p(W)}q(W))
 
 
 ```math
-\frac12\omega([A,[G,B]])=\frac12(D_{AB}+D_{BA})=\operatorname{Re}D_{AB}.
+\frac12\omega([A,[G,B]])=\frac12(D_{AB}+D_{BA})=\mathrm{Re}\,D_{AB}.
 ```
 
 
@@ -137,15 +137,15 @@ $`\Psi_c=(p_c-\omega(p_c))\Omega`$。若 $`c^\dagger S c>0`$，
 
 ```math
 D=\begin{pmatrix}
-1-m_2&2(m_1-m_3)&3(m_2-m_4)\\
-2(m_1-m_3)&4(m_2-m_4)&6(m_3-m_5)\\
+1-m_2&2(m_1-m_3)&3(m_2-m_4)\\[2pt]
+2(m_1-m_3)&4(m_2-m_4)&6(m_3-m_5)\\[2pt]
 3(m_2-m_4)&6(m_3-m_5)&9(m_4-m_6)
 \end{pmatrix}.
 ```
 
 
 $`k`$ 个试探方向只需 $`m_0,\ldots,m_{2k}`$，而不是 $`m_{2k+2}`$。令
-$`J=\operatorname{diag}(1,\ldots,k)`$，则
+$`J=\mathrm{diag}(1,\ldots,k)`$，则
 
 
 ```math
@@ -177,7 +177,7 @@ $`W_p^k`$ 只依赖原方格四条边，不引入相邻方格或更大空间回�
 
 其中 $`U_n`$ 是第二类 Chebyshev 多项式。$`k`$ 次试探多项式最高包含 $`j=k/2`$ 的乘法角色；所需矩直到 $`2k`$ 次，所以需要最高 $`j=k`$ 的矩信息。这里的表示上限只描述乘法算符，并不意味着 $`p(W)\Omega`$ 的全部电表示被截在此处。
 
-同一方格的绕行迹 $`\tfrac12\operatorname{Tr}U_p^n=T_n(W_p)`$、角色 $`U_n(W_p)`$、单项式 $`W_p^n`$ 在相同最高次数下张成同一个多项式空间。这些是不同基底，不是三种独立扩基方法。
+同一方格的绕行迹 $`\tfrac12\mathrm{Tr}\,U_p^n=T_n(W_p)`$、角色 $`U_n(W_p)`$、单项式 $`W_p^n`$ 在相同最高次数下张成同一个多项式空间。这些是不同基底，不是三种独立扩基方法。
 
 ## 5. 为什么单方格收敛，而完整格点可能停在严格更高值
 
@@ -186,10 +186,10 @@ $`W_p^k`$ 只依赖原方格四条边，不引入相邻方格或更大空间回�
 
 ```math
 \lambda_{\rm local}
-=\inf_{\operatorname{Var}_\mu f>0}
+=\inf_{\mathrm{Var}_\mu f>0}
 \frac{\int_{-1}^{1}(1-x^2)|f'(x)|^2\,d\mu(x)}
-{\operatorname{Var}_\mu f}.
-\tag{3}
+{\mathrm{Var}_\mu f}.
+\qquad(3)
 ```
 
 
@@ -246,7 +246,7 @@ q_{\min}I\preceq S_{\rm char}\preceq q_{\max}I,
 
 
 与 $`k`$ 无关。证明：对 $`f=\sum_{n=1}^k c_n U_n`$，
-$`\operatorname{Var}_\mu f=\inf_b\int|f-b|^2d\mu`$；利用 Haar 下 $`U_n`$ 正交且与常数正交即可上下夹住 $`\sum|c_n|^2`$。在 $`r=0`$ 的 Haar 真空中，角色基直接给 $`S=I`$、$`D=\operatorname{diag}(n(n+2))`$。
+$`\mathrm{Var}_\mu f=\inf_b\int|f-b|^2d\mu`$；利用 Haar 下 $`U_n`$ 正交且与常数正交即可上下夹住 $`\sum|c_n|^2`$。在 $`r=0`$ 的 Haar 真空中，角色基直接给 $`S=I`$、$`D=\mathrm{diag}(n(n+2))`$。
 
 该稳定性不意味着把独立单项式误差条机械转换成角色误差条没有代价：$`U_n`$ 的系数随次数增长，独立区间会严重放大舍入和矩不确定性。对 SDP 应直接评估角色线性组合并保留矩之间的相关性。
 
@@ -290,7 +290,7 @@ xU_n=(U_{n+1}+U_{n-1})/2
 - **无限尾比较。** 尾算符 $`C_N\succeq[N(N+2)-|r|]I=c_NI`$。把它替成 $`c_NI`$ 后，仅第一个尾向量与有限主块耦合，其余尾空间都是 $`c_NI`$。所以低于 $`c_N`$ 的谱由有限 $`(N+1)`$ 维比较矩阵给出，min–max 确保它的本征值在无限算符对应本征值下方。代码主动检查比较本征值上端点严格低于 $`c_N`$。
 - **Sturm 端点。** 对不可约 Jacobi 矩阵，内部零主子式的两侧非零值异号，省略内部零不改变计数；末项为零时不计该本征值，正好实现严格小于。零非对角耦合另以对角矩阵直接计数。二分区间方向正确。
 - **真空矩盒。** 残差平方包含截断后遗漏的第 $`N`$ 个向量分量 $`(ru_{N-1}/2)^2`$。若 $`\mu<L_1\le E_1`$，则激发投影范数不超过 $`\rho/(L_1-\mu)`$。自伴收缩 $`W^k`$ 的期望差不超过两纯态迹距 $`2\sin\theta`$，故同一个半径覆盖全部次数。平方根向上舍入由整数平方比较再次精确校验。
-- **SDP 对偶。** 对 $`F(x)=F_0+\sum x_iF_i\succeq0`$、$`Z\succeq0`$，代码采用 $`+\operatorname{Tr}(ZF_0)`$ 和残差 $`q-A^Ty-E^Tz+\operatorname{Tr}(ZF_i)`$，符号正确。所有残差再在矩盒上精确取支持上界，未把浮点对偶驻点误差当零。
+- **SDP 对偶。** 对 $`F(x)=F_0+\sum x_iF_i\succeq0`$、$`Z\succeq0`$，代码采用 $`+\mathrm{Tr}(ZF_0)`$ 和残差 $`q-A^Ty-E^Tz+\mathrm{Tr}(ZF_i)`$，符号正确。所有残差再在矩盒上精确取支持上界，未把浮点对偶驻点误差当零。
 - **Ritz 下包络。** 协方差误差及 $`D-tS`$ 误差用对称矩阵绝对行和界控制算子范数；中点矩阵减误差半径后的严格正定/半正定检查确实推出 $`\lambda_{\min}(D,S)\ge t`$。这只能包围 Ritz 值，代码明确没有把它解释成物理 gap 下界。
 - **数值提案。** `model.py` 使用 $`G=h-rW`$，所有 $`W`$ 作用保留新到达的角色级，角色到单项式变换和 Cholesky 广义本征值化简正确。
 

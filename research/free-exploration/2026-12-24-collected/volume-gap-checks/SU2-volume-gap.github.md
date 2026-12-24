@@ -1,4 +1,4 @@
-> GitHub 阅读副本；原始归档和证明内容见 [SU2-volume-gap.md](SU2-volume-gap.md)。仅处理公式分隔符，不改变命题。
+> GitHub 阅读副本；原始归档和证明内容见 [SU2-volume-gap.md](SU2-volume-gap.md)。仅调整公式排版，保留原命题。
 
 # 从镜像阈值到纯规范谱隙
 
@@ -12,7 +12,7 @@
 
 ```math
 G=H/\kappa=h-rW,\quad h=\sum_e C_e,\quad C_e|_j=j(j+1),\qquad
-W=\sum_p \tfrac12 \operatorname{Tr} U_p.
+W=\sum_p \tfrac12 \mathrm{Tr} U_p.
 ```
 
 下表是本次解析推导给出的保守下界，覆盖端点左侧整段 $`0\le r\le r_*`$ 及全部整数 $`L\ge6`$。取周期真空的任一局域极限，物理 GNS 谱隙也服从同一下界。所有数字均以 $`\kappa`$ 为单位。
@@ -46,7 +46,7 @@ W=\sum_p \tfrac12 \operatorname{Tr} U_p.
 令 $`K=aH-E_0`$，$`E_0`$ 是 $`aH`$ 在物理空间的最低值，$`\Pi_w`$ 是 $`K`$ 的 $`[0,w]`$ 谱投影。对动力学 $`SU(5)`$ 规范场、$`0<g_0\le10^{-424}`$ 及每个偶数 $`n>2M`$，作者要构造一个作用在整条带上的酉变换
 
 ```math
-U_{\mathrm{dec}}\operatorname{Ran}\Pi_{0.995\gamma}\subset Y,\qquad
+U_{\mathrm{dec}}\mathrm{Ran}\,\Pi_{0.995\gamma}\subset Y,\qquad
 \gamma=aE_{\mathrm{mir}}=\frac{\delta b_0\sqrt v}{(1+v)/2}
 \simeq 9.93424\times10^{-45}.
 ```
@@ -92,7 +92,7 @@ $`\phi`$ 遍历稍宽低能带的所有单位向量并附上参考态，$`x`$ �
 设 $`\bar H`$ 含辅助能量且 $`\bar H\phi=K\phi`$。展开交换子，再对 $`\phi,K\phi`$ 使用上界，得到作者的带符号比较量
 
 ```math
-0\le S=\overline{\operatorname{Re}\langle\psi_D,[\bar H,Z_D]\phi\rangle
+0\le S=\overline{\mathrm{Re}\langle\psi_D,[\bar H,Z_D]\phi\rangle
 -\langle\psi_D,\bar H\psi_D\rangle}
 + w b_*/a_J.
 ```
@@ -124,7 +124,7 @@ S\le -(1-w/a_J-0.000025)b_*-(b-b_*)+\mathcal E,\qquad b\ge b_*.
 \ \le\ \prod_v \left(\sum_{i_{\partial v}}a_v^2\right)^{1/2}.
 ```
 
-逐边求和，每个指标只出现在两个端点，直接对这两个因子作 Cauchy–Schwarz 后消去该指标即可。把边酉矩阵吸收入一端可知 $`\|f\|_\infty\le\|f\|_{\mathrm{v}}`$。边反转在端点腿上作酉等价和对偶，故不需要棋盘定向。基本面四个单位二价张量给 $`\operatorname{Tr} U_p/4`$，所以 $`\|W_p\|_{\mathrm{v}}=2`$。
+逐边求和，每个指标只出现在两个端点，直接对这两个因子作 Cauchy–Schwarz 后消去该指标即可。把边酉矩阵吸收入一端可知 $`\|f\|_\infty\le\|f\|_{\mathrm{v}}`$。边反转在端点腿上作酉等价和对偶，故不需要棋盘定向。基本面四个单位二价张量给 $`\mathrm{Tr} U_p/4`$，所以 $`\|W_p\|_{\mathrm{v}}=2`$。
 
 ## 一次共享边微分究竟花多少
 
@@ -311,7 +311,7 @@ Gauss 约束使半整数边构成模二闭链。若链穿越给定切面的次�
 \|Q_J\psi\|\le B(c_J-\Lambda)^{-1}\|Q_{J-1/2}\psi\|.
 ```
 
-按固定体积的有限秩求和即足以保证任意有限 $`s`$ 下的指数定义域。$`h`$ 与 $`P`$ 强对易，且 $`h\psi=(E+rW)\psi`$ 也有此尾，故指数变换落在 $`\operatorname{Dom}h`$。最终估计不含窗口维数。
+按固定体积的有限秩求和即足以保证任意有限 $`s`$ 下的指数定义域。$`h`$ 与 $`P`$ 强对易，且 $`h\psi=(E+rW)\psi`$ 也有此尾，故指数变换落在 $`\mathrm{Dom}\,h`$。最终估计不含窗口维数。
 
 取达到 $`M(s)`$ 的单位输入 $`\psi_s`$，令 $`\eta=A_s\psi_s/M(s)`$。由 $`A_s^* A_s\psi_s=M(s)^2\psi_s`$，将 $`K`$ 通过指数时原能量项为 $`\langle\psi_s,K\psi_s\rangle`$。具体地，$`\langle \eta,e^{sP}K\psi_s\rangle/M(s)=\langle\psi_s,K\psi_s\rangle`$。含边的每个 $`W_p`$ 沿此单参数群只有频率 $`\pm1/2`$，共轭后 Hermitian 部分乘 $`\cosh(s/2)`$。因此
 
@@ -320,7 +320,7 @@ Gauss 约束使半整数边构成模二闭链。若链穿越给定切面的次�
 ```
 
 $`\eta`$ 未必物理，但正基态也是完整空间基态。写 $`\eta=\Omega f`$，由真空变换
-$`|\langle P\rangle_\eta|=|\operatorname{Im}\int\bar f Xf\,\Omega^2|\le\sqrt{\langle K\rangle_\eta}`$。
+$`|\langle P\rangle_\eta|=|\mathrm{Im}\int\bar f Xf\,\Omega^2|\le\sqrt{\langle K\rangle_\eta}`$。
 在有限秩输入空间上对最大本征值用右导数，重根时取全部最大化输入中的最大导数，故
 
 ```math
@@ -340,7 +340,7 @@ D^+\log M(s)\le\sqrt\Lambda+\sqrt{2B}\sinh(s/4).
 \frac{3r}{8}S_e\ \ge\ a\left(\frac43 T_e^2+\frac12 T_e\right),
 \qquad
 \begin{pmatrix}
- 3rS_e/8-aT_e/2 & T_e\\
+ 3rS_e/8-aT_e/2 & T_e\\[2pt]
  T_e & 3/(4a)
 \end{pmatrix}\succeq0 .
 ```
@@ -421,7 +421,7 @@ e^{-3RT/4}\ \le\ \mathcal W(R,T)
 最低壳 $`E_*=3/2`$ 只有横、竖两个配对 $`v_H,v_V`$，各为上页的开线乘积。它们逐点模长为 1，支撑的电自旋标记不同，故在 Haar 内积下正交。其余壳至少 $`9/4`$。逐点收缩四个外指标，相位选好后有
 
 ```math
-v_H^\dagger v_V=\tfrac14\operatorname{Tr}U_p=\tfrac12 W_p,\qquad
+v_H^\dagger v_V=\tfrac14\mathrm{Tr}\,U_p=\tfrac12 W_p,\qquad
 PWP=\begin{pmatrix}0&1/8\\1/8&0\end{pmatrix}.
 ```
 
@@ -462,7 +462,7 @@ d_0\|hv\|\le 2bE_*\|p\|.
 
 ```math
 D=\sum_i Z_i^\dagger Z_i,\qquad
--\operatorname{Re}\sum_i Z_i^\dagger[G,Z_i]\ \succeq\ \delta D,\qquad
+-\mathrm{Re}\sum_i Z_i^\dagger[G,Z_i]\ \succeq\ \delta D,\qquad
 \dim\ker D|_{\mathrm{phys}}=1,
 ```
 

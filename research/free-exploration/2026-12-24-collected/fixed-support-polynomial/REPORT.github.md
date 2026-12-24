@@ -1,4 +1,4 @@
-> GitHub 阅读副本；原始归档和证明内容见 [REPORT.md](REPORT.md)。仅处理公式分隔符，不改变命题。
+> GitHub 阅读副本；原始归档和证明内容见 [REPORT.md](REPORT.md)。仅调整公式排版，保留原命题。
 
 # SU(2) 固定空间支撑的多项式激发扩基：推导、认证与成本
 
@@ -16,7 +16,7 @@
 
 
 ```math
-G=\sum_e C_e-r\sum_pW_p,\qquad C_e=j_e(j_e+1),\qquad W=W_p=\tfrac12\operatorname{Tr}U_p.
+G=\sum_e C_e-r\sum_pW_p,\qquad C_e=j_e(j_e+1),\qquad W=W_p=\tfrac12\mathrm{Tr}\,U_p.
 ```
 
 
@@ -100,9 +100,9 @@ hW=3W,\qquad hW^2=8W^2-2.
 ```math
 \begin{aligned}
 D_{ij}
-&=\omega((W^i-m_i)[G,W^j])\\
-&=j\omega(W^{i+j-1}C)-j(j-1)\omega(\Gamma W^{i+j-2})\\
-&=ij\omega(\Gamma W^{i+j-2})\\
+&=\omega((W^i-m_i)[G,W^j])\\[2pt]
+&=j\omega(W^{i+j-1}C)-j(j-1)\omega(\Gamma W^{i+j-2})\\[2pt]
+&=ij\omega(\Gamma W^{i+j-2})\\[2pt]
 &=\boxed{ij(m_{i+j-2}-m_{i+j})}.
 \end{aligned}
 ```
@@ -123,8 +123,8 @@ Gram 矩阵则直接是
 
 ```math
 D=\begin{pmatrix}
-1-m_2&2(m_1-m_3)&3(m_2-m_4)\\
-2(m_1-m_3)&4(m_2-m_4)&6(m_3-m_5)\\
+1-m_2&2(m_1-m_3)&3(m_2-m_4)\\[2pt]
+2(m_1-m_3)&4(m_2-m_4)&6(m_3-m_5)\\[2pt]
 3(m_2-m_4)&6(m_3-m_5)&9(m_4-m_6)
 \end{pmatrix}.
 ```
@@ -185,8 +185,8 @@ L_\mu=-\rho^{-1}\partial_x\bigl((1-x^2)\rho\partial_x\bigr).
 
 ```math
 \begin{aligned}
-E_0&=-0.0819418233757022757831629915743958288088783110\ldots,\\
-E_1&=3.0319219881306569565417709271748660903954727040\ldots,\\
+E_0&=-0.0819418233757022757831629915743958288088783110\ldots,\\[2pt]
+E_1&=3.0319219881306569565417709271748660903954727040\ldots,\\[2pt]
 \Delta&=3.1138638115063592323249339187492619192043510150\ldots.
 \end{aligned}
 ```

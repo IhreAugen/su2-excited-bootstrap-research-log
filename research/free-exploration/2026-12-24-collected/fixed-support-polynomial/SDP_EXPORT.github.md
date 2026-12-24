@@ -1,4 +1,4 @@
-> GitHub 阅读副本；原始归档和证明内容见 [SDP_EXPORT.md](SDP_EXPORT.md)。仅处理公式分隔符，不改变命题。
+> GitHub 阅读副本；原始归档和证明内容见 [SDP_EXPORT.md](SDP_EXPORT.md)。仅调整公式排版，保留原命题。
 
 # 接入现有真空矩 SDP
 
@@ -84,7 +84,7 @@ x\in[\ell,u],\quad Ax\le b,\quad Ex=e,
 
 
 ```math
-R=q-A^Ty-E^Tz+\bigl(\sum_s\operatorname{tr}(Z_sF_{si})\bigr)_i.
+R=q-A^Ty-E^Tz+\bigl(\sum_s\mathrm{tr}(Z_sF_{si})\bigr)_i.
 ```
 
 
@@ -92,7 +92,7 @@ R=q-A^Ty-E^Tz+\bigl(\sum_s\operatorname{tr}(Z_sF_{si})\bigr)_i.
 
 
 ```math
-q_0+y^Tb+z^Te+\sum_s\operatorname{tr}(Z_sF_{s0})
+q_0+y^Tb+z^Te+\sum_s\mathrm{tr}(Z_sF_{s0})
 +\sum_i\max(R_i\ell_i,R_iu_i).
 ```
 

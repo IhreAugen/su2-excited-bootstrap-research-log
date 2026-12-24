@@ -1,4 +1,4 @@
-> GitHub 阅读副本；原始归档和证明内容见 [sdp_notes.md](sdp_notes.md)。仅处理公式分隔符，不改变命题。
+> GitHub 阅读副本；原始归档和证明内容见 [sdp_notes.md](sdp_notes.md)。仅调整公式排版，保留原命题。
 
 # 多项式激发上界：真空矩 SDP 的认证接口
 
@@ -101,7 +101,7 @@ F_s(x)=F_{s0}+\sum_j x_jF_{sj}\succeq0.
 
 
 ```math
-r=q-A^Ty-E^Tz+\sum_s(\operatorname{tr}(Z_sF_{sj}))_j.
+r=q-A^Ty-E^Tz+\sum_s(\mathrm{tr}(Z_sF_{sj}))_j.
 ```
 
 
@@ -110,7 +110,7 @@ r=q-A^Ty-E^Tz+\sum_s(\operatorname{tr}(Z_sF_{sj}))_j.
 
 ```math
 q_0+q^Tx\le q_0+y^Tb+z^Td+
-\sum_s\operatorname{tr}(Z_sF_{s0})+
+\sum_s\mathrm{tr}(Z_sF_{s0})+
 \sum_j\max(r_j\ell_j,r_ju_j).
 ```
 
@@ -156,9 +156,9 @@ X_{ii}\le(\ell_i+u_i)v_i-\ell_i u_i
 
 ```math
 \begin{aligned}
-X_{ij}&\ge\ell_i v_j+\ell_j v_i-\ell_i\ell_j,\\
-X_{ij}&\ge u_i v_j+u_j v_i-u_i u_j,\\
-X_{ij}&\le u_i v_j+\ell_j v_i-u_i\ell_j,\\
+X_{ij}&\ge\ell_i v_j+\ell_j v_i-\ell_i\ell_j,\\[2pt]
+X_{ij}&\ge u_i v_j+u_j v_i-u_i u_j,\\[2pt]
+X_{ij}&\le u_i v_j+\ell_j v_i-u_i\ell_j,\\[2pt]
 X_{ij}&\le\ell_i v_j+u_j v_i-\ell_i u_j.
 \end{aligned}
 ```
@@ -171,7 +171,7 @@ X_{ij}&\le\ell_i v_j+u_j v_i-\ell_i u_j.
 
 ```math
 0\preceq X-vv^T,\qquad
-\|X-vv^T\|\le\operatorname{tr}(X-vv^T)
+\|X-vv^T\|\le\mathrm{tr}(X-vv^T)
 \le\sum_i\delta_i^2/4.
 ```
 
@@ -190,7 +190,7 @@ X_{ij}&\le\ell_i v_j+u_j v_i-\ell_i u_j.
 
 角色基 $`U_n(W)`$ 与单项式基是精确的三角基变换，次数 $`k`$ 的变分子空间相同。它改善数值条件，不会单独改善数学上的变分上界。浮点求解时可以用角色基或协方差正交化，再把最终探针转回有理单项式系数验算；这样既使用稳定数值基，又保留独立可读的精确证书。
 
-高次矩误差是否有害不能只看 $`\operatorname{cond}(S)`$。直接解全矩阵特征值时，小的协方差特征值会放大输入误差；固定一个优化后的平滑探针做验证时，实际误差由该探针的系数敏感度决定。在 $`r=1`$ 的单方格样例中，高次优化探针的新增系数很小，因此固定探针盒证书的误差会先落到矩精度平台，而不是随次数迅速爆炸。
+高次矩误差是否有害不能只看 $`\mathrm{cond}(S)`$。直接解全矩阵特征值时，小的协方差特征值会放大输入误差；固定一个优化后的平滑探针做验证时，实际误差由该探针的系数敏感度决定。在 $`r=1`$ 的单方格样例中，高次优化探针的新增系数很小，因此固定探针盒证书的误差会先落到矩精度平台，而不是随次数迅速爆炸。
 
 以每个非平凡矩绝对误差约 $`\varepsilon`$ 为示例，独立双精度灵敏度试算给出高次固定探针盒上界的误差约 $`30.7\varepsilon`$。该数值不是完整格点结论；主程序已用高精度矩和真实截断包络复算，正式数据见 `results/moment_uncertainty.csv`。原始单项式协方差条件数在 $`k=1,2,3,4,5,6,7,8`$ 约为 $`1,4.30,26.9,138,793,4291,2.44\times10^4,1.35\times10^5`$。
 
