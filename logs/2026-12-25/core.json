@@ -1,0 +1,71 @@
+{
+  "created_utc": "2026-12-25T09:37:20.378043+00:00",
+  "python": "3.13.8 (v3.13.8:a15ae614deb, Oct  7 2025, 08:28:01) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-26.4-arm64-arm-64bit-Mach-O",
+  "mode": "core",
+  "legacy_files_verified": 215,
+  "python_files_without_assert": 70,
+  "jobs": [
+    {
+      "name": "interfaces",
+      "script": "reproduce/check_interfaces.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.021244,
+      "peak_rss_KiB": 16544.0
+    },
+    {
+      "name": "finite_ledger",
+      "script": "reproduce/build_result_tables.py",
+      "arguments": [
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.02602,
+      "peak_rss_KiB": 19472.0
+    },
+    {
+      "name": "note_dual",
+      "script": "legacy/note_20261119/verify_dual_entries.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.021024,
+      "peak_rss_KiB": 17712.0
+    },
+    {
+      "name": "note_additions",
+      "script": "legacy/note_20261119/verify_note_additions.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.122936,
+      "peak_rss_KiB": 22432.0
+    },
+    {
+      "name": "complete_torus",
+      "script": "legacy/full_backend/independent.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.900556,
+      "peak_rss_KiB": 25088.0
+    },
+    {
+      "name": "earlier_restricted_duals",
+      "script": "legacy/infinite_su2/finite_examples.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.019094,
+      "peak_rss_KiB": 16624.0
+    },
+    {
+      "name": "initial_nine_witnesses",
+      "script": "legacy/src/verify.py",
+      "arguments": [],
+      "exit_code": 0,
+      "seconds": 0.257623,
+      "peak_rss_KiB": 120144.0
+    }
+  ],
+  "status": "PASS",
+  "scope": "Finite algebra, stored coefficients, exact matrices and budgets; not an automated proof of analytic infinite-volume theorems",
+  "seconds_total": 1.521562
+}

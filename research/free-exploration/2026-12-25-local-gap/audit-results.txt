@@ -1,0 +1,12 @@
+periodic geometry 6 edges and faces 648 degree 12
+periodic geometry 7 edges and faces 1029 degree 12
+periodic geometry 8 edges and faces 1536 degree 12
+fusion through j=16, normalization and intermediate channels passed
+order-four P residual detected and full second action verified
+N=16: direct residual orders 17..56 / full bound = 0.985488
+N=46: direct residual orders 47..86 / full bound = 0.973224
+N=90: direct residual orders 91..130 / full bound = 0.977089
+rejected: underbudget / fourth-order allowance
+rejected: order too low / fourth-order allowance
+rejected: outside range / rank cut
+PASS: negative controls and parity ablation. No claim of formal verification.

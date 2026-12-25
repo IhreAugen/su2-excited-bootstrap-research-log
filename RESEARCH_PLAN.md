@@ -1,8 +1,19 @@
 # SU(2) 激发谱 Bootstrap：研究计划与当前结果
 
-**最近更新：2026-12-24** · [本次推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
+**最近更新：2026-12-25** · [本次审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。下一步的计算重点是把真空关联函数的 bootstrap 接入激发能上界，使上下两侧都具有可量化的计算贡献。
+
+## 12 月 25 日审查结果
+
+在固定格距、无外荷的三维模型中，[局域奇矩证明](research/free-exploration/2026-12-25-local-gap/PROOF.md)先独立数出每个动量在 $`(0,33/10)`$ 内的三个物理态，再用最高五阶矩把它们限制在窗口内。$`L\ge6`$ 的周期格及其真空任一局域极限的物理 GNS 隙均满足
+
+```math
+\left|m^2-\left(9-\frac{71}{70}r^2\right)\right|\le 2570r^4
+\qquad(0\le r\le3/40).
+```
+
+较小端点有更紧的常数，见[参数表](docs/RESULTS.md)。[审查记录](research/2026-12-25-local-gap.md)逐项说明推导、反例和检验范围。本轮保留了共边几何枚举。若继续计算，先逐项代回二、三阶列并复核四阶低块返回，再与既有 Hermitian 路线比较。该项尚未完成。
 
 ## 1. 研究对象与动机
 

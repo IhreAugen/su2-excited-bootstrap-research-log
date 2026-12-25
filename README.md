@@ -3,6 +3,7 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [12 月 25 日局域奇矩审查](research/2026-12-25-local-gap.md)和[完整修订证明](research/free-exploration/2026-12-25-local-gap/PROOF.md)。
 - [结果与证据状态](docs/RESULTS.md)：完整二维证书、三维受限对偶、解析谱区间和失败实例。
 - [证明依赖与复核范围](docs/PROOF_STATUS.md)：区分有限有理核验、解析证明稿和未完成计算。
 - [历史日志](HISTORY.md)：保留路线选择、失败原因和版本演化。
@@ -33,7 +34,11 @@ python -O -B -S reproduce/verify_all.py --full
 
 `legacy/` 保存恢复后的历史源文件和原始数据，`archive/` 保留原交付包。历史 TeX 公式可在[论文式 note 的 PDF](paper/research-note-2026-11-19.pdf)中阅读。新结果进入 `research/YYYY-MM-DD-*.md`，同时更新 `RESEARCH_PLAN.md`、结果表和复跑记录。对已有结论的修订要指出受影响的命题与证据，并保留旧记录。
 
-本仓库整理日：**2026-12-10**。本轮是成果清点、复算和发布组织，未新增真空矩 SDP 求解。
+初次整理于 2026-12-10，更新至 **2026-12-25**。本次核查了三维局域奇矩的上下界及三阶消元下界。在 $`r=1/16`$，前一条路线给出 $`2.9938146860\le m\le3.0048543258`$。详见[审查记录](research/2026-12-25-local-gap.md)。新模块有单独的复跑入口。
+
+```sh
+python3 -O -B -S research/free-exploration/2026-12-25-local-gap/replay.py
+```
 
 ## 历史文档公式显示
 

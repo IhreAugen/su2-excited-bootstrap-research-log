@@ -1,0 +1,7 @@
+beta=33/10 dressing=0    one=179803/1800     even=32557/288       odd=179803/1800      g_crit=231971/30618 (7.576294990)
+beta=33/10 dressing=1/2  one=197963/9000     even=3728453/144000  odd=197963/9000      g_crit=2474987/1224720 (2.020859462)
+beta=33/10 dressing=1    one=-3969/1000      even=-3159/1000      odd=-3969/1000       g_crit=71/420 (0.169047619)
+beta=18/5  dressing=0    one=41173/450       even=14933/144       odd=41173/450        g_crit=214169/64152 (3.338461778)
+beta=18/5  dressing=1/2  one=37433/2250      even=10564447/504000 odd=37433/2250       g_crit=8634613/8981280 (0.961401159)
+beta=18/5  dressing=1    one=-2079/250       even=-11583/1750     odd=-2079/250        g_crit=71/420 (0.169047619)
+PASS: differential/Haar calculation at order two. No finite-r conclusion from this check alone.

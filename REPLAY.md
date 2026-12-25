@@ -82,3 +82,15 @@ python -O -B -S reproduce/check_release.py
 ## 2026-12-24 补充复跑
 
 [本次独立探索/协作研究归档](research/free-exploration/2026-12-24-collected/README.md)：固定方格扩基、动量分辨原型、体积能隙及矩形四静态源的整理与复跑，以及有限转移矩阵负回归；不将有外荷或单方格结论视为全谱定理。
+
+## 2026-12-25　局域奇矩的独立复算
+
+在仓库根目录运行，Python 3.11 以上，仅使用标准库。
+
+```sh
+python3 -O -B -S research/free-exploration/2026-12-25-local-gap/replay.py
+```
+
+新入口先运行 [recheck.py](research/free-exploration/2026-12-25-local-gap/recheck.py)，再比较原版 verify.py 的输出、交接时精确 JSON 的摘要和[本次分数](research/free-exploration/2026-12-25-local-gap/check.json)。它另核对[原预算](research/free-exploration/2026-12-25-local-gap/results.txt)、[局域积分](research/free-exploration/2026-12-25-local-gap/cluster-results.txt)、[负对照](research/free-exploration/2026-12-25-local-gap/audit-results.txt)及[已有几何枚举](research/free-exploration/2026-12-25-local-gap/geometry.json)。单独执行 recheck.py 可向标准输出重建 check.json。失败初稿的浮点输出只作历史对照，程序不读取。
+
+本次在 Python 3.13.8、macOS arm64 上运行，[核心模式](logs/2026-12-25/core.json)通过 7 项，[完整模式](logs/2026-12-25/full.json)通过 9 项，含历史重放 20 项。上述新入口单独执行，见[审查记录](research/2026-12-25-local-gap.md)。
