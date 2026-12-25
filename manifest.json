@@ -35,8 +35,8 @@
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 10545,
-      "sha256": "e0e0992c14ede5d2133dc531d7149f2dab2f0d356c0e5f73441ef4c1b07f3f5d"
+      "bytes": 10548,
+      "sha256": "0cc7ccc7d2c7bfa8f4f1dbdafdaefe87cf5f37c728421235bf9e8cce80a65418"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 6288,
-      "sha256": "dd0c702a05492654a7c2ea8cb7f302bac403cdcb7acbd492f6183961d16999f9"
+      "bytes": 6291,
+      "sha256": "a8303d3a6255c151b90aceef9609b80bc14b9e82d32ff64c427d4e82be2dc3f7"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 6620,
-      "sha256": "899cecfb3446a00dd3c4bac4df6c661b5659528bc62ace1a29b45180f054ba53"
+      "bytes": 6623,
+      "sha256": "6d1ea3e70183fa2c2b5465293ae93b4a652933e87cbd8ca0b691acd80a8de9c6"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -1910,8 +1910,8 @@
     },
     {
       "path": "research/2026-12-25-local-gap.md",
-      "bytes": 10171,
-      "sha256": "73500979410a1e052842c8c13dfaa3ba5b2d686d01e083da2594eb07ff992550"
+      "bytes": 10180,
+      "sha256": "4293f229fe1506a9c4191dea5f6d855c9df8074d8ea6310aafc08cd793e61223"
     },
     {
       "path": "research/free-exploration/2026-12-25-local-gap/FIRST_PASS.md",
@@ -1920,8 +1920,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-25-local-gap/PROOF.md",
-      "bytes": 37305,
-      "sha256": "3d26affa1d9f45bd6e9313f587787a41ba8cca8622d42003a5b4c66211bc7bdc"
+      "bytes": 37368,
+      "sha256": "bee7d09d876bb07c7fb455e1b6a43352e8f6bc13fbd5e2d9ab69f3d7d53f855e"
     },
     {
       "path": "research/free-exploration/2026-12-25-local-gap/audit-results.txt",
