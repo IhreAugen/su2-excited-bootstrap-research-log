@@ -16,7 +16,7 @@ D_{ij}=|a_i-a_j|+|b_i-b_j|
 \int e^{-\gamma\sum_{ij\in H}D_{ij}}
 \prod_{i\in P} v_i(\gamma u_i)
 \prod_{i\ne1}dt_i\prod_i du_i
-\ \le\
+\ \le\,
 \gamma^{1-2n}(5/2)^{\,n-1-|E(H)|/2}
 \prod_{i\in P}\int_0^\infty v_i(x)\,dx.
 \tag{1}

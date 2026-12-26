@@ -129,7 +129,7 @@ w=(1,10,15,15,9),\qquad c_1=65/79 .
 ```math
 \frac{\langle1,e^{-sG} f e^{-khG}g e^{-tG}1\rangle}
 {\langle1,e^{-(s+kh+t)G}1\rangle}
-\ \longrightarrow\
+\ \longrightarrow\,
 \langle\Omega,f e^{-kh(G-E_0)}g\Omega\rangle
 \qquad(s,t\to\infty).
 ```

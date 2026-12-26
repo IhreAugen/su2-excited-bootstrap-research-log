@@ -78,7 +78,7 @@ $`h_3,h_2,a-E,b-x`$ 都为正。消去零粒子与两粒子以上的块，在单
 
 ```math
 \langle f,(h+\omega-x) f\rangle
-\ \ge\
+\ \ge\,
 \langle C f,[(h_{\rm odd}-E)^{-1}+1/h_2] C f\rangle .
 \tag{3}
 ```

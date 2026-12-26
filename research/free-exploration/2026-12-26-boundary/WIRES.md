@@ -104,7 +104,7 @@ a_i(f)=\left(2\int_0^\infty b_i(t)^2dt\right)^{1/2}.
 由字符级数作 Poisson 求和，单边热核除去只依赖时间的常数后为
 
 ```math
-p_t(\theta)\ \propto\
+p_t(\theta)\ \propto\,
 \frac1{\sin\theta}\sum_{k\in\mathbb Z}(\theta+2\pi k)e^{-(\theta+2\pi k)^2/t}.
 ```
 

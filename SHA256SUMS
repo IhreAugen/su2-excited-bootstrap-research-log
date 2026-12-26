@@ -286,7 +286,7 @@ e1c312e3f46ee7893330053e9a7aa71e6d5883ad3be7d6f26cf6b8204608fdfd  reproduce/chec
 c27108694b53d79b6671590b3247c85d6cc2d1af258ee299a3e44b4937c4e7d2  results/finite_certificates.md
 e4f77798b37402a796b2bc2643360c858c894e490d7ebb63f151ad3404730a82  results/legacy_manifest.json
 560b943d5030d053a53c087652ac40d8e3e74d53437a84fd36d97d4626914ac2  results/provenance.json
-898429ef0fa8127812ed77bab8015d47f6996995ae14f13583ef16d1708ca485  manifest.json
+0a21f9319accc1197ccf2ef4b73967d8bcac918d72108a84cd9b447ad975c9fb  manifest.json
 7a2521ebc7dca9582207a7907ed6c15ea54f40d412d79c61ba1ece6cc20c370f  docs/rendered/legacy/flow_supplement/spectral_flow.md
 3eb98ab76089f1e2b852f996cc6dea62018f01eddb8dd55eca83a937dafdb16c  docs/rendered/legacy/flow_supplement/wide_band.md
 40145dff9b80dad948a34e622ebf061d97b61e85896339a618ffce9044501b59  docs/rendered/legacy/full_backend/README.md
@@ -411,7 +411,7 @@ bc11e7bd796d203c6c3ad1a9fb25bc31c4a74998b0e53b40c3fc851a38d9da48  research/free-
 91b677bf5d66622aa9358cafbbc481a46a52b93b52f2279ef77d191f2beedbac  research/free-exploration/2026-12-26-gap/trace_algebra.py
 67b5f1992523eeb02fe5c26acce15440758fe7b479fe9608b19d188b43b4e566  research/free-exploration/2026-12-26-gap/verify.py
 032de8794504c4e92f9f63415bf371bde72cde7a727e9bcd253797ec89f77b2b  research/2026-12-26-boundary.md
-18737127c73b4ad5f849962c0e0e47c67e41ed52c8b5c7fea16a5d4884d22afd  research/free-exploration/2026-12-26-boundary/BLOCKS.md
+b3a1adc9a15afb833b6432e3437dea7f554cbae76d7e59fce517bd0b9a16fb07  research/free-exploration/2026-12-26-boundary/BLOCKS.md
 88f490b618232d2512895e63e517bae220c0f815ba536cfb8bffdbcd73d7573b  research/free-exploration/2026-12-26-boundary/DISTINCT.md
 2e097f782bbfd34de795130045d83087d4d09439eb2abcdfd9d89242586cbd70  research/free-exploration/2026-12-26-boundary/FINITE.md
 9c0cd3c6f528078b3caec3ace7214b926e9e93e14c5701d20de627c5f14ece0a  research/free-exploration/2026-12-26-boundary/INTERFACE.md
@@ -419,9 +419,9 @@ ad2c7af6d8d4a335c727b1a26348fed9ae523620d061f6d4fc8a7cafc621565f  research/free-
 a05453550841fe5e65060308beceeb2ca71c4f005a9a53ebb38e9cd1594d3b5b  research/free-exploration/2026-12-26-boundary/SHEET.md
 3dacf95cff98f3644a7742f0386b1e23db6af854f6abd0d1e849ecffb9eff759  research/free-exploration/2026-12-26-boundary/SHORT.md
 9e9089561d6dd731309f833c3dc55e71c66797a4bdc0dee18e2c2f02b9532ccc  research/free-exploration/2026-12-26-boundary/STARS.md
-a79cf9ae1732cc7830ee0aa87b90a1e91792d3b811d0409d65ea7f6b3ab64288  research/free-exploration/2026-12-26-boundary/WINDOWS.md
-46bb056eb1dffa1c165b951d829e90865538895080ef2d82590a021f73180826  research/free-exploration/2026-12-26-boundary/WIRES.md
-301ea753182143837c8941b0dafe506aa8129748b25d42c59d15501b6c82710c  research/free-exploration/2026-12-26-boundary/bath/GAP.md
+d91b3780d41a9a669584a5b3b8ccad7d2b9c7c8b82dd0172b1236ccb978404a3  research/free-exploration/2026-12-26-boundary/WINDOWS.md
+2ec4f659e2351ef47e9a2d82c2695fb9a1a723ca703cf6546dcb44a7ceb15e59  research/free-exploration/2026-12-26-boundary/WIRES.md
+ba06943a088eb36eaed3d79345d7dcf746b3fa6b7299e4e7e7d95c12245599b2  research/free-exploration/2026-12-26-boundary/bath/GAP.md
 e8d89e1839ea816a0040fe3c89628b5ed41ac45af6b03cb82e79b65741f6dfb1  research/free-exploration/2026-12-26-boundary/bath/LOCAL.md
 96765d209e1f741309ac0c0893c2e9199d59bb1b19c717e3d940c3d5f8388016  research/free-exploration/2026-12-26-boundary/bath/PRESSURE.md
 321775b13169d6fefa7d9f802f5192b11fcb22d0e722f3abc2aef1b1c1c11262  research/free-exploration/2026-12-26-boundary/bath/README.md
@@ -542,7 +542,7 @@ bd9054a7508a53feb26f465f4e1948a6eacec6c112bf9574de72125ccbf4b99a  research/free-
 7b172f4acfa04673c60a81af120dda53863b8b39405c5e002c7002cbbd76e085  research/free-exploration/2026-12-26-boundary/cycles/OPEN.md
 aaf582c7e3f53741e1cbe3d428b109b285666c9faa18ddfa0e7fbe20664bd2a7  research/free-exploration/2026-12-26-boundary/cycles/README.md
 77aa5d427251ca2bcf27035560b0b2973be8de2a60da8c636ff7d2cf34f57983  research/free-exploration/2026-12-26-boundary/cycles/RENEWAL.md
-72629b4284e6f8de3099d3d9983422b04c2fe4048542f7851837e49ebc86fc98  research/free-exploration/2026-12-26-boundary/cycles/TIME.md
+339963d6a580a2561142618767e9291df8c1279e002009d15318c8ffb9d9d390  research/free-exploration/2026-12-26-boundary/cycles/TIME.md
 ac8739bf5f410b1baadd59123e11c43d59a0434895bc4e41d76b075f9597e9bc  research/free-exploration/2026-12-26-boundary/cycles/TREE.md
 698bc265288158d25cac2430d25e95725293780f5e1dbfdb932eb7516479c50d  research/free-exploration/2026-12-26-boundary/cycles/budget.py
 22a8abddfa67c11212bed372287bc00236851e5285c2908969ef8909540a24ad  research/free-exploration/2026-12-26-boundary/cycles/budget.txt
@@ -709,7 +709,7 @@ bc9908255ab23c072d03059d423518ec00b43a71507aafac052a75054c07e0f0  research/free-
 38494c16eacae03b7d8836911847280c2f7cdc65479ae08037b585f8af6a8900  research/free-exploration/2026-12-26-boundary/interface_checks.txt
 934f0f140ea51d54ed1b6f9035904c577082e5d592a6d1922d1d4a580f30c611  research/free-exploration/2026-12-26-boundary/islands/CHARGE.md
 b39edc337134e596f004048e5ab8002ec3aafcede83286200c867da2945a2e81  research/free-exploration/2026-12-26-boundary/islands/INTEGRAL.md
-87da122cd25d57e1f58bb8e4a7e8181d5a7f41a5081ed4aa03657d519fd26096  research/free-exploration/2026-12-26-boundary/islands/KERNEL.md
+c06144f3dd1fcced68dc9f546ce7cfbaec613c6e522dcf8c5c426b3f886289f9  research/free-exploration/2026-12-26-boundary/islands/KERNEL.md
 8039df591f3492b559d2796babcacd4d802a3a69b3d1e092cb850d44592b6d73  research/free-exploration/2026-12-26-boundary/islands/MARKS.md
 bf6e6d9dab9ae2ee77b7282570b6a371e26670dab763eedc812715e1089f2eb6  research/free-exploration/2026-12-26-boundary/islands/ONE.md
 6308bad530d1d8dbd29a82afcb77e6f68bb71de963bd962fb0d38676f6141055  research/free-exploration/2026-12-26-boundary/islands/PORTS.md
@@ -738,8 +738,8 @@ f755c6c90e7c5c9e4a72b660f8e4e3073fd74016c560478e2570f0f7e37337d5  research/free-
 5c541320b5d8030ddaeab15889c3397d4552cb3b037bea8374185d3d6f52739b  research/free-exploration/2026-12-26-boundary/momentum/PAIR.md
 f0a9a272c5ff82b1382fb26e31feac20aed07b51b6ea6b459e3f5f3931c318de  research/free-exploration/2026-12-26-boundary/momentum/PIN.md
 b0d699a7e1ef48416ce7c30d9bbeac1743159c2d705e719a2756369934e20c76  research/free-exploration/2026-12-26-boundary/momentum/RANK.md
-5c2acf84272cd4f49782f1d377149ccac8c4e111111847398894d5fe9d256b01  research/free-exploration/2026-12-26-boundary/momentum/README.md
-dc47b05e117815fb806d14cb2e4d57ba33d235658cb2d3994330827a9a6311a8  research/free-exploration/2026-12-26-boundary/momentum/SCALAR.md
+4dcc1ec1f4e18731f6d0a5e195d0b097c508b5a5e57567f543ff5aaec87a7cdb  research/free-exploration/2026-12-26-boundary/momentum/README.md
+79f2c77185b2b6951f4a4e2471ca2a2a8762887f4cee9a9d36fb5e038ec33b99  research/free-exploration/2026-12-26-boundary/momentum/SCALAR.md
 bde5580904102b192f9790741dfbe8d948170f114c7401a52e6330cf18f5c4cc  research/free-exploration/2026-12-26-boundary/momentum/SMALL.md
 5851877f4cccdf50883996a53cc2587996be142aa4558f44e7db2f035a0e418a  research/free-exploration/2026-12-26-boundary/momentum/WEIGHT.md
 31c1fff349390e3bdc04ef7c2f3373809bca963c1a2bbf78a2158b38424f5eae  research/free-exploration/2026-12-26-boundary/momentum/ZERO.md
@@ -752,7 +752,7 @@ eba9c14adc692d33da468800120c44d113c91ba5e6c0cb5330dc7cd113bde622  research/free-
 a761f1d91bf99a7058bb22d9f92dcff8360132f166a07f297f5da89463f483dd  research/free-exploration/2026-12-26-boundary/neutral/CONE.md
 5e6fa07c70b73dc3f7061231da57a8d15c5ac530dfec27f1a9c4e3ad95737b03  research/free-exploration/2026-12-26-boundary/neutral/CONE_FINITE.md
 5606ca0373ac56bc5c9ebe66c65593c4f357b9d203c1248916a6be563893dfba  research/free-exploration/2026-12-26-boundary/neutral/CURRENT.md
-92c1e9acb12ff1bfe9eeb23a94e579dcd9803c7eb4d4024e83779ce3376fd46f  research/free-exploration/2026-12-26-boundary/neutral/FREQUENCY.md
+192c6b603aaf38b549316136d55e5698224880ba7f2045db84cdae4116eb2a79  research/free-exploration/2026-12-26-boundary/neutral/FREQUENCY.md
 a8e4581957a86dfa4ed4d90f0a75f31a1109352363edbcf7c29e322d9c3adfd6  research/free-exploration/2026-12-26-boundary/neutral/KUBO.md
 43b80f43408711cc3b8f8496298d2c59c3ef21d5627359007bd92199e20fbb01  research/free-exploration/2026-12-26-boundary/neutral/LOOPS.md
 233d10ad198b7cbe453c2b70bfef2e5e11f835b796bc0e2023d81aeaa81dbb16  research/free-exploration/2026-12-26-boundary/neutral/README.md
@@ -886,7 +886,7 @@ e8bef66f0db5a7971563a10ee2ab10557bb5739d6b0539ffad79d15dd2dd36bd  research/free-
 12c3101245457cf6eb0b4d75690876b17f9fd15fa991e7c164b9ecf094f0433c  research/free-exploration/2026-12-26-boundary/pole/sums.csv
 4d30fe9792479230e4f01ea938a37b1905ad8ff727135c9b0f8c1e1fd5a2f5ef  research/free-exploration/2026-12-26-boundary/pole/ten-failed.txt
 8a4ce15cab8dd016011dea13e63122bdaa5d168b17a2c79865cb96615a5c1410  research/free-exploration/2026-12-26-boundary/pole/timing.txt
-937b26ea2ff89bf61576a7535ac23f41b2ff4b69d44088eb6197d520e5ede59d  research/free-exploration/2026-12-26-boundary/pressure/ANGLE.md
+bac46678cc272e425ca389bcb02800b1906d3f4d5ea9a17f1269c89540cbe69c  research/free-exploration/2026-12-26-boundary/pressure/ANGLE.md
 cb655eb12cc950fcd077d64306cf7fa365e61281f5a3a5c857a6de66508693fe  research/free-exploration/2026-12-26-boundary/pressure/README.md
 f8b65ad3e365e5f4f56fcd9a3fae22c35ab3f3b927724a28276f27a089fd5248  research/free-exploration/2026-12-26-boundary/pressure/SECOND.md
 840e47070bff40790bc2bc7c2af03776cdc345cd75cb29f11fb1f577d83999a2  research/free-exploration/2026-12-26-boundary/pressure/audit.py

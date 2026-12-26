@@ -93,7 +93,7 @@ n\le n_*,\qquad b+b'\le B_*=2(\mu^2+v_k),\qquad b\ge\mu^2/n_* .
 
 ```math
 \frac{\lambda_{\min}}{\lambda_{\max}}
-\ge R=\min\left(\tfrac14,\
+\ge R=\min\left(\tfrac14,\,
 \frac{\mu^3}{\max_{\mu^2/n_*\le b\le B_*} A(n_*,b)(B_*-b)^2}\right).
 \tag{6}
 ```

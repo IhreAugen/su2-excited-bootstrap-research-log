@@ -35,7 +35,7 @@ K(t)=\mathbb E\sum_i E_i f(U_0)\, E_i f(U_t).
 可在复 Hilbert 空间用 $`\bar Z_s`$ 作测试。由 Plancherel，此不等式对所有测试权都成立，故逐频率几乎处处有
 
 ```math
-S_\perp(\omega)\ \ge\
+S_\perp(\omega)\ \ge\,
 \frac{|\int e^{i\omega t}g(t)K(t)dt|^2}
 {T m\left(v|g(0)|^2+\int (2|g'|^2+C|g|^2)dt\right)} .
 \tag{2}

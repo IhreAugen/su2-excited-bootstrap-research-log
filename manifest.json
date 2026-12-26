@@ -2065,8 +2065,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
-      "bytes": 12372,
-      "sha256": "18737127c73b4ad5f849962c0e0e47c67e41ed52c8b5c7fea16a5d4884d22afd"
+      "bytes": 12373,
+      "sha256": "b3a1adc9a15afb833b6432e3437dea7f554cbae76d7e59fce517bd0b9a16fb07"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/DISTINCT.md",
@@ -2105,18 +2105,18 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/WINDOWS.md",
-      "bytes": 8053,
-      "sha256": "a79cf9ae1732cc7830ee0aa87b90a1e91792d3b811d0409d65ea7f6b3ab64288"
+      "bytes": 8054,
+      "sha256": "d91b3780d41a9a669584a5b3b8ccad7d2b9c7c8b82dd0172b1236ccb978404a3"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/WIRES.md",
-      "bytes": 10946,
-      "sha256": "46bb056eb1dffa1c165b951d829e90865538895080ef2d82590a021f73180826"
+      "bytes": 10947,
+      "sha256": "2ec4f659e2351ef47e9a2d82c2695fb9a1a723ca703cf6546dcb44a7ceb15e59"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/bath/GAP.md",
-      "bytes": 5449,
-      "sha256": "301ea753182143837c8941b0dafe506aa8129748b25d42c59d15501b6c82710c"
+      "bytes": 5450,
+      "sha256": "ba06943a088eb36eaed3d79345d7dcf746b3fa6b7299e4e7e7d95c12245599b2"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/bath/LOCAL.md",
@@ -2720,8 +2720,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/cycles/TIME.md",
-      "bytes": 4073,
-      "sha256": "72629b4284e6f8de3099d3d9983422b04c2fe4048542f7851837e49ebc86fc98"
+      "bytes": 4074,
+      "sha256": "339963d6a580a2561142618767e9291df8c1279e002009d15318c8ffb9d9d390"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/cycles/TREE.md",
@@ -3555,8 +3555,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/islands/KERNEL.md",
-      "bytes": 8032,
-      "sha256": "87da122cd25d57e1f58bb8e4a7e8181d5a7f41a5081ed4aa03657d519fd26096"
+      "bytes": 8033,
+      "sha256": "c06144f3dd1fcced68dc9f546ce7cfbaec613c6e522dcf8c5c426b3f886289f9"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/islands/MARKS.md",
@@ -3700,13 +3700,13 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/momentum/README.md",
-      "bytes": 7509,
-      "sha256": "5c2acf84272cd4f49782f1d377149ccac8c4e111111847398894d5fe9d256b01"
+      "bytes": 7510,
+      "sha256": "4dcc1ec1f4e18731f6d0a5e195d0b097c508b5a5e57567f543ff5aaec87a7cdb"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/momentum/SCALAR.md",
-      "bytes": 6509,
-      "sha256": "dc47b05e117815fb806d14cb2e4d57ba33d235658cb2d3994330827a9a6311a8"
+      "bytes": 6497,
+      "sha256": "79f2c77185b2b6951f4a4e2471ca2a2a8762887f4cee9a9d36fb5e038ec33b99"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/momentum/SMALL.md",
@@ -3770,8 +3770,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/neutral/FREQUENCY.md",
-      "bytes": 5757,
-      "sha256": "92c1e9acb12ff1bfe9eeb23a94e579dcd9803c7eb4d4024e83779ce3376fd46f"
+      "bytes": 5758,
+      "sha256": "192c6b603aaf38b549316136d55e5698224880ba7f2045db84cdae4116eb2a79"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/neutral/KUBO.md",
@@ -4440,8 +4440,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/pressure/ANGLE.md",
-      "bytes": 7074,
-      "sha256": "937b26ea2ff89bf61576a7535ac23f41b2ff4b69d44088eb6197d520e5ede59d"
+      "bytes": 7075,
+      "sha256": "bac46678cc272e425ca389bcb02800b1906d3f4d5ea9a17f1269c89540cbe69c"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/pressure/README.md",

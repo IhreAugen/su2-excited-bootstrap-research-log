@@ -19,7 +19,7 @@ q_L=O(M^{1/2-\epsilon})\quad\text{对某个 }\epsilon\gt0 ,
 则有
 
 ```math
-\liminf_L m_L(r_L)\ \ge\
+\liminf_L m_L(r_L)\ \ge\,
 \tfrac14\liminf_L \delta_L(r_L).
 \tag{2}
 ```

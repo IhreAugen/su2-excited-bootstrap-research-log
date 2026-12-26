@@ -55,7 +55,13 @@ R=FF^*,\quad S=R^{1/2},\quad g\in\mathcal O.
 \tag{2}
 ```
 
-考虑 Hermitian 矩阵 $`X=\left(\begin{smallmatrix}0&F\\ F^*&0\end{smallmatrix}\right)`$。对任意两个 Hermitian 矩阵 $`X,Y`$ 先各自对角化，再对特征基交叠的模方求和。由 $`||s|-|t||\le |s-t|`$ 得 $`\||X|-|Y|\|_{\rm HS}\le\|X-Y\|_{\rm HS}`$。$`|X|`$ 的左上块就是 $`S`$，而 $`X`$ 的差分平方模为 $`F`$ 的两倍。沿局部坐标取差商即得 (2)，在零奇异值处也有弱导数。也可用光滑函数 $`(x^2+\varepsilon^2)^{1/2}`$ 保持同一 Lipschitz 常数，最后在一阶 Sobolev 空间取下半连续极限。
+考虑 Hermitian 矩阵
+
+```math
+X=\begin{pmatrix}0&F\\ F^*&0\end{pmatrix}.
+```
+
+对任意两个 Hermitian 矩阵 $`X,Y`$ 先各自对角化，再对特征基交叠的模方求和。由 $`||s|-|t||\le |s-t|`$ 得 $`\||X|-|Y|\|_{\rm HS}\le\|X-Y\|_{\rm HS}`$。$`|X|`$ 的左上块就是 $`S`$，而 $`X`$ 的差分平方模为 $`F`$ 的两倍。沿局部坐标取差商即得 (2)，在零奇异值处也有弱导数。也可用光滑函数 $`(x^2+\varepsilon^2)^{1/2}`$ 保持同一 Lipschitz 常数，最后在一阶 Sobolev 空间取下半连续极限。
 
 以标量隙用于 $`S`$ 的每个矩阵元，
 
