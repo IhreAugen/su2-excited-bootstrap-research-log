@@ -11,6 +11,8 @@
 | 对象 | 数值或适用范围 | 状态 |
 | --- | --- | --- |
 | 原格 $`r=1`$，单个半迹与其余边历史 | 最大相关 $`\le0.83507185`$ | [指定观测的界](../research/free-exploration/2026-12-26-boundary/neutral/README.md) |
+| 均匀一，不重边的 $`m`$ 边乘积与全部外部路径 | 固定窗内最大相关 $`O((1+\log m)/\sqrt m)`$ | [任意非线性轨迹观测](../research/free-exploration/2026-12-26-boundary/holonomy/README.md) |
+| 均匀一，$`L\ge58`$ 的最低单通量 | $`m_{100,L}\lt0.743L`$，与直线态的重叠平方在 $`(0,e^{-3L/200000}]`$ | [未归一直线的谱权](../research/free-exploration/2026-12-26-boundary/holonomy/WINDING.md)，能量是上界 |
 | 闭合面任意时空线性响应 | 有限格范数等于压力三取向 Hessian 的最大特征值。局域极限中几乎处处至多 $`P''(r)`$ | [有限盒和极限次序](../research/free-exploration/2026-12-26-boundary/diagonal/README.md)，指定耦合一的控制未完成 |
 | 原均匀一，任意非线性带顶点荷历史 | 不交两侧相关模至多 $`384/385`$，单腿端 $`192/193`$ | [共同转动](../research/free-exploration/2026-12-26-boundary/gauge/README.md)及[后窗带荷条件](../research/free-exploration/2026-12-26-boundary/gauge/WINDOWS.md) |
 | 隔层穿界面模至多一，其余所有面模至多 0.001 或 0.0013 | 物理隙下界分别为 0.22、0.05 | [全格估计](../research/free-exploration/2026-12-26-boundary/stack/README.md)与[参数记录](../research/free-exploration/2026-12-26-boundary/stack/budget.txt) |

@@ -1,0 +1,17 @@
+L 6 degree 12 second 50 overlaps [(1, 28), (2, 4), (3, 16), (4, 2)]
+L 7 degree 12 second 50 overlaps [(1, 28), (2, 4), (3, 16), (4, 2)]
+L 8 degree 12 second 50 overlaps [(1, 28), (2, 4), (3, 16), (4, 2)]
+L 9 degree 12 second 50 overlaps [(1, 28), (2, 4), (3, 16), (4, 2)]
+shared 0 probability 1/169
+shared 1 probability 2/325
+shared 2 probability 1/156
+shared 3 probability 2/299
+shared 4 probability 1/143
+shared 5 probability 2/273
+shared 6 probability 1/130
+shared 7 probability 2/247
+shared 8 probability 1/117
+shared 9 probability 2/221
+shared 10 probability 1/104
+shared 11 probability 2/195
+shared 12 probability 1/91

@@ -44,6 +44,7 @@ CHECKS = {
     'exterior': 'legs layout channel_check:channel sides odd audit connector belt belt_audit:belt-audit forest ribbon',
     'curtain': ('budget check charge invariant walks price partners two_charges '
                 'all_sides many incidence'),
+    'holonomy': 'budget winding jets rails selector',
     'diagonal': 'axis geometry constants',
     'gauge': 'budget verify mixed',
     'stack': 'budget geometry algebra crosscheck',

@@ -1,0 +1,7 @@
+periodic incidence L=6..96 checked
+L 6 gauge and center checks 4 local derivative sums 156
+L 7 gauge and center checks 4 local derivative sums 156
+L 12 gauge and center checks 4 local derivative sums 156
+L 31 gauge and center checks 4 local derivative sums 156
+L 58 gauge and center checks 4 local derivative sums 156
+L 61 gauge and center checks 4 local derivative sums 156

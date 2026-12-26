@@ -115,7 +115,7 @@ python3 -O -B -S "$D/verify.py" --full
 ```sh
 D=research/free-exploration/2026-12-26-boundary
 export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-python3 -BOS "$D/replay.py" --only curtain stack gauge diagonal pole
+python3 -BOS "$D/replay.py" --only curtain stack gauge diagonal holonomy pole
 python3 -BOS "$D/replay.py"
 python3 -BO "$D/replay.py" --full --numerical
 ```
@@ -125,6 +125,8 @@ python3 -BO "$D/replay.py" --full --numerical
 * 十二阶纯 Python 体压力三路重建用 `python3 -BOS "$D/replay.py" --only bulk --bulk`。
 * [十四阶体压力](research/free-exploration/2026-12-26-boundary/bulk/FOURTEEN.md)、[直绕行线](research/free-exploration/2026-12-26-boundary/string/README.md)与[标量和位置极点](research/free-exploration/2026-12-26-boundary/pole/README.md)的 C++17 / GMP 重算单列。常规复跑不会从零展开全部 7,001 个频率输入。
 * [路径实验](research/free-exploration/2026-12-26-boundary/paths/README.md)附种子、生成方法、批次统计与误差限制。已保存的样本不能用于证明最大相关上界。
+
+[长圈和真实通量谱权](research/free-exploration/2026-12-26-boundary/holonomy/CHECKS.md)用 `python3 -BOS "$D/replay.py" --only holonomy` 比较有理系数、混合导数、共同噪声、周期图与变形绕行线。局部导数的有限差分为浮点诊断。
 
 [闭合面的压力归约](research/free-exploration/2026-12-26-boundary/diagonal/CHECKS.md)用 `python3 -BOS "$D/replay.py" --only diagonal` 复核层权重、对角固定缝、错误单侧公式及角度常数。
 

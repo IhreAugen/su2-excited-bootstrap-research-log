@@ -8,6 +8,8 @@
 
 [跨界检验](research/2026-12-26-boundary.md)在 $`r=1`$ 取得两类结果。原格的单面半迹对其余链路完整历史的最大相关至多 0.83507185。仅保留穿界方格时，任意大小的四度切面有 0.85 的物理隙下界。[四边接触](research/free-exploration/2026-12-26-boundary/curtain/ALL_SIDES.md)已对位置求和，另有[任意多点的时空指数界](research/free-exploration/2026-12-26-boundary/curtain/TILT.md)。把多点接回三维展开时仍需[总费用条件](research/free-exploration/2026-12-26-boundary/curtain/MANY.md)。原均匀模型的所有磁项同时打开时，尚无足以覆盖全谱的估计。
 
+在原均匀格 $`r=1`$，已把[整条长圈轨迹](research/free-exploration/2026-12-26-boundary/holonomy/README.md)与外部所有边的完整历史分开，固定窗长时最大相关随圈长趋零。短时演化还给出[低能谱权的指数上界](research/free-exploration/2026-12-26-boundary/holonomy/SPECTRUM.md)。[变形绕行线](research/free-exploration/2026-12-26-boundary/holonomy/WINDING.md)说明直线探针在单通量最低态上的重叠平方虽严格为正，却随周长指数趋零。下一步要控制短圈及大量重叠支撑，并使时间衰减估计覆盖整个中性空间和单通量谱底。
+
 [闭合基本面的虚时间响应](research/free-exploration/2026-12-26-boundary/diagonal/README.md)在有限周期格恰由一个三阶矩阵的最大特征值给出。在真空局域极限里，只需控制均匀压力的对称二阶差商。凸性已给出几乎所有正耦合上的线性响应界。下一步要检查 $`r=1`$ 这一点，并处理有限体积才可见的长波模和非线性闭圈。
 
 [共同规范转动](research/free-exploration/2026-12-26-boundary/gauge/README.md)对全部面取一的原模型给出任意非线性带荷历史的相关上界 $`384/385`$。整体中性、只转动后一个时间窗时带荷，也有[时间间隔依赖的严格余量](research/free-exploration/2026-12-26-boundary/gauge/WINDOWS.md)。目前完全不随转动变化的闭圈历史仍可能承载慢模。

@@ -88,6 +88,10 @@
 
 [共同 Brownian 转动](research/free-exploration/2026-12-26-boundary/gauge/ROTATION.md)保留全部外部与夹角路径，再用[带噪观测](research/free-exploration/2026-12-26-boundary/gauge/CHANNEL.md)估计二分角和单边条件方差。由此去掉带顶点荷观测在同侧跨时刻相乘的限制。整体中性时，后窗单一自旋可用基本表示的估计。不同自旋相消使同一估计失效，改用[热核倒数积分](research/free-exploration/2026-12-26-boundary/gauge/mixed.txt)，另有[独立浮点积分](research/free-exploration/2026-12-26-boundary/gauge/independent.txt)。
 
+### 2026-12-26　原格长圈和通量最低态的可见度
+
+[连续观测](research/free-exploration/2026-12-26-boundary/holonomy/FILTER.md)需要同时保留混合导数及前缀和观测共用的噪声，省掉任一项的版本都在[有理例子](research/free-exploration/2026-12-26-boundary/holonomy/jets.txt)中失败。多个字逐条按轨迹条件化，避免重复支付圈数。另从[短时间桥](research/free-exploration/2026-12-26-boundary/holonomy/BRIDGE.md)着手估计整个低能谱权，和[变形后能量](research/free-exploration/2026-12-26-boundary/holonomy/WINDING.md)比较。固定参数时首次能证明低于 $`0.743L`$ 的周长为 58。直线探针读出的最低态权重指数消失，故不能假设它有体积无关的正重叠下界。
+
 ### 2026-12-26　对角反射和闭合面的线性响应
 
 [分层的两侧权重](research/free-exploration/2026-12-26-boundary/diagonal/AXIS.md)保留了各取向的交叉项。只用一侧权重时有 [2198 个整数反例](research/free-exploration/2026-12-26-boundary/diagonal/CHECKS.md)。普通环面上的对角平面不分隔空间，改用[双覆盖上的反射](research/free-exploration/2026-12-26-boundary/diagonal/MIRROR.md)证明压力密度比较。[在局域极限中求导](research/free-exploration/2026-12-26-boundary/diagonal/LIMIT.md)给出几乎所有正耦合处的线性控制。有限盒 Hessian 的一致有界性仍待证。
