@@ -1,0 +1,3 @@
+basis labels after four-cycle selection 146
+field/angle insertions 50 component comparisons 7300
+independent recurrence, commuting cancellation, scalar, singleton, angle OK

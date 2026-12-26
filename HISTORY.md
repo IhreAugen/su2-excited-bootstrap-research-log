@@ -79,3 +79,7 @@
 将正矩阵逆按简单路径展开，对所有位置求和。分开保留共同方格和两根动能后，三度双荷费用从 0.74 提到 0.92。普通位置的首次区间放大失败，改用二阶导数控制。四边版剩余 0.008475 的积分余量。[数值积分](research/free-exploration/2026-12-26-boundary/curtain/quadrature.txt)另比较粗核、证明所用核和原核。
 
 多点采用张量积中同时去真空投影的切口来保时间指数，再以小复源控制最远两点的协方差。指数可以与阶数无关，前因子仍增长。重数为二且接触稀疏时，已容许同层多个开边和整张平行面。[分拆测试](research/free-exploration/2026-12-26-boundary/curtain/incidence.py)修正了初版置换循环的错误计数。三维均匀模型在 $`r=1`$ 的全谱结论未变。
+
+### 2026-12-26　穿界层之间的全部磁面
+
+[分层全格](research/free-exploration/2026-12-26-boundary/stack/README.md)在给定横档角速度下使用两端确定的移动坐标。局部对数方程不再限制插入次数，控制两个角速度导数后恢复端态关联。单个偶激发接收四奇输入时，首次估价少计了四个可能的输出位置，修正为[两部分之和](research/free-exploration/2026-12-26-boundary/stack/EXPONENTIAL.md)。对隔层穿界面取一、其余面取 0.001 的模型，物理隙下界 0.22 通过，0.25 的同半径试算失败。[检查与失败记录](research/free-exploration/2026-12-26-boundary/stack/CHECKS.md)保留可复算的不等式和对照。

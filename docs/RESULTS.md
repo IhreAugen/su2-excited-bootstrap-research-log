@@ -11,6 +11,7 @@
 | 对象 | 数值或适用范围 | 状态 |
 | --- | --- | --- |
 | 原格 $`r=1`$，单个半迹与其余边历史 | 最大相关 $`\le0.83507185`$ | [指定观测的界](../research/free-exploration/2026-12-26-boundary/neutral/README.md) |
+| 隔层穿界面模至多一，其余所有面模至多 0.001 或 0.0013 | 物理隙下界分别为 0.22、0.05 | [全格估计](../research/free-exploration/2026-12-26-boundary/stack/README.md)与[参数记录](../research/free-exploration/2026-12-26-boundary/stack/budget.txt) |
 | 同一层多点连通量 | $`(1000m)^m e^{-(U+S)/25}2^{-d/3}`$ | [变量和时间](../research/free-exploration/2026-12-26-boundary/curtain/CONTACTS.md)与[空间指数](../research/free-exploration/2026-12-26-boundary/curtain/TILT.md) |
 | 两根横档同时带荷，度数至多三 | 至少 0.92 | [共同面 Schur 比较](../research/free-exploration/2026-12-26-boundary/curtain/TWO_CHARGES.md) |
 | 三维原格部分支撑 | 双标记和 $`\le 10^{14}(100/101)^{D+1}e^{-t/1000}`$ | [随接触数变化的预算](../research/free-exploration/2026-12-26-boundary/curtain/MANY.md)，每面插入两次 |

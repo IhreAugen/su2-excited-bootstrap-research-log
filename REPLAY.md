@@ -115,15 +115,17 @@ python3 -O -B -S "$D/verify.py" --full
 ```sh
 D=research/free-exploration/2026-12-26-boundary
 export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
-python3 -BOS "$D/replay.py" --only curtain pole
+python3 -BOS "$D/replay.py" --only curtain stack pole
 python3 -BOS "$D/replay.py"
 python3 -BO "$D/replay.py" --full --numerical
 ```
 
-前两条使用标准库。第一条只查穿界层和低带，第二条扩大到各模块保存的有限检查。第三条另重建六阶响应、开曲面与位置表，复算数值诊断，编译 C++17 路径测试并检查样本，默认不重跑长链。浮点文本比较可能随平台变化。本次环境为 macOS arm64，Python 3.13.8、NumPy 2.4.6、SciPy 1.17.1、mpmath 和 Apple clang++。长计算入口如下。
+前两条使用标准库。第一条只查穿界层、分层全格和低带，第二条扩大到各模块保存的有限检查。第三条另重建六阶响应、开曲面与位置表，复算数值诊断，编译 C++17 路径测试并检查样本，默认不重跑长链。浮点文本比较可能随平台变化。本次环境为 macOS arm64，Python 3.13.8、NumPy 2.4.6、SciPy 1.17.1、mpmath 和 Apple clang++。长计算入口如下。
 
 * 十二阶纯 Python 体压力三路重建用 `python3 -BOS "$D/replay.py" --only bulk --bulk`。
 * [十四阶体压力](research/free-exploration/2026-12-26-boundary/bulk/FOURTEEN.md)、[直绕行线](research/free-exploration/2026-12-26-boundary/string/README.md)与[标量和位置极点](research/free-exploration/2026-12-26-boundary/pole/README.md)的 C++17 / GMP 重算单列。常规复跑不会从零展开全部 7,001 个频率输入。
 * [路径实验](research/free-exploration/2026-12-26-boundary/paths/README.md)附种子、生成方法、批次统计与误差限制。已保存的样本不能用于证明最大相关上界。
+
+[分层全格](research/free-exploration/2026-12-26-boundary/stack/CHECKS.md)单独运行 `python3 -BOS "$D/replay.py" --only stack`。包含 960 种平面配对、张量系数交叉测试、角响应和末端有理不等式。
 
 多点更新可单独运行 `python3 -BO "$D/replay.py" --only curtain --numerical`。[两类有理区间计算](research/free-exploration/2026-12-26-boundary/curtain/ALL_SIDES.md)、[多接触常数](research/free-exploration/2026-12-26-boundary/curtain/many.txt)与[分拆枚举](research/free-exploration/2026-12-26-boundary/curtain/incidence.txt)均用标准库。[有限网格对照](research/free-exploration/2026-12-26-boundary/curtain/quadrature.py)使用 NumPy。

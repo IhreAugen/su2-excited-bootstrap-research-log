@@ -1,0 +1,8 @@
+tangent coordinate tests 5625
+four-leg model, two rotation sites 0 0 degree one zero, degree two -2673202176/73439775749
+four-leg model, two rotation sites 0 1 degree one zero, degree two -18662400/492884401
+verified rounded supersolutions 1/2000 3/10 H <= 533/12500
+verified rounded supersolutions 17/20000 1/4 H <= 117/2500
+verified rounded supersolutions 1/1000 11/50 H <= 13/250
+verified rounded supersolutions 1/800 1/10 H <= 13/250
+verified rounded supersolutions 13/10000 1/20 H <= 169/3125

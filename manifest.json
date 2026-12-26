@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 9438,
-      "sha256": "c59f972c2ea162c2f6b57d1ab787642770f1ec6e47855f491faf50f06aa26d2b"
+      "bytes": 10157,
+      "sha256": "5aa11c1b11eae61ae54a1c5bf538a1e8e126262c19620eab4ba01b7d9491d7e8"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 5259,
-      "sha256": "65d89faa694da94f365a6df7b1c0891e8ce23771d552ea201e7dfa695c04b03e"
+      "bytes": 5358,
+      "sha256": "2287fab0490c9a845aea8ab9355b9f8d5f2c661350b0b673d866c181dc35321a"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 8876,
-      "sha256": "238231514298f2b120d85cf8783d0556659997329772c16e843de0443c844c58"
+      "bytes": 9126,
+      "sha256": "6c8151db7c79b274d5dfa0beee9ad83145d5442c24f5990c16539696ed07409d"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 12781,
-      "sha256": "c238dde5c854c92787ded00b8d648580c6390931ba5346fd653ab764d19e7a87"
+      "bytes": 13148,
+      "sha256": "d560c85dd8d9cfaf04c94e89964df80ad49dbf7ca5be36eb5d08061e17e8f3e8"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 9810,
-      "sha256": "2dab0449c387177e77ccf4d8c602748b16eb64fd3091c8a5fc19fa7cdf56c8e1"
+      "bytes": 10257,
+      "sha256": "6c288366b422128f3d25a3457331fd60bf5f37d01575de818d1bd760bd70628e"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 9226,
-      "sha256": "88239ab796c9c624dff616de24fee9ac4799b96d76af26e96f18d5355ee403e0"
+      "bytes": 9508,
+      "sha256": "ae3eae3223f9c6a115b495bcf61a18a3e8a682bccdfd1b0361dfbab9d2ebd88d"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -2060,8 +2060,8 @@
     },
     {
       "path": "research/2026-12-26-boundary.md",
-      "bytes": 9474,
-      "sha256": "d1bffa61504eec63e6eb7e73e9f4f1f3304009f042373d81fd4ed885646caad9"
+      "bytes": 10627,
+      "sha256": "26fdd3d14dfd24088ca8881763f5a479d9dbb16c9409868b6c7845172bffc74a"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
@@ -4650,8 +4650,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/replay.py",
-      "bytes": 9138,
-      "sha256": "3387055202a880837b5b4b8ec39dfb03f094c3e4898bbec7dd1d65b17eeac5b1"
+      "bytes": 9189,
+      "sha256": "e2379b5247d5bd17917ff4596ef1e12f3b2f50d6c182176a2d94d2d388f942b0"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/seams/CONDITIONAL.md",
@@ -5427,6 +5427,76 @@
       "path": "research/free-exploration/2026-12-26-boundary/curtain/two_charges.txt",
       "bytes": 402,
       "sha256": "75b109387b4009a30af0316e490295e9f071c6f2c71d9f243034da8288281ae7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/ANGLES.md",
+      "bytes": 6919,
+      "sha256": "44db1c47a86fa7f29d8d4a99865390de1da21a62c71ac0305b40a3a7b18669c2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/CHECKS.md",
+      "bytes": 2854,
+      "sha256": "e806fe10b43fb5e50c483da3c28a2d0048dbcdee877f80ae6d4241713c095471"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/COORDINATES.md",
+      "bytes": 5936,
+      "sha256": "867ca6c4ecae32cef12a4db3469df233a7e9738df2baaa684ca8e50396f4fdf8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/EXPONENTIAL.md",
+      "bytes": 8094,
+      "sha256": "223907767c9932562666f0e883c6cbe7065471234c3c6da829f5bf31dc93f1ef"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/README.md",
+      "bytes": 4375,
+      "sha256": "943aae46c9a7940a1245eb187149fa951f7bfdd74f61788763782400ae18ea0d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/TRANSFER.md",
+      "bytes": 8194,
+      "sha256": "fb408dc1000ce06025e2343b4492e9e3903600fb45d65654f2bec76f078a6a81"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/algebra.py",
+      "bytes": 4625,
+      "sha256": "83ef59d5a0e5a63d43450239108914de7d419902ced1084aff77c25ccad02128"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/algebra.txt",
+      "bytes": 173,
+      "sha256": "3ec82aa4fa07afda54b65ac0e787337f139649964909ce9739587920ffeb52de"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/budget.py",
+      "bytes": 3241,
+      "sha256": "d070b336be824639612bd84e70147586181d19016c02a59be70416e5a0b3e0b3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/budget.txt",
+      "bytes": 2600,
+      "sha256": "f25205b3c95e3c1e8768a375dbfb94ce61e4ea8218e2ff6c9f46d44c21d5a514"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/crosscheck.py",
+      "bytes": 5949,
+      "sha256": "b91354e22405ded4c3c1e68f14f1c4a7f64f8f95beef68b7de1375d5bf8b72cd"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/crosscheck.txt",
+      "bytes": 498,
+      "sha256": "4ac3a4bdc72a59b3d76c7a357ba5a63a39528e0f79d399525c36610357c875b0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/geometry.py",
+      "bytes": 3618,
+      "sha256": "cd8f083a73ec718b38a6b2af23cf8754939648e4b84797c997f1598839598e6c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/stack/geometry.txt",
+      "bytes": 394,
+      "sha256": "59d0a8bec8a5b5dbaae00d8414851953de219eae113073c8eef82e937fd441b0"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

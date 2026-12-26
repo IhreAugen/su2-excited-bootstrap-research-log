@@ -1,0 +1,5 @@
+6 x 6 x 6 oriented pairings 65 checked faces 42120 max incidence & multiplicity 6 2
+6 x 6 x 7 oriented pairings 127 checked faces 96012 max incidence & multiplicity 6 2
+6 x 6 x 8 oriented pairings 257 checked faces 222048 max incidence & multiplicity 6 2
+6 x 6 x 9 oriented pairings 511 checked faces 496692 max incidence & multiplicity 6 2
+height four full matching ruled out by parallel bond
