@@ -1,0 +1,11 @@
+R 5/4 Gram 4/5 mu 27 skew 100 alpha 4/31 penalty 555
+P(4/5)/(4/5) >= 0.06589032851588575 curvature mass <= 0.38902435148411424
+S 2 residual >= 4/34441 excluded length < 39/200
+S 4 residual >= 4/68851 excluded length < 39/400
+S 5 residual >= 1/21514 excluded length < 39/500
+S 10 residual >= 4/172081 excluded length < 39/1000
+S 20 residual >= 4/344131 excluded length < 39/2000
+S 40 residual >= 4/688231 excluded length < 39/4000
+S 100 residual >= 4/1720531 excluded length < 39/10000
+short interval: loss at S=100 4/1720531 excluded length <= 1/100
+zero coupling, single orientation or all, norm 1/6

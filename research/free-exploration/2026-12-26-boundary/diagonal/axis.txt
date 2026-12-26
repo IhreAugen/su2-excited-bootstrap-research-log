@@ -1,0 +1,11 @@
+axial length 3 checked 64
+axial length 4 checked 256
+axial length 5 checked 1024
+axial length 6 checked 4096
+axial length 7 checked 16384
+failed one-sided comparisons 2198 first (3, [0, 0, 1], [1, 1, 0], 440, 85184000, 43366400, 7317470160)
+slab length 4 nonconstant patterns 14
+slab length 6 nonconstant patterns 62
+slab length 8 nonconstant patterns 254
+slab length 10 nonconstant patterns 1022
+corner choices 216 pair averages 81

@@ -8,6 +8,8 @@
 
 [跨界检验](research/2026-12-26-boundary.md)在 $`r=1`$ 取得两类结果。原格的单面半迹对其余链路完整历史的最大相关至多 0.83507185。仅保留穿界方格时，任意大小的四度切面有 0.85 的物理隙下界。[四边接触](research/free-exploration/2026-12-26-boundary/curtain/ALL_SIDES.md)已对位置求和，另有[任意多点的时空指数界](research/free-exploration/2026-12-26-boundary/curtain/TILT.md)。把多点接回三维展开时仍需[总费用条件](research/free-exploration/2026-12-26-boundary/curtain/MANY.md)。原均匀模型的所有磁项同时打开时，尚无足以覆盖全谱的估计。
 
+[闭合基本面的虚时间响应](research/free-exploration/2026-12-26-boundary/diagonal/README.md)在有限周期格恰由一个三阶矩阵的最大特征值给出。在真空局域极限里，只需控制均匀压力的对称二阶差商。凸性已给出几乎所有正耦合上的线性响应界。下一步要检查 $`r=1`$ 这一点，并处理有限体积才可见的长波模和非线性闭圈。
+
 [共同规范转动](research/free-exploration/2026-12-26-boundary/gauge/README.md)对全部面取一的原模型给出任意非线性带荷历史的相关上界 $`384/385`$。整体中性、只转动后一个时间窗时带荷，也有[时间间隔依赖的严格余量](research/free-exploration/2026-12-26-boundary/gauge/WINDOWS.md)。目前完全不随转动变化的闭圈历史仍可能承载慢模。
 
 [平面配对](research/free-exploration/2026-12-26-boundary/stack/README.md)把所有剩余磁面同时加回。选中层之间的穿界面可取一，其他面取 0.001 时物理隙一致下界为 0.22，取 0.0013 时为 0.05。证明允许共享私边和重合端点。当前[半径条件](research/free-exploration/2026-12-26-boundary/stack/CHECKS.md)本身要求剩余强度小于 0.003。

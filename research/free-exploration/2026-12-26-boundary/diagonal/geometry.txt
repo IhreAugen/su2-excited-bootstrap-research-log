@@ -1,0 +1,8 @@
+M 3 volume 108 marked 216 cuts 12 crossing checks 432 one-side checks 3456
+M 4 volume 192 marked 384 cuts 16 crossing checks 768 one-side checks 8448
+M 5 volume 300 marked 600 cuts 20 crossing checks 1200 one-side checks 16800
+M 6 volume 432 marked 864 cuts 24 crossing checks 1728 one-side checks 29376
+ordinary 6 fixed diagonal removed: one component of 30
+ordinary 7 fixed diagonal removed: one component of 42
+ordinary 8 fixed diagonal removed: one component of 56
+ordinary 9 fixed diagonal removed: one component of 72
