@@ -94,3 +94,16 @@ python3 -O -B -S research/free-exploration/2026-12-25-local-gap/replay.py
 新入口先运行 [recheck.py](research/free-exploration/2026-12-25-local-gap/recheck.py)，再比较原版 verify.py 的输出、交接时精确 JSON 的摘要和[本次分数](research/free-exploration/2026-12-25-local-gap/check.json)。它另核对[原预算](research/free-exploration/2026-12-25-local-gap/results.txt)、[局域积分](research/free-exploration/2026-12-25-local-gap/cluster-results.txt)、[负对照](research/free-exploration/2026-12-25-local-gap/audit-results.txt)及[已有几何枚举](research/free-exploration/2026-12-25-local-gap/geometry.json)。单独执行 recheck.py 可向标准输出重建 check.json。失败初稿的浮点输出只作历史对照，程序不读取。
 
 本次在 Python 3.13.8、macOS arm64 上运行，[核心模式](logs/2026-12-25/core.json)通过 7 项，[完整模式](logs/2026-12-25/full.json)通过 9 项，含历史重放 20 项。上述新入口单独执行，见[审查记录](research/2026-12-25-local-gap.md)。
+
+## 2026-12-26　六阶、双面块和虚时间估计
+
+```sh
+D=research/free-exploration/2026-12-26-gap
+python3 -O -B -S "$D/verify.py"
+python3 -O -B -S "$D/crosscheck.py"
+python3 -O -B -S "$D/verify.py" --full
+```
+
+[快速模式](research/free-exploration/2026-12-26-gap/results.txt)重算四阶并读入六阶账本。[完整模式](research/free-exploration/2026-12-26-gap/full.txt)重新构造 8365 条记录并比较分数，耗时数分钟。两份日志后面均附第二条命令的输出。程序从同级 12 月 25 日模块导入几何定义。两项预期失败的耦合点和一个盒估计失败保留在日志中。详见[研究记录](research/2026-12-26-gap.md)。
+
+另跑[原核心模式](logs/2026-12-26/core.json)、[原完整模式](logs/2026-12-26/full.json)及 12 月 25 日入口。Python 3.13.8，macOS arm64。上述新命令单独运行。

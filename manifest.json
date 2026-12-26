@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 6071,
-      "sha256": "8bde0eeb2debbafd7d23e97a9741fa174c1e107f31518c82903af1a5305f2c86"
+      "bytes": 6734,
+      "sha256": "7f2fd5b6c128e2b49e45889891cb5ee7e8aa959e17126f34e0732438405059c0"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 4042,
-      "sha256": "010149265ca77d2f63be9df3eccc15d6cc689520aaf9ec11c768866f745d86f9"
+      "bytes": 4587,
+      "sha256": "613a3f61e4a5e2735b8ba7948e057be6e6cf58ece7c38907200413aa17950986"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 5998,
-      "sha256": "7b40adf5df8c4582196bc49e291557cc47c01d9083ae58c4a4b9daabfb7f3b2d"
+      "bytes": 6865,
+      "sha256": "deb459f568dc4cb2772151f4f5e3f5595b841eca31289ada0f62da32bc222947"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 10548,
-      "sha256": "0cc7ccc7d2c7bfa8f4f1dbdafdaefe87cf5f37c728421235bf9e8cce80a65418"
+      "bytes": 11553,
+      "sha256": "9dcaad12e848ea9d759a756b4d46421e351b9296ff7ef7aa95b013c3826542ce"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 6291,
-      "sha256": "a8303d3a6255c151b90aceef9609b80bc14b9e82d32ff64c427d4e82be2dc3f7"
+      "bytes": 7331,
+      "sha256": "4f4e7071bb540c6d9c07d015687146b2a934a3ddea2194f0406272aad63c6c65"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 6623,
-      "sha256": "6d1ea3e70183fa2c2b5465293ae93b4a652933e87cbd8ca0b691acd80a8de9c6"
+      "bytes": 7542,
+      "sha256": "bac6c093f01a9b9d81a68f8d39fc4ae8e4ca604836fa3c6d377eb6387382eae7"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -1982,8 +1982,83 @@
       "path": "research/free-exploration/2026-12-25-local-gap/verify.py",
       "bytes": 6490,
       "sha256": "56932ede77d7c3643e50b523c9d7de74e5f290f1368c2420eac53490bc151bd6"
+    },
+    {
+      "path": "logs/2026-12-26/core.json",
+      "bytes": 1944,
+      "sha256": "8ae3aead6d5fbd1015b7e9462ea3d920c835d4ac6b1ee85e4c7917ca8ec2f6ad"
+    },
+    {
+      "path": "logs/2026-12-26/full.json",
+      "bytes": 5714,
+      "sha256": "b8e664ba69c7f67c92b96fe9b3030c2b3560f99d55271321c4a94686297cc8d9"
+    },
+    {
+      "path": "research/2026-12-26-gap.md",
+      "bytes": 5507,
+      "sha256": "32a3f5a79a86a7d95c900461fdf3177e5c5aeb76e94eca1814566ec232d0699d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/DRIFT.md",
+      "bytes": 10162,
+      "sha256": "3ddf40d4f50053307295c693e7b145069b8d00125632b5ef447ce695ecfd3374"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/TILES.md",
+      "bytes": 11699,
+      "sha256": "ca6612d1ffb82bf8f0d8a582b310eacb8d32b335feee74a2d42a5cbcad74ed1d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/TIME.md",
+      "bytes": 9393,
+      "sha256": "f03a907e7336919ff8976630ae99a48b32e5ca882c51a287f0fe2da00eef376a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/clusters.py",
+      "bytes": 5224,
+      "sha256": "35ec3b30ad24d9307818fbd1561903a274b720768fd72a054bddf8a935874eed"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/clusters.txt",
+      "bytes": 1123787,
+      "sha256": "14507657db0a62e7ca56486357ed857167532178905feeebebf3f9a0f1559343"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/crosscheck.py",
+      "bytes": 4084,
+      "sha256": "b498db07f2acf002540bc1371baa7f9d798097230d95bf7485ce29d3c189da63"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/full.txt",
+      "bytes": 2614,
+      "sha256": "5b9873970b00c5324549e938ed9ef2210f1f195f67df4c337c1bd46cdbcd22c0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/pair.csv",
+      "bytes": 9985,
+      "sha256": "6060822ef23a55bee2541119aa404ff9acf6ce5f81f061cb2f6b245068798607"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/pair.py",
+      "bytes": 2368,
+      "sha256": "bc11e7bd796d203c6c3ad1a9fb25bc31c4a74998b0e53b40c3fc851a38d9da48"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/results.txt",
+      "bytes": 2613,
+      "sha256": "166c8ffc419b07f50880af629b6957fbb83ba3d49f6815d9e10a16e55996b002"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/trace_algebra.py",
+      "bytes": 4091,
+      "sha256": "91b677bf5d66622aa9358cafbbc481a46a52b93b52f2279ef77d191f2beedbac"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-gap/verify.py",
+      "bytes": 7279,
+      "sha256": "67b5f1992523eeb02fe5c26acce15440758fe7b479fe9608b19d188b43b4e566"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
-  "updated_date": "2026-12-25"
+  "updated_date": "2026-12-26"
 }

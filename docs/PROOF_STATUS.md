@@ -4,6 +4,16 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-26　去掉低能带秩输入
+
+| 项目 | 当前状态 |
+| --- | --- |
+| [均匀模型六阶下界与必要条件](../research/free-exploration/2026-12-26-gap/DRIFT.md) | 解析证明稿加有限有理计算。依赖旧顶点范数、返回引理及局域谱测度传递。到 $`r=2/9`$，不依赖第一带态数。小漂移条件必要求 $`r\lt13/40`$。 |
+| [有限体积热核比较](../research/free-exploration/2026-12-26-gap/TIME.md) | 任意正参数。体积增大时此下界趋零。 |
+| [时空条件方差](../research/free-exploration/2026-12-26-gap/TIME.md) | 局部假设推出全谱下界的条件证明。大参数未验证该假设。 |
+| [开块和非均匀全格](../research/free-exploration/2026-12-26-gap/TILES.md) | 角向单态、带荷谱及跨块小扰动均纳入。均匀大参数超出范围。 |
+| [有限核验](../research/free-exploration/2026-12-26-gap/full.txt) | 六阶账本重建、环面枚举、双面区间与投影常数。独立行列式和四元数检查不替代分析证明。 |
+
 ## 2026-12-25 局域奇矩和消元
 
 [审查与反例](../research/2026-12-25-local-gap.md) · [修订稿](../research/free-exploration/2026-12-25-local-gap/PROOF.md) · [独立分数复核](../research/free-exploration/2026-12-25-local-gap/check.json)

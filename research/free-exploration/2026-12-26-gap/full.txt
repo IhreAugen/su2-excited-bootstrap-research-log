@@ -1,0 +1,42 @@
+order 1 rooted sets 1 cost 4/3 <= 4/3
+order 2 rooted sets 12 cost 161/117 <= 161/117
+order 3 rooted sets 158 cost 120187167239832487/46068750000000000 <= 2609/1000
+order 4 rooted sets 2148 cost 32346496322667939345318168689/5543742647805862500000000000 <= 1167/200
+order 5 rooted sets 29685 cost 109470652244256614192723847402758239045696493/7717207773505431418731560346300000000000000 <= 7093/500
+order 6 rooted sets 414790 cost 26617054036621197195055010493559026048477675109275397526633777415757/730086456682678266576851876405680799994135472370534400000000000000 <= 1823/50
+regenerated coefficients through 6 using 8365 records
+direct torus counts 6 [1, 12, 158, 2148, 29685, 414780]
+direct torus counts 7 [1, 12, 158, 2148, 29685, 414790]
+uniform r<= 1/5 b= 37/100 gap>= 39/50 partial= 65591363/182812500 margin= 21322835509/213890625000000
+uniform r<= 21/100 b= 203/500 gap>= 141/250 partial= 250324924970169/650000000000000 margin= 23385652344637569/169000000000000000000
+uniform r<= 11/50 b= 23/50 gap>= 6/25 partial= 37735176922531/91406250000000 margin= 4926311394312049/213890625000000000000
+uniform r<= 2/9 b= 491/1000 gap>= 27/500 partial= 362008391/863591625 margin= 1965425141/269440587000000
+FAIL (expected): degree-six budget 223/1000 C= 3428272847075781260639640599/13689000000000000000000000000 > 1/4
+FAIL (expected): degree-six budget 1/4 C= 14892483931991/56070144000000 > 1/4
+pair cover 200 N 32 scale 128 worst ['0', '1/2', '-1/128', '287/128', '287/128', '31/64', '81/64']
+pair point 0 gap>= 71/32
+pair point 1 gap>= 299/128
+pair point 4 gap>= 215/64
+pair point 16 gap>= 457/64
+pair point 64 gap>= 1883/128
+pair point 100 gap>= 2367/128
+pair point 400 gap>= 4775/128
+necessary for q < 1/2: r < 4071/12544 < 13/40
+pair r>=100: slopes >= 79/250 1877/1000 times sqrt(r) before offsets
+mixed: u<= 1/480 gap>= 17/80
+finite L 6 r 1 gap>= 2 * exp(- 27216/5 )
+finite L 6 r 4 gap>= 4 * exp(- 44226/5 )
+finite L 6 r 64 gap>= 16 * exp(- 146286/5 )
+finite L 6 r 400 gap>= 40 * exp(- 350406/5 )
+finite L 8 r 1 gap>= 2 * exp(- 64512/5 )
+finite L 8 r 4 gap>= 4 * exp(- 104832/5 )
+finite L 8 r 64 gap>= 16 * exp(- 346752/5 )
+finite L 8 r 400 gap>= 40 * exp(- 830592/5 )
+patch 2 required gap > 28
+patch 80 required gap > 126923/128000
+patch 160 required gap > 509843/1024000
+patch sufficient at tau=64, r=10^-13, gap >= 116997406129419370809874621377/120095990063213226640625000000
+FAIL (expected): crude patch test at tau=64, r=1
+finite checks passed; see proofs for analytic steps
+leading-minor sign checks: 828
+Haar Catalan moments through degree 12, 25 quaternion derivative tests and two fusions passed
