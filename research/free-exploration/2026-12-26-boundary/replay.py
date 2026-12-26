@@ -44,12 +44,14 @@ CHECKS = {
     'exterior': 'legs layout channel_check:channel sides odd audit connector belt belt_audit:belt-audit forest ribbon',
     'curtain': ('budget check charge invariant walks price partners two_charges '
                 'all_sides many incidence'),
+    'gauge': 'budget verify mixed',
     'stack': 'budget geometry algebra crosscheck',
     'string': 'check_rows tunnel verify',
     'pole': 'band six audit certificate',
     'paths': '',
 }
 NUMERICAL = [
+    ('gauge', 'independent', 'independent'),
     ('curtain', 'quadrature', 'quadrature'),
     ('.', 'interface_checks', 'interface_checks'),
     ('.', 'finite --numerical', 'finite'),

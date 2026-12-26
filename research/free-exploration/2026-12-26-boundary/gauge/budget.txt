@@ -1,0 +1,20 @@
+legs 0 vs 6 m 0 K 0 angle <= 0
+legs 1 vs 5 m 4 K 192 angle <= 192/193
+legs 2 vs 4 m 8 K 384 angle <= 384/385
+legs 3 vs 3 m 8 K 384 angle <= 384/385
+legs 4 vs 2 m 8 K 384 angle <= 384/385
+legs 5 vs 1 m 4 K 192 angle <= 192/193
+legs 6 vs 0 m 0 K 0 angle <= 0
+Gaussian-to-physical loss 1/385
+black star auxiliary loss 1/577
+all separate links auxiliary loss 1/577
+delay 1/8 eta 0.000163874201868 two sides loss 4.25647277578e-07 single leg loss 8.49089128848e-07
+delay 1/2 eta 0.00267204713358 two sides loss 6.94038216515e-06 single leg loss 1.3844803801e-05
+delay 1 eta 0.0109191216967 two sides loss 2.83613550564e-05 single leg loss 5.65757600867e-05
+delay 2 eta 0.0449281201753 two sides loss 0.00011669641604 single leg loss 0.000232788187437
+delay 4 eta 0.178286341504 two sides loss 0.000463081406505 single leg loss 0.000923763427484
+delay 8 eta 0.55203692787 two sides loss 0.00143386215031 single leg loss 0.00286029496305
+delay 16 eta 0.927783418577 two sides loss 0.00240982706124 single leg loss 0.0048071679719
+delay 32 eta 0.998658243314 two sides loss 0.0025939175151 single leg loss 0.00517439504308
+delay 64 eta 0.999999549854 two sides loss 0.00259740142819 single leg loss 0.00518134481789
+character square checks through n = 1000

@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 10157,
-      "sha256": "5aa11c1b11eae61ae54a1c5bf538a1e8e126262c19620eab4ba01b7d9491d7e8"
+      "bytes": 10826,
+      "sha256": "b7b3061d3bbee8818fe27788f7b2a638ee1dc0677caa260a9bad9215df3bac22"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 5358,
-      "sha256": "2287fab0490c9a845aea8ab9355b9f8d5f2c661350b0b673d866c181dc35321a"
+      "bytes": 5460,
+      "sha256": "77d58166b4654367699706f42a0d188ae0ffdff7397d46d1a1c707d503c48e64"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 9126,
-      "sha256": "6c8151db7c79b274d5dfa0beee9ad83145d5442c24f5990c16539696ed07409d"
+      "bytes": 9388,
+      "sha256": "7a8a0019e55ff8f995f0e9f2a45c34a7ee5c8631c5ff5061026fea7c1eb56a1f"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 13148,
-      "sha256": "d560c85dd8d9cfaf04c94e89964df80ad49dbf7ca5be36eb5d08061e17e8f3e8"
+      "bytes": 13707,
+      "sha256": "6435e5cacbb1aed01979d15ed238b413890a7f15c277feb0e7a51302eb32b84d"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 10257,
-      "sha256": "6c288366b422128f3d25a3457331fd60bf5f37d01575de818d1bd760bd70628e"
+      "bytes": 10642,
+      "sha256": "014db5486acba03f64c153139205bb73c1634377ca52a0187e438909444d5200"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 9508,
-      "sha256": "ae3eae3223f9c6a115b495bcf61a18a3e8a682bccdfd1b0361dfbab9d2ebd88d"
+      "bytes": 9800,
+      "sha256": "53cf5d32506c8260b0749e9b22ed1d34a394e95809d2e550ec9c722ca9bd8649"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -2060,8 +2060,8 @@
     },
     {
       "path": "research/2026-12-26-boundary.md",
-      "bytes": 10627,
-      "sha256": "26fdd3d14dfd24088ca8881763f5a479d9dbb16c9409868b6c7845172bffc74a"
+      "bytes": 11910,
+      "sha256": "6fd48c4760f97c9cc4dcf1e54995c852a06ffbca649904194bf6ce3a897ab220"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
@@ -4650,8 +4650,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/replay.py",
-      "bytes": 9189,
-      "sha256": "e2379b5247d5bd17917ff4596ef1e12f3b2f50d6c182176a2d94d2d388f942b0"
+      "bytes": 9270,
+      "sha256": "f8766260d25724c736171d9a6d0a51e68d28736d5a1556081859cd11f25af60c"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/seams/CONDITIONAL.md",
@@ -5497,6 +5497,71 @@
       "path": "research/free-exploration/2026-12-26-boundary/stack/geometry.txt",
       "bytes": 394,
       "sha256": "59d0a8bec8a5b5dbaae00d8414851953de219eae113073c8eef82e937fd441b0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/CHANNEL.md",
+      "bytes": 6262,
+      "sha256": "8e31a6bbf088bba6b171f0ad5eefda5395005335fbb1ac501129b7950af153da"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/CHECKS.md",
+      "bytes": 3709,
+      "sha256": "7e38f318cd86087b3c0026e20ec32a883987881c725b12b6875ae7011e3d0263"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/README.md",
+      "bytes": 4175,
+      "sha256": "d32df5d6cff15d5f875f0373b8f3f6530b865ec466379b60aab22f2f41f78fc9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/ROTATION.md",
+      "bytes": 4160,
+      "sha256": "5f104da95a30f3e537fc7306dbeb6dd5380d42a63de389906f2682c4272225c3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/WINDOWS.md",
+      "bytes": 5036,
+      "sha256": "695c927f491f2c8abded4d9cf60bfe802485fa38f6490b651d259b1fd2d25fba"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/budget.py",
+      "bytes": 2354,
+      "sha256": "2c87e4863cb4b2aa73ec1af5326550ff5150df986e5b918403e6f27817eb8309"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/budget.txt",
+      "bytes": 1249,
+      "sha256": "70e88680b473444294cda2475964e2d5656b9fd183ce5aa9d8b2bc1a77eafad5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/independent.py",
+      "bytes": 1486,
+      "sha256": "becb682ecf189ef8700535baeb490c864a6e9fdb8cf7d54e90b1655202fcd2ab"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/independent.txt",
+      "bytes": 499,
+      "sha256": "213638fe543781c197c39e80e6f28d877491a92f84c8b4264248fc7d0ffdc754"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/mixed.py",
+      "bytes": 3858,
+      "sha256": "e51da4d3ea2fddeb989deb99e6abf054afd91624e12c1b379a198e9b007d758e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/mixed.txt",
+      "bytes": 749,
+      "sha256": "199e30ede96c3fd8e2c9ac7d73a1cabf7c43048e635135e94e4e9cb99ab1080f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/verify.py",
+      "bytes": 3385,
+      "sha256": "cbde768f0dea750962b753a997604bf7bed322fb45f3e39bbc653ce2bf4223aa"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/gauge/verify.txt",
+      "bytes": 463,
+      "sha256": "26bc3137f92597f2df421bc00ea14726c3e4a0435c8eb8c186f55225dd495935"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

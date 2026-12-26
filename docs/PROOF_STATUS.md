@@ -9,6 +9,7 @@
 [总览](../research/2026-12-26-boundary.md) · [全套复算](../REPLAY.md)
 
 * **解析证明稿。** [原格条件方差](../research/free-exploration/2026-12-26-boundary/neutral/README.md)只对指定观测归一化。[整层谱隙](../research/free-exploration/2026-12-26-boundary/curtain/README.md)依赖切向边只属于一张打开的面、离散增量逼近、带权条件方差和共轭不变性。[原格拼接](../research/free-exploration/2026-12-26-boundary/curtain/BRIDGE.md)另依赖接触几何、双荷代价、选树及时间积分。
+* **原均匀格带荷路径的解析证明稿。** [整段路径](../research/free-exploration/2026-12-26-boundary/gauge/README.md)用共同转动的热核梯度、Gaussian 投影及条件独立。[双窗](../research/free-exploration/2026-12-26-boundary/gauge/WINDOWS.md)要求后窗旋转有指定表示或后窗 Haar 平均为零。辅助重抽估计不控制任意闭圈单态。
 * **分层全格解析证明稿。** [定理](../research/free-exploration/2026-12-26-boundary/stack/README.md)用强穿界层的单元传播、局部对数方程、两个角速度变分与条件方差，覆盖未截断的物理端态。余下面允许任意接触，但每面强度受统一小常数限制。[脚本](../research/free-exploration/2026-12-26-boundary/stack/CHECKS.md)独立核对有限转动、四圈代数及有理数不等式。
 * **未指定接触位置的估计。** [两根荷](../research/free-exploration/2026-12-26-boundary/curtain/TWO_CHARGES.md)及[四边求和](../research/free-exploration/2026-12-26-boundary/curtain/ALL_SIDES.md)用分数主元和全长度区间比较。[多点证明](../research/free-exploration/2026-12-26-boundary/curtain/TILT.md)依赖给定增量后的私边分离、真空切口及带权 Poisson 方程。[接回原格](../research/free-exploration/2026-12-26-boundary/curtain/MANY.md)还需接触分拆和稀疏条件。[独立有限枚举](../research/free-exploration/2026-12-26-boundary/curtain/incidence.txt)验证小规模分拆恒等式。
 * **原格小耦合谱。** [图空间及补空间排除](../research/free-exploration/2026-12-26-boundary/pole/BOUND.md)使用真空漂移、六边返回和空间卷积的有理主控。[无限体积](../research/free-exploration/2026-12-26-boundary/pole/BAND.md)另需局域物理谱测度收敛和磁探针一致可逆。带的位置、最低支的排序、纯绝对连续性的参数域各不相同。

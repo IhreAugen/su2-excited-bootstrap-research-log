@@ -1,0 +1,8 @@
+delay 1/8 image sum mass 1 estimate 1.41496105e-193 inside bounds
+delay 1/2 image sum mass 1 estimate 1.36316721e-42 inside bounds
+delay 1 image sum mass 1 estimate 1.51609736e-18 inside bounds
+delay 2 image sum mass 1 estimate 2.25421074e-07 inside bounds
+delay 4 image sum mass 1 estimate 0.011846273 inside bounds
+delay 8 image sum mass 1 estimate 0.431138483 inside bounds
+delay 16 image sum mass 1 estimate 0.924059668 inside bounds
+delay 32 image sum mass 1 estimate 0.998656622 inside bounds

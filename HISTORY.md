@@ -83,3 +83,7 @@
 ### 2026-12-26　穿界层之间的全部磁面
 
 [分层全格](research/free-exploration/2026-12-26-boundary/stack/README.md)在给定横档角速度下使用两端确定的移动坐标。局部对数方程不再限制插入次数，控制两个角速度导数后恢复端态关联。单个偶激发接收四奇输入时，首次估价少计了四个可能的输出位置，修正为[两部分之和](research/free-exploration/2026-12-26-boundary/stack/EXPONENTIAL.md)。对隔层穿界面取一、其余面取 0.001 的模型，物理隙下界 0.22 通过，0.25 的同半径试算失败。[检查与失败记录](research/free-exploration/2026-12-26-boundary/stack/CHECKS.md)保留可复算的不等式和对照。
+
+### 2026-12-26　原均匀模型的任意带荷历史
+
+[共同 Brownian 转动](research/free-exploration/2026-12-26-boundary/gauge/ROTATION.md)保留全部外部与夹角路径，再用[带噪观测](research/free-exploration/2026-12-26-boundary/gauge/CHANNEL.md)估计二分角和单边条件方差。由此去掉带顶点荷观测在同侧跨时刻相乘的限制。整体中性时，后窗单一自旋可用基本表示的估计。不同自旋相消使同一估计失效，改用[热核倒数积分](research/free-exploration/2026-12-26-boundary/gauge/mixed.txt)，另有[独立浮点积分](research/free-exploration/2026-12-26-boundary/gauge/independent.txt)。
