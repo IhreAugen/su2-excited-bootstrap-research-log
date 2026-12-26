@@ -10,6 +10,8 @@ W_e=\tfrac12\operatorname{Tr}(X_i U_e X_j^{-1}V_e^{-1}),\qquad
 C=-\Delta_{S^3}/4 .
 ```
 
+**接回原格。** [所有接触位置](PARTNERS.md)用简单路径控制候选位置数，[双荷](TWO_CHARGES.md)使三度相邻对的最低费用从 0.74 增到 0.92，[四边版](ALL_SIDES.md)允许每一条外露边都接触背景。同一层上任意多个接触的[时间切口](CONTACTS.md)和[局部复源](TILT.md)给出指数不随阶数变差的连通量界。[多接触定理](MANY.md)把这些估计用于三维原格的一类支撑，允许私边和整张平行面，保留额外的稀疏条件。
+
 **加强结果。** 利用顶点共轭对称性，[物理隙和全谱隙](INVARIANT.md)分别提高到四度 $`17/20,9/25`$，五度 $`7/10,1/3`$，六度 $`12/25,23/100`$。在原三维格的连通展开中，[二维背景定理](BRIDGE.md)允许将任意多个这样的四度区域接在不同活动面上，保留完整的跨面协方差。相关推导见[带荷比较](CHARGE.md)和[行走展开](WALKS.md)。
 
 **基本定理。** 任意实 $`|r_e|\le1`$，令 $`d`$ 是横向图的度数上界。无外荷物理隙与整个 Hilbert 空间的隙各有下界
@@ -68,6 +70,12 @@ python3 -BOS charge.py
 python3 -BOS invariant.py
 python3 -BOS walks.py
 python3 -BOS price.py
+python3 -BOS partners.py
+python3 -BOS two_charges.py
+python3 -BOS all_sides.py
+python3 -BOS many.py
+python3 -BOS incidence.py
+python3 -BO quadrature.py
 ```
 
-[第一份计算](budget.py)检验有理主元和时间权，[第二份](check.py)独立装配球谐乘法的最低矩阵并核对[输出](check.txt)。[失败项](budget.txt)包括同一方法在六度图、小一档的导数预算和更大时间指数下的失效。证明使用每对私边只属于这一张磁面。恢复原均匀格时，给定横档也不再得到独立的私边对；(1) 不能直接移植。
+最后一条使用 NumPy 做有限积分对照，其余命令只需要标准库。[第一份计算](budget.py)检验有理主元和时间权，[第二份](check.py)独立装配球谐乘法的最低矩阵并核对[输出](check.txt)。[失败项](budget.txt)包括同一方法在六度图、小一档的导数预算和更大时间指数下的失效。证明使用每对私边只属于这一张磁面。恢复原均匀格时，给定横档也不再得到独立的私边对；(1) 不能直接移植。

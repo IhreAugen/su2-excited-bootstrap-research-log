@@ -42,12 +42,14 @@ CHECKS = {
     'seams': 'octa octa_audit prices triangle',
     'islands': 'audit balanced boundary kernel one ports shield',
     'exterior': 'legs layout channel_check:channel sides odd audit connector belt belt_audit:belt-audit forest ribbon',
-    'curtain': 'budget check charge invariant walks price',
+    'curtain': ('budget check charge invariant walks price partners two_charges '
+                'all_sides many incidence'),
     'string': 'check_rows tunnel verify',
     'pole': 'band six audit certificate',
     'paths': '',
 }
 NUMERICAL = [
+    ('curtain', 'quadrature', 'quadrature'),
     ('.', 'interface_checks', 'interface_checks'),
     ('.', 'finite --numerical', 'finite'),
     ('.', 'short --numerical', 'short'),

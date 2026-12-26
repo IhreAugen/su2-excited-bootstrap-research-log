@@ -1,0 +1,5 @@
+private pressure 4/25 last pivot 581/312225 trial shift 2/25
+second degree 1 joint floor 11/10 empty 34/25 high 1/10 return 95/308 margin millionths 31558
+second degree 2 joint floor 1 empty 6/5 high 3/25 return 67025/273372 margin millionths 34821
+second degree 3 joint floor 23/25 empty 11/10 high 11/75 return 75525/343508 margin millionths 40136
+all nine ordered pairs; common per-rung floor 23/50

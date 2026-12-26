@@ -3,7 +3,7 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
-- [虚时间跨界与耦合一的检验](research/2026-12-26-boundary.md) · [穿界层定理](research/free-exploration/2026-12-26-boundary/curtain/README.md) · [低能谱与磁极点](research/free-exploration/2026-12-26-boundary/pole/README.md)
+- [虚时间跨界与耦合一的检验](research/2026-12-26-boundary.md) · [穿界层定理](research/free-exploration/2026-12-26-boundary/curtain/README.md) · [任意多处接触的条件](research/free-exploration/2026-12-26-boundary/curtain/MANY.md) · [低能谱与磁极点](research/free-exploration/2026-12-26-boundary/pole/README.md)
 - [12 月 26 日免计数下界与弱耦合检验](research/2026-12-26-gap.md) · [均匀格六阶证明](research/free-exploration/2026-12-26-gap/DRIFT.md) · [虚时间判据](research/free-exploration/2026-12-26-gap/TIME.md) · [非均匀格拼接](research/free-exploration/2026-12-26-gap/TILES.md)
 - [12 月 25 日局域奇矩审查](research/2026-12-25-local-gap.md)和[完整修订证明](research/free-exploration/2026-12-25-local-gap/PROOF.md)。
 - [结果与证据状态](docs/RESULTS.md)：完整二维证书、三维受限对偶、解析谱区间和失败实例。

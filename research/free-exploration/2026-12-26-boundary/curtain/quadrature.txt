@@ -1,0 +1,14 @@
+direct inversions and path sums, rooted graphs 768
+root degrees through 20, f 1 maximum 0.308441558
+root degrees through 20, f 2 maximum 0.245178731
+root degrees through 20, f 3 maximum 0.219863875
+v in [0,64], midpoint step 1/10 u grid 1/8, path lengths 1..16
+two ordinary minima coarse, envelope, exact kernel 0.005024 0.010023 0.010275
+two bridge minimum 0.008776 at 10.875
+four ordinary minima coarse, envelope, exact kernel 0.019448 0.019448 0.019448
+four bridge minimum 0.012080 at 3.125
+v in [0,64], midpoint step 1/25 u grid 1/8, path lengths 1..16
+two ordinary minima coarse, envelope, exact kernel 0.005024 0.010022 0.010274
+two bridge minimum 0.008915 at 10.875
+four ordinary minima coarse, envelope, exact kernel 0.019447 0.019447 0.019447
+four bridge minimum 0.012096 at 3.125

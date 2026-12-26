@@ -1,0 +1,12 @@
+private endpoint norm < 2, angular energy norm < 42, derivative < 1000 per sqrt(step)
+charge rate 1/8 normalized gradient scale 10000
+tilt radius scale 1/1000 unperturbed 57/500 perturbed 207/2000
+fan, per child 57399/1000000 residual per occupied side <= 1942601/117825125000000
+marked maximum at 202 strict upper 9780632207766
+p 2 least n at zero ordinary cycles, one expensive component 273
+p 3 least n at zero ordinary cycles, one expensive component 431
+p 4 least n at zero ordinary cycles, one expensive component 595
+p 8 least n at zero ordinary cycles, one expensive component 1289
+p 16 least n at zero ordinary cycles, one expensive component 2777
+p 64 least n at zero ordinary cycles, one expensive component 12697
+vacuum-cut inclusion-exclusion through six gaps, configurations 10266

@@ -1,0 +1,7 @@
+cells 10240 width 1/64 depth below 32 split choices 897
+exponents 32 cells 23040 max second derivative <= 425
+lowest grid at 451/128 interior margin millionths 9208 tail margin millionths 59084
+root and step millionths 730040 [54939, 62189, 71643, 84487]
+deep paths amplitude millionths 20 long u margin millionths 89583
+worst cell 43/4 bridge margin millionths 7504 root integral thousandths 5555
+marks power 5 peak 202 upper 11260207765020 claimed 100000000000000

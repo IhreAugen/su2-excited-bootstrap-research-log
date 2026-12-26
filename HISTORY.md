@@ -71,3 +71,11 @@
 [整张穿界层](research/free-exploration/2026-12-26-boundary/curtain/README.md)用横档旋转和私边衰减先得四度物理隙 0.55，再用逐顶点共轭不变性提高到 0.85。把它接回原格时，未选连接的重叠段一度少计双荷，旧预算作废。[重算](research/free-exploration/2026-12-26-boundary/curtain/BRIDGE.md)保留两套可行常数及错误输出。原格只在写明的接触、圈数和重数条件下得到了累积量界。
 
 [压力](research/free-exploration/2026-12-26-boundary/bulk/FOURTEEN.md)和[磁响应](research/free-exploration/2026-12-26-boundary/pole/README.md)用两套坐标逐词核对。零动量标量能量和[绕行线单位长度能量](research/free-exploration/2026-12-26-boundary/string/README.md)均算到十二阶。小耦合另用不变图空间排除低带外的态，再比较动量。对 $`r=1`$ 均匀格仍只保留部分结果。
+
+## 2026-12-26　对接触位置求和，保留多点累积量
+
+[任意位置](research/free-exploration/2026-12-26-boundary/curtain/PARTNERS.md) · [双荷](research/free-exploration/2026-12-26-boundary/curtain/TWO_CHARGES.md) · [空间指数](research/free-exploration/2026-12-26-boundary/curtain/TILT.md) · [接回原格](research/free-exploration/2026-12-26-boundary/curtain/MANY.md)
+
+将正矩阵逆按简单路径展开，对所有位置求和。分开保留共同方格和两根动能后，三度双荷费用从 0.74 提到 0.92。普通位置的首次区间放大失败，改用二阶导数控制。四边版剩余 0.008475 的积分余量。[数值积分](research/free-exploration/2026-12-26-boundary/curtain/quadrature.txt)另比较粗核、证明所用核和原核。
+
+多点采用张量积中同时去真空投影的切口来保时间指数，再以小复源控制最远两点的协方差。指数可以与阶数无关，前因子仍增长。重数为二且接触稀疏时，已容许同层多个开边和整张平行面。[分拆测试](research/free-exploration/2026-12-26-boundary/curtain/incidence.py)修正了初版置换循环的错误计数。三维均匀模型在 $`r=1`$ 的全谱结论未变。

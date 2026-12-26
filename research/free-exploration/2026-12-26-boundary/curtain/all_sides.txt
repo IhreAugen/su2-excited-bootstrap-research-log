@@ -1,0 +1,6 @@
+all sides, cells 10240 width 1/64 depth below 32 child monomials 10
+ordinary margin millionths 19051 at 0 tail 34888
+root and step millionths 730040 [54939, 62189, 71643, 84487]
+weighted child mass thousandths 1176 deep paths amplitude millionths 40 long u margin millionths 39169
+worst cell 189/64 bridge margin millionths 8475 root integral thousandths 4546
+marks power 5 peak 202 upper 9780632207766 claimed 100000000000000

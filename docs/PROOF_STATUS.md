@@ -9,9 +9,10 @@
 [总览](../research/2026-12-26-boundary.md) · [全套复算](../REPLAY.md)
 
 * **解析证明稿。** [原格条件方差](../research/free-exploration/2026-12-26-boundary/neutral/README.md)只对指定观测归一化。[整层谱隙](../research/free-exploration/2026-12-26-boundary/curtain/README.md)依赖切向边只属于一张打开的面、离散增量逼近、带权条件方差和共轭不变性。[原格拼接](../research/free-exploration/2026-12-26-boundary/curtain/BRIDGE.md)另依赖接触几何、双荷代价、选树及时间积分。
+* **未指定接触位置的估计。** [两根荷](../research/free-exploration/2026-12-26-boundary/curtain/TWO_CHARGES.md)及[四边求和](../research/free-exploration/2026-12-26-boundary/curtain/ALL_SIDES.md)用分数主元和全长度区间比较。[多点证明](../research/free-exploration/2026-12-26-boundary/curtain/TILT.md)依赖给定增量后的私边分离、真空切口及带权 Poisson 方程。[接回原格](../research/free-exploration/2026-12-26-boundary/curtain/MANY.md)还需接触分拆和稀疏条件。[独立有限枚举](../research/free-exploration/2026-12-26-boundary/curtain/incidence.txt)验证小规模分拆恒等式。
 * **原格小耦合谱。** [图空间及补空间排除](../research/free-exploration/2026-12-26-boundary/pole/BOUND.md)使用真空漂移、六边返回和空间卷积的有理主控。[无限体积](../research/free-exploration/2026-12-26-boundary/pole/BAND.md)另需局域物理谱测度收敛和磁探针一致可逆。带的位置、最低支的排序、纯绝对连续性的参数域各不相同。
 * **有限计算。** 球谐和普通坐标两种递推在相同几何词上比较，保留[十四阶压力](../research/free-exploration/2026-12-26-boundary/bulk/FOURTEEN.md)、[直绕行线](../research/free-exploration/2026-12-26-boundary/string/README.md)、[单侧预解式对照](../research/free-exploration/2026-12-26-boundary/pole/consensus.txt)。[路径样本](../research/free-exploration/2026-12-26-boundary/paths/README.md)只作诊断。
-* **未完成。** 在 $`r=1`$，三维均匀格需要未受观测限制的衰减或能探测整个谱的充分族，同一层任意接触、多时刻非线性关联、相交高重支撑仍有缺口。[错误的单端计费](../research/free-exploration/2026-12-26-boundary/curtain/unselected-invalid.txt)已排除，修正的双荷结果只用于所述几何。
+* **未完成。** 在 $`r=1`$，三维均匀格需要未受观测限制的衰减或能探测整个谱的充分族，同一层稠密接触、共享私边、多时刻非线性关联和相交高重支撑仍有缺口。[错误的单端计费](../research/free-exploration/2026-12-26-boundary/curtain/unselected-invalid.txt)已排除，修正的双荷结果只用于所述几何。
 
 ## 2026-12-26　去掉低能带秩输入
 
