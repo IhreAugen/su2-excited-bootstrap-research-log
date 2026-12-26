@@ -1,0 +1,10 @@
+barrier 20/7 12/25 1221/200 86/25 Fisher <= 1221/124 tangent margin >= 19437/2500000
+barrier 15/7 3/5 259/50 89/25 Fisher <= 518/65 tangent margin >= 45717/10000000
+adjacent lower billionths 327460088 certified 327/1000 edge multiplicities 57
+missing face lower billionths 334072231 certified 1/3 edge multiplicities 57
+diagonal lower billionths 394678084 certified 197/500 edge multiplicities 52
+straight two lower billionths 409215047 certified 409/1000 edge multiplicities 62
+distance three lower billionths 411983512 certified 411/1000 edge multiplicities 66
+four or more lower billionths 425200508 certified 17/40 edge multiplicities 72
+periodic general two-leg susceptibility upper billionths 892319835
+uniform two-leg susceptibility upper billionths 710362119

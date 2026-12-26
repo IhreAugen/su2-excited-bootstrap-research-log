@@ -1,0 +1,4 @@
+shapes examined 30811 distinct words 696
+cached colored components CacheInfo(hits=97530, misses=751, maxsize=80000, currsize=751)
+exact matches 696
+14 scalar 1.76088107617e-09 corners 6.29129920116e-09 fraction 0.78131624

@@ -1,0 +1,6 @@
+(6, 6, 6) edges 648 cut 72 faces 648 classes [('cut', 144), ('internal', 288), ('tangent', 216)] lines 36 two-sided jets 24
+(7, 6, 8) edges 1008 cut 48 faces 1008 classes [('cut', 96), ('internal', 384), ('shared', 48), ('shared-side', 192), ('tangent', 288)] lines 48 two-sided jets 24
+(8, 7, 6) edges 1008 cut 84 faces 1008 classes [('cut', 168), ('internal', 504), ('tangent', 336)] lines 42 two-sided jets 24
+(9, 8, 7) edges 1512 cut 56 faces 1512 classes [('cut', 112), ('internal', 672), ('shared', 56), ('shared-side', 224), ('tangent', 448)] lines 56 two-sided jets 24
+(10, 6, 6) edges 1080 cut 72 faces 1080 classes [('cut', 144), ('internal', 576), ('tangent', 360)] lines 36 two-sided jets 24
+(13, 7, 8) edges 2184 cut 56 faces 2184 classes [('cut', 112), ('internal', 1120), ('shared', 56), ('shared-side', 224), ('tangent', 672)] lines 56 two-sided jets 24

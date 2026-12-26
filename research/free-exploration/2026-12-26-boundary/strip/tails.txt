@@ -1,0 +1,9 @@
+w zeta tau X 101/100 101/100 1/25 1030301/1000000
+one-copy rough determinant -481/40000 three-block determinant 2085809/44200000
+two-copy max abscissa and Schur complement 39/25 127711901/75542400
+B d 3/5 upper 0.139406543 < 7/50 ratio <= 0.995761015
+C d 69/100 upper 0.096668765 < 1/10 ratio <= 0.966687642
+D d 39/50 upper 0.089552962 < 9/100 ratio <= 0.995032903
+  same majorant without parent exclusion at these budgets 0.100467089
+E d 21/25 upper 0.113946382 < 23/200 ratio <= 0.990838103
+  same majorant without parent exclusion at these budgets 0.127833420

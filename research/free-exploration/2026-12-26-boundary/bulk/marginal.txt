@@ -1,0 +1,14 @@
+through twelve, exact marginal equalities 950
+2 pairs 1
+4 pairs 2
+6 pairs 6
+8 pairs 22
+10 pairs 107
+12 pairs 680
+6 odd6 1
+8 odd6 2
+10 odd6 15
+12 odd6 106
+10 odd10 1
+12 odd10 6
+12 odd12 1

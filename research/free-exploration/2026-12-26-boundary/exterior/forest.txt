@@ -1,0 +1,2 @@
+partition / contracted spanning tree identities checked 8330
+three-face polynomial checks 216

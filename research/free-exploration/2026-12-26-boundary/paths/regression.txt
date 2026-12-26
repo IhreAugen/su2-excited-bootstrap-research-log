@@ -1,0 +1,14 @@
+pair -1 digest 5b03ebc813c291eb64fa057388e65f0d2e295650bd512cc9539fe045f289f327
+flat-3 -1 digest 15e6dd64f37951383b902f144670821a2dea20be5376684f8f62fb86e5affaee
+flux-3 -1 digest 5ee39267cf72faec2c5aa9ef45cc3e6f5e7df6a69079c859cddddb6553fabd0a
+flat-3 0 digest f72673277a9c07d7d803c8f4d5b97450f70bb067a1598d91977a430da5970c95
+flat-3 1 digest 05eb4016b3c86d184d763061c3814289acc50b0c4592c7f3d95800c9ce1caeb2
+flat-3 2 digest 4d68607aff07302da0721546c5ebb0d7afcca318e74f1c47ea1fae48bd450fe4
+conditional 3 digest fe6447e6cff1d1114d66b8163daba1c4a840bf2062f4aa46afc5aef15791cca5
+all stdout and stderr byte-identical to the supplied earlier source
+columns 8 value 3.46945e-17 gradients 12528 max err 2.35829e-11 action scores 108 max err 7.08845e-10
+columns 8 value 6.93889e-18 gradients 12528 max err 1.43806e-11 action scores 108 max err 4.41321e-10
+columns 8 value 4.85723e-17 gradients 21312 max err 2.28688e-11 action scores 84 max err 9.42566e-11
+mixed action 3.23786e-09
+central differences: gradient 5.13373e-12 diagonal 3.59521e-07 mixed 3.41684e-08 score 1.72251e-08 heat relative 2.17324e-09
+circular lags and impulses passed

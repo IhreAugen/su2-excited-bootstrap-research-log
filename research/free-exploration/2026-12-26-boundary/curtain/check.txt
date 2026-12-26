@@ -1,0 +1,7 @@
+Haar Gram entries 4096 20 and 02 high residuals 18
+s, final minimum pivots 6/5 413/104760 28/135 3/10
+s, final minimum pivots 2/3 775/15336 85/288 99589/269625000
+degree time exp-space-bound load 4 11/20 1 11328/11375
+degree time exp-space-bound load 5 3/20 1 944/945
+degree time exp-space-bound load 4 2/5 10/9 59/60
+mixed-derivative block tests 729

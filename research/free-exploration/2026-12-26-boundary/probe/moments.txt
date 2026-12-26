@@ -1,0 +1,16 @@
+tensor n 1 support sizes R,h,double (3, 1, 0)
+tensor n 2 support sizes R,h,double (6, 4, 3)
+tensor n 3 support sizes R,h,double (9, 10, 9)
+tensor n 4 support sizes R,h,double (12, 19, 18)
+tensor n 5 support sizes R,h,double (15, 31, 30)
+tensor n 6 support sizes R,h,double (18, 46, 45)
+free T 1.25 k 0.950000000058 max third-order error 3.55e-15
+free T 4 k 0.129280875966 max third-order error 0
+free T 12 k 0.000370047421739 max third-order error 4.44e-16
+free T 24 k 4.56899364507e-08 max third-order error 3.55e-15
+T12 s 0.125 one mean and xyz connected g=0,1,2 0.91051310956 3.1570910108e-08 3.1563788028e-08 3.1562824354e-08
+T12 s 0.25 one mean and xyz connected g=0,1,2 0.82903959801 3.1559664576e-07 3.1551063884e-07 3.1549900115e-07
+T12 s 0.375 one mean and xyz connected g=0,1,2 0.75486214755 1.0041747506e-06 1.0038392951e-06 1.0037939033e-06
+T12 s 0.5 one mean and xyz connected g=0,1,2 0.68732771668 2.006854795e-06 2.0060212618e-06 2.005908471e-06
+T12 s 0.75 one mean and xyz connected g=0,1,2 0.56986309299 4.1391262988e-06 4.1363596384e-06 4.1359852522e-06
+T12 s 1 one mean and xyz connected g=0,1,2 0.47250063923 5.4685323475e-06 5.4623550558e-06 5.4615191213e-06

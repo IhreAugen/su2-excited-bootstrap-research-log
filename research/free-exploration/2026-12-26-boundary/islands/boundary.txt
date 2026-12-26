@@ -1,0 +1,30 @@
+1/100 (2, 0) maximum and initial upper billionths 1030527913 857686070
+1/1000 (2, 0) maximum and initial upper billionths 997006787 823868287
+1/2000 (2, 0) maximum and initial upper billionths 995144503 821989521
+1/4000 (2, 0) maximum and initial upper billionths 994213360 821050139
+1/8000 (2, 0) maximum and initial upper billionths 993747789 820580447
+1/16000 (2, 0) maximum and initial upper billionths 993515003 820345601
+1/32000 (2, 0) maximum and initial upper billionths 993398611 820228179
+one-square vertical loss 11/1000 branch 36003600/804984037 vs 28/625
+all contacts 0 0 upper billionths 998870931
+all contacts 1 0 upper billionths 998938407
+all contacts 1 1 upper billionths 836766709
+all contacts 2 0 upper billionths 998940743
+all contacts 2 1 upper billionths 832242804
+all contacts 2 2 upper billionths 998937813
+all contacts 3 0 upper billionths 985321866
+all contacts 3 1 upper billionths 823213489
+all contacts 3 2 upper billionths 998937975
+all contacts 3 3 upper billionths 991472715
+all contacts 4 0 upper billionths 808944030
+all contacts 4 1 upper billionths 691382081
+all contacts 4 2 upper billionths 960309791
+all contacts 4 3 upper billionths 959150192
+all contacts 4 4 upper billionths 998939617
+all contacts 5 0 upper billionths 641169861
+all contacts 5 1 upper billionths 552516122
+all contacts 5 2 upper billionths 912943640
+all contacts 5 3 upper billionths 918144995
+all contacts 5 4 upper billionths 961507313
+all contacts 5 5 upper billionths 998939375
+maximum (2, 0) initial upper billionths 843498325

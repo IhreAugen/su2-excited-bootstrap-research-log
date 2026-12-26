@@ -1,0 +1,1 @@
+checked 5472 states and 34026 valid geometrical extensions

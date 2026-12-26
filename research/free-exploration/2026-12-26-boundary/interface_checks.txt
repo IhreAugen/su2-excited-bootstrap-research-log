@@ -1,0 +1,10 @@
+60 pairs bulk and corner quaternion contractions error < 1e-13
+quadrature 64 corner 0.148779257842
+quadrature 128 corner 0.148778752680
+quadrature 256 corner 0.148778720739
+quadrature 512 corner 0.148778718728
+time quadrature h 0.5 T 16 equal 0.137404965 optimum trial 0.152568642
+time quadrature h 0.25 T 16 equal 0.133099332 optimum trial 0.147337096
+time quadrature h 0.25 T 32 equal 0.137269927 optimum trial 0.149680417
+time quadrature h 0.125 T 32 equal 0.136262627 optimum trial 0.148394021
+time quadrature h 0.125 T 64 equal 0.138277646 optimum trial 0.148969515

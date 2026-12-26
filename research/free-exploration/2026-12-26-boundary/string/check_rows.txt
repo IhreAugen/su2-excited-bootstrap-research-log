@@ -1,0 +1,7 @@
+rooted words verified 17843 total placement weight 1525083
+2 4 signed witnesses
+4 16 signed witnesses
+6 102 signed witnesses
+8 748 signed witnesses
+10 7759 signed witnesses
+12 98006 signed witnesses

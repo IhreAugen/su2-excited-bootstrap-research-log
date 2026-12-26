@@ -1,0 +1,8 @@
+all rooted sparse ring patterns 1234 max selected 2
+mixed example (2, [29, 5, 1], 1, 58, 5)
+torus (7, 7, 7) M 343 steps, shifts, kept, total, size (3, [343, 16, 7, 1], 1, 686, 16)
+torus (8, 6, 9) M 432 steps, shifts, kept, total, size (3, [432, 16, 6, 1], 1, 864, 16)
+torus (11, 10, 6) M 660 steps, shifts, kept, total, size (3, [660, 23, 11, 1], 1, 1320, 23)
+packing 13 patterns 8192 good pairs 156 max multiplicity 2 bound 4
+packing 15 patterns 32768 good pairs 120 max multiplicity 24 bound 36
+packing 16 patterns 65536 good pairs 112 max multiplicity 112 bound 324

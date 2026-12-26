@@ -1,0 +1,32 @@
+dimension 3 m 6 threshold <= 0.9335815586
+dimension 3 m 8 threshold <= 0.6389186082
+dimension 3 m 10 threshold <= 0.4608433591
+dimension 3 m 12 threshold <= 0.3468496849
+dimension 3 m 16 threshold <= 0.2159286254
+dimension 3 m 20 threshold <= 0.1469267877
+dimension 3 m 24 threshold <= 0.1063045672
+dimension 3 m 32 threshold <= 0.0629535248
+dimension 4 m 13 threshold <= 0.9610497280
+dimension 4 m 16 threshold <= 0.6909690279
+dimension 4 m 20 threshold <= 0.4762968501
+dimension 4 m 24 threshold <= 0.3475859267
+dimension 4 m 30 threshold <= 0.2337914323
+dimension 4 m 32 threshold <= 0.2080527683
+dimension 4 m 40 threshold <= 0.1382207909
+dimension 4 m 64 threshold <= 0.0571079206
+angles ['1/5', '1/5', '1/5'] m 16 width 33 patch 27/125 threshold <= 0.2159286254 auxiliary gap >= 0.0000592016
+angles ['1/4', '1/4', '1/4'] m 24 width 49 patch 1/8 threshold <= 0.1063045672 auxiliary gap >= 0.0144840902
+angles ['3/20', '3/20', '3/20', '3/20'] m 30 width 61 patch 2401/10000 threshold <= 0.2337914323 auxiliary gap >= 0.0043287932
+angles ['1/6', '1/6', '1/6', '1/16'] m 32 width 65 patch 7/27 threshold <= 0.2080527683 auxiliary gap >= 0.0348300693
+r=1 T=1/40 buffer 1 spatial HGR <= 27/100
+r=1 T=1/40 buffer 2 spatial HGR <= 27/250
+r=1 T=1/40 buffer 3 spatial HGR <= 81/2000
+r=1 T=1/40 buffer 4 spatial HGR <= 729/50000
+r=1 T=1/40 buffer 5 spatial HGR <= 5103/1000000
+r=1 T=1/40 buffer 8 spatial HGR <= 19683/100000000
+r=1 T=1/40 buffer 12 spatial HGR <= 11160261/5000000000000
+r=1 T=1/40 buffer 20 spatial HGR <= 115063885233/500000000000000000000
+12 tanh(3 tau) < 1 requires 5 tau < 1/6
+free cos lower alpha 1/5 0.7859831686
+free cos lower alpha 2/5 0.3000355006
+r=1, 5 tau <= 1/6: temporal HGR >= 3111/4375 > 7/10

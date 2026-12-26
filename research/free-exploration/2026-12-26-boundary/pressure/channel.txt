@@ -1,0 +1,9 @@
+scalar response <= 9607229/12500000
+cells 2048 worst numerator <= 643538939/12500000 ratio >= 6555547/100000000 angle <= 87695531/100000000
+cells 16384 worst numerator <= 257166631/5000000 ratio >= 6561893/100000000 angle <= 87684353/100000000
+total degree Casimir >= 6
+cells 8192 worst numerator <= 255844863/25000000 ratio >= 4885773/50000000 angle <= 82196577/100000000
+total degree Casimir >= 8
+cells 8192 worst numerator <= 785271679/100000000 ratio >= 6367223/50000000 angle <= 38704033/50000000
+total degree Casimir >= 15
+cells 8192 worst numerator <= 487847143/100000000 ratio >= 20498223/100000000 angle <= 65977551/100000000

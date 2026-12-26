@@ -1,0 +1,22 @@
+corner flags 0000 choices 15 square 157114912722890001839/1229846462435649590784 vs 81/625
+corner flags 0001 choices 4 square 10170090534322879/300154997559297024 vs 729/10000
+corner flags 0010 choices 4 square 10170090534322879/300154997559297024 vs 729/10000
+corner flags 0011 choices 2 square 15343/665856 vs 6561/160000
+corner flags 0100 choices 4 square 10170090534322879/300154997559297024 vs 729/10000
+corner flags 0101 choices 1 square 1/256 vs 6561/160000
+corner flags 0110 choices 2 square 15343/665856 vs 6561/160000
+corner flags 0111 choices 1 square 1/144 vs 59049/2560000
+corner flags 1000 choices 4 square 10170090534322879/300154997559297024 vs 729/10000
+corner flags 1001 choices 2 square 15343/665856 vs 6561/160000
+corner flags 1010 choices 1 square 1/256 vs 6561/160000
+corner flags 1011 choices 1 square 1/144 vs 59049/2560000
+corner flags 1100 choices 2 square 15343/665856 vs 6561/160000
+corner flags 1101 choices 1 square 1/144 vs 59049/2560000
+corner flags 1110 choices 1 square 1/144 vs 59049/2560000
+corner flags 1111 choices 1 square 1/81 vs 531441/40960000
+prefactor 21025/4096 area weight 7975/18432 power 0
+prefactor 96 area weight 1375/5832 power 1
+prefactor 8 area weight 1375/5184 power 0
+vertex weight 145/64 spatial test 439/1000
+marked False max at 6 6 6 ceiling in millionths 7873950
+marked True max at 17 6 6 ceiling in millionths 148406209

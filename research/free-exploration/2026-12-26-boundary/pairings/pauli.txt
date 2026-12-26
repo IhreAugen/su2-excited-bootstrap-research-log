@@ -1,0 +1,3 @@
+spins 2 words 2 matching coefficients 2 integer sum 24
+spins 3 words 10 matching coefficients 62 integer sum 4224
+spins 4 words 74 matching coefficients 14474 integer sum 5636991744

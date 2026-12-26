@@ -1,0 +1,2 @@
+Pauli, projection and commutator checks: left and right actions, 50 rational inputs
+two noncommuting links, exact force columns 6 Riccati entries 36

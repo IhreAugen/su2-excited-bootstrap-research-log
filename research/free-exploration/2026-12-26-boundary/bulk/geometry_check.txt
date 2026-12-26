@@ -1,0 +1,14 @@
+pairs 2 3 translations 1 witnesses
+pairs 4 21 translations 3 witnesses
+pairs 6 197 translations 12 witnesses
+pairs 8 2142 translations 78 witnesses
+pairs 10 25278 translations 662 witnesses
+pairs 12 314233 translations 7230 witnesses
+odd6 6 1 translations 1 witnesses
+odd6 8 30 translations 2 witnesses
+odd6 10 633 translations 26 witnesses
+odd6 12 11644 translations 308 witnesses
+odd10 10 3 translations 1 witnesses
+odd10 12 141 translations 7 witnesses
+odd12 12 6 translations 1 witnesses
+950 groups covered, energy, absolute sums and x-axis coefficients agree

@@ -1,0 +1,8 @@
+L 6 sites 216 greedy pack 30 max closed degree 23
+L 7 sites 343 greedy pack 40 max closed degree 23
+L 8 sites 512 greedy pack 64 max closed degree 23
+L 9 sites 729 greedy pack 87 max closed degree 23
+L 10 sites 1000 greedy pack 130 max closed degree 23
+L 11 sites 1331 greedy pack 161 max closed degree 23
+L 12 sites 1728 greedy pack 216 max closed degree 23
+L 13 sites 2197 greedy pack 268 max closed degree 23

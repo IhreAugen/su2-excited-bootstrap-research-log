@@ -1,0 +1,6 @@
+rung projections: 256 tensor entries
+Haar 0  / 1024 [[64, 16, 16], [16, 64, 16], [16, 16, 64]]
+Haar 1  / 1024 [[32, 8, 8], [8, 16, 8], [8, 8, 16]]
+Haar 2  / 1024 [[16, 4, 4], [4, 1, 1], [4, 1, 1]]
+two quartic identities: 5 interpolation nodes each
+squared envelope 8 subintervals, least Bernstein coefficient 13433/128000000

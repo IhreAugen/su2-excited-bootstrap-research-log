@@ -107,3 +107,21 @@ python3 -O -B -S "$D/verify.py" --full
 [快速模式](research/free-exploration/2026-12-26-gap/results.txt)重算四阶并读入六阶账本。[完整模式](research/free-exploration/2026-12-26-gap/full.txt)重新构造 8365 条记录并比较分数，耗时数分钟。两份日志后面均附第二条命令的输出。程序从同级 12 月 25 日模块导入几何定义。两项预期失败的耦合点和一个盒估计失败保留在日志中。详见[研究记录](research/2026-12-26-gap.md)。
 
 另跑[原核心模式](logs/2026-12-26/core.json)、[原完整模式](logs/2026-12-26/full.json)及 12 月 25 日入口。Python 3.13.8，macOS arm64。上述新命令单独运行。
+
+## 2026-12-26　跨界、压力和磁极点
+
+从仓库根目录运行。新入口[按模块复算](research/free-exploration/2026-12-26-boundary/replay.py)，独立于旧版 `verify_all.py`。
+
+```sh
+D=research/free-exploration/2026-12-26-boundary
+export OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 -BOS "$D/replay.py" --only curtain pole
+python3 -BOS "$D/replay.py"
+python3 -BO "$D/replay.py" --full --numerical
+```
+
+前两条使用标准库。第一条只查穿界层和低带，第二条扩大到各模块保存的有限检查。第三条另重建六阶响应、开曲面与位置表，复算数值诊断，编译 C++17 路径测试并检查样本，默认不重跑长链。浮点文本比较可能随平台变化。本次环境为 macOS arm64，Python 3.13.8、NumPy 2.4.6、SciPy 1.17.1、mpmath 和 Apple clang++。长计算入口如下。
+
+* 十二阶纯 Python 体压力三路重建用 `python3 -BOS "$D/replay.py" --only bulk --bulk`。
+* [十四阶体压力](research/free-exploration/2026-12-26-boundary/bulk/FOURTEEN.md)、[直绕行线](research/free-exploration/2026-12-26-boundary/string/README.md)与[标量和位置极点](research/free-exploration/2026-12-26-boundary/pole/README.md)的 C++17 / GMP 重算单列。常规复跑不会从零展开全部 7,001 个频率输入。
+* [路径实验](research/free-exploration/2026-12-26-boundary/paths/README.md)附种子、生成方法、批次统计与误差限制。已保存的样本不能用于证明最大相关上界。

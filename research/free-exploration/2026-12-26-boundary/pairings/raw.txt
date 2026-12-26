@@ -1,0 +1,37 @@
+slots 2 moment cumulant 1/4 singlets 1 triplets 1 eigenvalue 1
+slots 4 moment cumulant -1/16 singlets 2 triplets 3 eigenvalue -1/2
+slots 6 moment cumulant 5/64 singlets 5 triplets 9 eigenvalue 1
+slots 8 moment cumulant -7/32 singlets 14 triplets 28 eigenvalue -4
+slots 10 moment cumulant 273/256 singlets 42 triplets 90 eigenvalue 26
+slots 12 moment cumulant -16335/2048 singlets 132 triplets 297 eigenvalue -495/2
+slots 14 moment cumulant 1387815/16384 singlets 429 triplets 1001 eigenvalue 3235
+slots 16 moment cumulant -39694655/32768 singlets 1430 triplets 3432 eigenvalue -55517
+Haar moments and spin steps checked to 128
+lower size q=1 n=2 between binary exponents -34 and -32
+lower size q=1 n=4 between binary exponents -76 and -74
+lower size q=1 n=8 between binary exponents -152 and -150
+lower size q=1 n=16 between binary exponents -293 and -291
+lower size q=1 n=32 between binary exponents -555 and -553
+lower size q=1 n=64 between binary exponents -1044 and -1042
+lower size q=1 n=128 between binary exponents -1953 and -1951
+lower size q=2 n=2 between binary exponents -70 and -68
+lower size q=2 n=4 between binary exponents -157 and -155
+lower size q=2 n=8 between binary exponents -322 and -320
+lower size q=2 n=16 between binary exponents -636 and -634
+lower size q=2 n=32 between binary exponents -1247 and -1245
+lower size q=2 n=64 between binary exponents -2431 and -2429
+lower size q=2 n=128 between binary exponents -4730 and -4728
+lower size q=4 n=2 between binary exponents -147 and -145
+lower size q=4 n=4 between binary exponents -326 and -324
+lower size q=4 n=8 between binary exponents -674 and -672
+lower size q=4 n=16 between binary exponents -1355 and -1353
+lower size q=4 n=32 between binary exponents -2694 and -2692
+lower size q=4 n=64 between binary exponents -5333 and -5331
+lower size q=4 n=128 between binary exponents -10539 and -10537
+lower size q=8 n=2 between binary exponents -309 and -307
+lower size q=8 n=4 between binary exponents -682 and -680
+lower size q=8 n=8 between binary exponents -1414 and -1412
+lower size q=8 n=16 between binary exponents -2857 and -2855
+lower size q=8 n=32 between binary exponents -5716 and -5714
+lower size q=8 n=64 between binary exponents -11392 and -11390
+lower size q=8 n=128 between binary exponents -22670 and -22668

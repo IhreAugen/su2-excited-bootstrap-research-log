@@ -1,0 +1,10 @@
+two terminal charges Schur margins millionths >= 380000 1766503 59384 126918 1530582
+kinetic millionths <= 25774 dual determinant 1/1600 resolvent constant 9/4
+loss peak 334 15432 interpolation majorant 3148189 price 201/200 spatial base 10000003/10000000
+exponents 32 cells 5760 max second derivative <= 10
+lowest grid at 115/32 interior margin millionths 36928 tail margin millionths 68929
+bridge rate 599/1000 upper millionths 1170761 154025 72289 26134
+bridge rate 699/1000 upper millionths 111617 112458 143455 23955
+bridge cells 51200 worst left 1395/512 lower millionths 5987 tail millionths 79798
+integrated rough upper 12748959 root upper thousandths 39836
+marks power 5 peak 202 upper 29603923597845 claimed 100000000000000

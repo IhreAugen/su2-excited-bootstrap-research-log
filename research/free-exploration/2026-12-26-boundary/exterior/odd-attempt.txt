@@ -1,0 +1,5 @@
+barrier 20/7 12/25 1221/200 86/25 Fisher <= 1221/124 tangent margin >= 19437/2500000
+barrier 15/7 3/5 259/50 89/25 Fisher <= 518/65 tangent margin >= 45717/10000000
+vertex 5 a 31/25 U 296/5 parameters 19/500 117/10 horizontal >= 21/100 charge >= 81/400
+tree degree 1 vertical 1 claimed 967/1042
+RATIO=967/1000, BASE=521/500: ArithmeticError (interior, 112, -0.0026704638933976407)

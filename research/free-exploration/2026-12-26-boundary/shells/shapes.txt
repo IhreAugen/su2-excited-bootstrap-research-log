@@ -1,0 +1,22 @@
+volume 1 projection filter 1 accepted 1
+volume 2 projection filter 3 accepted 3
+volume 3 projection filter 15 accepted 15
+volume 4 projection filter 86 accepted 86
+volume 5 projection filter 534 accepted 510
+volume 6 projection filter 3481 accepted 3109
+volume 7 projection filter 23502 accepted 19446
+volume 8 projection filter 10978 accepted 4945
+volume 9 projection filter 339 accepted 183
+volume 10 projection filter 36 accepted 24
+volume 11 projection filter 0 accepted 0
+area 6 boundaries 1 corner 1 flat 0
+area 10 boundaries 3 corner 4 flat 2
+area 14 boundaries 15 corner 27 flat 16
+area 16 boundaries 3 corner 5 flat 6
+area 18 boundaries 83 corner 190 flat 118
+area 20 boundaries 48 corner 108 flat 104
+area 22 boundaries 480 corner 1322 flat 876
+area 24 boundaries 493 corner 1376 flat 1192
+area 26 boundaries 2985 corner 9544 flat 6782
+area 28 boundaries 4290 corner 14108 flat 11824
+area 30 boundaries 19921 corner 72467 flat 54276

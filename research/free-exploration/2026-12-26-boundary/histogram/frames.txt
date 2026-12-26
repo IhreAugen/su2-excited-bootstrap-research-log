@@ -1,0 +1,6 @@
+power sums and polynomial roots, sizes 1..20
+seed 10113 ordered signed frames 48 exact
+seed 2119 ordered signed frames 48 exact
+seed 15073 ordered signed frames 48 exact
+seed 27205 ordered signed frames 48 exact
+seed 94175 ordered signed frames 48 exact

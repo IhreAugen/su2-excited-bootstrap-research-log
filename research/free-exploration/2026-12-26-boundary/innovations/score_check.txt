@@ -1,0 +1,3 @@
+columns 8 value 3.46945e-17 gradients 12528 max err 2.35829e-11 action scores 108 max err 7.08845e-10
+columns 8 value 4.85723e-17 gradients 12528 max err 1.27895e-11 action scores 108 max err 8.66393e-10
+columns 8 value 4.85723e-17 gradients 21312 max err 2.28688e-11 action scores 84 max err 9.42566e-11

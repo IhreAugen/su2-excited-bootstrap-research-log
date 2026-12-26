@@ -1,0 +1,3 @@
+color changes [(0, 3), (2, 36), (3, 24), (4, 18)] normalized polynomial 1 0 0 0 1
+p2 1/12 p4 same -5/3456 one neighboring pair 1/8424 all -11/14976
+unrestricted double-tree 1/1053 remainder -227/134784

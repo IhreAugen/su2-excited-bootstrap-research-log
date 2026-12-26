@@ -1,0 +1,8 @@
+averaged diagonal <= 21626633/10000000 neighbor term <= 363/2000
+left current variable coefficient, fraction >= 26120387/100000000 rho <= 85953251/100000000
+one C <= 41626633/10000000 cost <= 1177072841/50000000 m multiplier <= 3/4 fraction >= 10194781/20000000 rho <= 70018637/100000000 residual per coefficient/time >= 9557607/50000000
+plane C <= 41626633/10000000 cost <= 1177072841/50000000 m multiplier <= 1863/2000 fraction >= 320639/781250 rho <= 76784249/100000000 residual per coefficient/time >= 9557607/50000000
+any C <= 61626633/10000000 cost <= 130214889/5000000 m multiplier <= 1863/1000 fraction >= 1854979/10000000 rho <= 9024977/10000000 residual per coefficient/time >= 1727913/10000000
+static general one fraction >= 28718707/100000000 rho <= 84428249/100000000
+static general plane fraction >= 14359353/100000000 rho <= 11567779/12500000
+static general any fraction >= 3333333/50000000 rho <= 96609179/100000000

@@ -1,0 +1,3 @@
+Laplace comparisons 315
+Fourier comparisons 140
+two independent Haar layers 256

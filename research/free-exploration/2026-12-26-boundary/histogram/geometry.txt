@@ -1,0 +1,7 @@
+L 6 faces/edges 648 stars 216 colors 162 162 162 162
+L 7 faces/edges 1029 stars 343 colors 147 147 147 147 147 147 147
+L 8 faces/edges 1536 stars 512 colors 384 384 384 384
+L 9 faces/edges 2187 stars 729 colors 324 324 324 324 324 324 243
+L 10 faces/edges 3000 stars 1000 colors 750 750 750 750
+L 11 faces/edges 3993 stars 1331 colors 605 605 605 605 605 605 363
+L 13 faces/edges 6591 stars 2197 colors 1014 1014 1014 1014 1014 1014 507

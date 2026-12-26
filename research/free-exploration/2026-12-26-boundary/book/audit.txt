@@ -1,0 +1,2 @@
+all Duhamel intervals by polarization 2924
+four-component Haar integrations 83

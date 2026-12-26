@@ -1,0 +1,5 @@
+low spin, low and high projected squares 1/16 3/16
+w 101/100 test at 9/25 odd determinant -243/160000 even margin 13/100
+w 1 test at 9/25 odd determinant 71/10000 even margin 7/50
+budget for external time 9/25
+non-invariant vertex bound 1/8

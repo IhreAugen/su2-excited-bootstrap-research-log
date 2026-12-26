@@ -1,0 +1,10 @@
+walks 1 1 adjacent and 2^k far upper millionths 30868 10694
+walks 1 2 adjacent and 2^k far upper millionths 35034 12519
+walks 1 3 adjacent and 2^k far upper millionths 40406 14986
+walks 2 1 adjacent and 2^k far upper millionths 35034 12519
+walks 2 2 adjacent and 2^k far upper millionths 40018 27245
+walks 2 3 adjacent and 2^k far upper millionths 46146 31873
+walks 3 1 adjacent and 2^k far upper millionths 40406 14986
+walks 3 2 adjacent and 2^k far upper millionths 46146 31873
+walks 3 3 adjacent and 2^k far upper millionths 53542 37263
+neighbor checks L=6..12 1372

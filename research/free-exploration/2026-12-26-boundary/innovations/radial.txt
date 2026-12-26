@@ -1,0 +1,4 @@
+filter tail 506091/3610000 < 141/1000
+10 backward vertices, Bernstein margin >= 97182762687/68681600000000
+disk 16/25 inside polygon inside radius 2/3
+energy ratio 169/2500 angle <= 1300/2669

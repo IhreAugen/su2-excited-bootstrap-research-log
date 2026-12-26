@@ -1,0 +1,9 @@
+complex gradient quadruples 1296 quadratic kernel entries 9454
+strip overlaps without strict separation (L,d,shift) [(8, 2, 1), (8, 2, 7)]
+axis/corner cases 148338 strip periods 6..128
+ring 5 labels, full entries, local corrections 12 1024 658
+ring 6 labels, full entries, local corrections 18 4096 1572
+ring 7 labels, full entries, local corrections 22 16384 3608
+ring 8 labels, full entries, local corrections 26 65536 8072
+ring 9 labels, full entries, local corrections 30 262144 18432
+SVD differences 2480 max squared ratio 1.58322584 max mean-root trace/h 0.99110117

@@ -1,0 +1,9 @@
+positive ground form margin 0 4615880557/10000000000000
+positive ground form margin 1 2370229203/2000000000000
+positive ground form margin 2 48311211707/10000000000000
+p,m 1 8 independent walk bound <= 4854777/20000000
+p,m 1 9 independent walk bound <= 16109881/100000000
+p,m 1 10 independent walk bound <= 285877/2500000
+p,m 16 12 independent walk bound <= 24431833/100000000
+p,m 256 17 independent walk bound <= 2765271/12500000
+p,m 4096 22 independent walk bound <= 20425203/100000000

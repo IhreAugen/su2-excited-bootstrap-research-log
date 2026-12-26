@@ -1,0 +1,20 @@
+edges 2 faces 1 T 1/40 tol 1/100
+  M=2^17 K=2^62 D=2^16
+  log2 product-label count for one free link (M+1 nodes) 24379578
+  HGR error <= 75273/12500000
+edges 2 faces 1 T 16 tol 1/100
+  M=2^47 K=2^112 D=2^25
+  log2 product-label count for one free link (M+1 nodes) 47287796087390544
+  HGR error <= 152997/25000000
+edges 174 faces 224 T 1/40 tol 1/100
+  M=2^33 K=2^100 D=2^31
+  log2 product-label count for one free link (M+1 nodes) 2576980377900
+  HGR error <= 124557/20000000
+edges 174 faces 224 T 16 tol 1/100
+  M=2^63 K=2^151 D=2^41
+  log2 product-label count for one free link (M+1 nodes) 4178187532695213441477
+  HGR error <= 300177/50000000
+finite toy HGR original 0.2343699452 lift 0.2343699452 Schur signs - +
+  added rare mass 1.0e-02 full HGR 0.9801922039 max conditional bad 0.9803921569
+  added rare mass 1.0e-06 full HGR 0.9999980000 max conditional bad 0.9999980000
+  added rare mass 1.0e-10 full HGR 0.9999999998 max conditional bad 0.9999999998

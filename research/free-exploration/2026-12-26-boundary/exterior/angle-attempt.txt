@@ -1,0 +1,3 @@
+force <= 3339/500 variance <= 48986683/50000000
+integrated response <= 34037479/50000000
+ArithmeticError: frequency comparison at 0.85, 4096 cells

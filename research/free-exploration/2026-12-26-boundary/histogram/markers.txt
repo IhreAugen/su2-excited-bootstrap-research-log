@@ -1,0 +1,10 @@
+L None known 5 11 29 65 min [-2, -3, -3] max [1, 1, 1] shifted marks and all origin faces verified
+injective for L >= 5
+L 6 known 5 11 29 65 min [0, 0, 0] max [5, 5, 5] shifted marks and all origin faces verified
+L 7 known 5 11 29 65 min [0, 0, 0] max [6, 6, 6] shifted marks and all origin faces verified
+independent full grid 6 rounds 11 faces 648
+independent full grid 7 rounds 12 faces 1029
+independent full grid 8 rounds 14 faces 1536
+independent full grid 9 rounds 15 faces 2187
+independent full grid 12 rounds 20 faces 5184
+independent full grid 17 rounds 27 faces 14739

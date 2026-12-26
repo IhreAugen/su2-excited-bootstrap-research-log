@@ -1,0 +1,10 @@
+length cells 4096 width 1/128 candidate splits 161
+child 1 adjacent min cell 533/128 split 27/8 margin millionths 1446 tail millionths 79996 root thousandths 6381
+child 1 far min cell 0 split 20 margin millionths 77763 tail millionths 79994 root thousandths 5244
+child 2 adjacent min cell 241/64 split 35/8 margin millionths 24096 tail millionths 79996 root thousandths 6071
+child 2 far min cell 0 split 20 margin millionths 77517 tail millionths 79994 root thousandths 5108
+child 3 adjacent min cell 0 split 20 margin millionths 77904 tail millionths 79815 root thousandths 5907
+child 3 far min cell 0 split 20 margin millionths 78463 tail millionths 79685 root thousandths 5217
+exponents 14 cells 5760 max second derivative <= 7
+lowest grid at 0 interior margin millionths 17363 tail margin millionths 68929
+marks power 5 peak 202 upper 12753002028683 claimed 100000000000000

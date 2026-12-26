@@ -1,0 +1,21 @@
+T 1/20 Haar pair <= 0.012571051 one plane <= 0.015083232 b=1 <= 0.000227504
+T 1/20 fixed pair <= 0.000722831 one plane <= 0.000730197 b=1 <= 0.000000534
+T 1/10 Haar pair <= 0.025627375 one plane <= 0.037777689 b=1 <= 0.001427154
+T 1/10 fixed pair <= 0.003463245 one plane <= 0.003636873 b=1 <= 0.000013227
+T 1/5 Haar pair <= 0.055874107 one plane <= 0.149920961 b=1 <= 0.022476295
+T 1/5 fixed pair <= 0.020859032 one plane <= 0.028453890 b=1 <= 0.000809624
+T 1/4 Haar pair <= 0.074660099 one plane <= 0.369880312 b=1 <= 0.136811445
+T 1/4 fixed pair <= 0.040556816 one plane <= 0.078051546 b=1 <= 0.006092044
+T 13/50 Haar pair <= 0.078819489 one plane <= 0.492650056 b=1 <= 0.242704078
+T 13/50 fixed pair <= 0.045864484 one plane <= 0.098178966 b=1 <= 0.009639110
+T 27/100 Haar pair <= 0.083129486 one plane <= 0.862028144 b=1 <= 0.743092520
+T 27/100 fixed pair <= 0.051726610 one plane <= 0.125792769 b=1 <= 0.015823821
+T 3/10 Haar pair <= 0.097036436 not certified
+T 3/10 fixed pair <= 0.073155641 one plane <= 0.338650231 b=1 <= 0.114683979
+T 1/40 two endpoints; b=1 <= 0.001329446
+T 1/16 two endpoints; b=1 <= 0.039709983
+T 3/40 two endpoints; b=1 <= 0.140178327
+binary Gibbs marginal tests 40; max observed/bound 0.90797877
+finite Gaussian comparison, width 3 separated 0.0585942617
+finite Gaussian comparison, width 4 separated 0.0765112742
+finite Gaussian comparison, width 5 separated 0.0900936955

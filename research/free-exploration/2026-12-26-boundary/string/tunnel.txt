@@ -1,0 +1,13 @@
+4 5/216 zero mode per length -0.023148148148148147 harmonic check True
+5 35/2592 zero mode per length -0.010802469135802469 harmonic check True
+6 7/864 zero mode per length -0.005401234567901234 harmonic check True
+7 77/15552 zero mode per length -0.002829218106995885 harmonic check True
+8 143/46656 zero mode per length -0.0015324931412894376 harmonic check True
+9 715/373248 zero mode per length -0.000851385078494132 harmonic check True
+10 12155/10077696 zero mode per length -0.0004824515444800081 harmonic check True
+11 46189/60466176 zero mode per length -0.0002777751316703077 harmonic check False
+12 29393/60466176 zero mode per length -0.00016203549347434617 harmonic check False
+13 676039/2176782336 zero mode per length -9.555939358743491e-05 harmonic check False
+14 1300075/6530347008 zero mode per length -5.688059142109221e-05 harmonic check False
+15 185725/1451188224 zero mode per length -3.4128354852655326e-05 harmonic check False
+16 1077205/13060694016 zero mode per length -2.0619214390145926e-05 harmonic check False

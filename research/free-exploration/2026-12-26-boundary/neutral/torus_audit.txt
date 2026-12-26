@@ -1,0 +1,20 @@
+closed planes 4 192
+closed planes 5 375
+closed planes 6 648
+closed planes 7 1029
+closed planes 8 1536
+free T 12 h 0.5 sampled grid 0.196850975979
+free T 12 h 0.25 sampled grid 0.174454051366
+free T 24 h 0.5 sampled grid 0.196804234944
+free integral T 12 Simpson 512 0.166713879797
+free integral T 12 Simpson 1024 0.166713858584
+free integral T 12 Simpson 2048 0.166713857258
+free6 Fourier/pair maximum error 1.75e-16
+six0 Fourier/pair maximum error 1.22e-11
+six1 Fourier/pair maximum error 3.95e-12
+long0 Fourier/pair maximum error 6.24e-12
+long1 Fourier/pair maximum error 1.24e-11
+eight0 Fourier/pair maximum error 8.39e-12
+eight1 Fourier/pair maximum error 2.58e-11
+fine6 Fourier/pair maximum error 5.35e-12
+free6b Fourier/pair maximum error 5.85e-16

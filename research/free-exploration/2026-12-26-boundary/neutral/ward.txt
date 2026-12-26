@@ -1,0 +1,16 @@
+W cap 1 Hodge eta >= 26120387/100000000
+improved normal sides 0 M <= 273879613/50000000 vs any 51937669/100000000 both currents 5395043/20000000
+improved normal sides 1 M <= 535445957/100000000 vs any 10059009/20000000 both currents 6323979/25000000
+improved normal sides 2 M <= 32695793/6250000 vs any 48515527/100000000 both currents 5884391/25000000
+W cap 3731/5000 Hodge eta >= 5808421/20000000
+improved normal sides 0 M <= 541915789/100000000 vs any 51174011/100000000 both currents 13093897/50000000
+improved normal sides 1 M <= 530089473/100000000 vs any 9907783/20000000 both currents 24541041/100000000
+improved normal sides 2 M <= 259131579/50000000 vs any 1492793/3125000 both currents 22819133/100000000
+L 6 pitches 2 layer and star checks passed
+L 7 pitches 2 layer and star checks passed
+L 8 pitches 3 layer and star checks passed
+L 9 pitches 3 layer and star checks passed
+L 10 pitches 4 layer and star checks passed
+L 13 pitches 5 layer and star checks passed
+L 16 pitches 7 layer and star checks passed
+L 20 pitches 9 layer and star checks passed

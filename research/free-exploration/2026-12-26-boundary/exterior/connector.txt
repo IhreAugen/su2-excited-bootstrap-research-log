@@ -1,0 +1,8 @@
+trial -3/37 first ratio upper 350/2131 kinetic per edge millionths <= 20510
+single-sector Schur margin 99817/2857900 two-sector Schur margin 1019/13800
+exponents 32 cells 5760 max second derivative <= 10
+lowest grid at 231/64 interior margin millionths 38284 tail margin millionths 68929
+bridge polynomial upper millionths 274400 285550 115181 40517
+bridge cells 15360 worst left 57/128 lower millionths 14385 tail millionths 79999
+root integrals upper thousandths 9082 5906 root upper thousandths 35802
+marks power 5 peak 202 upper 63065904865308 claimed 100000000000000

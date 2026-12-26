@@ -1,0 +1,26 @@
+barrier 20/7 12/25 1221/200 86/25 Fisher <= 1221/124 tangent margin >= 19437/2500000
+barrier 15/7 3/5 259/50 89/25 Fisher <= 518/65 tangent margin >= 45717/10000000
+vertex 5 a 31/25 U 296/5 parameters 19/500 117/10 horizontal >= 21/100 charge >= 81/400
+tree degree 1 vertical 1 claimed 486/521
+exponents 4 cells 5760 max second derivative <= 1
+lowest grid at 113/64 interior margin millionths 1762 tail margin millionths 93235
+tree degree 1 vertical 0 claimed 30375/2084
+exponents 3 cells 5760 max second derivative <= 1
+lowest grid at 90 interior margin millionths 121363 tail margin millionths 119906
+tree degree 2 vertical 1 claimed 243/250
+exponents 5 cells 5760 max second derivative <= 2
+lowest grid at 90 interior margin millionths 97203 tail margin millionths 97151
+tree degree 2 vertical 0 claimed 243/40
+exponents 3 cells 5760 max second derivative <= 1
+lowest grid at 90 interior margin millionths 474033 tail margin millionths 473575
+tree degree 3 vertical 1 claimed 126603/125000
+exponents 6 cells 5760 max second derivative <= 3
+lowest grid at 90 interior margin millionths 101244 tail margin millionths 101231
+tree degree 3 vertical 0 claimed 126603/50000
+exponents 4 cells 5760 max second derivative <= 1
+lowest grid at 90 interior margin millionths 239922 tail margin millionths 239724
+tree degree 4 vertical 0 claimed 65960163/62500000
+exponents 5 cells 5760 max second derivative <= 2
+lowest grid at 19/16 interior margin millionths 1710 tail margin millionths 104148
+per face 243/250 per stub 5/2 cycles per 160 root 1331/796
+marks power 2 peak 401 upper 149747 claimed 1000000

@@ -4,6 +4,18 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-26　跨界与频率响应
+
+[推导索引](../research/2026-12-26-boundary.md)
+
+| 对象 | 数值或适用范围 | 状态 |
+| --- | --- | --- |
+| 原格 $`r=1`$，单个半迹与其余边历史 | 最大相关 $`\le0.83507185`$ | [指定观测的界](../research/free-exploration/2026-12-26-boundary/neutral/README.md) |
+| 单个完整四度穿界层 | 物理隙 $`\ge0.85`$，全空间隙 $`\ge0.36`$ | [有解析证明稿](../research/free-exploration/2026-12-26-boundary/curtain/INVARIANT.md)，未打开平行面 |
+| 原格低能谱，$`L\ge8`$ | $`r\le0.1`$ 的低带，$`0\lt r\le0.079`$ 的无限体积绝对连续性 | [带谱](../research/free-exploration/2026-12-26-boundary/pole/BAND.md) |
+| 原格 $`r=0.0645`$，$`L\ge8`$ | $`2.999291548142129\le\Delta_L/\kappa\le2.999295312004288`$ | [十二阶和与严格尾项](../research/free-exploration/2026-12-26-boundary/pole/certificate.txt) |
+| 体压力、单位长度绕行能、标量极点 | 分别到 14、12、12 阶 | [原点系数](../research/2026-12-26-boundary.md)，未给耦合一处的尾界 |
+
 ## 2026-12-26　免计数下界
 
 [推导与失败条件](../research/2026-12-26-gap.md) · [分数账本](../research/free-exploration/2026-12-26-gap/clusters.txt) · [核验结果](../research/free-exploration/2026-12-26-gap/full.txt)

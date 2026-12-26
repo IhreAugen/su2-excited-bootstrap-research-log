@@ -1,0 +1,8 @@
+r 0 h 0.5 zero-temperature same, continuous, grid, lag -0.00000000000 0.00000000000 0.00000000000 0.68728927879
+r 1 h 0.5 zero-temperature same, continuous, grid, lag 0.29581296513 0.54576713031 0.54003407619 0.69279388605
+r 1 h 0.25 zero-temperature same, continuous, grid, lag 0.29581296513 0.54576713031 0.54431561657 0.83075246481
+flat 3 174 links 224 faces lengths [(2, 44), (3, 112), (4, 68)] reflection OK 48 layers-faces 72 layer-links
+flux 3 174 links 224 faces lengths [(2, 44), (3, 112), (4, 68)] reflection OK 48 layers-faces 72 layer-links
+flat 4 296 links 365 faces lengths [(2, 52), (3, 172), (4, 141)] reflection OK 75 layers-faces 120 layer-links
+flux 4 296 links 365 faces lengths [(2, 52), (3, 172), (4, 141)] reflection OK 75 layers-faces 120 layer-links
+heat log 66 tests, worst absolute discrepancy 1.3e-13

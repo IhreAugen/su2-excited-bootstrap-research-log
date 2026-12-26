@@ -1,0 +1,11 @@
+even3 1 0 min Bernstein 71/15
+even2 2 0 min Bernstein 5111/450
+even1 3 0 min Bernstein 30661/2700
+even0 4 0 min Bernstein 61247/40500
+H 1 1 min Bernstein 68/15
+L 2 2 min Bernstein 749/45
+U 3 3 min Bernstein 30581/1350
+A 3 3 min Bernstein 7426/675
+V 3 4 min Bernstein 41131/2025
+ratio below 97/100 7 8 min Bernstein 437810584483/36905625000
+feedback 10212257/11179350 shift factor^2 674854950875000000000000000/10548098400567311520917761

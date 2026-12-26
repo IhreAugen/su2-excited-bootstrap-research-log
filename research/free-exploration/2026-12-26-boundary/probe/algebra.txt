@@ -1,0 +1,10 @@
+word 1 all coordinate contractions, prefix powers and interpolation exact
+word 2 all coordinate contractions, prefix powers and interpolation exact
+word 3 all coordinate contractions, prefix powers and interpolation exact
+word 4 all coordinate contractions, prefix powers and interpolation exact
+word 6 all coordinate contractions, prefix powers and interpolation exact
+word 9 all coordinate contractions, prefix powers and interpolation exact
+word 15 all coordinate contractions, prefix powers and interpolation exact
+word 18 all coordinate contractions, prefix powers and interpolation exact
+32 triples, both positions and all four signs on the common edge exact
+20 seam frames, two signs and orientation of the third axis exact

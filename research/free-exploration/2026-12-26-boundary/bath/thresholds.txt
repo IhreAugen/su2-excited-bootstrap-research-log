@@ -1,0 +1,11 @@
+m 13/20 M 6/5 bottom 39/20
+tail slack from n=4 8/5
+grid 20 odd upper x 1e9 1005149643 even Schur min x 1e9 92654493
+grid 40 odd upper x 1e9 980002806 even Schur min x 1e9 113066986
+single frequency floor loses the test 1049675804 / 1e9
+trace: overlap 116247/414050 separated 25/1053 3x total 10212257/11179350 913492914
+time tilt 1/1000 error factor squared upper x 1e9 63978825875
+tilted norm < 5/16 margin 3169/1341522000
+linear contraction 30603/32000 two source norm x 1e9 11434992736
+perturbation norm 1/1000000 moments x 1e9 1011 2659
+rooted decay 11799/20000 outer moment margin 1/200

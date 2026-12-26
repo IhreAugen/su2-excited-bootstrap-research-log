@@ -1,0 +1,50 @@
+transposed / 950 items including lower orders
+0 through12-000936 seconds 1310.02
+0 through12-000942 seconds 1324.69
+0 through12-000948 seconds 1329.01
+through12 950
+real 274.38
+user 1005.91
+sys 8.95
+           154648576  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              392654  page reclaims
+                 389  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 755  voluntary context switches
+              566885  involuntary context switches
+           885163606  instructions retired
+           498729513  cycles elapsed
+            12075464  peak memory footprint
+d3c91d9eff0cf397dc97fbac0e24403bb3f2d4a7d19f9e778a36693c4831afd2  spatial.raw
+d3c91d9eff0cf397dc97fbac0e24403bb3f2d4a7d19f9e778a36693c4831afd2  through12.out
+oneside --pairs / through total order 10
+real 38.34
+user 35.42
+sys 0.23
+            10960896  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 860  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               20079  involuntary context switches
+        121557879831  instructions retired
+         38606315371  cycles elapsed
+            10158440  peak memory footprint
+16713f9a763d1fc37a493a83ecedc60ad2cac97bcbf075d172ebab5b9ca420f0  ons-pair10.out
+16713f9a763d1fc37a493a83ecedc60ad2cac97bcbf075d172ebab5b9ca420f0  check10.p

@@ -1,0 +1,5 @@
+period 6 k=2 7 k=4 7 k=8 23 connected placements 85 with exit multiplicity 157
+period 7 k=2 7 k=4 7 k=8 23 connected placements 85 with exit multiplicity 157
+period 9 k=2 7 k=4 7 k=8 23 connected placements 85 with exit multiplicity 157
+46176 unused midpoint cuts
+bounded geometric sum x 10^12 < 895346016882 end < 3804

@@ -1,0 +1,25 @@
+branch 24140625/319039072 upper billionths 75666673 vs 76000000
+initial upper billionths 842073589
+path pair 0 0 upper billionths 987697249
+path pair 1 0 upper billionths 988430480
+path pair 1 1 upper billionths 858078295
+path pair 2 0 upper billionths 988070751
+path pair 2 1 upper billionths 842122923
+path pair 2 2 upper billionths 987818006
+path pair 3 0 upper billionths 977889017
+path pair 3 1 upper billionths 833009322
+path pair 3 2 upper billionths 987815581
+path pair 3 3 upper billionths 980307878
+path pair 4 0 upper billionths 828088540
+path pair 4 1 upper billionths 700574374
+path pair 4 2 upper billionths 949240189
+path pair 4 3 upper billionths 948081454
+path pair 4 4 upper billionths 987791565
+path pair 5 0 upper billionths 669780964
+path pair 5 1 upper billionths 560900727
+path pair 5 2 upper billionths 901883945
+path pair 5 3 upper billionths 907130850
+path pair 5 4 upper billionths 950429521
+path pair 5 5 upper billionths 987764608
+worst (1, 0) 336154677891686393708463873572873272961514109298979/340089348659782968554902343750000000000000000000000
+two marks maximum at 102 upper 4720

@@ -1,0 +1,16 @@
+algorithm pairs: response vs oneside; direct harmonic vs ordinary coordinates
+       2 14-bridge12.out
+      71 14-odd10.out
+       8 14-odd12.out
+       2 14-odd14.out
+     981 14-odd6.out
+    4987 14-pairs.out
+    6051 total
+aa366c8e4b0ea7ef8e699bb153ac1481de560c72927b80bdf15a90cef17a45ce  14-bridge12.out
+cba710feeccd89662a9f421c0b220247357d5dd9d5c0554b43f590e7b6aec59b  14-odd10.out
+e4ecabaa96984003531d847f361c041b9b337f07902784ec69b1f13f3b77e5b1  14-odd12.out
+1668ab60a653fec25b3cffcc73b10a68c5b6df6aec33d88cca4110be16631efb  14-odd14.out
+3feaccc7a75ae0afba887c1fcd542d9ebe786327683c03f2ba2286465147a85e  14-odd6.out
+2b15efac777e8d8c0b732f90a478af6f821cd5926be85786fe6514220db86de2  14-pairs.out
+     950 through12.out
+bb92b530d86f00ba9f66788e41c82e18f84eff6dc5eec4089a76a295ce33ffec  through12.out

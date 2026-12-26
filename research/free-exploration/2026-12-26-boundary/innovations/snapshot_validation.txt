@@ -1,0 +1,2 @@
+mixed action 2.50733e-09
+central differences: gradient 6.12801e-12 diagonal 3.32075e-07 mixed 5.41388e-08 score 1.54442e-08 heat relative 2.17324e-09

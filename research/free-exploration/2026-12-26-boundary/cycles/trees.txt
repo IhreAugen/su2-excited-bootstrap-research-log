@@ -1,0 +1,4 @@
+vertices 2 connected graphs 1 threshold subsets 2
+vertices 3 connected graphs 4 threshold subsets 20
+vertices 4 connected graphs 38 threshold subsets 624
+vertices 5 connected graphs 717 threshold subsets 49104

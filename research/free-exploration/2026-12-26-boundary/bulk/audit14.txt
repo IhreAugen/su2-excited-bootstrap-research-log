@@ -1,0 +1,2 @@
+shapes 92569 translations 4256769 groups 6051
+ordered marks per placement 182 P14 3.07973559707357e-07

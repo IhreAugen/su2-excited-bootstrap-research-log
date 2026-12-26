@@ -1,0 +1,8 @@
+equal slots 2 components 16 nonzero 4 equal
+varied slots 2 components 16 nonzero 4 equal
+equal slots 4 components 256 nonzero 36 equal
+varied slots 4 components 256 nonzero 36 equal
+equal slots 6 components 4096 nonzero 400 equal
+varied slots 6 components 4096 nonzero 400 equal
+equal slots 8 components 65536 nonzero 4900 equal
+varied slots 8 components 65536 nonzero 4900 equal

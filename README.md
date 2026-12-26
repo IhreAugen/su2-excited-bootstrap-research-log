@@ -3,6 +3,7 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [虚时间跨界与耦合一的检验](research/2026-12-26-boundary.md) · [穿界层定理](research/free-exploration/2026-12-26-boundary/curtain/README.md) · [低能谱与磁极点](research/free-exploration/2026-12-26-boundary/pole/README.md)
 - [12 月 26 日免计数下界与弱耦合检验](research/2026-12-26-gap.md) · [均匀格六阶证明](research/free-exploration/2026-12-26-gap/DRIFT.md) · [虚时间判据](research/free-exploration/2026-12-26-gap/TIME.md) · [非均匀格拼接](research/free-exploration/2026-12-26-gap/TILES.md)
 - [12 月 25 日局域奇矩审查](research/2026-12-25-local-gap.md)和[完整修订证明](research/free-exploration/2026-12-25-local-gap/PROOF.md)。
 - [结果与证据状态](docs/RESULTS.md)：完整二维证书、三维受限对偶、解析谱区间和失败实例。
@@ -17,6 +18,8 @@
 ## 已经实际算到什么
 
 三维均匀模型在 $`0\le r\le2/9`$ 的全谱下界为 $`\Delta_L/\kappa\ge27/500`$，无需已知低带态数。均匀弱耦合目前有显式有限体积界，体积一致性仍待解决。[新模块复算](REPLAY.md)需单独运行。
+
+在 $`r=1`$，若仅保留穿过单个切面的全部磁项，物理隙至少为 0.85。恢复三维均匀格全部面后，已控制单面和指定路径的跨界关联，体积一致谱隙仍未得到。小耦合下另有[十二阶标量能量和严格尾界](research/free-exploration/2026-12-26-boundary/pole/BOUND.md)。
 
 二维周期格的完整 63 维物理电窗口已有有理矩阵、两能级对偶及独立重建，恢复完整电表示后的下界约为 **1.49373869245**。三维保存了两变量受限对偶的正结果与负结果，以及 Gauss 约束下的低阶连通系数和余项预算。三维大体积的完整矩阵尚未展开。
 

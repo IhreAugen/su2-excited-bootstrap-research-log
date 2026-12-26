@@ -1,0 +1,12 @@
+quaternion vectors 343 input directions 3
+corner force variance coefficient 148778719/750000000 leading beta <= 148778719/375000000
+one exposed edge force variance coefficient 4/81 leading beta <= 8/81
+interior force variance coefficient 2/81 leading beta <= 4/81
+middle planes 1 sufficient beta 33333333/100000000
+middle planes 2 sufficient beta 16449077/25000000
+middle planes 3 sufficient beta 1
+middle planes 4 sufficient beta 134934351/100000000
+middle planes 5 sufficient beta 85120719/50000000
+middle planes 7 sufficient beta 60355339/25000000
+middle planes 10 sufficient beta 348839361/100000000
+middle planes 20 sufficient beta 70851481/10000000

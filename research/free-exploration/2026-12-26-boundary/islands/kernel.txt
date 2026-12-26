@@ -1,0 +1,4 @@
+log iterate 2686/14995 vs 9/50 closure cost 135/3838 vs 77/1000
+rates low and high 72921/100000 746397/985600 max loss 2079/100000
+branch, maximum growth and root upper billionths 56895004 993556248 810159026
+two ordered marks max at 501 upper 116283

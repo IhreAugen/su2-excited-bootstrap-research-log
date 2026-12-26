@@ -1,0 +1,1 @@
+Fock metrics and columns 140 grid 14 degree <= 13 comparisons 27440

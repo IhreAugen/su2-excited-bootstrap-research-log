@@ -1,0 +1,5 @@
+mode 0 verified 3430 rational matrix entries
+mode 1 verified 1960 rational matrix entries
+mode 2 verified 882 rational matrix entries
+mode 3 verified 315 rational matrix entries
+total 6587

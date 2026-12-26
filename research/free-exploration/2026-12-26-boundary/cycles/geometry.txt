@@ -1,0 +1,14 @@
+families 183 shapes 3374
+2 tree 1 pressure 0.0833333333333
+4 tree 2 pressure 0.000712250712251
+6 tree 7 pressure 2.9832209746e-05
+6 corner 1 pressure 1.62677387413e-05
+8 tree 38 pressure 1.77013838258e-06
+8 global 1 pressure 1.66416007033e-08
+8 corner 5 pressure 2.90981156273e-06
+10 tree 278 pressure 1.21549885417e-07
+10 global 2 pressure 2.2856922998e-09
+10 corner 41 pressure 4.9216193772e-07
+12 tree 2482 pressure 9.04024613125e-09
+12 global 27 pressure 2.60943575313e-10
+12 corner 489 pressure 5.67405502698e-08

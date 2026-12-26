@@ -1,0 +1,15 @@
+free thermal coefficients 60 errors below 2e-13
+six0 40 batches, eight estimates and errors below 2e-10
+six1 40 batches, eight estimates and errors below 2e-10
+seven0 32 batches, eight estimates and errors below 2e-10
+seven1 32 batches, eight estimates and errors below 2e-10
+eight0 32 batches, eight estimates and errors below 2e-10
+eight1 32 batches, eight estimates and errors below 2e-10
+ten0 24 batches, eight estimates and errors below 2e-10
+ten1 24 batches, eight estimates and errors below 2e-10
+free 24 batches, eight estimates and errors below 2e-10
+long 32 batches, eight estimates and errors below 2e-10
+six0+six1 80 batches, eight estimates and errors below 2e-10
+seven0+seven1 64 batches, eight estimates and errors below 2e-10
+eight0+eight1 64 batches, eight estimates and errors below 2e-10
+ten0+ten1 48 batches, eight estimates and errors below 2e-10

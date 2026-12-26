@@ -1,0 +1,16 @@
+R 1/10 head 44 rho 13/200 spectrum through 12 spatial through 10
+b x C H M alpha 0.150492282950 2.200000000000 0.060000000000 0.236954643879 0.097264570235 0.025492282950
+graph C x next 0.034318647280 2.147928023117
+high exclusion through 10/3 0.980664158956
+no flat sheet through 79/1000 0.923138023441
+dispersion / leading: measured intermediate far total 0.014746164701 1.027014569761 0.000440496508 1.042201230969
+Traceback (most recent call last):
+  File "certificate.py", line 126, in <module>
+    run(args.spatial,args.scalar,args.rho)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "certificate.py", line 112, in run
+    require(exclusion<1 and scale*(sum(terms)+far)<1,'comparison failed')
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "band.py", line 7, in require
+    raise ArithmeticError(where)
+ArithmeticError: comparison failed

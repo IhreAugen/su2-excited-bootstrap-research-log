@@ -61,3 +61,13 @@
 [研究记录](research/2026-12-26-gap.md) · [全谱漂移](research/free-exploration/2026-12-26-gap/DRIFT.md) · [虚时间](research/free-exploration/2026-12-26-gap/TIME.md) · [共边块](research/free-exploration/2026-12-26-gap/TILES.md)
 
 保留 12 月 25 日的窄窗与消元记录。将真空多重面簇推进到六阶，单独计入六周期绕行，体积一致正下界延伸到 $`r=2/9`$。从精确真空反推原范数的必要条件，转而检验任意耦合的热核比较和非均匀块拼接。均匀大参数仍缺带外部边界的局部方差界。保留六阶和时空盒的负对照。
+
+## 2026-12-26　沿虚时间路线控制跨界关联
+
+[研究记录](research/2026-12-26-boundary.md) · [计算入口](research/free-exploration/2026-12-26-boundary/replay.py)
+
+从均匀格 $`r=1`$ 的跨面关联开始。逐邻居取最坏边界的行和在[两边](research/free-exploration/2026-12-26-boundary/WIRES.md)和[六边](research/free-exploration/2026-12-26-boundary/stars/README.md)检验中失败。改为保留整段外部历史，得到单面条件方差和带荷路径估计。展开法控制了一批任意阶的支撑，仍缺少普遍的绝对求和。
+
+[整张穿界层](research/free-exploration/2026-12-26-boundary/curtain/README.md)用横档旋转和私边衰减先得四度物理隙 0.55，再用逐顶点共轭不变性提高到 0.85。把它接回原格时，未选连接的重叠段一度少计双荷，旧预算作废。[重算](research/free-exploration/2026-12-26-boundary/curtain/BRIDGE.md)保留两套可行常数及错误输出。原格只在写明的接触、圈数和重数条件下得到了累积量界。
+
+[压力](research/free-exploration/2026-12-26-boundary/bulk/FOURTEEN.md)和[磁响应](research/free-exploration/2026-12-26-boundary/pole/README.md)用两套坐标逐词核对。零动量标量能量和[绕行线单位长度能量](research/free-exploration/2026-12-26-boundary/string/README.md)均算到十二阶。小耦合另用不变图空间排除低带外的态，再比较动量。对 $`r=1`$ 均匀格仍只保留部分结果。

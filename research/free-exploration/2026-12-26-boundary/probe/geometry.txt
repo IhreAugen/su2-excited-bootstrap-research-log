@@ -1,0 +1,12 @@
+L 6 rooted steps [(('advance', 2), 184), (('complete', 1), 124), (('cross', 3), 12), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 180
+L 7 rooted steps [(('advance', 2), 305), (('complete', 1), 215), (('cross', 3), 15), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 252
+L 8 rooted steps [(('advance', 2), 468), (('complete', 1), 342), (('cross', 3), 18), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 336
+L 9 rooted steps [(('advance', 2), 679), (('complete', 1), 511), (('cross', 3), 21), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 432
+L 10 rooted steps [(('advance', 2), 944), (('complete', 1), 728), (('cross', 3), 24), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 540
+L 14 rooted steps [(('advance', 2), 2664), (('complete', 1), 2196), (('cross', 3), 36), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 1092
+L 19 rooted steps [(('advance', 2), 6749), (('complete', 1), 5831), (('cross', 3), 51), (('cube', 1), 1), (('cube', 2), 4)] seam pairs 2052
+L 6 path lengths for weights 0,1,2,3 [6, 10, 14, 18]
+L 7 path lengths for weights 0,1,2,3 [6, 11, 16, 21]
+L 9 path lengths for weights 0,1,2,3 [6, 13, 20, 27]
+L 20 path lengths for weights 0,1,2,3 [6, 24, 42, 60]
+L 33 path lengths for weights 0,1,2,3 [6, 37, 68, 99]

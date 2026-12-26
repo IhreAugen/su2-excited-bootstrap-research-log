@@ -1,0 +1,7 @@
+L 6 links 648 faces 648 coefficients 23 layer size 72 3 periodic Green and 4 unreduced resolvent tests passed
+L 7 links 1029 faces 1029 coefficients 23 layer size 98 3 periodic Green and 4 unreduced resolvent tests passed
+L 8 links 1536 faces 1536 coefficients 23 layer size 128 3 periodic Green and 4 unreduced resolvent tests passed
+L 9 links 2187 faces 2187 coefficients 23 layer size 162 3 periodic Green and 4 unreduced resolvent tests passed
+L 13 links 6591 faces 6591 coefficients 23 layer size 338 3 periodic Green and 4 unreduced resolvent tests passed
+L 20 links 24000 faces 24000 coefficients 23 layer size 800 3 periodic Green and 4 unreduced resolvent tests passed
+finite reflection comparisons 470

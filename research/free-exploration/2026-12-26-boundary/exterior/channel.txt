@@ -1,0 +1,9 @@
+force <= 3339/500 variance <= 48986683/50000000
+integrated response <= 34037479/50000000
+cells 4096 worst numerator <= 2138702833/50000000 ratio >= 986287/12500000 angle <= 85373483/100000000
+Casimir sum >= 6
+cells 4096 worst numerator <= 902846401/100000000 ratio >= 11076081/100000000 angle <= 80056767/100000000
+Casimir sum >= 8
+cells 4096 worst numerator <= 2813791/400000 ratio >= 888481/6250000 angle <= 938841/1250000
+Casimir sum >= 15
+cells 4096 worst numerator <= 226841089/50000000 ratio >= 11020931/50000000 angle <= 12775639/20000000

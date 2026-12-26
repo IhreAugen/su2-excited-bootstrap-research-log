@@ -1,0 +1,51 @@
+12-order mixed probes / through12 ids 900 to 905, inclusive
+response.cpp --pairs
+real 99.54
+user 94.56
+sys 0.91
+            30130176  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2163  page reclaims
+                  10  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+               94774  involuntary context switches
+        334637447819  instructions retired
+        104406118143  cycles elapsed
+            29344128  peak memory footprint
+paired.cpp --pairs --profile
+900 vertices 5734 active 5472 steps 43708 products 3799
+901 vertices 4144 active 4024 steps 28205 products 3187
+902 vertices 5255 active 4876 steps 37739 products 4117
+903 vertices 5652 active 5074 steps 41885 products 4171
+904 vertices 4905 active 4670 steps 34590 products 4063
+905 vertices 4982 active 4717 steps 35225 products 4076
+real 17.01
+user 14.65
+sys 0.15
+            65142784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                4153  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+               12995  involuntary context switches
+         53222803277  instructions retired
+         15916559864  cycles elapsed
+            50790784  peak memory footprint
+2114961a21b776490d93bec8558d98ac594731f240c00412da8413c38b9fd178  pilot-direct
+2114961a21b776490d93bec8558d98ac594731f240c00412da8413c38b9fd178  pilot-paired

@@ -1,0 +1,2 @@
+same-corner and opposite-edge checks 256 each
+four events on one square after triple removal, by double-pair choices [(0, 73), (1, 126), (2, 18)]

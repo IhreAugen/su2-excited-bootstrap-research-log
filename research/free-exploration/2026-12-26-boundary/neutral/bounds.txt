@@ -1,0 +1,37 @@
+winding contraction 3731/5000 gradient cross term <= 363/2000
+one m >= 627/250 v <= 1513875599/100000000 C 7 V <= 9157719/25000000 (one or high transverse)
+one time residual >= 5543259/50000000 rho <= 16701437/20000000
+temporal |omega| >= 0.1 T,u .58 .5 rho <= 99997697/100000000
+temporal |omega| >= 0.5 T,u .58 .5 rho <= 99942583/100000000
+temporal |omega| >= 1 T,u .56 .5 rho <= 19955537/20000000
+temporal |omega| >= 2 T,u .55 .5 rho <= 49574557/50000000
+temporal |omega| >= 4 T,u .50 .47 rho <= 96927063/100000000
+temporal |omega| >= 10 T,u .36 .41 rho <= 44532307/50000000
+temporal |omega| >= 100 T,u .14 .2 rho <= 1178983/2000000
+temporal |omega| >= 1000 T,u .05 .08 rho <= 37612977/100000000
+T,u 7/20 1/2 a >= 24114031/50000000 b 13
+window length 1/4 rho <= 98841529/100000000 zero sum rho <= 93688771/100000000
+window length 1 rho <= 99583099/100000000 zero sum rho <= 9915401/10000000
+window length 4 rho <= 99882909/100000000 zero sum rho <= 99933913/100000000
+window length 8 rho <= 3997609/4000000 zero sum rho <= 24995709/25000000
+window length 32 rho <= 99984817/100000000 zero sum rho <= 6249931/6250000
+plane m >= 891/500 v <= 8196633/400000 C 10 V <= 9157719/25000000 (one or high transverse)
+one time residual >= 6053841/100000000 rho <= 45681887/50000000
+transverse factor 3 rho <= 97206549/100000000
+transverse factor 9 rho <= 99077601/100000000
+transverse factor 25 rho <= 2491723/2500000
+transverse factor 100 rho <= 99917333/100000000
+temporal |omega| >= 0.1 T,u .58 .5 rho <= 49999257/50000000
+temporal |omega| >= 0.5 T,u .58 .5 rho <= 49981459/50000000
+temporal |omega| >= 1 T,u .56 .5 rho <= 99854543/100000000
+temporal |omega| >= 2 T,u .55 .5 rho <= 99437557/100000000
+temporal |omega| >= 4 T,u .50 .47 rho <= 48936881/50000000
+temporal |omega| >= 10 T,u .36 .41 rho <= 91499089/100000000
+temporal |omega| >= 100 T,u .14 .2 rho <= 7876967/12500000
+temporal |omega| >= 1000 T,u .05 .08 rho <= 40940273/100000000
+T,u 7/20 1/2 a >= 41256841/100000000 b 14
+window length 1/4 rho <= 9936631/10000000 zero sum rho <= 1485307/1562500
+window length 1 rho <= 99778161/100000000 zero sum rho <= 99363253/100000000
+window length 4 rho <= 99938373/100000000 zero sum rho <= 9995099/10000000
+window length 8 rho <= 19993721/20000000 zero sum rho <= 19997461/20000000
+window length 32 rho <= 99992039/100000000 zero sum rho <= 49999593/50000000

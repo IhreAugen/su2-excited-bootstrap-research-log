@@ -1,0 +1,3 @@
+rows 17843 vacuum groups 950 totals 19
+second order -1/21 signs -1 -1 -1 -1 -1 1
+sum at one 0.697193525535677

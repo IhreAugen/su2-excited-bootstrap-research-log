@@ -1,0 +1,6 @@
+word length 1 coordinate, frame and second derivative checks exact
+word length 2 coordinate, frame and second derivative checks exact
+word length 3 coordinate, frame and second derivative checks exact
+word length 4 coordinate, frame and second derivative checks exact
+L 4 Gauss False paths [384, 1920, 9600] K J C 1213/384 815/128 -437/128 averages 1213/384 4037/640 2801/300
+L 4 Gauss True paths [384, 1920, 9600] K J C 193/96 0 0 averages 193/96 193/40 18721/2400

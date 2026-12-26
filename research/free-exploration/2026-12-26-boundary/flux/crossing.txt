@@ -1,0 +1,14 @@
+scale 10 count with repeats 726 distinct 602
+scale 17 count with repeats 1944 distinct 1736
+M 1411344 center clearance 7 box clearance 3
+hypothetical epsilon=b^2/(2*100^j) j 0 81^3*u_next 0.141206095
+hypothetical epsilon=b^2/(2*100^j) j 1 81^3*u_next 0.0534229726
+hypothetical epsilon=b^2/(2*100^j) j 2 81^3*u_next 0.00758409111
+hypothetical epsilon=b^2/(2*100^j) j 3 81^3*u_next 0.000152798366
+hypothetical epsilon=b^2/(2*100^j) j 4 81^3*u_next 6.247405e-08
+hypothetical epsilon=b^2/(2*100^j) j 5 81^3*u_next 4.71723502e-12
+hypothetical epsilon=b^2/(2*100^j) j 6 81^3*u_next 4.70686984e-14
+2D lifting test L 3 even graphs 1024 odd graphs 768
+random straight line L 80 density 1/6400 box covariance 0.06415818
+random straight line L 800 density 1/640000 box covariance 0.05914160
+random straight line L 8000 density 1/64000000 box covariance 0.05864845

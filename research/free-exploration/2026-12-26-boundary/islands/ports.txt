@@ -1,0 +1,4 @@
+patch entry 38 vs 40
+radius sum 50037575/288684 vs 200
+sheet ratio 121875/8388608 root 3046875/277385530310656 vs 1/8388608
+two marks maximum at 601 upper millionths 23355

@@ -1,0 +1,21 @@
+checked 1
+checked 51
+checked 101
+checked 151
+checked 201
+checked 251
+checked 301
+checked 351
+all scalar and vector terms verified: 379 multisets
+0 0 0 1
+0 0 2 7
+0 0 4 62
+0 1 2 1
+0 1 4 16
+0 1 5 2
+0 1 6 192
+0 2 4 1
+0 2 6 27
+1 1 0 1
+1 1 2 7
+1 1 4 62

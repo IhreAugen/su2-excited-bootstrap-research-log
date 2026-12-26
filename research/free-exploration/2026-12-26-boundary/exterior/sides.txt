@@ -1,0 +1,16 @@
+two atoms 1/3 39/20 first mass 72/97
+free choice face 17/10 color 3/40 omission 1/100
+exponents 31 cells 5760 max second derivative <= 24
+lowest grid at 0 interior margin millionths 2104 tail margin millionths 147223
+root upper thousandths 5888 cycles per 44 distance factor 100/101 unused exponential 101/100
+marks power 2 peak 201 upper 128771 claimed 1000000
+fixed face 3/2 color 3/50 omission 1/100
+exponents 14 cells 5760 max second derivative <= 7
+lowest grid at 0 interior margin millionths 17363 tail margin millionths 68929
+root upper thousandths 17161 cycles per 64 distance factor 100/101 unused exponential 41/40
+marks power 5 peak 202 upper 12753002028683 claimed 100000000000000
+conditional face 5/4 color 1/50 omission 3/500
+exponents 14 cells 5760 max second derivative <= 5
+lowest grid at 0 interior margin millionths 8919 tail margin millionths 21486
+root upper thousandths 20801 cycles per 160 distance factor 100/101 unused exponential 51/50
+marks power 5 peak 252 upper 46599488083317 claimed 1000000000000000

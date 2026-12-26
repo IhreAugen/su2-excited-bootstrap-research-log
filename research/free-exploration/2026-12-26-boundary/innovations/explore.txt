@@ -1,0 +1,4 @@
+Ritz degree 4 min low generalized eigenvalue 0.0105067197 mode 0 vertex -83/125 0
+Ritz degree 5 min low generalized eigenvalue 0.0106649529 mode 0 vertex -83/125 0
+Ritz degree 6 min low generalized eigenvalue 0.0106818990 mode 0 vertex -83/125 0
+Ritz degree 7 min low generalized eigenvalue 0.0106846451 mode 0 vertex -83/125 0

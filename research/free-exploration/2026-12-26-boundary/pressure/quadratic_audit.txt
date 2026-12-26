@@ -1,0 +1,5 @@
+alternative moments 35805
+full rational solve 1 .66 .32802 checked 23716 entries
+positive exact minors 154 scaled determinant bits 7567
+full rational solve 1.07 .57 .32491 checked 23716 entries
+positive exact minors 154 scaled determinant bits 7896

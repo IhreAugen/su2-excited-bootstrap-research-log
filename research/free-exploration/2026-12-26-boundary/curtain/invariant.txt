@@ -1,0 +1,10 @@
+degree 4 time 17/20 conditional 91/150 margin 1199/43050 first comparison 3/20
+degree 5 time 7/10 conditional 61/120 margin 203/11400 first comparison 1/8
+degree 6 time 12/25 conditional 41/100 margin 11/2100 first comparison 3/28
+degree 7 time 0 conditional 187/600 margin -13/200 first comparison test fails
+odd environment 3/16 private lower 6/5 minimum 235369/1237680
+degree 4 full 9/25 cells 256 minimum millionths 28108
+odd environment 3/20 private lower 13/10 minimum 7297/939420
+degree 5 full 1/3 cells 320 minimum millionths 24471
+odd environment 1/8 private lower 32/25 minimum 4019357/311070600
+degree 6 full 23/100 cells 384 minimum millionths 21789

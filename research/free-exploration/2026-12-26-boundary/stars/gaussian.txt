@@ -1,0 +1,11 @@
+ground [-0.581936958239, -0.581936958231] delta <= [0.000000000000000, 0.000000000003853] vacuum l2 <= [0.000000000000000, 0.000000000027331]
+SS [3.7145834095, 3.7145834243] squared residual [0.00000000000, 0.00000000509]
+SA [0.6770534068, 0.6770534108] squared residual [0.00000000000, 0.00000000046]
+AA [0.1613836376, 0.1613836398] squared residual [0.00000000000, 0.00000000005]
+six relative paths, frame Rayleigh quotient [3.2216444523, 3.2216444833]
+splits per channel 4 4 4 4 4 4 4 4 4 4 4 4
+susceptibility [1.2650917428, 1.2650917481]
+symmetric auxiliary Poincare upper [0.4414832206, 0.4414832217]
+required share at least [0.5585167783, 0.5585167794]
+per-star inverse-budget average upper [0.7904565036, 0.7904565070]
+per-face inverse-budget average lower 1

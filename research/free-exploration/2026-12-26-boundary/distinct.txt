@@ -1,0 +1,4 @@
+three-edge bound 34/729 large n bound 32/243
+transverse width 3 (terms, degree-two sites): multiplicities [((2, 1), 4), ((3, 2), 16), ((4, 2), 6), ((4, 3), 26), ((4, 4), 4)]
+transverse width 4 (terms, degree-two sites): multiplicities [((2, 1), 4), ((3, 2), 20), ((4, 2), 6), ((4, 3), 24), ((4, 4), 9)]
+transverse width 5 (terms, degree-two sites): multiplicities [((2, 1), 4), ((3, 2), 24), ((4, 2), 6), ((4, 3), 28), ((4, 4), 16)]

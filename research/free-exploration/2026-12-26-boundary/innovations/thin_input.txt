@@ -1,0 +1,8 @@
+3 alternating cycle3 flat 2 identical full input 45024 bytes
+4 alternating corner flat 1 identical full input 37105 bytes
+3 alternating all flux 2 identical full input 45104 bytes
+3 flat cycle3 flat 2 identical full input 44528 bytes
+s 2 depth 2 links/faces/observed/functions 705 828 60 8 basis f D K6 K9 K12 K14 K16 K17
+s 4 depth 4 links/faces/observed/functions 3735 4100 180 8 basis f D K6 K9 K12 K14 K16 K17
+s 4 depth 6 links/faces/observed/functions 3735 4100 180 8 basis f D K6 K9 K12 K14 K16 K17
+s 5 depth 7 links/faces/observed/functions 6666 7200 264 8 basis f D K6 K9 K12 K14 K16 K17

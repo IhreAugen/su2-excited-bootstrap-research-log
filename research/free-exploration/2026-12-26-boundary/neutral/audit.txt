@@ -1,0 +1,8 @@
+rational quaternion inputs 24 mixed blocks 144
+torus incidence checked 6 648
+torus incidence checked 7 1029
+torus incidence checked 8 1536
+torus incidence checked 9 2187
+torus incidence checked 10 3000
+exact discrete kernel inverse checks 12
+Fourier diagnostic 55651

@@ -1,0 +1,7 @@
+cut and frequency 12 87/40
+energy -3429539969681/10000000000000 residual < 0.00000000128048 vector error < 0.00000000211716
+modes 72 response envelope constant / linear 0.00000000635150 0.00000071407989
+dual residual norm <= 0.002433370988
+pressure lower 0.084333306032
+susceptibility bound 10212257/33538050 pressure upper 0.084435981587
+susceptibility bound 197657/1341522 pressure upper 0.084349226440

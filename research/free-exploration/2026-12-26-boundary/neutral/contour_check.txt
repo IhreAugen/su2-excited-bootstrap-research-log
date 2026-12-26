@@ -1,0 +1,19 @@
+1 1 T 0.0 mode -2 crossings 1 real and imag -0.000944444 -0.000763735
+1 1 T 0.0 mode 1 crossings 1 real and imag 0.038347485 -0.013564920
+1 1 T 0.0 mode 3 crossings 1 real and imag -0.012589847 0.020497913
+1 1 T 4.0 mode -2 crossings 1 real and imag 0.000000000 -0.033681698
+1 1 T 4.0 mode 1 crossings 1 real and imag -0.005993627 0.005993627
+1 1 T 4.0 mode 3 crossings 1 real and imag 0.021413521 0.021413521
+2 2 T 0.0 mode -2 crossings 3 real and imag -0.044149988 -0.015617479
+2 2 T 0.0 mode 1 crossings 3 real and imag -0.094242392 0.016177349
+2 2 T 0.0 mode 3 crossings 3 real and imag -0.015700357 0.008782132
+2 2 T 4.0 mode -2 crossings 3 real and imag 0.011934543 0.011934543
+2 2 T 4.0 mode 1 crossings 3 real and imag -0.034818132 0.014422143
+2 2 T 4.0 mode 3 crossings 3 real and imag 0.019740395 -0.047657528
+3 2 T 0.0 mode -2 crossings 6 real and imag 0.030850174 -0.014037330
+3 2 T 0.0 mode 1 crossings 6 real and imag 0.102040916 0.019305808
+3 2 T 0.0 mode 3 crossings 6 real and imag -0.005087432 0.001034188
+3 2 T 4.0 mode -2 crossings 6 real and imag -0.016014217 0.020271794
+3 2 T 4.0 mode 1 crossings 6 real and imag 0.015355369 0.007206660
+3 2 T 4.0 mode 3 crossings 6 real and imag 0.015905142 -0.010615636
+all 18 complex comparisons below 2e-12

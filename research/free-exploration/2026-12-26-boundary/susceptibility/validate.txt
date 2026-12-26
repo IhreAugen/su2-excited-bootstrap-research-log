@@ -1,0 +1,14 @@
+verified signed sums 96
+flat Re sixth-order x^2-y 0.0033313044
+  at least one truncation error >= 367023/125000000
+flat Im sixth-order x^2-y 0.0007316917
+  at least one truncation error >= 119831/200000000
+flux Re sixth-order x^2-y 0.0009060220
+  at least one truncation error >= 829923/1000000000
+flux Im sixth-order x^2-y -0.0035508709
+  constraint passes; no error bound from this test
+checked half-size 0 parities 1
+checked half-size 1 parities 224
+checked half-size 2 parities 24881
+checked half-size 3 parities 1826781
+all connected even multisets recovered 379

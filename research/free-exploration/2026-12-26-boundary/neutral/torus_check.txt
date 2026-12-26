@@ -1,0 +1,11 @@
+closed planes 4 192
+closed planes 5 375
+closed planes 6 648
+closed planes 7 1029
+closed planes 8 1536
+free T 12 h 0.5 sampled grid 0.196850975979
+free T 12 h 0.25 sampled grid 0.174454051366
+free T 24 h 0.5 sampled grid 0.196804234944
+free integral T 12 Simpson 512 0.166713879797
+free integral T 12 Simpson 1024 0.166713858584
+free integral T 12 Simpson 2048 0.166713857258

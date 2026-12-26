@@ -1,0 +1,3 @@
+coordinate Gram entries 1225
+charged columns including first omitted coefficient 33
+scalar columns 17

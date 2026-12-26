@@ -1,0 +1,3 @@
+trial 0 interleavings 90 negative zero positive 90 0 0 nonzero cancellation 90
+trial 1 interleavings 90 negative zero positive 90 0 0 nonzero cancellation 90
+trial 2 interleavings 90 negative zero positive 15 66 9 nonzero cancellation 3

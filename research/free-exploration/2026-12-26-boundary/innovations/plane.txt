@@ -1,0 +1,14 @@
+sigma2 tip 8/81 bulk 1/24 xi2 tip 16/243
+tangential corner diagonal / offdiagonal 64/4131 320/12393
+tangential side diagonal / offdiagonal 32/3645 16/1215
+additional hidden corner 52/729
+sigma3 <= 556/4131 xi3 <= 1112/12393
+truncated at r=1, row sum, xi <= 1928/12393 diagnostic only, NO bound on the remainder
+3 3 sigma3 bracket 1246616633 1246616634 times 1e-10
+3 4 sigma3 bracket 1239850965 1239850966 times 1e-10
+4 4 sigma3 bracket 1232967323 1232967324 times 1e-10
+5 7 sigma3 bracket 1231061976 1231061977 times 1e-10
+8 8 sigma3 bracket 1230930578 1230930579 times 1e-10
+12 17 sigma3 bracket 1230930049 1230930050 times 1e-10
+24 24 sigma3 bracket 1230930048 1230930049 times 1e-10
+49 49 sigma3 bracket 1230930048 1230930049 times 1e-10

@@ -1,0 +1,6 @@
+SU2 shape (6, 6, 6, 3) shift (0, 1, 2, 0) face comparisons 3888 twist signs 31104
+SU2 shape (7, 6, 7, 4) shift (0, 4, 3, 0) face comparisons 7056 twist signs 56448
+Z2 shift 0 L 3 closed surfaces 16384 x- signs t=0,1 3769141412985984 216755062992000 exact match
+Z2 shift 0 L 4 closed surfaces 262144 x- signs t=0,1 505399017127029981696 9150592345554240000 exact match
+Z2 shift 1 L 3 closed surfaces 16384 x- signs t=0,1 2977484769792000 142388513280000 exact match
+Z2 shift 1 L 4 closed surfaces 262144 x- signs t=0,1 339727119204372480000 4403029900677120000 exact match

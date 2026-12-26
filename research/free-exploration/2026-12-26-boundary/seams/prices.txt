@@ -1,0 +1,10 @@
+lower vertical 1 856/1875
+lower vertical 2 749/4500
+lower vertical 3 749/5625
+price 1/50 worst (1, 0) branch root growth upper billionths 56895004 822214440 1004301250
+price 1/100 worst (1, 0) branch root growth upper billionths 56895004 816186733 998902904
+all anchored block mass upper billionths 366212
+radius power 1 1225/891
+radius power 5 376075/24057
+patch 3/4194304 vs 1/131072 ordinary 625/274877126944 vs 1/1048576
+marks maximum at 501 upper billionths 129590129

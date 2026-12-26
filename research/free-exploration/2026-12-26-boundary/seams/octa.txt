@@ -1,0 +1,8 @@
+partial states 5472
+price 0 distinct 16 maximum at (1, 5) upper billionths 977920000
+price 1/16 distinct 78 maximum at (1, 5) upper billionths 1465685427
+price 1/64 distinct 78 maximum at (1, 5) upper billionths 1078609577
+price 1/256 distinct 78 maximum at (1, 5) upper billionths 1001975758
+price 1/512 distinct 78 maximum at (1, 5) upper billionths 989858440
+price 1/1024 distinct 78 maximum at (1, 5) upper billionths 983867048
+price 1/2048 distinct 78 maximum at (1, 5) upper billionths 980888005

@@ -1,0 +1,4 @@
+24-element subgroup. Full four-spin tensor rank 2 reconstruction and length 1..7 passed
+open0 raw column and midpoint differences 3.74e-12
+open1 raw column and midpoint differences 3.61e-12
+control raw column and midpoint differences 3.47e-13

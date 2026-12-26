@@ -1,0 +1,45 @@
+volume 1 projection filter 1 accepted 1
+volume 2 projection filter 3 accepted 3
+volume 3 projection filter 15 accepted 15
+volume 4 projection filter 86 accepted 86
+volume 5 projection filter 534 accepted 510
+volume 6 projection filter 3481 accepted 3109
+volume 7 projection filter 23502 accepted 19446
+volume 8 projection filter 10978 accepted 4945
+volume 9 projection filter 339 accepted 183
+volume 10 projection filter 36 accepted 24
+volume 11 projection filter 0 accepted 0
+area 6 boundaries 1 corner 1 flat 0
+area 10 boundaries 3 corner 4 flat 2
+area 14 boundaries 15 corner 27 flat 16
+area 16 boundaries 3 corner 5 flat 6
+area 18 boundaries 83 corner 190 flat 118
+area 20 boundaries 48 corner 108 flat 104
+area 22 boundaries 480 corner 1322 flat 876
+area 24 boundaries 493 corner 1376 flat 1192
+area 26 boundaries 2985 corner 9544 flat 6782
+area 28 boundaries 4290 corner 14108 flat 11824
+area 30 boundaries 19921 corner 72467 flat 54276
+front vertex states 654 max 996958708523/1000000000000
+gamma 2057/3000 tilt 91/240 growth 1515/4114 vertex 439/1000
+corner cube ceiling in billionths 4383007
+all areas >=32 ceiling in billionths 23691048
+corner up to 30 excluding cube ceiling in billionths 7161125
+corner complete ceiling in billionths 35235178
+flat up to 30 excluding cube ceiling in billionths 3684929
+flat complete ceiling in billionths 27375977
+a 1/30 event factor 101/100 H 9/250 B 3/25 C 7/125 s 391/150 x 10201/40000
+degree 1 mixed 1572720899211334603692364359375/3545045240663342441153878792504 pair-only additions 2594405401329415195004943363605880368199668656207916056490353983801317018444547350775/34128816102425527236364624323425181208711513921619605839717612925417435873858419687424 19260520358514801910440456158316155925/414160245727979397051335867603437187072
+pair ratio ceiling in billionths 960308762
+shell ratio ceiling in billionths 991160634
+pair capacity ceiling in billionths 40372016
+shell capacity ceiling in billionths 37980019
+degree 2 mixed 1265625/30246196 pair-only additions 7602377528498836703173681115255625/2662713820248348132934552731475542016 426712681850625/468394174704852992
+pair ratio ceiling in billionths 278307181
+shell ratio ceiling in billionths 290501254
+degree 3 mixed 0 pair-only additions 26443843610416220671875/453348544428199223910989824 0
+pair ratio ceiling in billionths 33755817
+shell ratio ceiling in billionths 0
+pair root 30603/298400 shell root 27/250
+first mark 233583/746000 second mark maximum at 202 or next at equality
+two marks ceiling in billionths 23095397035

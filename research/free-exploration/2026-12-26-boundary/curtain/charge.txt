@@ -1,0 +1,18 @@
+odd environment 0 private lower 6/5 minimum 413/154710
+odd environment 3/10 private lower 139/100 minimum 42247367/3544688700
+odd environment 1/4 private lower 34/25 minimum 1548601/122175900
+degree 1 target 13/20 blocks 5 least at (0, (1,)) lower millionths 11797
+degree 1 target 17/25 blocks 5 least at (0, (1,)) lower millionths 5862
+degree 2 target 11/20 blocks 11 least at (0, (1,)) lower millionths 23975
+degree 2 target 61/100 blocks 11 least at (0, (1,)) lower millionths 9174
+degree 3 target 23/50 blocks 23 least at (0, (1,)) lower millionths 21865
+degree 3 target 109/200 blocks 23 least at (0, (1,)) lower millionths 3007
+degree 4 target 9/25 blocks 47 least at (0, (1,)) lower millionths 37012
+degree 4 target 47/100 blocks 47 least at (0, (1,)) lower millionths 9044
+degree 1-1 target 61/50 blocks 13 least at (0, (1, 1)) lower millionths 29592
+degree 1-2 target 11/10 blocks 31 least at (2, (0, 0)) lower millionths 53254
+degree 1-3 target 49/50 blocks 67 least at (4, (0, 0)) lower millionths 50623
+degree 2-2 target 49/50 blocks 67 least at (4, (0, 0)) lower millionths 51872
+degree 2-3 target 43/50 blocks 139 least at (8, (0, 0)) lower millionths 57141
+degree 3-3 target 37/50 blocks 283 least at (16, (0, 0)) lower millionths 70845
+failed test 3 at 137/250, block 0 (1,) upper millionths -1301

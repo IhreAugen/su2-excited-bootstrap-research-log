@@ -1,0 +1,4 @@
+orbit actions 48 matched lower triangles 47740
+full rational Schur comparison 23716 entries
+positive exact minors 154 scaled determinant bits 7028
+positive exact minors 154 scaled determinant bits 6738

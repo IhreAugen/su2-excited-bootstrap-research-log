@@ -1,0 +1,13 @@
+pairs 2 shapes 1 words 1
+pairs 4 shapes 3 words 2
+pairs 6 shapes 12 words 6
+pairs 8 shapes 78 words 22
+pairs 10 shapes 662 words 107
+pairs 12 shapes 7230 words 680
+odd6 6 shapes 1 words 1
+odd6 8 shapes 2 words 2
+odd6 10 shapes 26 words 15
+odd6 12 shapes 308 words 106
+odd10 10 shapes 1 words 1
+odd10 12 shapes 7 words 6
+odd12 12 shapes 1 words 1
