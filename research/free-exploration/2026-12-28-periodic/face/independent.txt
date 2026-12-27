@@ -1,0 +1,3 @@
+Catalan coefficients 17 strict residual below 4.01e-13
+simple cycles (length, contractible) [((4, False), 8), ((4, True), 16), ((6, False), 96), ((6, True), 32)]
+all masks 131072 tail moments x 1e16 rounded up 19534829687 13460628457023
