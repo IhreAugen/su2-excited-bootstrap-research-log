@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　非负最优权与有限切片障碍
+
+[逐构型非负权](../research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)给出 $`\lambda\ge J_L/(2/\delta+\kappa+2\sqrt{\kappa(2-J_L)/\delta})`$。另由[受限符号更新](../research/free-exploration/2026-12-26-boundary/signs/RESERVE.md)分离有低能偶延拓的慢模。充分大偶格上，[任意有限张切向时间片](../research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)仍与全层奇费用指数小的连续历史相容。这族构造在给定完整初值后概率指数小。典型真空下的一致代价和中性隙仍未证。
+
 ## 2026-12-27　条件相关的矩阵界与固定表失效
 
 [平方相关](../research/free-exploration/2026-12-26-boundary/replica/OBSERVABLES.md)给出线性和逐站相加奇谐波的受限 Rayleigh 商下界。成组三元信号在两站独立时仍可指数慢。给定完整切向历史和共同初值，有限深度读数的平稳期望有[非负余项](../research/free-exploration/2026-12-26-boundary/replica/KERNEL.md)。固定接触表的全奇近邻核正部期望发散，远距核二阶矩发散。分别重抽时，固定有限格的非对角核二阶矩有限。

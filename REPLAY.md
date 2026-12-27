@@ -268,3 +268,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only repl
 ```
 
 [解析与汇总入口](research/free-exploration/2026-12-26-boundary/replica/README.md)给出每个批次的重建命令。普通重放只用标准库检查原始摘要与分块统计。数值选项加做 mpmath 独立字符矩，不会重跑生产链。
+
+## 2026-12-27　非负权与时间片检验
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[对偶核验](research/free-exploration/2026-12-26-boundary/signs/dual_weights.py)检查奇空间有理主元、互补松弛和负权截断的反例。[周期核验](research/free-exploration/2026-12-26-boundary/signs/cycle.py)计算四元数平均、预留符号、可独立留出的边数及标量红外和余量。

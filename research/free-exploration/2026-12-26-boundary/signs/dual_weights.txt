@@ -1,0 +1,8 @@
+heatbath 1 G 1 test minority 1/3 weights 1 1 1 1 pivots 1/8 0 0 0
+heatbath 3 G 5/7 test minority 3/7 weights 1 1 1 3/7 pivots 1/8 5/72 7/120 0
+heatbath 7 G 11/25 test minority 7/15 weights 1 1 1 1/5 pivots 7/80 33/560 9/176 0
+heatbath 13 G 5/18 test minority 13/27 weights 1 1 1 1/9 pivots 13/224 15/364 81/2240 0
+resolvent 1 states 4096 below envelope True envelope 11713/37800
+resolvent 2 states 4096 below envelope True envelope 92444/496125
+resolvent 4 states 4096 below envelope True envelope 232859/2237625
+feasible pivots 1 0 det after clipping -1/8

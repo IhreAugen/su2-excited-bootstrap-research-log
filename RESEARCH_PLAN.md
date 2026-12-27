@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [非负对偶权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)可用于估计给定当前行后看见足够总代价的概率。要越过[逐历史反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)，需证明更一般的低费用历史必有某种可在真空下排除的结构。
 * [双副本检验](research/free-exploration/2026-12-26-boundary/replica/README.md)继续区分初值记忆和真实条件相关，检查不同锚距、窗长、粒子数与深度。对全层判据需研究非加性奇函数的代价。
 * [逐层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)优先估计 $`J_L=\mathbb E\min(1,\sum_j\Gamma_{1,j})`$ 的下尾和总量，允许快层随机出现。若它趋零，用[夹层条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)检验不同历史能否共用同一张符号表。
 * [最低接触强度](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)下优先检验不借共同端点的内部连通，区分 $`b=1`$ 与 $`b\ge2`$。[开时间链](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)的长窗趋势只能用作诊断。若希望证明物理隙，需保留符号相消，不能仅数单份分量。

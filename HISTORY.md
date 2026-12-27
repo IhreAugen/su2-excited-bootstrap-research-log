@@ -175,3 +175,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　切向历史条件副本
 
 发布[初批双副本数据](research/free-exploration/2026-12-26-boundary/replica/README.md)、连续时间粒子更新源码、共同初值的解析偏差、非对角 Green 核矩证明、失败记录与校验。核对六组先导输出、独立字符矩、各行壳层及暂停前缀。固定表两项奇核保留原值，排除常规统计。
+
+## 2026-12-27　最优权符号和切向历史
+
+证明[非负权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)和独立的谱函数比较，收紧全层代价的常数。加入[预留层更新及标量磁化证明](research/free-exploration/2026-12-26-boundary/signs/RESERVE.md)，将[反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)扩到任意有限个切向时间片，单列构造事件的概率和未知物理态平方权下的代价。

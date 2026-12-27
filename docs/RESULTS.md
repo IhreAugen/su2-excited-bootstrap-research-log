@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　构造的慢外场与其实际权重
+
+[四元数时变模板](../research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)容许平面内有非平凡曲率。检查 $`N`$ 个确定时刻的跨平面半迹重复，该类历史在给定当前构型后概率至多 $`2^{-L^3 N/8}`$。另有[384 组方向代数核对](../research/free-exploration/2026-12-26-boundary/signs/cycle.txt)和[四份二值表的最优对偶与 4096 构型检验](../research/free-exploration/2026-12-26-boundary/signs/dual_weights.txt)。界只针对指定构造。
+
 ## 2026-12-27　双副本与初值记忆
 
 [开时间测量](../research/free-exploration/2026-12-26-boundary/replica/README.md)中，$`L=16`$ 两条链的 $`\chi_0`$ 读数从深度 32 的 0.419948、0.408610 降到深度 64 的 0.304722、0.306275。$`L=6`$ 加深试验的 128 减 64 配对差 $`-0.001461\pm0.005008`$。这些是有限窗、有限深度统计。详见[逐项数据](../research/free-exploration/2026-12-26-boundary/replica/analysis.txt)及[热核和粒子更新的独立核对](../research/free-exploration/2026-12-26-boundary/replica/validation.txt)。

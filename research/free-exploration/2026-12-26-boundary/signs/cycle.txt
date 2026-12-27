@@ -1,0 +1,8 @@
+closed and crossing loops 384 reference -204/625 scalar -12/25
+active edges 6 27
+active edges 8 64
+active edges 10 125
+active edges 12 216
+active edges 16 512
+fixed product laws 4 target configurations 16
+axial sufficient parameters 1/300 1/40 1/20
