@@ -54,8 +54,7 @@ h_k=r_k+6(i_k+j_k).
 ```math
 \begin{aligned}
 \operatorname{Tr}(M_{\sqrt g}K_0 M_{\sqrt g})
-&\le \frac1{84}\left(\frac23\right)^3,\\
-\|K_\omega M_g K_\omega\|
+&\le \frac1{84}\left(\frac23\right)^3,\\ \|K_\omega M_g K_\omega\|
 &\le \frac1{126}\frac1{84}\left(\frac23\right)^3\qquad(\omega\in\mathbb R).
 \end{aligned}
 ```

@@ -11,9 +11,7 @@ d_L=[r^{2L+2}]\,(P_L-P_{2L}).
 **定理。** 在上述归一化下，存在 $`\beta,\sigma\gt0`$ 及 $`\eta\lt0`$，使得
 ```math
 \begin{aligned}
-b_L&=\frac{\beta^L}{\sqrt{\pi\sigma}\,L^{3/2}}\left(1+O(L^{-1})\right),\\
-d_L&=\frac{\eta\,\beta^L}{\sqrt{\pi\sigma L}}\left(1+O(L^{-1})\right),\\
-\lim_{L\to\infty}\frac{d_L}{L b_L}&=\eta .
+b_L&=\frac{\beta^L}{\sqrt{\pi\sigma}\,L^{3/2}}\left(1+O(L^{-1})\right),\\ d_L&=\frac{\eta\,\beta^L}{\sqrt{\pi\sigma L}}\left(1+O(L^{-1})\right),\\ \lim_{L\to\infty}\frac{d_L}{L b_L}&=\eta .
 \end{aligned}
 \tag{1}
 ```
@@ -53,8 +51,7 @@ A_I(H,H')=T(I,H)+T(I,H').
 ```math
 \begin{aligned}
 D(I,J)&=\int_{t_1\lt t_2\lt t_3\lt t_4}
-\Bigg[\mathbb E\left(Y_I(U)Y_J(V)\prod_{i=1}^4 W(t_i)\right)\\
-&\hspace{9mm}-\sum_{\rm pairings}
+\Bigg[\mathbb E\left(Y_I(U)Y_J(V)\prod_{i=1}^4 W(t_i)\right)\\ &\hspace{9mm}-\sum_{\rm pairings}
 \frac{e^{-3(|H|+|H'|)}}{16} A_I(H,H')A_J(H,H')
 \Bigg]d^4t .
 \end{aligned}
@@ -65,8 +62,7 @@ D(I,J)&=\int_{t_1\lt t_2\lt t_3\lt t_4}
 取中心差的 Fourier 变换，在 $`L^2(d\mu)`$ 上记 $`K_\omega=\widehat T_\omega`$，其余核也用下标 $`\omega`$。这个 $`K_\omega`$ 和[直带证明](../BELT.md)的算子相同，常数 $`1/4`$ 已放入测度。对所有 $`L\ge3`$，有
 ```math
 \begin{aligned}
-b_L&=\frac{2}{L}\int_{\mathbb R}\operatorname{Tr}K_\omega^L\,\frac{d\omega}{2\pi},\\
-d_L&=2\int_{\mathbb R}\operatorname{Tr}\Big[
+b_L&=\frac{2}{L}\int_{\mathbb R}\operatorname{Tr}K_\omega^L\,\frac{d\omega}{2\pi},\\ d_L&=2\int_{\mathbb R}\operatorname{Tr}\Big[
  K_\omega^{L-2}D_\omega+
  6 K_\omega^L M_g+
  K_\omega^{L-1}C_\omega\Big]\frac{d\omega}{2\pi}.
@@ -89,8 +85,7 @@ K_\omega(u,v)=\int_0^{\min(u,v)} f''(z)
 ```math
 \begin{aligned}
 R(u,v)&=\frac1{24}\int_0^{\min(u,v)} f''(z)
-[(u-z)^3(v-z)+(u-z)(v-z)^3]\,dz,\\
-\sigma&=\langle v_0,Rv_0\rangle/\beta.
+[(u-z)^3(v-z)+(u-z)(v-z)^3]\,dz,\\ \sigma&=\langle v_0,Rv_0\rangle/\beta.
 \end{aligned}
 ```
 由 $`K_\omega=K_0-\omega^2R+O(\omega^4)`$，最大本征值为 $`\beta_\omega=\beta(1-\sigma\omega^2+O(\omega^4))`$。正被积函数给 $`\sigma\gt0`$。
