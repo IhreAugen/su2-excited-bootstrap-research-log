@@ -167,3 +167,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　最低接触强度和单份图计算
 
 由[接触测量](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)分开统计内部连通与端点影响。十条正式链和两个测试批次全部留存。核对暂停前缀、独立热核、原接口的七组输出和有限符号表。另以三次指定接触取得任意初值的密度下界，结合重置后的[命中更新式](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)证明对数窗障碍。
+
+## 2026-12-27　切向历史与法向截面的相容性
+
+加入[条件重抽证明](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)和[全层乘积](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)。前者保留给定接触记录后改变的条件律，并在固定纵线乘积时证明整块投影衰减。后者用正半定规划的乘积性质和预解算符得到单通量比较，给出随机快层的严格区分例。补充端点图删键的适用范围。

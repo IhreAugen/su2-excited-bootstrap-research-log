@@ -252,3 +252,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [单列常数](research/free-exploration/2026-12-26-boundary/signs/column.py)、[符号权枚举](research/free-exploration/2026-12-26-boundary/signs/lift.py)、[数据汇总](research/free-exploration/2026-12-26-boundary/signs/graph_data.py)和[独立核对](research/free-exploration/2026-12-26-boundary/signs/graph_check.py)。数值重放需 mpmath 和 C++17。默认只校验压缩前摘要与统计表，不重新生成生产链。[全批次命令](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)含原采样器对照，原核及更新顺序均保留。
+
+## 2026-12-27　夹层和同时检验所有层
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[有限表程序](research/free-exploration/2026-12-26-boundary/signs/product.py)重建热浴核，以有理运算核对全奇表的乘积界、预解损失及保留纵线乘积的夹层更新。解析证明见[条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)和[多层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)。

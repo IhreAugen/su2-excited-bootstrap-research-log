@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　少数快层是否足够
+
+[同一份外部的判据](../research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)允许只有一张快层且位置随外部变化。构造的三球混合律中，旧随机层检验趋零，而新总量恒为 1。[精确有限表](../research/free-exploration/2026-12-26-boundary/signs/product.txt)包含 256 个全奇符号及四种纵线乘积。另见[给定接触点后重做法向投影的理由](../research/free-exploration/2026-12-26-boundary/signs/STITCH.md)。
+
 ## 2026-12-27　公共端点与内部连通分开测量
 
 [开时间链](../research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)共 160128 行正式明细。$`L=10,T=8,b=1`$、硬标记时，$`H=1`$ 去掉公共端点后全相连 169/1344，接回后 1288/1344。$`H=4`$ 分别为 1227/1344 和 1228/1344。各层、各窗共享外层样本。另有[正向单线的证明](../research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)在真实双向真空中给出端点界。

@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　全层代价和夹层投影
+
+[乘积估计](../research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)给出 $`\lambda\ge (1-e^{-1})(1-e^{-1/2})J_L/(\delta^{-1}+\kappa)`$。$`J_L\to0`$ 等价于允许观察全部切向历史时，存在每层分别为奇、一步翻转概率趋零的标量符号。[投影定理](../research/free-exploration/2026-12-26-boundary/signs/STITCH.md)式 (21) 证明整块重抽对数厚夹层的相对中心取向后，有界动能的单通量态相关趋零。局部混合、真实 $`J_L`$ 及中性隙的一致下界仍开放。
+
 ## 2026-12-27　最低接触强度与给定零时刻行的障碍
 
 [时间线定理](../research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)对 $`1\le b\le2`$ 证明 $`\mathbb E[w\mid U(0)]\le C e^{3.018H}/L^2`$。在 $`H\le a\log L,\ a\lt500/1509`$ 时，含未知本征态平方权的割重下界也趋零。任意窗长的内部连通在 $`b=1`$ 仍无证明。[观测代码与开时间样本](../research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)不用于这一推导。
