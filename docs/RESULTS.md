@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　原格单通量能量
+
+取 $`r=1,n=L^2`$、$`\lambda=m_{100,L}`$。[热平均的有限体积式](../research/free-exploration/2026-12-26-boundary/heat/ACTION.md)给出 $`1.34701\lambda\exp[(2.69402+4(1.343593)/(3L))\lambda]\ge\exp(I_L-1.33260n)`$，其中[识别下界](../research/free-exploration/2026-12-26-boundary/heat/LABEL.md)可直接取零，或用 $`I_L=\log L-o(1)`$ 的显式公式。若 $`L\ge10^5`$，可同时把 $`4/3`$ 改为 2、把 1.33260 改成 1.31455。
+
 ## 2026-12-27　隐藏分量
 
 [实际真空下的投影](../research/free-exploration/2026-12-26-boundary/reveal/RARE.md)在单层或全格独立隐藏概率固定于 $`(0,1)`$ 时，满足 $`\eta\to\infty`$（依概率）。这是所有隐藏分量中最强的预测力。固定小分量可改用动能估计。真实物理隙的正负不能从这个最大值的发散判定。

@@ -4,6 +4,11 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　热平均与微分 Gauss
+
+* [两份密度的重叠](../research/free-exploration/2026-12-26-boundary/heat/BASE.md)、[逐行耗散](../research/free-exploration/2026-12-26-boundary/heat/DISSIPATION.md)、[识别截面](../research/free-exploration/2026-12-26-boundary/heat/LABEL.md)和[有限体积下界](../research/free-exploration/2026-12-26-boundary/heat/ACTION.md)有解析证明稿。单通量结论使用原均匀格。给定外场的静态层隙与时变路径收缩分开证明。
+* 几何和时间常数有[精确计算](../research/free-exploration/2026-12-26-boundary/heat/README.md)。面积系数 1.33260 用到[定向星](../research/free-exploration/2026-12-26-boundary/membrane/STAR.md)，1.31455 用到[大格压力](../research/free-exploration/2026-12-26-boundary/electric/PRESSURE.md)。两者都不能推出体积一致正隙。
+
 ## 2026-12-27　随机揭示与真实坏块
 
 * [方差导数](../research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)与[分割递推](../research/free-exploration/2026-12-26-boundary/reveal/PLANES.md)有解析证明。[离散例子](../research/free-exploration/2026-12-26-boundary/reveal/masks.txt)核对掩码恒等式和切口算术。

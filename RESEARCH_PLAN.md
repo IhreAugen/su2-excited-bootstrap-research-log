@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [辅助热平均](research/free-exploration/2026-12-26-boundary/heat/README.md)把原格单通量下界的面积系数降到 1.33260，大格可用 1.31455。热平均清空了整层跨面磁能。下一步同时检验真实时变外场下的奇收缩和保留磁能的局部扰动。
 * [逐条揭示](research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)已给出任意非线性信号的方差损失。新发现的[真实坏块反例](research/free-exploration/2026-12-26-boundary/reveal/RARE.md)表明，固定比例随机隐藏后，最强分量的预测指标会依概率发散。下一步改用局部动能支付小分量，检查仍允许的对数级损失和大块尾部。
 * [有限窗检验](research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)只看稀疏网格上的两份定时记录。长度为 $`O(\log L)`$，每次读数的精度固定。两份记录的最大相关按某个固定负幂下降，与体积一致正隙等价。已经证明给定记录后的端点收缩，尚需控制记录本身能传递多少信息。
 * [任意固定耦合](research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)也可用同一判据，采样频率依赖所取耦合上限。下一步区分真实真空端权与最坏端权。后者在自由点已有固定窗的反例。

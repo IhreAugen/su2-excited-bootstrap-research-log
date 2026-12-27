@@ -117,3 +117,7 @@
 [固定耦合推广](research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)把隐藏组的时间步调整为 $`1/\max(1,\sqrt r)`$。自由模型两团端权给出对数窗长的限制。另按 GitHub 返回的数学源码去掉两处行尾转义。
 
 逐条揭示时，本想直接用最大分量预测力的指数矩控制方差。由[有序层内的有限方形](research/free-exploration/2026-12-26-boundary/reveal/RARE.md)与局部转动，证实这条统一矩路线在原格上失效。保留允许按体积增长的尾条件、随机切口和小分量修正。
+
+### 2026-12-27　从端点翻转到热平均
+
+[双层尝试](research/free-exploration/2026-12-26-boundary/heat/BASE.md)先控制任意时变外场，又在静态问题中以两份平方密度替代点到点路径。将它用回原格，发现对 Gauss 约束[先逐边求导](research/free-exploration/2026-12-26-boundary/heat/DISSIPATION.md)，可以避免一阶比较中一些重复开销。保留四次 Fisher 项后，沿同一个截面从末时刻倒推。定向星输入不变，面积系数历经 3.17145、1.583、1.443、[1.33260](research/free-exploration/2026-12-26-boundary/heat/ACTION.md)。整层热平均的面积损失尚在。

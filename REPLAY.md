@@ -164,3 +164,12 @@ python3 -BOS replay.py --only reveal
 ```
 
 [记录](research/free-exploration/2026-12-26-boundary/reveal/README.md)包括常数、八字符、十二张图、Haar 矩、四态链的全部短记录及最坏噪声例。也重放 [masks.py](research/free-exploration/2026-12-26-boundary/reveal/masks.py) 的随机揭示、直和及切口检查。仅使用 Python 标准库。
+
+### 2026-12-27　热平均
+
+```bash
+cd research/free-exploration/2026-12-26-boundary
+python3 -BOS replay.py --only heat
+```
+
+[重放说明](research/free-exploration/2026-12-26-boundary/heat/README.md)包括两圈周期边枚举、有理时间界和已重跑的定向星输入。仅 heat 两项实测后台单进程墙钟 1.21 秒、用户 CPU 1.11 秒、峰值驻留 21200896 字节。含星输入可另用 `python3 -BOS replay.py --only membrane`。

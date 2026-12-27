@@ -54,6 +54,7 @@ CHECKS = {
     'electric': 'tilted tilted_check bounds',
     'disorder': 'lower check entropy geometry square',
     'reveal': 'check chain masks',
+    'heat': 'stars costs',
     'paths': '',
 }
 NUMERICAL = [
