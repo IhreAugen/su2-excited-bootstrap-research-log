@@ -292,3 +292,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [层级核对](research/free-exploration/2026-12-26-boundary/signs/suffix.py)和[球帽常数](research/free-exploration/2026-12-26-boundary/signs/alignment.py)分别核对依赖计数与指数余量。
+
+## 2026-12-27　协变梯度盒估计
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[有理数与小盒检查](research/free-exploration/2026-12-26-boundary/signs/tail.py)包括桥核上界、球帽指数、路径图惯性、周期分盒及外延零边计数。正弦试探的逐边求和是浮点检查。

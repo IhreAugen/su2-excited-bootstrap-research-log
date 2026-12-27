@@ -1,0 +1,5 @@
+heat kernel upper 12 lower 2398/3375
+entropy and bridge allowance 73 slack 7973/3
+path inertia 4..128 passed
+Dirichlet trials 4 5 8 17 32 61 floating checks passed
+periodic interval packings 3993

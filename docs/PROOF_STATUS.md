@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　辅助时空能量的匹配尾界
+
+[单层 Neumann 盒与 Dirichlet 试探态](../research/free-exploration/2026-12-26-boundary/signs/TAIL.md)给出有限窗期望计数除以站时体积为 $`\exp(-\Theta(E^{-5/2}))`$，适用条件是 $`E`$ 充分小且 $`L,T\ge CE^{-1/2}`$。固定两端构型仍成立。其对象为横向平移与时间导数构成的随机二次型。
+
 ## 2026-12-27　分块对齐和树路二阶矩
 
 [规范转动和球帽积分](../research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)给出事后选取的分块常方向的指数矩推论。速度比较还覆盖绝对连续慢变方向。[多尺度末段](../research/free-exploration/2026-12-26-boundary/signs/MULTISCALE.md)在有界物理动能的平方权下，对固定允许树路读数给出 $`O(L^{-2/3})`$ 条件二阶矩界。[连续对偶权](../research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)在非负偶最优权中唯一，压缩最优权强收敛。

@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [协变梯度的两侧尾界](research/free-exploration/2026-12-26-boundary/signs/TAIL.md)排除了用全域最低商直接取正常数。进一步检验局部逆算符在真空平均下的衰减及其与真实信号的比较。
 * [慢变强对齐](research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)有双端点加权的指数尾。下一步允许振幅集中，定量控制使局部协变梯度很小的稀有区域。
 * [树输运限制](research/free-exploration/2026-12-26-boundary/signs/TREE.md)已能处理给定过去一行及低能平方权。下一步是能读取已释放有向边的自适应方向，以及不靠一条树路磁化的高阶慢模。
 * [非负对偶权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)可用于估计给定当前行后看见足够总代价的概率。要越过[逐历史反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)，需证明更一般的低费用历史必有某种可在真空下排除的结构。

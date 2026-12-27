@@ -187,3 +187,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　从树路到全历史的方向选择
 
 [逐尺度揭示](research/free-exploration/2026-12-26-boundary/signs/MULTISCALE.md)取消固定阈值，保留真实低能平方权。[逐块选轴](research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)允许使用所有切向场，限制沿单位方向的持续强对齐。补上[有限压缩权逼近](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)的定量误差。
+
+## 2026-12-27　集中振幅使整体下界失效
+
+[时空局部盒](research/free-exploration/2026-12-26-boundary/signs/TAIL.md)逐单位时段提取接近完全对齐的键，先固定盒外路径和端点后再控制小本征值。反向用球内存活和分离试探场得到同阶概率指数。
