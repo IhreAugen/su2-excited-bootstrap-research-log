@@ -171,3 +171,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　切向历史与法向截面的相容性
 
 加入[条件重抽证明](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)和[全层乘积](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)。前者保留给定接触记录后改变的条件律，并在固定纵线乘积时证明整块投影衰减。后者用正半定规划的乘积性质和预解算符得到单通量比较，给出随机快层的严格区分例。补充端点图删键的适用范围。
+
+## 2026-12-27　切向历史条件副本
+
+发布[初批双副本数据](research/free-exploration/2026-12-26-boundary/replica/README.md)、连续时间粒子更新源码、共同初值的解析偏差、非对角 Green 核矩证明、失败记录与校验。核对六组先导输出、独立字符矩、各行壳层及暂停前缀。固定表两项奇核保留原值，排除常规统计。

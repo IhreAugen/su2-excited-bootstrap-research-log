@@ -260,3 +260,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [有限表程序](research/free-exploration/2026-12-26-boundary/signs/product.py)重建热浴核，以有理运算核对全奇表的乘积界、预解损失及保留纵线乘积的夹层更新。解析证明见[条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)和[多层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)。
+
+## 2026-12-27　共同外部下的两份法向层
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only replica --numerical
+```
+
+[解析与汇总入口](research/free-exploration/2026-12-26-boundary/replica/README.md)给出每个批次的重建命令。普通重放只用标准库检查原始摘要与分块统计。数值选项加做 mpmath 独立字符矩，不会重跑生产链。

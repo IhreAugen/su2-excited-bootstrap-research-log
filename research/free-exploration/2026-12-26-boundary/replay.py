@@ -59,8 +59,10 @@ CHECKS = {
     'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan scan_long amplify column lift graph_data product',
     'rotor': 'supports independent times volume transport transport_check moving_walk',
     'paths': '',
+    'replica': 'harmonics analyze:analysis',
 }
 NUMERICAL = [
+    ('replica', 'validate --read data/validation.tsv', 'validation'),
     ('signs', 'graph_check', 'graph_check'),
     ('heat', 'crosscheck', 'crosscheck'),
     ('rotor', 'angular', 'angular'),

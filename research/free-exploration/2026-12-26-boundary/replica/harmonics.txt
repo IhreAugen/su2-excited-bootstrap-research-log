@@ -1,0 +1,7 @@
+39 Green evaluations, L2 squared 6008/11025
+linear and density rational margins passed
+torus 6 near 4 shell counts 1 8 16 11
+torus 8 near 4 shell counts 1 8 16 24 15
+torus 10 near 4 shell counts 1 8 16 24 32 19
+torus 12 near 4 shell counts 1 8 16 24 32 40 23
+torus 16 near 4 shell counts 1 8 16 24 32 40 48 56 31

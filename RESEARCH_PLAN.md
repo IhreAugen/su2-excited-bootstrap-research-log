@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [双副本检验](research/free-exploration/2026-12-26-boundary/replica/README.md)继续区分初值记忆和真实条件相关，检查不同锚距、窗长、粒子数与深度。对全层判据需研究非加性奇函数的代价。
 * [逐层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)优先估计 $`J_L=\mathbb E\min(1,\sum_j\Gamma_{1,j})`$ 的下尾和总量，允许快层随机出现。若它趋零，用[夹层条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)检验不同历史能否共用同一张符号表。
 * [最低接触强度](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)下优先检验不借共同端点的内部连通，区分 $`b=1`$ 与 $`b\ge2`$。[开时间链](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)的长窗趋势只能用作诊断。若希望证明物理隙，需保留符号相消，不能仅数单份分量。
 * 优先检验[静态奇函数费用](research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (25) 的非恒定对偶权，或把它与真实切向变化的动能结合。若用长时末态检验，需控制半程无序对的相对密度或后半程互信息下降。[独立分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)排除了只靠高斯后验乘积结构的逆推。

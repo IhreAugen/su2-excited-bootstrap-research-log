@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　双副本与初值记忆
+
+[开时间测量](../research/free-exploration/2026-12-26-boundary/replica/README.md)中，$`L=16`$ 两条链的 $`\chi_0`$ 读数从深度 32 的 0.419948、0.408610 降到深度 64 的 0.304722、0.306275。$`L=6`$ 加深试验的 128 减 64 配对差 $`-0.001461\pm0.005008`$。这些是有限窗、有限深度统计。详见[逐项数据](../research/free-exploration/2026-12-26-boundary/replica/analysis.txt)及[热核和粒子更新的独立核对](../research/free-exploration/2026-12-26-boundary/replica/validation.txt)。
+
 ## 2026-12-27　少数快层是否足够
 
 [同一份外部的判据](../research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)允许只有一张快层且位置随外部变化。构造的三球混合律中，旧随机层检验趋零，而新总量恒为 1。[精确有限表](../research/free-exploration/2026-12-26-boundary/signs/product.txt)包含 256 个全奇符号及四种纵线乘积。另见[给定接触点后重做法向投影的理由](../research/free-exploration/2026-12-26-boundary/signs/STITCH.md)。

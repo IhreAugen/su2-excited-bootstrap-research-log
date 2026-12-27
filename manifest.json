@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 22909,
-      "sha256": "ce467f39a2205ba5c8ca0a0b62489cd4a4adcd42b051752c1cafaf3aa68bb012"
+      "bytes": 23300,
+      "sha256": "c20794168593725e68c03eb0dba651dcf9be864d6fa99bb5a35ae4773aae2ed4"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 9958,
-      "sha256": "45dd2cca7e9022599e0fe63142f903f6238011f9b49aa6786da5a806e3c973ca"
+      "bytes": 10167,
+      "sha256": "c4e7e0b9103bcd23691ca8400ae5e4fa186ceb700f89dea70a054f486a5f1f63"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 19106,
-      "sha256": "438e1f5f4058b9f57829e8639dea8f0a01aab930cb96b72b88397d93a732a465"
+      "bytes": 19523,
+      "sha256": "37ad005a28716d6c29a2aa151e9d6063f43a26a2f9898c7f29ffe8f93d7689e4"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 23185,
-      "sha256": "b428cb808ef2db2fb76b6d38deddb5b1b213319f50584f404d3ef9a0757e6c2c"
+      "bytes": 23423,
+      "sha256": "3a225e08b214ce4ed2ada8363cec9bc047e0746a504f5423e544b19cf31393a2"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 25013,
-      "sha256": "de088f7f30d6d96484bd29267a1818ea4141b3c607bbb33811c2adcbc628cf29"
+      "bytes": 25593,
+      "sha256": "f50d4a65a7d2979d0f6c57080ed3bb6221ccefac3a6c343a69b88a1eb63678b1"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 20663,
-      "sha256": "442184e29cb43a4cfb63ff0edb39e81035044e9de658fb0cc0bed0b58c6f8591"
+      "bytes": 21238,
+      "sha256": "eefdf4fe22c6ae9213318545ed16cfc4eb85fdde6fdb248282b1429dd1a2eefe"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -2060,8 +2060,8 @@
     },
     {
       "path": "research/2026-12-26-boundary.md",
-      "bytes": 22943,
-      "sha256": "d8941cd7b9b52169f6322cb56e529b6b8b9086f852314240985daf15af9afad1"
+      "bytes": 23283,
+      "sha256": "1d96dd299635b8836d193477ae8793270013361835d164058fd9ecb8cb15def9"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
@@ -4650,8 +4650,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/replay.py",
-      "bytes": 10095,
-      "sha256": "44738b5815563bcd397006645993b0923613b460899934a7257d2bb254ef3a7e"
+      "bytes": 10210,
+      "sha256": "80b4d2376fc264af0b84a7411c7d684972561bd37ac7c7bacf7ff5d8ff679559"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/seams/CONDITIONAL.md",
@@ -6927,6 +6927,326 @@
       "path": "research/free-exploration/2026-12-26-boundary/signs/product.txt",
       "bytes": 310,
       "sha256": "7a121479b3977a9a54dcdf8ae53eb9579e358e9fc22ab3deb3891dfad4588bb1"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/KERNEL.md",
+      "bytes": 13012,
+      "sha256": "44ae0a1f6ca38c93154ed2d4d2ad146b01da65ebc6d9b3e8ba55711845307297"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/OBSERVABLES.md",
+      "bytes": 7922,
+      "sha256": "efa0b48412a36eda705cbd344bae2e6dddefa7f9a967afa6585c43e2e85dd71f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/README.md",
+      "bytes": 7637,
+      "sha256": "6f9732d7939b89a1cd48ed3266ac448127c3b95a6a1dfd50c3607560f559cf7f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/analysis.txt",
+      "bytes": 22961,
+      "sha256": "098f699afa8d1c9402b78188f1fba51c05d62db7806798c34cdf4773e4f32d09"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/analyze.py",
+      "bytes": 7289,
+      "sha256": "bc7092c57605024144a39f7fa0a93526d36e09904194c41b4e6edbc4cb9379d1"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/copies.cpp",
+      "bytes": 12811,
+      "sha256": "ed50636c7c8748dde8d4fbf4e1de296cfb2368d442ae4a0f9f62322885bdfe62"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/10a.csv.gz",
+      "bytes": 1286842,
+      "sha256": "6a30684bf9e100f0494350cc3f26d75ccd289073b78e0e0e4da2bee4e2d15f02"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/10a.log.gz",
+      "bytes": 47397,
+      "sha256": "8229f6c7298bebc3bd1abdd87c23c381c80e99ae36e801295bb35bd3bd87e857"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/10b.csv.gz",
+      "bytes": 1286626,
+      "sha256": "62444e8185310747e7b59274e594c091f2a38bb6e01adf312108f824d41765e0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/10b.log.gz",
+      "bytes": 47356,
+      "sha256": "4477ad8ed6622cd8dc8fd0e4c153b6ded82fff8f449cda2168aaa20e2aa12ab0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/12a.csv.gz",
+      "bytes": 1010677,
+      "sha256": "a1353f41b53d49a4ed0cfeb0e327a4d9632ee534f2dea5563924fddf42831544"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/12a.log.gz",
+      "bytes": 38785,
+      "sha256": "1ee65f9c32d3894730b3c810c3e66f0a5a68dd29aa0965ff5eb88a4d98382266"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/12b.csv.gz",
+      "bytes": 1010856,
+      "sha256": "81d34a4b851f91f1d1cbbe0c113caebb9f2c736fbf3931b8eccf3c72d5acea17"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/12b.log.gz",
+      "bytes": 38768,
+      "sha256": "b3166acfa69e900c033e27229c90000fd35d91baf53a672d09389da030180245"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/16a.csv.gz",
+      "bytes": 734421,
+      "sha256": "e942077f00cd03e1cb5ae53bdfd8fdb298a5bd532e9702f87979a001791b78b5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/16a.log.gz",
+      "bytes": 26256,
+      "sha256": "726c6b0a93c549139dcf7fe9f401d6b1819b9b297ad89f07bf17e27905109354"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/16b.csv.gz",
+      "bytes": 734316,
+      "sha256": "e661382472f2676e6d0e2db85c8188c55363cdf275909f00a740a897f911a323"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/16b.log.gz",
+      "bytes": 26261,
+      "sha256": "c1b4f2650c8d914601eb63e45b82a6c25df2892d502b5f53bad2dfc0801a96a6"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/6a.csv.gz",
+      "bytes": 2327014,
+      "sha256": "d2cc37156757090bd38f82febebc6f8b3ce339ca188c40fd6a70c7b79ba46c7b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/6a.log.gz",
+      "bytes": 99319,
+      "sha256": "cb613f6b1bc889e41f183b044a79b165818fdd9a4fa5f8481d45a833c8f1bb28"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/8a.csv.gz",
+      "bytes": 1632230,
+      "sha256": "1c59d3e024092828e813192fbfb1abe234b069927e8b55c765748a0474c446d9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/8a.log.gz",
+      "bytes": 67159,
+      "sha256": "fddfb4e7a4689566264b86d4d5c5edc50d66bf8e2bf1439faee9d1dfb6e4a2fd"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/deep6.csv.gz",
+      "bytes": 1333381,
+      "sha256": "5bbdba149d094a12adc1278445084aaf9ea816cd9a0d3c8eb576ba72c1d915d2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/deep6.log.gz",
+      "bytes": 50593,
+      "sha256": "f6fa2e2d36875a9bd6a119ee1bd112f5c2f19e29bcdbdefb8b2fad907085cf88"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/free6.csv.gz",
+      "bytes": 1010472,
+      "sha256": "a1ef65f3b56c8c1ca746b4b69fafcde2ca19fb4e95d3a403dc052615a2b49516"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/free6.log.gz",
+      "bytes": 35053,
+      "sha256": "c4df52876be0a9ec4c917ab57e076388e25fc019404bacd7002fa56af8035a3b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/base/raw.sha256",
+      "bytes": 1484,
+      "sha256": "3e313eaff244da21094a4e17e3e90444f998f53f39e169742833df0b717ee103"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/pause.sha256",
+      "bytes": 482,
+      "sha256": "9de90b1c0d92e6e56709f2c2fc7ae326b61493408fb9f018d3fb8bce5e88fda8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/fast0.csv.gz",
+      "bytes": 19091,
+      "sha256": "e4bace55085c64adf0dd7538f21e812c3d1dc60f1101fb86a424cef15dd22128"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/fast0.log.gz",
+      "bytes": 2416,
+      "sha256": "79034f4cc10a50e08d5a68ff7678aad9f842f5ddaa54432c67c2db4777069bf0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/fast1.csv.gz",
+      "bytes": 19128,
+      "sha256": "c8835208f48ab7a97a5f182ba4c97ed75eb9b5817cd1d45faffe0cd74565db22"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/fast1.log.gz",
+      "bytes": 2735,
+      "sha256": "9440471751461d69fa798ed9056e5e5b85fe15118473bbd1d130222661d4befa"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/green.csv.gz",
+      "bytes": 29617,
+      "sha256": "69952344c9caee25484e82fa40f7693aca70a4cf6a06c470e2eee80d7b31cc3a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/green.log.gz",
+      "bytes": 2737,
+      "sha256": "41282e52961abbf7d5eb83622f0189a8f9a67d0f60feea72173065f3f848a271"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/long.csv.gz",
+      "bytes": 26841,
+      "sha256": "416febed2b0b693ffcf79cd9d82fd47c4f43c1d6925317d9f79699b540b88780"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/long.log.gz",
+      "bytes": 2343,
+      "sha256": "8c972a23831cdbcda3a0bd19465202ae450b7b5385f4c6d397ae84f39d0377c2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/pilot.csv.gz",
+      "bytes": 22624,
+      "sha256": "f2128df524dbc30961aa1a176f7c8d10a0fe3d29f2961a0e7b2f8b0de8511ee0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/pilot.log.gz",
+      "bytes": 1723,
+      "sha256": "e7bb9bb279db5ec69d9898af6c6fdd6f42a6612725a61204c6dcbdcea5c14126"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/raw.sha256",
+      "bytes": 908,
+      "sha256": "43c74b7e96f9c3cd3f06b3c1afe6d3270cab9429b9809fe933445a4814b63fb0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/slow.csv.gz",
+      "bytes": 42108,
+      "sha256": "28c7fc061b81cb0dd5fc68e84733307be7c6f434c9e7946e51b171570738717a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/previous/slow.log.gz",
+      "bytes": 2023,
+      "sha256": "369574ad8f798d4e9b2eedcbca419246e1de08709fef10db1163cbbec354d37b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/restart/6b.csv.gz",
+      "bytes": 2327642,
+      "sha256": "fff3a6386fa7b04f552a83877549dd676850b23c2f661fe8dd2aaba12b60c94e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/restart/6b.log.gz",
+      "bytes": 99382,
+      "sha256": "c5df965a514c4c6e7ccbdadddb466b323440f2d64113d87aaaf6109a7eaeaa2c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/restart/raw.sha256",
+      "bytes": 146,
+      "sha256": "43b47451404155725d36656ed7a903ffc0d797549ed5455896223a5e1173c9a5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/fast0.csv.gz",
+      "bytes": 29612,
+      "sha256": "74c048b26c2af08b2f69f5a212f0e729a7f96e46fc434caee556ead2703a58a8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/fast0.log.gz",
+      "bytes": 2128,
+      "sha256": "8b848471f5ff6b820acd8554aa1e1668ea95e17b0a22bfa24e66fa5d68d6073c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/fast1.csv.gz",
+      "bytes": 29617,
+      "sha256": "69952344c9caee25484e82fa40f7693aca70a4cf6a06c470e2eee80d7b31cc3a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/fast1.log.gz",
+      "bytes": 2443,
+      "sha256": "24021c799897d8fbe0282c905a637233dd6e5a7a8cfa3f95423fe8b6671ad415"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/long.csv.gz",
+      "bytes": 41572,
+      "sha256": "2be61549a3423c53c251bdd772d2fc9bdb10b6394dcc61dbb349b657cfc9dcd8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/long.log.gz",
+      "bytes": 2055,
+      "sha256": "53a8987e0dd8d7806ac723392d0e91101c4734eb010a7c69f0b7d5e69c331043"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/pilot.csv.gz",
+      "bytes": 22624,
+      "sha256": "f2128df524dbc30961aa1a176f7c8d10a0fe3d29f2961a0e7b2f8b0de8511ee0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/pilot.log.gz",
+      "bytes": 1445,
+      "sha256": "91d63548fdc654d055a116469a4eaca406a104c01670b2b821573d22f188afec"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/raw.sha256",
+      "bytes": 908,
+      "sha256": "cc893123cb0fc6e7f1d11455ee15233e2c3617555bd2f87d473c6fbc4aa86d75"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/short.csv.gz",
+      "bytes": 1352,
+      "sha256": "3aa2a3dc0a12f672fb0d505d0c8726c0e1f8a9434bb4e860a494e47378673c9b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/short.log.gz",
+      "bytes": 398,
+      "sha256": "58922fc39e709ab8afe3a45816dcc87439110f47c27234559a4552402c3e9131"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/slow.csv.gz",
+      "bytes": 42108,
+      "sha256": "28c7fc061b81cb0dd5fc68e84733307be7c6f434c9e7946e51b171570738717a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/trial/slow.log.gz",
+      "bytes": 1738,
+      "sha256": "efcadf135f5c1da6f4af2e33a922b87b06560ded9b16572c175ff6979627a332"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/data/validation.tsv",
+      "bytes": 2960,
+      "sha256": "0026b384a9449388ffd0effd7778f4fd5a975cbd800ad9e9aa25019a6dc6686c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/harmonics.py",
+      "bytes": 1899,
+      "sha256": "6e910ba9be6d1416b32dbf36442922f6e53f97be04f7ee0c3bb075c0883cb6b4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/harmonics.txt",
+      "bytes": 313,
+      "sha256": "2e77e135011483054dfd47e429d05b5db0421f2fe2c3919e0933f0f051659ba0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/sample.py",
+      "bytes": 3001,
+      "sha256": "3b22718c3fcc9c2ae1b251ecdcc0bcbbef20da7d789bb9eb452c9cf253c1e8c2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/validate.cpp",
+      "bytes": 2891,
+      "sha256": "43388580ef318f50b7770fd614da55321303aea106bbdf0b19b7b2a9d0631307"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/validate.py",
+      "bytes": 2975,
+      "sha256": "7afaf4ca3eb3d6f49e1b15423714ff1828b139173066ef99dc7abe99d6d7e3fe"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/replica/validation.txt",
+      "bytes": 1004,
+      "sha256": "54cf35555086d062b29726b3d64f34b974ab3bb553d8ae5917fa4a1abb42130d"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
