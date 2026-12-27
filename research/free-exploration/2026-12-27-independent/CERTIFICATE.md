@@ -79,7 +79,7 @@ $`n`$ 次基本表示及其对偶只含 $`\ell=n,n-2,\ldots`$。算完低通道�
 
 ## 5　同一尾项条件可以给出多大的下界
 
-设上述逐行有理上界按阶汇总为 $`A_i`$。令 $`a_i=A_i r^i,\ s=\sum_{i=1}^6 a_i,\ J=\sum_{1\le i,j\le6,\ i+j>6}a_i a_j`$。设
+设上述逐行有理上界按阶汇总为 $`A_i`$。令 $`a_i=A_i r^i,\ s=\sum_{i=1}^6 a_i,\ J=\sum_{1\le i,j\le6,\ i+j\gt6}a_i a_j`$。设
 
 ```math
 B=s(1-s)+J=s-\sum_{i+j\le6}a_i a_j
