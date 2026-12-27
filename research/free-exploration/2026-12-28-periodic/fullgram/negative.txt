@@ -1,0 +1,5 @@
+tangent invalid at x=1,u=9
+rejected defect 0.01
+rejected dimension
+rejected below the entropy threshold
+rejected lower cubic obstruction

@@ -1,0 +1,10 @@
+orders [(2, 1), (4, 2), (6, 8), (8, 27), (9, 1), (10, 150), (11, 2), (12, 1027), (13, 19), (14, 8584)] words 9821
+matched 3 orders 0 to 15, including the full seventh row
+matched 4 orders 0 to 15, including the full seventh row
+Ritz brackets 40
+A6-B6 .652 .000756 14 8157169
+A6-B7 .791 .000756 14 8157169
+B7-C7 .47 .000205 17 3915979
+A6-B6 1 .04328 1 142939317
+A6-B7 1 .007919 1 66824764
+B7-C7 1 .37797 1 829061832

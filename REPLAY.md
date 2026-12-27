@@ -8,6 +8,8 @@
 
 ```sh
 D=research/free-exploration
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/fullgram/replay.py --alternate
+# 立方盒 9821 个词的两种积分重算可另加 --full --sanitize
 python3 -BOS $D/2026-12-28-periodic/recouple/replay.py --full --sanitize
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/half/replay.py --alternate --design
 python3 -BOS $D/2026-12-28-periodic/slope/replay.py

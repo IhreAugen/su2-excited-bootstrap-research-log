@@ -299,3 +299,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[按整组链路自旋估计，体积一致隙越过 0.5](research/free-exploration/2026-12-28-periodic/half/README.md)
 
 新增[方格块范数和高区估计](research/free-exploration/2026-12-28-periodic/recouple/README.md)。两组程序独立计算角点、自由计数、正权重不等式、两盒多项式及传播费用。利用新的算子下界，沿用五阶和六阶试探空间，在 $`r\le1/2`$ 得 $`6/335`$，在 $`r\le0.505`$ 得 $`27/14600`$。同时保留两行预算不足的参数。
+
+### 2026-12-28　[十四阶立方盒内积和全时间限制](research/free-exploration/2026-12-28-periodic/fullgram/README.md)
+
+新增 8584 个连通词，两种原始积分逐字节一致。用十五阶奇次项补齐磁矩阵，计算 40 个有限空间 Ritz 区间。由直绕行环证明非正交试探态对热迹的下界，再对全部时间排除三组受限证书。真实热迹之比仍另需检验。

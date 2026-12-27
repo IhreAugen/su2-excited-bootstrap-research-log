@@ -1,0 +1,4 @@
+sanitized resolvent 40
+timing resolvent 30.85
+sanitized marginals 40
+timing marginals 22.55
