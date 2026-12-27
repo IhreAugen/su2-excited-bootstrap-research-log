@@ -275,3 +275,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[全体积的耦合端点 0.406](research/free-exploration/2026-12-28-periodic/slab/README.md)
 
 四阶和六阶两个试探态配合短边热迹，给出每个周期 $`L\ge3`$ 的八组下界。重算 1,621 个轨道、412 组积分，保留首版 Schur 修正的失败、完整复算及 448 位区间检验。
+
+### 2026-12-28　[逐边谐波相乘](research/free-exploration/2026-12-28-periodic/spinors/README.md)与[三周期奇项](research/free-exploration/2026-12-28-periodic/odd3/README.md)
+
+给出投影的反对称微分公式。新旧算法在 412 组短盒内积和 19 组十四阶压力上相同。独立遍历四类奇同调的所有支撑，重算边长三的十五阶系数，保留完整词、轨道、分数与编译入口。
