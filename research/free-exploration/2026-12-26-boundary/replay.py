@@ -49,7 +49,9 @@ CHECKS = {
     'gauge': 'budget verify mixed',
     'stack': 'budget geometry algebra crosscheck',
     'string': 'check_rows tunnel verify',
-    'pole': 'band six audit certificate',
+    'pole': 'band six audit certificate rooted:rooted_small power power_check refined confirm',
+    'membrane': 'verify frame star star_check',
+    'electric': 'tilted tilted_check bounds',
     'paths': '',
 }
 NUMERICAL = [
@@ -146,7 +148,8 @@ def main():
     if args.full and 'pole' in selected:
         with tempfile.TemporaryDirectory() as tmp:
             path=HERE/'pole'
-            cmd=[sys.executable,'-BOS','space.py','pairs.dat.gz','principal.csv.gz',tmp,'--order','12']
+            cmd=[sys.executable,'-BOS','space.py','pairs.dat.gz','principal.csv.gz',tmp,'--order','14',
+                 '--fourteen','fourteen']
             subprocess.run(cmd, cwd=path, check=True)
             for filename in ('spatial.csv','spatial_norms.csv'):
                 if (Path(tmp)/filename).read_bytes() != (path/filename).read_bytes():

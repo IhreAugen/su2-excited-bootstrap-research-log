@@ -119,7 +119,7 @@ def run(path,scalar,r):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--spatial',type=Path,default=Path('spatial_norms.csv'))
+    parser.add_argument('--spatial',type=Path,default=Path('spatial-ten/spatial_norms.csv'))
     parser.add_argument('--scalar',type=Path,default=Path('scalar.csv'))
     parser.add_argument('--rho',type=Q,default=Q(129,2000))
     args=parser.parse_args()

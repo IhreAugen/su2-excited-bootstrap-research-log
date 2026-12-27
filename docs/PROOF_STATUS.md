@@ -4,6 +4,14 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　通量、低能路径与带谱
+
+* **解析证明稿。** [整层翻转](../research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)用端点规范不变性和有向条件符号。保留压力与辅助转动的全部代价，只得到固定体积非零通量下界。[电自旋尾](../research/free-exploration/2026-12-26-boundary/electric/TILT.md)依赖三轴的两侧重复、动能权重和单面带宽。大尺寸改进另用对角周期盒的压力极限。两者都在原均匀一上。
+* **条件命题与反例。** [真空符号检验](../research/free-exploration/2026-12-26-boundary/membrane/SIGN.md)中的单层条件奇相关是充分条件，另需中性下界。固定时窗的双端点判别在自由点也会趋于完全可预测。
+* **较小耦合的解析证明稿。** [五阶高壳列](../research/free-exploration/2026-12-26-boundary/pole/ROOTED.md)与[十二步传播](../research/free-exploration/2026-12-26-boundary/pole/POWERS.md)分别控制短前缀与任意长传播。[全阶求和](../research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)给出 0.15 的构造半径、0.1226 的纯绝对连续区间端点、0.1017 的标量最低端点。更大的低带切口只沿用下面较小半径的旧证明。
+* **精确有限核验。** [定向磁面](../research/free-exploration/2026-12-26-boundary/membrane/star_check.txt)和[电能扰动](../research/free-exploration/2026-12-26-boundary/electric/tilted_check.txt)分别对 155236、620944 个元素比较。位置表[对比两套生成程序](../research/free-exploration/2026-12-26-boundary/pole/CHECKS.md)，包括十四阶的 6051 组。旧版和新版均使用相同空间几何输入。
+* **未完成。** 未控制全部密集弯折的绕行路径。中性去真空的慢方向仍未排除。小耦合的谱序不能外推至均匀一。
+
 ## 2026-12-26　虚时间跨界
 
 [总览](../research/2026-12-26-boundary.md) · [全套复算](../REPLAY.md)

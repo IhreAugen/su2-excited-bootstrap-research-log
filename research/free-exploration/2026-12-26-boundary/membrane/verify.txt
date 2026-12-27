@@ -1,0 +1,9 @@
+trial pressure floor 4092633/50000000 oriented magnetic ceiling before excitation 24875101/50000000
+v^2 - cost >= 80281/48600000000 log correction <= 5226197/14985000
+prefactor before T >= 9758803/30000000 area coefficient 399/100
+period 6 oriented faces 432 432 432
+period 7 oriented faces 686 686 686
+period 8 oriented faces 1024 1024 1024
+period 9 oriented faces 1458 1458 1458
+period 12 oriented faces 3456 3456 3456
+binary orientation and product sums checked 2046

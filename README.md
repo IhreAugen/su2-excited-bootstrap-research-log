@@ -3,6 +3,7 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [12 月 27 日单通量下界](research/free-exploration/2026-12-26-boundary/membrane/README.md) · [电自旋路径](research/free-exploration/2026-12-26-boundary/electric/README.md) · [三支低能谱和位置复核](research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)
 - [虚时间跨界与耦合一的检验](research/2026-12-26-boundary.md) · [长圈轨迹与最低通量谱权](research/free-exploration/2026-12-26-boundary/holonomy/README.md) · [三取向与压力响应](research/free-exploration/2026-12-26-boundary/diagonal/README.md) · [原格上的非线性带荷历史](research/free-exploration/2026-12-26-boundary/gauge/README.md) · [所有剩余弱面同时加入](research/free-exploration/2026-12-26-boundary/stack/README.md) · [穿界层定理](research/free-exploration/2026-12-26-boundary/curtain/README.md) · [任意多处接触的条件](research/free-exploration/2026-12-26-boundary/curtain/MANY.md) · [低能谱与磁极点](research/free-exploration/2026-12-26-boundary/pole/README.md)
 - [12 月 26 日免计数下界与弱耦合检验](research/2026-12-26-gap.md) · [均匀格六阶证明](research/free-exploration/2026-12-26-gap/DRIFT.md) · [虚时间判据](research/free-exploration/2026-12-26-gap/TIME.md) · [非均匀格拼接](research/free-exploration/2026-12-26-gap/TILES.md)
 - [12 月 25 日局域奇矩审查](research/2026-12-25-local-gap.md)和[完整修订证明](research/free-exploration/2026-12-25-local-gap/PROOF.md)。
@@ -19,7 +20,9 @@
 
 三维均匀模型在 $`0\le r\le2/9`$ 的全谱下界为 $`\Delta_L/\kappa\ge27/500`$，无需已知低带态数。均匀弱耦合目前有显式有限体积界，体积一致性仍待解决。[新模块复算](REPLAY.md)需单独运行。
 
-在 $`r=1`$，若仅保留穿过单个切面的全部磁项，物理隙至少为 0.85。恢复三维均匀格全部面后，已控制单面和指定路径的跨界关联，体积一致谱隙仍未得到。小耦合下另有[十二阶标量能量和严格尾界](research/free-exploration/2026-12-26-boundary/pole/BOUND.md)。
+在 $`r=1`$，若仅保留穿过单个切面的全部磁项，物理隙至少为 0.85。在三维原格保留全部面，已给出非零中心通量的[有限格面积下界](research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)，并证明[近直线通量路径在低能态中很少见](research/free-exploration/2026-12-26-boundary/electric/PATHS.md)。全谱的体积一致下界仍待证明。
+
+在 $`L\ge8`$ 时，[三支谱的构造](research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)已推进到 $`r=0.15`$，无平带与纯绝对连续性到 0.1226，零动量标量最低到 0.1017。位置计算包含两个带标记的磁探针，已对[7001 组有理输出](research/free-exploration/2026-12-26-boundary/pole/CHECKS.md)逐项复核。
 
 二维周期格的完整 63 维物理电窗口已有有理矩阵、两能级对偶及独立重建，恢复完整电表示后的下界约为 **1.49373869245**。三维保存了两变量受限对偶的正结果与负结果，以及 Gauss 约束下的低阶连通系数和余项预算。三维大体积的完整矩阵尚未展开。
 

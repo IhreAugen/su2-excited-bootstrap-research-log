@@ -1,0 +1,4 @@
+group 16 dimension 394 projection entries 18399
+normal equations 155236 tail 29707/12500
+Gram residual minimum diagonal surplus times 10^15, floor 99
+matched oriented Schur entries 155236

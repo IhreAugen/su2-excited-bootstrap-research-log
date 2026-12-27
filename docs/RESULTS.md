@@ -4,6 +4,20 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　均匀一与分位置极点
+
+三空间维、无外荷、完整电表示。各行的谱阈值和适用范围分开列出。
+
+| 条件 | 结论 | 依据 |
+| --- | --- | --- |
+| $`r=1,\ L\ge6`$ | 非零中心通量下界 $`\frac{233\lfloor L/5\rfloor e^{-3.17145L^2}}{600\pi\log(1+L^2)}`$ | [顶点标架和翻转](../research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)，随面积衰减 |
+| 同上，指定任意 $`m`$ 条边 | $`[0,m/100]`$ 谱空间上，所有这些边的两倍电自旋之和至少 $`m`$ 的概率至多 $`e^{-0.0496m}`$ | [局部电能与传播](../research/free-exploration/2026-12-26-boundary/electric/TILT.md) |
+| 同上，能量至多 $`L/100`$ | 指定方向上存在周长至多 $`1.025L`$ 的半整数自旋绕行，概率至多 $`L^2e^{-0.0038L}`$ | [路径计数](../research/free-exploration/2026-12-26-boundary/electric/PATHS.md)，不含任意弯折 |
+| $`L\ge8,\ 0\le r\le0.15`$ | 切口 $`(0,3.04]`$ 内只有三支动量谱，$`0\lt r\le0.1226`$ 时极限纯绝对连续 | [全阶证明](../research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md) |
+| $`L\ge8,\ r=0.1017`$ | $`2.9982171035392855\le\Delta_L/\kappa\le2.9982454282774032`$ | [六组向外取整](../research/free-exploration/2026-12-26-boundary/pole/refined.txt)，[独立包围](../research/free-exploration/2026-12-26-boundary/pole/confirm.txt) |
+
+均匀一的体积一致正隙仍待证明。下面保留前一版在较小半径、不同切口的结果。
+
 ## 2026-12-26　跨界与频率响应
 
 [推导索引](../research/2026-12-26-boundary.md)

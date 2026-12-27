@@ -36,7 +36,9 @@ def main():
     parser.add_argument('--jobs',type=int,default=1)
     parser.add_argument('--normal',type=int,default=1)
     parser.add_argument('--chunk',type=int,default=12)
-    parser.add_argument('--pairs',action='store_true')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--pairs',action='store_true')
+    mode.add_argument('--polar',action='store_true',help='one-sided paired principal parts with parity bounds')
     parser.add_argument('--wide',action='store_true')
     parser.add_argument('--origin',type=int)
     parser.add_argument('--resume',action='store_true')
@@ -47,6 +49,10 @@ def main():
     cmd=[str(args.exe.resolve())]
     if args.pairs:
         cmd.append('--pairs')
+    if args.polar:
+        if args.wide or args.origin is not None:
+            parser.error('--polar only produces principal parts at energy three')
+        cmd.append('--polar')
     if args.wide:
         cmd.append('--wide')
     if args.origin is not None:

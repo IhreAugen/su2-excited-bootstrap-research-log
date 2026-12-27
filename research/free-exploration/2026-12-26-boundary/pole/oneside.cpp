@@ -21,10 +21,31 @@ class OneSided {
     std::map<int,Coeff> answer;
     std::map<int,Q> norm;
 
+    // Strict future states of this multidegree can only lower a Laurent
+    // power at four odd links. A pressure jump can be refined to single steps.
+    std::vector<int> future;
+
+    bool resonant(int id) const {
+        return __builtin_popcountll(model.nodes[id].odd)==4;
+    }
+
+    void limits() {
+        int last=int(model.nodes.size())-1;
+        future.assign(last+1,0);
+        for(int id=last-1;id>=0;--id) {
+            for(size_t i=0;i<model.stride.size();++i)
+                if(model.nodes[id].digits[i]<model.nodes[last].digits[i]) {
+                    int next=id+model.stride[i];
+                    future[id]=std::max(future[id],future[next]+int(resonant(next)));
+                }
+        }
+    }
+
     // Inverse of h - center + x. No vacuum projection. Constants, including
     // the ground pole when center=0, must stay in the right hand side.
-    Field inverse(Field raw,int order) {
-        int cap=n-order-1+end+1;
+    Field inverse(Field raw,int index) {
+        int cap=future.empty()?n-model.nodes[index].total+end:future[index]-1;
+        int extra=future.empty() || resonant(index);
         int size=0;
         for(auto &[id,c]:raw) size=std::max(size,model.store[id].n);
         std::vector<Field> todo(size+1);
@@ -34,6 +55,7 @@ class OneSided {
             for(const auto &[id,b]:todo[length]) if(!b.empty()) {
                 auto &f=model.store[id];
                 int den=f.d-4*center;
+                check(future.empty() || f.odd==model.nodes[index].odd,"wrong parity");
                 Coeff series;
                 if(!den) {
                     for(auto &[k,x]:b) if(x && k-1<=cap)
@@ -43,7 +65,7 @@ class OneSided {
                     // a later contraction can lower the diagonal to resonance.
                     Q prev=0;
                     auto q=b.begin();
-                    for(int k=q->first;k<=cap+1;++k) {
+                    for(int k=q->first;k<=cap+extra;++k) {
                         Q a=-prev;
                         if(q!=b.end() && q->first==k) {
                             a+=q->second;
@@ -116,7 +138,7 @@ class OneSided {
             for(const auto &[t,s]:solve(id-a,model.nodes[id-a].use&keep))
                 add_series(raw[t],s,-p);
         }
-        out=inverse(std::move(raw),node.total);
+        out=inverse(std::move(raw),id);
         return out;
     }
 
@@ -161,8 +183,9 @@ public:
 
     // A second implementation of all positions. Reuse the right-hand
     // resolvent for all left probes; only the numerator is recomputed.
-    void pairs(const std::map<Word,int> &raw,const std::vector<Word> &names) {
+    void pairs(const std::map<Word,int> &raw,const std::vector<Word> &names,bool narrow) {
         model.calculate(0,raw);
+        if(narrow) limits();
         int full=int(model.nodes.size())-1;
         std::vector<int> ids;
         for(const auto &w:names)
@@ -192,12 +215,13 @@ public:
 
 int main(int argc,char **argv) {
     int center=3,end=-1;
-    bool paired=(argc==2 && std::string(argv[1])=="--pairs");
+    bool narrow=(argc==2 && std::string(argv[1])=="--polar");
+    bool paired=narrow || (argc==2 && std::string(argv[1])=="--pairs");
     if(argc==3 && std::string(argv[1])=="--origin") {
         center=0;
         end=std::stoi(argv[2]);
         check(0<=end && end<=32,"bad order");
-    } else check(argc==1 || paired,"usage: oneside [--origin n | --pairs]");
+    } else check(argc==1 || paired,"usage: oneside [--origin n | --pairs | --polar]");
     int id,length,n;
     while(std::cin>>id) {
         check(bool(std::cin>>length>>n) && id>=0 && !length && n>=2 && n<=14 && !(n%2),"header");
@@ -220,7 +244,7 @@ int main(int argc,char **argv) {
         OneSided solver(center,end,n);
         if(paired) {
             std::cout<<id;
-            solver.pairs(input,names);
+            solver.pairs(input,names,narrow);
             std::cout<<std::endl;
             continue;
         }

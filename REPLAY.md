@@ -135,3 +135,14 @@ python3 -BO "$D/replay.py" --full --numerical
 [分层全格](research/free-exploration/2026-12-26-boundary/stack/CHECKS.md)单独运行 `python3 -BOS "$D/replay.py" --only stack`。包含 960 种平面配对、张量系数交叉测试、角响应和末端有理不等式。
 
 多点更新可单独运行 `python3 -BO "$D/replay.py" --only curtain --numerical`。[两类有理区间计算](research/free-exploration/2026-12-26-boundary/curtain/ALL_SIDES.md)、[多接触常数](research/free-exploration/2026-12-26-boundary/curtain/many.txt)与[分拆枚举](research/free-exploration/2026-12-26-boundary/curtain/incidence.txt)均用标准库。[有限网格对照](research/free-exploration/2026-12-26-boundary/curtain/quadrature.py)使用 NumPy。
+
+## 2026-12-27　截面翻转、电尾和低能带
+
+从仓库根目录运行。以下无需第三方库，含定向星的两种有理装配和按位置重新生成的矩阵表。
+
+```bash
+D=research/free-exploration/2026-12-26-boundary
+python3 -BOS "$D/replay.py" --full --only membrane electric pole
+```
+
+本机单线程实测墙钟 144.79 秒，用户 CPU 142.12 秒，峰值驻留字节 562593792。其余步骤分别见[截面标架与定向星](research/free-exploration/2026-12-26-boundary/membrane/README.md)、[四种电能比较](research/free-exploration/2026-12-26-boundary/electric/README.md)、[重建十四阶分位置表](research/free-exploration/2026-12-26-boundary/pole/README.md)及[五阶高壳列](research/free-exploration/2026-12-26-boundary/pole/ROOTED.md)。后两项完整重算使用 C++17 和 GMP。快速入口核对保存的高阶输入所给出的后续计算。

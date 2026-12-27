@@ -1,8 +1,17 @@
 # SU(2) 激发谱 Bootstrap：研究计划与当前结果
 
-**最近更新：2026-12-26** · [虚时间跨界](research/2026-12-26-boundary.md) · [免计数下界](research/2026-12-26-gap.md) · [12 月 25 日审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
+**最近更新：2026-12-27** · [虚时间跨界](research/2026-12-26-boundary.md) · [免计数下界](research/2026-12-26-gap.md) · [12 月 25 日审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
+
+## 12 月 27 日进展
+
+第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
+
+* [单通量下界](research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)的指数现在按截面面积计。下一步优先检查[真实切向历史下的条件奇相关](research/free-exploration/2026-12-26-boundary/membrane/SIGN.md)。若已控制中性谱，只须固定时间间隔下有一致正概率使单层奇相关与一相差至少 $`b/L`$。任意冻结外场都通过的版本已被排除。
+* [电自旋尾界](research/free-exploration/2026-12-26-boundary/electric/TILT.md)在原格上控制任意给定的边集。[同时对位置求和](research/free-exploration/2026-12-26-boundary/electric/PATHS.md)后排除了低能态中概率不消失的近直绕行路径。要扩展到任意绕行，还需控制弯折多、选择数随长度指数增长的图样。
+* 中性方向仍用[短历史完备性](research/free-exploration/2026-12-26-boundary/probe/README.md)检验长时间衰减。优先处理多个互相重叠的小闭圈。单面线性响应无法覆盖这项。
+* [低能带的解析控制](research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)在 $`L\ge8`$ 时达到 $`r=0.15`$，绝对连续性到 0.1226，标量谱底到 0.1017。[新核验](research/free-exploration/2026-12-26-boundary/pole/CHECKS.md)包含十四阶分位置的两套计算。这里的排序证明与不需排序的全谱下界分别保留。
 
 ## 12 月 26 日进展
 

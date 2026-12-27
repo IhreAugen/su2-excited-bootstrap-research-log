@@ -95,3 +95,13 @@
 ### 2026-12-26　对角反射和闭合面的线性响应
 
 [分层的两侧权重](research/free-exploration/2026-12-26-boundary/diagonal/AXIS.md)保留了各取向的交叉项。只用一侧权重时有 [2198 个整数反例](research/free-exploration/2026-12-26-boundary/diagonal/CHECKS.md)。普通环面上的对角平面不分隔空间，改用[双覆盖上的反射](research/free-exploration/2026-12-26-boundary/diagonal/MIRROR.md)证明压力密度比较。[在局域极限中求导](research/free-exploration/2026-12-26-boundary/diagonal/LIMIT.md)给出几乎所有正耦合处的线性控制。有限盒 Hessian 的一致有界性仍待证。
+
+## 2026-12-27　从截面翻转到电通量路径
+
+在真实均匀格上用[虚时间路径变换](research/free-exploration/2026-12-26-boundary/membrane/ROTATE.md)翻转整层。先用三个等耦合星把面积系数从 $`4\sqrt2`$ 降到 3.99，再由[定向压力](research/free-exploration/2026-12-26-boundary/membrane/STAR.md)和[顶点标架](research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)降到 3.17145。改变量包括能同时使用的截面数。给两个端点的信息过多，即使[自由点](research/free-exploration/2026-12-26-boundary/membrane/SIGN.md)也几乎能辨认整层翻转，于是改用分开两个时刻的条件奇相关。
+
+[任选边集](research/free-exploration/2026-12-26-boundary/electric/README.md)的电能支撑由空间反射得到，随虚时间提高电标记权重，允许面和路径大量重叠。沿每个截面记第一次经过的位置能控制近直绕行，转弯稀少的长路径也能控制。直接按每步五种选择求和发散。
+
+### 2026-12-27　低能带与位置计算
+
+为复核[分位置极点](research/free-exploration/2026-12-26-boundary/pole/CHECKS.md)，在普通坐标逆中用四条奇边的必要条件限制 Laurent 范围，同时保留宽范围实现。中断后重算两个未完成分片。总插入十四阶的 6051 组与反向传播字节相同。固定一输入面的五阶列另经两条路线核对。新主控保留连续十二步的电能约束。修正了独立检查中把未缩放项误乘半径比的问题。0.1018 的排序和 0.1227 的无平带比较仍未通过。

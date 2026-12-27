@@ -1,0 +1,4 @@
+unscaled order 76 vacuum 15307/62500 renewal and complement verified
+endpoint 1017/10000 ratio times 10^9 ceiling 995934803
+endpoint 613/5000 ratio times 10^9 ceiling 998223360
+checked scalar enclosures 6

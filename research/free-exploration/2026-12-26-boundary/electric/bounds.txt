@@ -1,0 +1,14 @@
+arbitrary rate floor * 10^8 4963372 used 31/625
+two-lane rate floor * 10^8 2773 used 27/1000000
+short rate floor * 10^8 15615311 used 39/250
+entropy ceiling * 10^8 15218928 excess >= .0038
+short-large rate floor * 10^8 20369160 used 509/2500
+entropy ceiling * 10^8 20146004 excess >= .0021
+turns rate floor * 10^8 7459823 used 149/2000
+entropy ceiling * 10^8 6986448 excess >= .0038
+turns-large rate floor * 10^8 11625959 used 581/5000
+entropy ceiling * 10^8 10421469 excess >= .0099
+touched edges 1 parity jumps -1 1
+touched edges 2 parity jumps -2 0 2
+touched edges 3 parity jumps -3 -1 1 3
+touched edges 4 parity jumps -4 -2 0 2 4

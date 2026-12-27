@@ -1,0 +1,8 @@
+faces through 1 orbits 1 marked entries 4 blocks 5
+faces through 2 orbits 3 marked entries 28 blocks 81
+faces through 3 orbits 12 marked entries 136 blocks 684
+faces through 4 orbits 66 marked entries 352 blocks 2360
+order 0 rooted 1 upper 1 decimal 1.000000
+order 1 rooted 13 upper 5257143/1000000 decimal 5.257143
+order 2 rooted 183 upper 2637179/125000 decimal 21.097432
+order 3 rooted 2659 upper 38609577/500000 decimal 77.219154

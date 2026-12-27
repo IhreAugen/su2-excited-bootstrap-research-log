@@ -1,0 +1,5 @@
+basis low and next to top 394 103
+axes 1 rate 2/5 pressure 17557/100000 free 6 tail 52671/50000 pivot floor * 10^12 270533151 cost/edge 14057601/50000000
+axes 1 rate 21/40 pressure 1997/12500 free 111/16 tail 94803/50000 pivot floor * 10^12 290262508 cost/edge 11686101/50000000
+axes 2 rate 21/40 pressure 10633/50000 free 57/10 tail 24399/25000 pivot floor * 10^12 121641272 cost/edge 19621101/100000000
+axes 3 rate 21/40 pressure 30737/100000 free 399/80 tail 20793/25000 pivot floor * 10^12 202842850 cost/edge 11275867/50000000

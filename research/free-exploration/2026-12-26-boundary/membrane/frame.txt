@@ -1,0 +1,5 @@
+single source edge inventory ('+cc', 1) ('+kk', 4) ('-0h', 10) ('-0k', 32) ('-ch', 2) ('-ck', 8)
+periods checked 6 7 8 9 10 11 14 15 16 19 20 21
+vertex controls 42/263 7/263 6/263 kinetic coefficient 179/263
+pressure secant 11545367/25000000 leading action 97171593/30639500 spare 1971/1225580000
+logarithmic loss <= 1070691219615599/3856716423000000 probability prefactor >= 2786025203384401/7721154000000000

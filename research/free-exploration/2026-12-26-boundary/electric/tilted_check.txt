@@ -1,0 +1,6 @@
+projection entries 18399 equations 155236
+Gram residual minimum diagonal surplus times 10^15, floor 99
+Gram residual minimum diagonal surplus times 10^15, floor 99
+Gram residual minimum diagonal surplus times 10^15, floor 99
+Gram residual minimum diagonal surplus times 10^15, floor 99
+matched entries 620944

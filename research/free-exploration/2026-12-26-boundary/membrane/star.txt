@@ -1,0 +1,4 @@
+oriented orbit dimensions 1 5 25 103 394
+coefficient 7/4 star pressure per link <= 7819/25000 tail >= 29707/12500
+rounded elimination: positive pivot floor times 10^10 3498687
+magnetic ceiling before excitation 11545367/25000000

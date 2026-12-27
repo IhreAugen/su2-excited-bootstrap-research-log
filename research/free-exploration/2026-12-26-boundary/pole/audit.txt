@@ -1,2 +1,2 @@
 bulk words 7001 zero-frequency checks 157 scalar orders 7
-spatial matrices 26 exact convolution identities 15 highest order 10
+spatial matrices 34 exact convolution identities 21 highest order 12
