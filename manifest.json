@@ -9375,8 +9375,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/half/README.md",
-      "bytes": 5770,
-      "sha256": "3dab4e6b1fbe3a9983488efff252302159909f9b3083264d627ff386ae02a666"
+      "bytes": 5796,
+      "sha256": "fac4e1891a4aa224225e5aad041e037f08ce92e6fc71aa5ba277557f3eb8ea37"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/half/audit.txt",
@@ -9540,13 +9540,13 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/fullgram/README.md",
-      "bytes": 6533,
-      "sha256": "c7c0993b5842f9f18d4ab95a3a0ae61f6676940299dcad862f7d87fd85ca1b0c"
+      "bytes": 6536,
+      "sha256": "68907ff24f4112b5de9f9b15bf28105f90311ac5267cbc6cdfc3a8ed6b26cf49"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/fullgram/WINDING.md",
       "bytes": 5720,
-      "sha256": "956e812513ada765da61dd9be3725fc1712cb17f9b731121a28156b4431903ec"
+      "sha256": "1da9b93178434a380b449a6be77d3b2a46a6a06ed81dba0f70f2a3dfe231b7b3"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/fullgram/comparison.txt",

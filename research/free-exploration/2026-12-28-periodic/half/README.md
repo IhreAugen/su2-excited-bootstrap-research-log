@@ -42,9 +42,9 @@ h\psi_i=W\psi_{i-1}-\sum_{j=2}^i p_j\psi_{i-j},\qquad
 ```
 记内积、动能和磁乘矩阵为 $`N,H,M`$。矩阵由[小盒 3032 个词](../fifth/README.md)和[立方盒的 13 阶有理内积](../overlap/README.md)重建。没有使用 14 阶系数。对 $`k=5,6`$ 取
 ```math
-a_i=r^i-d_i r^{k+1+\mathbf1_{\{i\equiv k\pmod 2\}}},\qquad
-d_A=(0,0.045,0.03,0.103,0.125,0.65),\quad
-d_B=(0,0.002,0.005,0,0.03,0.076,0.426).
+\begin{aligned}
+a_i&=r^i-d_i r^{k+1+\mathbf1_{\{i\equiv k\pmod 2\}}},\\ d_A&=(0,0.045,0.03,0.103,0.125,0.65),\\ d_B&=(0,0.002,0.005,0,0.03,0.076,0.426).
+\end{aligned}
 ```
 记 $`n=a^tNa,\ e=a^t(H-rM)a`$。大盒有 $`B_B\ge-e_B/n_B`$。小盒取
 ```math
