@@ -13,6 +13,8 @@
 0\le r\le 0.528,\qquad L\ge3
 \quad\Longrightarrow\quad m_L\ge1/1180.
 ```
+[周期真空的局部迹范数收敛](research/free-exploration/2026-12-28-periodic/limit/README.md)给出同一区间的无限格点纯态，物理 GNS 谱隙保留上述下界。另有[两块增长区域之间的关联界](research/free-exploration/2026-12-28-periodic/limit/CLUSTER.md)。
+
 同一证明在 $`r\le0.52`$ 给出 $`71/1650`$，在 $`r\le1/2`$ 给出 $`8/67`$，在 $`r\le0.4735`$ 给出 $`25/122`$。[双时间传播](research/free-exploration/2026-12-28-periodic/separate/README.md)在原参数下已覆盖至 0.507。[此前的五阶试探态](research/free-exploration/2026-12-28-periodic/fifth/README.md)在 $`r\le0.406`$ 给出 $`3/20`$，在 $`r\le0.35`$ 给出 $`19/80`$。[两立方盒的十六行证书](research/free-exploration/2026-12-28-periodic/boost/README.md)在 $`r\le1/3`$ 给出 $`0.11`$，在 $`r\le2/9`$ 给出 $`0.625`$。证明用完整的物理热迹覆盖全部中心通量。两个小盒中只需低次试探态的内积和剩余空间的算子下界。在重合区间，[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)在 $`L\ge6`$ 给出 $`0\le r\le 2/9`$ 时 $`m_L\ge0.360`$，在 $`0\le r\le0.22309`$ 仍有 $`m_L\ge0.159`$。此前的[独立复算](research/2026-12-27-independent.md)保留作对照。**均匀 $`r=1`$ 的体积一致正隙仍未证明。** [周期热迹判据](research/2026-12-28-periodic.md)明确了一个足够的有限盒比值。连续极限另需控制格距、耦合和能量单位。
 
 原格 $`r=1`$ 的[自旋截断误差](research/free-exploration/2026-12-28-periodic/THERMAL.md)已可定量控制。例如每边取 $`j\le7/2`$，若两个有限物理热迹之比 $`Z_{12}^{[8]}(12)/Z_6^{[8]}(6)^{16}`$ 达到 $`49/50`$ 即足够。还需计算这个比值。

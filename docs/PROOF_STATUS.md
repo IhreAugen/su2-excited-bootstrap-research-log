@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[周期真空的全序列收敛](../research/free-exploration/2026-12-28-periodic/limit/README.md)
+
+已证。以相同时间接合上的复共轭空间反射控制任意有界算符的插入，从四向窗口得到迹范数收敛、[两带聚类](../research/free-exploration/2026-12-28-periodic/limit/CLUSTER.md)、[极限态纯性与谱](../research/free-exploration/2026-12-28-periodic/limit/GNS.md)及[局部高阶响应](../research/free-exploration/2026-12-28-periodic/limit/PRESSURE.md)。Gevrey 4 阶估计未给实解析性。没有使用其他边界条件下的唯一性。
+
 ## 2026-12-28　[电能分层与逆算子的弦](../research/free-exploration/2026-12-28-periodic/kinetic/README.md)
 
 已证。两种中间配对与原迹投影的强迫方程独立给出[410 个词的全部电能系数](../research/free-exploration/2026-12-28-periodic/pairing/README.md)，每个词均以对数内积及真空能两个矩核对。两个磁项符号的算子下界给出逆算子上界。短盒五阶和大盒七阶在 $`0\le r\le0.528`$ 得费用 $`\delta\le0.008786255002\lt0.00879`$，已验证 15 个区间的能量、热迹和无穷段。

@@ -311,3 +311,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[按电能配对并利用谱的两端](research/free-exploration/2026-12-28-periodic/kinetic/README.md)
 
 [端点配对与迹响应](research/free-exploration/2026-12-28-periodic/pairing/README.md)给出十阶热幂系数和逆动能矩。弦界利用磁项相反符号的算子下界，配合大盒七阶数据，把体积一致下界推至 $`r=0.528`$。0.529 起四行未过预算。
+
+### 2026-12-28　[周期真空的约化态与两带关联](research/free-exploration/2026-12-28-periodic/limit/README.md)
+
+周期极限不必抽子列。空间反射保持时间次序，用有界算符单位球上的估计直接控制局部迹范数。有限群双向求和检出错误使用伴随的差异。补上极限谱、纯性和压力响应证明。

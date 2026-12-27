@@ -6,6 +6,8 @@
 
 **已达节点。** [电能分层和弦界](research/free-exploration/2026-12-28-periodic/kinetic/README.md)给出 $`0\le r\le0.528`$ 时 $`\inf_{L\ge3}m_L\ge1/1180`$。在 $`r\le1/2`$ 下界为 $`8/67`$。两盒的总负能量差需乘上实际空间体积比再比较。[短盒的热尾和中性逆算子](research/free-exploration/2026-12-28-periodic/recouple/README.md)可用到 $`R=0.64`$，这个较大范围只涉及一个辅助盒。
 
+[周期真空极限](research/free-exploration/2026-12-28-periodic/limit/README.md)已从四向窗口导出局域迹范数收敛、纯性和物理 GNS 隙。后续更强参数可以沿用同一传递引理，需分别记录各行空间指数率。
+
 下一步在短盒计算十四和十五阶真空压力及十二阶电能分布，检验六阶向量的弦界，单独处理未算出的最高阶内积。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。对 $`0.791\le r\le1`$，仅在该空间改进大盒试探向量无法通过原门槛 0.008145。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。
