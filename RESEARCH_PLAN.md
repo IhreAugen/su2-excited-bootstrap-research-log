@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [带平行移动的传播](research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)已可逐对站点取范数并对空间求和。下一步检验真实单通量条件响应能否分解为这种有序乘积和可控余项，尤其注意依赖未来外场的系数不满足当前的 Markov 方程。
 * [中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)后，控制式 (18) 双侧中心化矩阵的幂衰减，或证明式 (26) 的逐盒预测系数按倍尺度可求和。保留一般非线性信号。用[固定远端](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)处理稀有外场的重复出现。
 * [单通量的二元检验](research/free-exploration/2026-12-26-boundary/signs/MODES.md)优先估计完整扫描的逐站方差增量，或以 $`\tau=L`$ 估计共同取向的剩余方差。对 $`n=L^2`$、$`\tau\le a\log n`$、$`a\lt1/3`$ 的独立钟，[所有外部均近乎完整泄露取向](research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)。低秩方向只有在计入局部条件方差或控制剩余响应后才可消去。
 * [逐渐增加观测强度](research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)，先将一次坐标按当前行取条件均值，再估计该投影协方差。优先检查[各强度的分位数](research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)，保留高响应方向与真实信号的相关。对正半窗步长都至多 $`1/128`$ 的[逐表正删减](research/free-exploration/2026-12-26-boundary/signs/SLAB.md)，原加权割不再列为一致下界的候选。

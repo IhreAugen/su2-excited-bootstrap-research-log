@@ -155,3 +155,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　从异常磁面的概率到带任意端点的算子估计
 
 核对[中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)的读面顺序、熵、低谱截断、两份条件历史及分割树。另以[远端单侧条件](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)重证较长窗口估计，给出重复访问界。若同时固定左右端再要求全段异常概率很小，直接让一个端点在异常区便会失败。
+
+## 2026-12-27　恢复计算与横向传播
+
+按保留文件核对暂停的四组进程与输出前缀后原地恢复。另接续[平行移动的分部积分](research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)，补出全部球谐和单侧外场证明。用[时间有序乘积](research/free-exploration/2026-12-26-boundary/rotor/MOVING_WALK.md)控制同场二阶矩。若逐条行走先取绝对值，正交转动只剩标量行走，无法得到相同衰减。

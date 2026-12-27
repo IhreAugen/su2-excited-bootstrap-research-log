@@ -57,7 +57,7 @@ CHECKS = {
     'heat': 'stars costs bridge full comparison',
     'patch': 'fold budget',
     'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan',
-    'rotor': 'supports independent times volume',
+    'rotor': 'supports independent times volume transport transport_check moving_walk',
     'paths': '',
 }
 NUMERICAL = [

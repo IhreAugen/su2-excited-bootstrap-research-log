@@ -1,0 +1,3 @@
+weighted diagonal identities 64 noncommuting histories 11
+time exponent above .3772
+time exponent above .2377

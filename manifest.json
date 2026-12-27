@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 20965,
-      "sha256": "662d1295a769a2ddcf3f2f6f516dcfe4010e2b1f9770aefdeff3fafdcb2c1cc1"
+      "bytes": 21444,
+      "sha256": "9092913ec62fecdf899b5b6bb5ed01e5660cbc915387bbebd8cf785da2b7d206"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 9161,
-      "sha256": "e1b1406f0461d647a632c3f93521958c97a74547b565c3a35178a52fce786f2a"
+      "bytes": 9360,
+      "sha256": "7fa1f3811c7ba5754c79e920a77b88aa0efbc283f34b862b55edfd1703c644c6"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 16632,
-      "sha256": "dd3b58f89c13feae32ed31740efc5eb2b2ef3af676754f98f88b83c60116902c"
+      "bytes": 17332,
+      "sha256": "544ca5770ccc9ef4dd2144466409427c89c00c0f6d92f01b0a09963f26c65aa8"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 21766,
-      "sha256": "2faf388b5244eb00dc08f73a3fdb0edfff5230ebb750004a37590b6b13e5a33f"
+      "bytes": 22076,
+      "sha256": "fa584983db4aee59b481b2265e43fa649d7d506276527442cf0301b2caba8abb"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 22791,
-      "sha256": "a92849965894b02d8ccd459a3766c2984aab5fd46f101ed91ddac8a42a496eb7"
+      "bytes": 23338,
+      "sha256": "a34ec604944af60f9938a2da205359c8d5122a0ae549a64a336eb98530ff1984"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 18656,
-      "sha256": "1a9850ea90766ea351507a4232607b39fe9afef08b0f4005fdb1c5a028754740"
+      "bytes": 19153,
+      "sha256": "4cc4313d3f16ee64fe56e3e5f9f850d1fa641412e0db7ddbd0c416060090aa83"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -2060,8 +2060,8 @@
     },
     {
       "path": "research/2026-12-26-boundary.md",
-      "bytes": 21321,
-      "sha256": "40bfb67159b6f32d63e41cd9702af5ae09f1978f70b08ff5d7a916f75f308437"
+      "bytes": 21764,
+      "sha256": "cdec1bb463e3deb376abc1eec51dc3f3ab0edd8c760ef6f01d7c435fea65d636"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
@@ -4650,8 +4650,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/replay.py",
-      "bytes": 9963,
-      "sha256": "72b85acb7d55662a95be1530f3c6920da6c436131b0e71101347f03da2d0f67b"
+      "bytes": 10001,
+      "sha256": "66b9c3e88da8cd12b070adf41454b5ecdaa37a47f6ab9ab83d63fa9ea1f31592"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/seams/CONDITIONAL.md",
@@ -6425,8 +6425,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/rotor/README.md",
-      "bytes": 3106,
-      "sha256": "5579cd1c7fe708a375b8bd3cbccf7cdd96343f51ad09f7cad8ce5d7e1bad4cc9"
+      "bytes": 3818,
+      "sha256": "16cd8b72456afea16c5de278174437f02864ef2e28fa68ebb33203c70daa2d36"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/rotor/STATIC.md",
@@ -6627,6 +6627,46 @@
       "path": "research/free-exploration/2026-12-26-boundary/reveal/screen.txt",
       "bytes": 381,
       "sha256": "cca8586c9bad5ca47e649cd187f7550a5cb6f77eaa6ae8be6060b89d06150d96"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/MOVING_WALK.md",
+      "bytes": 7106,
+      "sha256": "8b5fa5bc0d822d34b805fe8239a2e81670caf2340b7be19eaa6bbb82a54cd8c8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md",
+      "bytes": 9041,
+      "sha256": "35d105d3b7ff29ace8965b9ec78e5e9d22f1ec6c97dbbdc9b99800aa8b3ee918"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/moving_walk.py",
+      "bytes": 1901,
+      "sha256": "2bb2b2d7b02f47db5193aaa8f522350f73f3d647ae4480f6a7af1c0325cee423"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/moving_walk.txt",
+      "bytes": 110,
+      "sha256": "a95303bb19b05cd872d246bc353a696ab2f28cf0b96e0f438dd9f0ed832fd0eb"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/transport.py",
+      "bytes": 1778,
+      "sha256": "5540ac89e92f575dc036302439ff3f397545899c9e6e7e01c0080896a109f183"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/transport.txt",
+      "bytes": 356,
+      "sha256": "5ca65ad758abf078f88a986740dab95da81992eb0a0e2515500567df73a116f2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/transport_check.py",
+      "bytes": 3279,
+      "sha256": "d5b91875bede09f2353530603db91aef69039e4ef47cf0087c0c92a0ffe96422"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/rotor/transport_check.txt",
+      "bytes": 527,
+      "sha256": "c02db36d76ca905f0a2018772f70a6675e64ac8377126509da71f86e96031938"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

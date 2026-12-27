@@ -1,0 +1,10 @@
+gamma 1/16 certified 46727/1000000 control intervals 10
+gamma 1/8 certified 91289/1000000 control intervals 11
+gamma 1/4 certified 174353/1000000 control intervals 11
+gamma 1/2 certified 15951/50000 control intervals 12
+gamma 1 certified 541057/1000000 control intervals 12
+gamma 2 certified 102129/125000 control intervals 12
+gamma 4 certified 8609/8000 control intervals 15
+gamma 8 certified 631191/500000 control intervals 14
+gamma 16 certified 687133/500000 control intervals 16
+real quaternion harmonic Casimir checks 512

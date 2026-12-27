@@ -228,3 +228,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only reve
 ```
 
 在原三项上增加[筛查常数及树顺序](research/free-exploration/2026-12-26-boundary/reveal/screen.py)和[非嵌套条件表](research/free-exploration/2026-12-26-boundary/reveal/entropy.py)，对应[有理判定](research/free-exploration/2026-12-26-boundary/reveal/screen.txt)与[联合枚举](research/free-exploration/2026-12-26-boundary/reveal/entropy.txt)。解析证明见[中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)和[远端条件](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)。
+
+## 2026-12-27　平行移动
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only rotor
+```
+
+增加[二次式最小值](research/free-exploration/2026-12-26-boundary/rotor/transport.py)、[独立分段证书与 Casimir](research/free-exploration/2026-12-26-boundary/rotor/transport_check.py)、[有序乘积与指数常数](research/free-exploration/2026-12-26-boundary/rotor/moving_walk.py)，原始输出见[支撑表](research/free-exploration/2026-12-26-boundary/rotor/transport.txt)、[二分表](research/free-exploration/2026-12-26-boundary/rotor/transport_check.txt)和[张量积检查](research/free-exploration/2026-12-26-boundary/rotor/moving_walk.txt)。
