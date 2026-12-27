@@ -1,0 +1,7 @@
+cap mass lower 98/20625 mean lower 122/125 log cost upper 134/25
+target 1/4 block length 1093 rate per site-time 13845841/2456477696
+target 1/2 block length 224 rate per site-time 13845841/503352696
+target 3/4 block length 64 rate per site-time 373837707/3824897792
+target 9/10 block length 24 rate per site-time 3364539363/12939705128
+target 361/392 block length 20 rate per site-time 1804403844961/5763442320416
+speed margin 9/9800 energy floor at gamma=1 1/230400

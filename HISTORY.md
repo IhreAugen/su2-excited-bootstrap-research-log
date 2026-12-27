@@ -183,3 +183,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　树路径短窗界与两条对照链
 
 [按深度揭示树路](research/free-exploration/2026-12-26-boundary/signs/TREE.md)将宏观信号排除扩到非线性单路径读数，用短时桥密度比把完整过去行放回条件。另将[加长时间与固定表的原始数据](research/free-exploration/2026-12-26-boundary/replica/data/controls/raw.sha256)并入聚合复核，正式记录累计 127488 行。
+
+## 2026-12-27　从树路到全历史的方向选择
+
+[逐尺度揭示](research/free-exploration/2026-12-26-boundary/signs/MULTISCALE.md)取消固定阈值，保留真实低能平方权。[逐块选轴](research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)允许使用所有切向场，限制沿单位方向的持续强对齐。补上[有限压缩权逼近](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)的定量误差。

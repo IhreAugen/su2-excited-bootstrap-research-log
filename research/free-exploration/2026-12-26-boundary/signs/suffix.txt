@@ -1,0 +1,12 @@
+period 13 seed 0 targets 656 visible overlap allowed 61
+period 13 seed 7 targets 669 visible overlap allowed 67
+period 13 seed 19 targets 676 visible overlap allowed 68
+period 16 seed 0 targets 1077 visible overlap allowed 244
+period 16 seed 7 targets 1107 visible overlap allowed 241
+period 16 seed 19 targets 1105 visible overlap allowed 230
+period 25 seed 0 targets 3064 visible overlap allowed 1200
+period 25 seed 7 targets 3128 visible overlap allowed 1285
+period 25 seed 19 targets 3152 visible overlap allowed 1225
+period 32 seed 0 targets 5396 visible overlap allowed 2535
+period 32 seed 7 targets 5528 visible overlap allowed 2591
+period 32 seed 19 targets 5529 visible overlap allowed 2546

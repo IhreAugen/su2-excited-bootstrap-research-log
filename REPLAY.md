@@ -284,3 +284,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [树路核对](research/free-exploration/2026-12-26-boundary/signs/tree_tail.py)检查 12 棵周期树中各组新末段未被更早路径使用，以及 Fourier 和的分数门槛。[双副本重放](research/free-exploration/2026-12-26-boundary/replica/README.md)新增 `long6` 与 `fixed6`。
+
+## 2026-12-27　树路层级与球帽
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[层级核对](research/free-exploration/2026-12-26-boundary/signs/suffix.py)和[球帽常数](research/free-exploration/2026-12-26-boundary/signs/alignment.py)分别核对依赖计数与指数余量。
