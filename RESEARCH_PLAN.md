@@ -6,7 +6,7 @@
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。
 
-[逐层计算](research/free-exploration/2026-12-28-periodic/face/README.md)已将 $`r=1`$ 时给定面乘积态的每面积分误差压到 $`3.62\times10^{-7}`$ 内。接下来比较同一盒上保留相邻面相关的试探态，检验该乘积态本身的能量损失。
+[逐层计算](research/free-exploration/2026-12-28-periodic/face/README.md)已将 $`r=1`$ 时给定面乘积态的每面积分误差压到 $`3.62\times10^{-7}`$ 内。[相邻面修正](research/free-exploration/2026-12-28-periodic/hinges/README.md)证明这个乘积态的能量损失已超过整个预算。下一步研究如何保留小盒与大盒中相同的局部相关，使未算出的体积项在比较时相消。
 
 ## 当前目标与验收标准
 

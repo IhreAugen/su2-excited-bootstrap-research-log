@@ -1,0 +1,31 @@
+Bernstein phi degree 8 lower x 1e10 7013981066
+Bernstein derivative degree 7 lower x 1e10 2529573154
+Bernstein score degree 8 lower x 1e10 4948020
+Bernstein slope degree 18 lower x 1e10 1110929
+Bernstein lower envelope degree 10 lower x 1e10 4298617
+Bernstein upper envelope degree 10 lower x 1e10 1174973
+endpoint lambda 331/125 transverse, radial lower x 1e10 1988170210 1263809383
+tilted mean upper x 1e10 5264674717
+principal bounds: mean .59, covariance .112 .. .281, all but one >= .176
+shared-face-pair multiplicity and counts [(1, 128), (2, 96)]
+selected, longitudinal, direct, score and counts [((0, 0, 3, 16), 128), ((0, 1, 8, 32), 32), ((1, 1, 8, 0), 32)]
+single slot multiplicity and counts [(1, 2048), (2, 384), (4, 64)] sum of squares 4608
+control 1 /1000, gain floor x 1e12 338967855
+control 2 /1000, gain floor x 1e12 514245508
+control 3 /1000, gain floor x 1e12 -2090857608
+control 4 /1000, density estimate insufficient
+V floor x 1e12 in 70400000000 70400000000
+per pair first variation x 1e12 in 3088558293 3088558294
+variance x 1e12 in 30321024000000 30321024000000
+maximum absolute value x 1e12 in 323596800000000 323596800000000
+gradient mean x 1e12 in 829972712097792 829972712097792
+gradient maximum x 1e12 in 94009114142059540 94009114142059541
+density floor x 1e12 in 352806400000 352806400000
+linear gain x 1e12 in 790670923 790670924
+kinetic cost x 1e12 in 276425414 276425415
+total improvement x 1e12 in 514245508 514245509
+per face x 1e12 in 2678362 2678363
+P4 and P3 lower x 1e14 8204995021707
+log Z3 projected - 648 p_trial lower x 1e12 1524054211
+required upper x 1e12 1022450000
+required net improvement x 1e12 365622039

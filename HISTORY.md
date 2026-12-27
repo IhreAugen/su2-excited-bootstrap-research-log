@@ -257,3 +257,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [加入四条绕路及热态熵](research/free-exploration/2026-12-28-periodic/entropy/README.md)。删去一条边后的带荷迹与整格迹之间可以量化差额。结合无外荷单态重数和独立面符号，原先在 $`L=T=6`$ 上预算不足的 $`2j\lt7`$ 截断已能用于两组判据。固定同一候选列分别移除三项改进，保留负余量。
 
 [边长四的试探能量](research/free-exploration/2026-12-28-periodic/face/README.md)。保留单面振幅的九个有理系数，通过二维层的短环分量和余项平方和估计三维周期积分。用 Catalan 矩和占据数重算全部关键输入，附四个破坏试探系数的检查。
+
+[排除一个过粗的试探态](research/free-exploration/2026-12-28-periodic/hinges/README.md)。将 32 个条件独立链路按唯一的相邻面对连接，精确消去变分一次项中的干扰。保留两种条件矩证明、全部导数重叠计数和三组未达标步长。给定面乘积态即便积分没有误差也过不了已设定的检验。

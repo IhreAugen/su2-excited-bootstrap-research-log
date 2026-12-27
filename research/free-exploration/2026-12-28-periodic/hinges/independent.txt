@@ -1,0 +1,3 @@
+independent interval leaves 1221 radial, transverse and mean checked
+regrouped mean derivative counts [(1, 2048), (2, 384), (4, 64)]
+conservative gain > .00051 and difference > .00150

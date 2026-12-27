@@ -16,6 +16,9 @@ uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-1
 # 边长 4 的试探能量及普通迹多项式复算
 python3 -BOS "$D/2026-12-28-periodic/face/replay.py"
 
+# 相邻面能量修正。加 --full 同时检查三组前提
+python3 -BOS "$D/2026-12-28-periodic/hinges/replay.py"
+
 # 三种绕行修正与零频谱区间。加 --full 重算到边长 8
 python3 -BOS "$D/2026-12-28-periodic/defect/replay.py"
 # 周期表的存档检查与面积率。完整计算在 rebuild.py 后加 --full --sanitize
