@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　删除整段历史的算子误差
+
+当 $`A\log L\le m\le L^2`$，[两类近中心磁面](../research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)的出现对任意两个单位平方可积端点的绝对贡献，至多为 $`C(1+t)e^{-cm}+2e^{-amt}`$。若 $`t\ge4`$，[另一证明](../research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)给 $`C\sqrt{1+t}\,e^{-cm}`$。中性变分底在排除此类构型后上升至多 $`Ce^{-cm}`$。固定大小异常和普通外场中的集体信号仍未排除。
+
 ## 2026-12-27　独立时钟的短时饱和
 
 设 $`n=L^2`$，对任意固定 $`0\le a\lt1/3`$ 和 $`0\lt\rho\lt1-3a`$，在 $`\tau\le a\log n`$、观测强度有固定正下界时，更新后共同符号的[平均剩余方差](../research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)至多为 $`C\exp(-n^\rho)`$。固定有界 $`\tau`$ 时可得 $`C e^{-cn}`$。结论对每一连续外部成立。$`1/3`$ 来自证明预算。物理虚时间、观测强度和辅助重抽时间分别计量。

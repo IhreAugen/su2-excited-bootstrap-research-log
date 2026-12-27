@@ -1,0 +1,13 @@
+verified square brackets
+verified Gaussian tail < 1/6000
+verified quoted alternating bounds
+verified infinite integrals
+verified conditional |W|
+verified single cap
+verified replica cap
+verified shared path Hessian
+verified upper trial quotient
+verified two-sided bridge at distance two
+verified animal budget
+verified rectangle randomization
+distinct unread detector checks 23730

@@ -151,3 +151,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　异常方向和对数时间下的取向辨认
 
 接入[局部重抽与二元检验](research/free-exploration/2026-12-26-boundary/signs/MODES.md)，补强冻结层的三方向转动估计以及边缘矩的反向比较。从任意外部的 $`\log\log n`$ 范围出发，先用真实两侧面元的不匹配作[高阶球谐反演](research/free-exploration/2026-12-26-boundary/signs/LABEL.md)，再用极分解与[奇数次数外推](research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)推到所有连续外部的 $`a\log n`$ 范围。记录首次矩阵检查中对权块实性的错误假设和修法。两点枚举表明只靠投影结构无法改小顺序重抽比较中的常数 4。
+
+## 2026-12-27　从异常磁面的概率到带任意端点的算子估计
+
+核对[中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)的读面顺序、熵、低谱截断、两份条件历史及分割树。另以[远端单侧条件](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)重证较长窗口估计，给出重复访问界。若同时固定左右端再要求全段异常概率很小，直接让一个端点在异常区便会失败。

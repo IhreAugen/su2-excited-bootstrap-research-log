@@ -220,3 +220,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 在该组五项基础上新增[实球谐](research/free-exploration/2026-12-26-boundary/signs/label.py)、[张量槽极化](research/free-exploration/2026-12-26-boundary/signs/label_check.py)、[极分解与外推](research/free-exploration/2026-12-26-boundary/signs/extrapolate.py)、[顺序重抽](research/free-exploration/2026-12-26-boundary/signs/scan.py)。记录为[实坐标](research/free-exploration/2026-12-26-boundary/signs/label.txt)、[矩阵](research/free-exploration/2026-12-26-boundary/signs/label_check.txt)、[外推系数](research/free-exploration/2026-12-26-boundary/signs/extrapolate.txt)和[两站枚举](research/free-exploration/2026-12-26-boundary/signs/scan.txt)。程序只核验有限代数和反例，未用取样估计替代任意体积证明。
+
+## 2026-12-27　中性筛查
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only reveal
+```
+
+在原三项上增加[筛查常数及树顺序](research/free-exploration/2026-12-26-boundary/reveal/screen.py)和[非嵌套条件表](research/free-exploration/2026-12-26-boundary/reveal/entropy.py)，对应[有理判定](research/free-exploration/2026-12-26-boundary/reveal/screen.txt)与[联合枚举](research/free-exploration/2026-12-26-boundary/reveal/entropy.txt)。解析证明见[中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)和[远端条件](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)。

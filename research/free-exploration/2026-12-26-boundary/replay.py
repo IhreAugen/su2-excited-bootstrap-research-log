@@ -53,7 +53,7 @@ CHECKS = {
     'membrane': 'verify frame star star_check',
     'electric': 'tilted tilted_check bounds',
     'disorder': 'lower check entropy geometry square',
-    'reveal': 'check chain masks',
+    'reveal': 'check chain masks screen entropy',
     'heat': 'stars costs bridge full comparison',
     'patch': 'fold budget',
     'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan',
