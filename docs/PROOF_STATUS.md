@@ -4,6 +4,12 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　有向高斯观测和细网格的障碍
+
+[正配方](../research/free-exploration/2026-12-26-boundary/signs/THIN.md)、[割重失效](../research/free-exploration/2026-12-26-boundary/signs/SLAB.md)、[任意单时刻信号的方差损失](../research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)与[全观测的窗端误差](../research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)均有解析证明。细网格障碍在给定当前构型后成立，覆盖两种真空权重。适用对象是未先合并因子的逐表常数删减与原振幅割重。
+
+原层的奇通道下界仍是条件命题。普通真空的响应矩输入给出与中性隙的比较，给定当前构型的响应矩输入可不依赖中性隙。两类矩均尚未得到所需的体积控制。
+
 ## 2026-12-27　磁能和动作中的动能损失
 
 * [单层估计](../research/free-exploration/2026-12-26-boundary/rotor/MAGNETIC.md)用标量回返概率下界平方根对角块，单球全谐波有两套有理核验。无须冻结桥的时间变化，任意条件密度适用。

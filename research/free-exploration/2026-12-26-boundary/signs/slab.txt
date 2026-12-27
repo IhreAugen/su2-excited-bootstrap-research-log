@@ -1,0 +1,3 @@
+projections 2641/3072 2901139883/3072000000 column upper x 2^64 17600775981057/562949953421312
+pair lower x 1000, floor 218 Cauchy denominator coefficient 1925 rate lower 1/1638400
+colours 32 horizontal exponent 34091302911/268435456 dual ratio 3/32

@@ -143,3 +143,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-27　直接控制条件密度的磁能
 
 建立带平行移动的方格[条件动能支撑](research/free-exploration/2026-12-26-boundary/rotor/MAGNETIC.md)，保留全部自旋。结合带权微分 Gauss 和加速起步的热桥，单通量、时变截面和全格三套估计分别更新。[复现说明](research/free-exploration/2026-12-26-boundary/rotor/README.md)保留被拒绝的配方参数、网格试算问题及独立核对。原热平均和压力证书继续保留。
+
+## 2026-12-27　从正权表转向有符号的坐标响应
+
+核验并接入独立推导的[接触稀释](research/free-exploration/2026-12-26-boundary/signs/THIN.md)和[逐渐观测](research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)。前者给出短窗横向界。随后从相邻表的七份高斯增量算出联合响应，在原周期格分色并在开方格做穿越，证明[充分细网格的割重障碍](research/free-exploration/2026-12-26-boundary/signs/SLAB.md)。逐项小概率估计起初只覆盖 $`2^{-40}`$，保留共用噪声的交叉项后放宽到 $`1/128`$。另用[单站桥的交叉比](research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)对全强度给出显式窗端误差，推得只需边缘矩的判据。大分量不说明物理隙趋零。

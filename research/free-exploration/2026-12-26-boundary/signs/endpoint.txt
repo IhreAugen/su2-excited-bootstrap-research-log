@@ -1,0 +1,4 @@
+p1 antipode 88235848943/10000000000000 88235848961/10000000000000
+p1/2 diagonal 113615278072457/10000000000000 4544611122899/400000000000
+log ratio < 29/4 mean centered path norm squared <= 8 negative log contraction gain < 27
+finite quantile test [0, 15, 30, 38, 46, 54, 62, 63, 64, 65, 66, 67, 67, 67, 67, 67]

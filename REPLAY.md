@@ -204,3 +204,11 @@ python3 -BOS replay.py --only rotor --numerical
 ```
 
 [模块](research/free-exploration/2026-12-26-boundary/rotor/README.md)生成 103 条支撑线、独立检查 1904 段、外包静态及双层积分、检验各耦合行和一般正耦合余项。去掉 `--numerical` 可跳过 NumPy 角度比较。五项合计实测后台墙钟 49.84 秒，用户 CPU 49.06 秒，峰值驻留 69664768 字节。
+
+## 2026-12-27　高斯记录与逐表删减
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+本次增加[相邻权表和时间常数](research/free-exploration/2026-12-26-boundary/signs/slab.py)、[小方格的路径及割](research/free-exploration/2026-12-26-boundary/signs/slab_check.py)、[全观测的热核与分位数](research/free-exploration/2026-12-26-boundary/signs/endpoint.py)。分别比对[有理结果](research/free-exploration/2026-12-26-boundary/signs/slab.txt)、[有限枚举](research/free-exploration/2026-12-26-boundary/signs/slab_check.txt)和[核的区间](research/free-exploration/2026-12-26-boundary/signs/endpoint.txt)。含原有两项共五项。连续高斯后验的真实矩尾并未由这些检查算出。

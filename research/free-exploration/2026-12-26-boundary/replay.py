@@ -56,7 +56,7 @@ CHECKS = {
     'reveal': 'check chain masks',
     'heat': 'stars costs bridge full comparison',
     'patch': 'fold budget',
-    'signs': 'plane plane_check',
+    'signs': 'plane plane_check slab slab_check endpoint',
     'rotor': 'supports independent times volume',
     'paths': '',
 }
