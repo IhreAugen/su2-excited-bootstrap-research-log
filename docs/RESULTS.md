@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　双层奇通道
+
+在 $`r=1`$ 给定任意连续外场的双向条件律下，$`\rho(t,t+15)\le\tanh(1.125L^2)`$，$`\rho(t,t+24)\le\tanh(1.1215L^2)`$。以[窗口串接](../research/free-exploration/2026-12-26-boundary/heat/SPEED.md)得到 $`m_{100,L}\ge\lfloor L/2\rfloor e^{-2.243L^2}/12`$，弱于直接使用原格本征函数。
+
 ## 2026-12-27　原格单通量能量
 
 取 $`r=1,n=L^2`$、$`\lambda=m_{100,L}`$。[热平均的有限体积式](../research/free-exploration/2026-12-26-boundary/heat/ACTION.md)给出 $`1.34701\lambda\exp[(2.69402+4(1.343593)/(3L))\lambda]\ge\exp(I_L-1.33260n)`$，其中[识别下界](../research/free-exploration/2026-12-26-boundary/heat/LABEL.md)可直接取零，或用 $`I_L=\log L-o(1)`$ 的显式公式。若 $`L\ge10^5`$，可同时把 $`4/3`$ 改为 2、把 1.33260 改成 1.31455。

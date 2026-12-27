@@ -121,3 +121,7 @@
 ### 2026-12-27　从端点翻转到热平均
 
 [双层尝试](research/free-exploration/2026-12-26-boundary/heat/BASE.md)先控制任意时变外场，又在静态问题中以两份平方密度替代点到点路径。将它用回原格，发现对 Gauss 约束[先逐边求导](research/free-exploration/2026-12-26-boundary/heat/DISSIPATION.md)，可以避免一阶比较中一些重复开销。保留四次 Fisher 项后，沿同一个截面从末时刻倒推。定向星输入不变，面积系数历经 3.17145、1.583、1.443、[1.33260](research/free-exploration/2026-12-26-boundary/heat/ACTION.md)。整层热平均的面积损失尚在。
+
+### 2026-12-27　时变热桥
+
+静态层隙不能直接移到时变夹层。[条件密度的连续性方程](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)保留热平均时损失的流速平方，再用 Hessian 的迹控制起步。只保留中间顶点时，[逐行耗散系数](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)相应改为 $`16/13`$。15 时间单位的端权比面积系数从 4.6 经过 3.02 降至 2.25。

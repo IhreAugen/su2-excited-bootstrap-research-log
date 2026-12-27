@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　时变双层
+
+[热桥作用量](../research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)和[微分 Gauss 下的速度](../research/free-exploration/2026-12-26-boundary/heat/SPEED.md)给出时变条件奇收缩。正反向路径律、任意非负端权下磁势的上界和非单态的正交分解有解析证明稿。费用有[单向有理积分](../research/free-exploration/2026-12-26-boundary/heat/bridge.txt)，另有一套[浮点交叉检查](../research/free-exploration/2026-12-26-boundary/heat/crosscheck.txt)。固定窗收缩尚不能给出瞬时 Poincaré 常数的同等改进。
+
 ## 2026-12-27　热平均与微分 Gauss
 
 * [两份密度的重叠](../research/free-exploration/2026-12-26-boundary/heat/BASE.md)、[逐行耗散](../research/free-exploration/2026-12-26-boundary/heat/DISSIPATION.md)、[识别截面](../research/free-exploration/2026-12-26-boundary/heat/LABEL.md)和[有限体积下界](../research/free-exploration/2026-12-26-boundary/heat/ACTION.md)有解析证明稿。单通量结论使用原均匀格。给定外场的静态层隙与时变路径收缩分开证明。

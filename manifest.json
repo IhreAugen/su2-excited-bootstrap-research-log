@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 16265,
-      "sha256": "59e0645c7b0745b6dcd72f54094d44156e162d3b22f090502e6b79999f7d6931"
+      "bytes": 16721,
+      "sha256": "9fa4395859cb870f55793aec589ad6e5e71b9f433cac7bebcd9dad5e77dab91d"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 7356,
-      "sha256": "411b81a65527def48aa606c7d72990dc01d728bca51e7f59c0c707889cd9a7a4"
+      "bytes": 7541,
+      "sha256": "f0b20d0af83abc77e082b5fb301d5441f338baae291da67755af251cb70f8012"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 12295,
-      "sha256": "b516b10c50d9a75eb213120d7b00f2a1370a392a16335ef437c94bb23cd06724"
+      "bytes": 12608,
+      "sha256": "c8e2705809e1d2cc18f09db8a12f8fad4a5622e0d5a43cda16633537b2a03fac"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 18652,
-      "sha256": "86fdefb033c56a9ea81789ca9694296ee6a66f8e789f8d5a56adf8c2b95bb2af"
+      "bytes": 19013,
+      "sha256": "d886133bce9fec9357d71eef959b5c8c014d768b219b050941672659108f0422"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 17297,
-      "sha256": "63da4ed983e42e3152dd04cd4548afe8b3f7ff8fa9177e4b55aa12b71c7239bb"
+      "bytes": 17914,
+      "sha256": "af6043f99b6fa8c3d8feced3226b75b5bede81c18b1b4787ffd846eaa53e9e19"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 14601,
-      "sha256": "1eea79db1d72407802587e74ffd1883b1f5e8f8b30e13b5acba7558436b993f5"
+      "bytes": 14952,
+      "sha256": "29ba78ec1027413cc4155f34db2f91ad6c748220d1f794eb4c9bb6a0fdf6712c"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -2060,8 +2060,8 @@
     },
     {
       "path": "research/2026-12-26-boundary.md",
-      "bytes": 17545,
-      "sha256": "680a105c9ae438f2cd084d88d4bde24984fce8fe8f5ff3238d61427a39b1dda7"
+      "bytes": 17869,
+      "sha256": "b78abfd187c54bc0674597b6599b84e504cb4311d5e1aba4376fe9b70ee57af3"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
@@ -4650,8 +4650,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/replay.py",
-      "bytes": 9674,
-      "sha256": "314e93f896bc3844a127385ebd82dd727125bafeff0db6befddd60b79a505b1c"
+      "bytes": 9723,
+      "sha256": "394ad33331a83e998a310170def7fabeecf2c927be43b6623b2f9d3aaa646a9d"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/seams/CONDITIONAL.md",
@@ -6250,8 +6250,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/heat/README.md",
-      "bytes": 3430,
-      "sha256": "b2540251f02542df72fbcc0a022038e9a4b76bce1c3eea7fc020da03dfc1e3f1"
+      "bytes": 4062,
+      "sha256": "b3cd84c47aa395966655d448661b1e8b31bacd692623f60997bf9b6a095dec02"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/heat/costs.py",
@@ -6272,6 +6272,36 @@
       "path": "research/free-exploration/2026-12-26-boundary/heat/stars.txt",
       "bytes": 228,
       "sha256": "db3180024ae23686cd544ec41aff051f2d9a9ff870c42ff9be1bcdeba2fc2d4c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md",
+      "bytes": 22995,
+      "sha256": "792d2738978e8faf57a16ec05c91cf2b0a4b3c667156290b9d249b260a46222c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/heat/SPEED.md",
+      "bytes": 5487,
+      "sha256": "63f1eaffedad70593e5e77970645ad022d66a532db1932ce035442b417f04a84"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/heat/bridge.py",
+      "bytes": 4762,
+      "sha256": "ce0ac2888c9d976e24a6ece8daebb2df5664cd16fcf94b07049c7538275e0bec"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/heat/bridge.txt",
+      "bytes": 802,
+      "sha256": "33bd5d11affe91b97a45d847b51931f7b3ad5cbaa08a94b921b1aea74b9cc797"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/heat/crosscheck.py",
+      "bytes": 1762,
+      "sha256": "8faaf4ac6218548a12d7c39ebd6609c72474f50abb42533f4c73829b3f3e52ba"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/heat/crosscheck.txt",
+      "bytes": 256,
+      "sha256": "da05fa1951d60580e8927d3373b9a4309630e464a7032a9fb87ae2358762e671"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

@@ -54,10 +54,11 @@ CHECKS = {
     'electric': 'tilted tilted_check bounds',
     'disorder': 'lower check entropy geometry square',
     'reveal': 'check chain masks',
-    'heat': 'stars costs',
+    'heat': 'stars costs bridge',
     'paths': '',
 }
 NUMERICAL = [
+    ('heat', 'crosscheck', 'crosscheck'),
     ('gauge', 'independent', 'independent'),
     ('curtain', 'quadrature', 'quadrature'),
     ('.', 'interface_checks', 'interface_checks'),
