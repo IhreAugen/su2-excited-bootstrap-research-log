@@ -1,0 +1,10 @@
+6 Tr G(0) 988306526339/335666267796787200
+local and tail estimates OK
+lower at L=9 > 49547 / 10^8
+upper at L=9 < 583590 / 10^8
+finite 3 ratio x 10^12 between 42855848786 42855848787
+finite 4 ratio x 10^12 between 43308070957 43308070958
+finite 5 ratio x 10^12 between 43367769351 43367769352
+finite 6 ratio x 10^12 between 43354888850 43354888851
+finite 7 ratio x 10^12 between 43328615502 43328615503
+finite 8 ratio x 10^12 between 43301466544 43301466545

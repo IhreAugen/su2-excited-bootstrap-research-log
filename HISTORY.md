@@ -247,3 +247,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [小周期绕行与反号穿线](research/free-exploration/2026-12-28-periodic/periods/README.md)。独立几何复查 366036 个平移类，按奇数总阶修正实坐标算法的左右分割，两套有限能量输出完全相同。单层平面定为一个连续高度积分，证明面积率存在并给出有理区间。
 
 [绕行第二项](research/free-exploration/2026-12-28-periodic/defect/README.md)。先对空间层的非真空子空间作四阶展开，再取时间极限。自旋投影与球面热算子核对 510 种局部次序。新积分重建边长 3 到 6 的已有分数，另给 7、8 的新值。相对修正随周长线性增长，首项不能提供固定耦合的体积一致相对近似。
+
+[全周期负号与首个有限周长修正](research/free-exploration/2026-12-28-periodic/frequency/README.md)。先按外端点合并内部事件，保留 Hilbert–Schmidt 范数中的交叉项。普通三次幂的残差过大，改用六次试探多项式。保留 67 个指数模态、六个有理函数、零频及非零频率的核对。通过平方迹和 Beta 积分把 $`L=9`$ 的比较延伸至全部大周期。

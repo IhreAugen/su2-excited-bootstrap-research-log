@@ -1,0 +1,4 @@
+ratio 233 233
+z 0 1/8 sin <= 4882522822868 x 1e-15 amplitude error <= 1804280180854 x 1e-15
+unshifted trial: error budget above 0.001, rejected
+three pole tests and a changed table rejected

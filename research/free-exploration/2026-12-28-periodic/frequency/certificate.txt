@@ -1,0 +1,17 @@
+ratio 614 614
+gap >= 731969344 x 1e-12
+secondary square trace <= 1227328 x 1e-12
+principal times 1+0.129z <= 6287228019 x 1e-12 (z >= 0.01)
+z 0 1/8 sin <= 1375880 x 1e-15 amplitude error <= 507682 x 1e-15
+degree five remainder <= 2342 x 1e-16
+secant range x 1e12 977559506 1025215156
+derivative range x 1e12 995942554 1025215156
+limit of L times excess x 1e12 3806246864 3918419031
+z 1/16 1 sin <= 2353749 x 1e-15 amplitude error <= 1078674 x 1e-15
+two margins >= 12713988 4236388 x 1e-12
+z 1 4 sin <= 11100733 x 1e-15 amplitude error <= 9554537 x 1e-15
+two margins >= 130227321 309752979 x 1e-12
+z 4 9 sin <= 78689782 x 1e-15 amplitude error <= 150824854 x 1e-15
+two margins >= 727313826 3192383933 x 1e-12
+z 9 16 sin <= 607668005 x 1e-15 amplitude error <= 2664301529 x 1e-15
+two margins >= 6484375792 10430295014 x 1e-12

@@ -1,0 +1,8 @@
+self chambers 322 terms 18328 least rate x4 6 Schur 469962120099276667297/11134820043893145600000
+self rational transform 7939 denominator degrees 22 26 numerator dimension 46
+side chambers 60 terms 576 least rate x4 6 Schur 147484963/278623800
+side rational transform 306 denominator degrees 8 9 numerator dimension 15
+all six forms OK at 0
+raw vs reduced at three parameters self
+raw vs reduced at three parameters side
+all six forms OK at -1/4

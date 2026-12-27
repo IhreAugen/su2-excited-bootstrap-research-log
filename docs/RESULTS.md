@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[全周期符号与斜率](../research/free-exploration/2026-12-28-periodic/frequency/README.md)
+
+$`R_L=-d_L/(L b_L)`$。$`0\lt R_3\lt R_\infty`$，而 $`L\ge4`$ 时 $`0.0004\lt L(R_L-R_\infty)\lt0.006`$。该缩放差的极限在 $`(0.0038,0.0040)`$ 内。[核的完整分数](../research/free-exploration/2026-12-28-periodic/frequency/quadratics.json.xz) · [区间余量](../research/free-exploration/2026-12-28-periodic/frequency/certificate.txt)
+
 ## 2026-12-28　[直带修正](../research/free-exploration/2026-12-28-periodic/defect/README.md)
 
 若 $`b_L,d_L`$ 分别表示压力加倍差的 $`2L,2L+2`$ 阶系数，$`d_L/(L b_L)`$ 的极限在 $`[-0.042953670490,-0.042953669900]`$ 内。$`d_7\simeq-1.035614588194\cdot10^{-17}`$，$`d_8\simeq-6.053511836646\cdot10^{-20}`$。[分项分数](../research/free-exploration/2026-12-28-periodic/defect/joins.txt) · [有理数区间](../research/free-exploration/2026-12-28-periodic/defect/limit.txt)
