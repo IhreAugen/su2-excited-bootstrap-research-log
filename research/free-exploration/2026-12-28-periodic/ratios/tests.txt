@@ -1,0 +1,3 @@
+52 damaged witnesses rejected
+3 to 5: the ratio 13/10 used to choose integer sides fails the tail test
+6 to 12: immediate doublings stopped at ('no admissible predecessor', 7, (48, 48, 48, 24))

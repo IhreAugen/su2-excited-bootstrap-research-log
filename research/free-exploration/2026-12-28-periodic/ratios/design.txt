@@ -1,0 +1,13 @@
+6 12 0.041 proposed 0.10 rounds 14 tail (425, 499, 499, 499) M 8.17593e-05
+6 12 0.034 proposed 0.25 rounds 12 tail (280, 280, 280, 280) M 3.9388e-07
+6 12 0.025 proposed 0.70 rounds 10 tail (165, 165, 165, 165) M 1.5836e-10
+6 12 0.0214 proposed 0.95 rounds 12 tail (280, 280, 280, 280) M 2.43536e-21
+6 12 0.021 proposed 0.97 rounds 10 tail (165, 165, 165, 165) M 2.54292e-13
+6 12 0.0203 proposed 1 rounds 10 tail (165, 165, 165, 165) M 7.67165e-14
+6 7 0.0008 proposed 0.20 rounds 12 tail (163, 163, 163, 163) M 0.000438447
+3 4 0.0039 proposed 0.15 rounds 12 tail (93, 93, 93, 93) M 0.000918033
+3 5 0.016 proposed 0.08 rounds 12 tail (283, 283, 283, 283) M 3.28146e-05
+3 6 0.036 proposed 0.15 rounds 12 tail (140, 140, 140, 140) M 9.79463e-05
+4 5 0.002 proposed 0.25 rounds 12 tail (116, 116, 116, 116) M 2.78386e-05
+4 6 0.009 proposed 0.10 rounds 12 tail (140, 140, 140, 140) M 0.00231883
+4 8 0.035 proposed 0.17 rounds 12 tail (186, 186, 186, 186) M 4.0957e-05

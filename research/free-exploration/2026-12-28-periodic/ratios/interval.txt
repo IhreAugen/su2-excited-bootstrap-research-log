@@ -1,0 +1,2 @@
+Arb 416 bits, verified 13 routes and 2612 individual periods
+finite prefix counts 493 274 159 274 159 159 157 90 280 137 112 136 182

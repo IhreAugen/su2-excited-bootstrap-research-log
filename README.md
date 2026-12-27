@@ -1,6 +1,6 @@
 # SU(2) excited-spectrum bootstrap research log
 
-**[三篇分稿 · papers 分支](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper)** · [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap) · [新证明记录](research/2026-12-28-periodic.md)
+**[三篇分稿 · papers 分支](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper)** · [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap) · [新证明记录](research/2026-12-28-periodic.md) · [相邻盒热迹判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)
 
 **[论文初稿 PDF · 三维 SU(2) 哈密顿格点规范理论的物理谱隙](paper/no-band-counting-2026-12-27/manuscript.pdf)** · [源码、证明与复算](paper/no-band-counting-2026-12-27/README.md)
 

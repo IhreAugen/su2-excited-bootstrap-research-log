@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[任意伸长的热迹判据](../research/free-exploration/2026-12-28-periodic/ratios/README.md)
+
+完整热迹满足 $`Q_{6,12}\ge24/25`$ 即有 $`Tm_L\ge0.10`$，满足 $`Q_{6,12}\ge49/50`$ 即有 $`Tm_L\ge1`$，均覆盖 $`L\ge6`$。在 $`0\le r\le1`$ 时，压缩到 $`2j\lt7`$ 的 $`3\to4`$ 比值在 $`T=8`$ 若达到 0.9983，则 $`L\ge3`$ 均有 $`m_L\ge3/160`$。这些都是条件推论。[所需比值和试探能量精度](../research/free-exploration/2026-12-28-periodic/ratios/entry.txt)。
+
 ## 2026-12-28　[绕行中的换边](../research/free-exploration/2026-12-28-periodic/hopping/README.md)
 
 足够小的固定正耦合下，完整压力差的幂次为 $`L^{-5/2}`$，去掉 $`r^2\beta`$ 的指数底数在 $`r^2=0`$ 处斜率介于 0.032494454061 与 0.032494454652。$`x=Lr^2`$ 固定时，真空差相对首项的极限在 $`x\in[42.37660,42.37661]`$ 取最小值，介于 0.3998050 与 0.3998056。另有[耦合为一的短段求和上界](../research/free-exploration/2026-12-28-periodic/hopping/UNIT.md)。
