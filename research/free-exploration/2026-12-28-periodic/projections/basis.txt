@@ -1,0 +1,6 @@
+squares 54 nonconstant columns 516
+4h 6 dimension 9 sectors [(1, 9)]
+4h 9 dimension 12 sectors [(2, 6), (4, 6)]
+4h 12 dimension 126 sectors [(0, 90), (1, 36)]
+4h 15 dimension 360 sectors [(2, 72), (3, 108), (4, 72), (5, 108)]
+4h 16 dimension 9 sectors [(0, 9)]

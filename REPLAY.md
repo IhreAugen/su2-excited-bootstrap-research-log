@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+# 短周期的 2370 列和完整热尾。默认从存档投影重建，可加 --full --sanitize
+python3 -BOS "$D/2026-12-28-periodic/projections/replay.py"
+
 # 单短边的条件判据与六项拒绝测试
 python3 -BOS "$D/2026-12-28-periodic/thin/paths.py"
 python3 -BOS "$D/2026-12-28-periodic/thin/negative.py"

@@ -267,3 +267,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[用一条短边启动四个方向](research/free-exploration/2026-12-28-periodic/thin/README.md)
 
 逐坐标比较将上估物理热迹的空间盒由 27 个格点缩到 18 个。保留 11 份从周期 3 起覆盖的路径、两份检查器和六个失败样本。
+
+### 2026-12-28　[短盒的 2370 列和高能余空间](research/free-exploration/2026-12-28-periodic/projections/README.md)
+
+补齐长度 2、3 的中心通量，证明平移算子在常数正交补和中性压缩子空间的两条界。保留两份精确收缩源码、非零投影表、逐行占优权重和五项拒绝试验。

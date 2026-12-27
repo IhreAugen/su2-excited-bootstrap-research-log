@@ -1,0 +1,2 @@
+all upper-triangle nonzero channel coefficients 1279860 pairs 368958
+PASS

@@ -1,0 +1,9 @@
+rooted closed nonbacktracking walks [(2, 36), (3, 72), (4, 756), (5, 2880), (6, 14076)]
+occupation 0 candidate labels 1 4h and multiplicity [(0, 1)]
+occupation 1 candidate labels 0 4h and multiplicity []
+occupation 2 candidate labels 9 4h and multiplicity [(6, 9)]
+occupation 3 candidate labels 12 4h and multiplicity [(9, 12)]
+occupation 4 candidate labels 135 4h and multiplicity [(12, 126), (16, 9)]
+occupation 5 candidate labels 324 4h and multiplicity [(15, 360)]
+occupation 6 candidate labels 1857 4h and multiplicity [(18, 1674), (20, 180), (22, 72), (24, 12), (30, 9)]
+matched through 4h=20 2244 labels 2370 vectors

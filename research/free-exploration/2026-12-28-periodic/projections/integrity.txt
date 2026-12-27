@@ -1,0 +1,4 @@
+matrices [((0, 0), 2370), ((0, 1), 11052), ((0, 2), 80778), ((1, 1), 95532), ((1, 2), 594978), ((2, 2), 1490691)] total 2275401
+low and vacuum projections reconstructed 801822
+W^2 and W^3 checked on unordered pairs 42402 105078
+PASS

@@ -1,0 +1,5 @@
+no denominator rejected complement
+invalid thermal series rejected long cycles
+pilot slope rejected dominance
+missing row rejected nonpositive witness
+all ones rejected unfolded margin
