@@ -1,12 +1,14 @@
 # SU(2) excited-spectrum bootstrap research log
 
+**[三篇分稿 · papers 分支](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper)** · [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap) · [新证明记录](research/2026-12-28-periodic.md)
+
 **[论文初稿 PDF · 三维 SU(2) 哈密顿格点规范理论的物理谱隙](paper/no-band-counting-2026-12-27/manuscript.pdf)** · [源码、证明与复算](paper/no-band-counting-2026-12-27/README.md)
 
 [研究导读](docs/RESEARCH_GUIDE.md) · [按问题查证明和数据](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [复现](REPLAY.md) · [历史](HISTORY.md)
 
 这里研究固定格距、连续时间的三维周期立方格。每条边保留完整 SU(2) 电表示，顶点满足无外荷 Gauss 约束。取 $`G_L=H_L/\kappa=\sum_e C_e-r\sum_p \tfrac12\operatorname{Tr}U_p`$，用 $`m_L`$ 表示 $`G_L`$ 的第一物理激发能与真空能之差。目标是让下界在 $`L\to\infty`$ 时仍严格为正。
 
-**当前结论**　原均匀模型在 $`0\le r\le2/9,\ L\ge6`$ 由[六阶系数独立复算](research/2026-12-27-independent.md)得到 $`m_L\ge0.056678325232`$（初稿为 $`27/500`$），可传给周期真空局域极限的物理 GNS 表示。**均匀 $`r=1`$ 的体积一致正隙仍未证明。** 连续极限另需控制格距、耦合和能量单位。
+**当前结论**　[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)在 $`L\ge6`$ 给出 $`0\le r\le 2/9`$ 时 $`m_L\ge0.360`$，在 $`0\le r\le0.22309`$ 仍有 $`m_L\ge0.159`$。此前的[独立复算](research/2026-12-27-independent.md)保留作对照。**均匀 $`r=1`$ 的体积一致正隙仍未证明。** [周期热迹判据](research/2026-12-28-periodic.md)明确了一个足够的有限盒比值。连续极限另需控制格距、耦合和能量单位。
 
 ## 研究思路
 
@@ -16,7 +18,7 @@
 | --- | --- | --- |
 | 有限窗口怎样排除真空并恢复高自旋？ | 二维小环面完成 63 维物理矩阵，三维保留受限对偶及失败点 | [两能级证书](docs/CERTIFICATE_INTERFACE.md) · [准确账本](results/finite_certificates.md) |
 | 在强耦合区能否确定最低态？ | $`L\ge8`$ 时三支低带构造到 0.15，最低点在零动量立方标量的证明到 0.1017 | [局域奇矩](research/2026-12-25-local-gap.md) · [三支谱](research/free-exploration/2026-12-26-boundary/pole/README.md) |
-| 无需预先数出低能态，怎样排除过低的能量？ | 对数真空漂移直接约束任意激发，覆盖至 $`2/9`$。同一小漂移条件无法达到 1 | [六阶下界及方法限制](research/free-exploration/2026-12-26-gap/DRIFT.md) |
+| 无需预先数出低能态，怎样排除过低的能量？ | 对数真空漂移直接约束任意激发，[分稿](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)覆盖至 $`0.22309`$。同一小漂移条件无法达到 1 | [六阶下界及方法限制](research/free-exploration/2026-12-26-gap/DRIFT.md) |
 
 ## 为什么现在研究虚时间
 

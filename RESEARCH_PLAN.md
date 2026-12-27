@@ -1,6 +1,6 @@
 # SU(2) 激发谱 Bootstrap：研究计划与当前结果
 
-**最近更新：2026-12-27** · [虚时间跨界](research/2026-12-26-boundary.md) · [免计数下界](research/2026-12-26-gap.md) · [12 月 25 日审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
+**最近更新：2026-12-28** · [四向热迹](research/2026-12-28-periodic.md) · [虚时间跨界](research/2026-12-26-boundary.md) · [免计数下界](research/2026-12-26-gap.md) · [12 月 25 日审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
@@ -17,6 +17,10 @@
 | 同时研究中性扇区 | 对[筛查后的记录矩阵](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)证明幂衰减，或证明逐尺度预测系数可求和 | 给出 $`m_{0,L}`$ 的一致下界，与单通量结果合用 |
 
 数值上优先比较两种相反初端的传播。现有[双副本批次](research/free-exploration/2026-12-26-boundary/replica/README.md)可检验共同初值偏差，但它的内层更新次数和物理虚时间是两个变量。
+
+## 12 月 28 日进展
+
+[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)把 $`2/9`$ 处的下界推到 $`0.360`$，原综合稿留存。后续证明继续在 `main` 上记录。[四向热迹](research/2026-12-28-periodic.md)用一个有限盒检验直接控制所有物理激发。接下来要在 $`r=1`$ 约束小盒的激发热权和加倍时的每面真空压力差。后者已有 $`2L`$ 阶首项公式，还缺高阶误差。优先尝试能同时消去两个真空体积项的估计，保留两窗及分扇区路线。
 
 ## 12 月 27 日进展
 

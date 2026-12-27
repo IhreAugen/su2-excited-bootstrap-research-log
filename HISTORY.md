@@ -233,3 +233,9 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　六阶独立重建和观测误差
 
 以 [c88e0b5](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/c88e0b57ffed718763ff2aee206e26662e1de747) 为基线。新增[波函数重建、逐块比较和两种观测界](research/2026-12-27-independent.md)，保留初稿和原始表。原表中 53 行的块数差异全部由 170 个零块解释。原模型 $`0\le r\le2/9`$ 的下界提高到 $`0.056678325232`$。两窗结论加强到三次根，引入单时刻对照。$`r=1`$ 的跨窗衰减尚未证明。
+
+## 2026-12-28　分离论文与证明记录
+
+[论文分支](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper)保留综合稿并拆为三篇。第一篇的独立正文、两种六阶计算和离线复算包见 [fe75067](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/commit/fe750673c9a233c81d5e2c9846e66572bafe07cb)。第二、三篇为分稿。
+
+[研究主线](research/2026-12-28-periodic.md)转向完整周期热迹。在四向加倍间保留三个中间盒，放宽初始缺陷的充分条件。原格压力差的首项可由开带与闭带相减得到。仍缺 $`r=1`$ 的热迹比值。重启递推中超过适用范围的输入已改为显式失败，保留相邻失败点。

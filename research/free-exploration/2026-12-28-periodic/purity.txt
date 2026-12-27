@@ -1,0 +1,27 @@
+state is exp(S)-1, scale 1000000000000000000 block length 4 threshold 1/16
+1-Q 1/450 restart success round 0 last bound 4507012613533997/250000000000000000
+gap at least log(2)/(1 T)
+1-Q 1/450 sliding success round 0 last bound 4507012613533997/250000000000000000
+gap at least log(2)/(1 T)
+1-Q 1/69 restart success round 7 last bound 17284270668124339/500000000000000000
+gap at least log(2)/(128 T)
+1-Q 1/69 sliding success round 2 last bound 5072802375367339/250000000000000000
+gap at least log(2)/(4 T)
+1-Q 1/50 restart estimate too large round 3 last bound 5567455468655829341/1000000000000000000
+1-Q 1/50 sliding success round 4 last bound 17391589835533139/1000000000000000000
+gap at least log(2)/(16 T)
+1-Q 1/48 restart estimate too large round 2 last bound 78971670116971783/62500000000000000
+1-Q 1/48 sliding success round 5 last bound 13142555890371231/500000000000000000
+gap at least log(2)/(32 T)
+1-Q 21/1000 restart estimate too large round 2 last bound 10955278376668331/8000000000000000
+1-Q 21/1000 sliding success round 6 last bound 780830729566413/40000000000000000
+gap at least log(2)/(64 T)
+1-Q 66/3125 restart estimate too large round 2 last bound 726856589568529951/500000000000000000
+1-Q 66/3125 sliding success round 10 last bound 15167419695232791/1000000000000000000
+gap at least log(2)/(1024 T)
+1-Q 5281/250000 restart estimate too large round 2 last bound 1456651840178740461/1000000000000000000
+1-Q 5281/250000 sliding estimate too large round 12 last bound 713009379628099681/500000000000000000
+accepted/rejected grid points out of 10^8 restart 1458486 1458487
+accepted/rejected grid points out of 10^8 sliding 2112339 2112340
+conditional example with four equal edge impurities 1/128
+total defect 5022668003987505735037330540417/45587487211290846582931833112449 success round 5 peak 24763665176563727/200000000000000000

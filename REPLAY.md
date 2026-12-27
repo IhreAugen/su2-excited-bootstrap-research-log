@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+# 四向热迹、绕行首项。第二条还会独立重算边长 5、6 的波函数
+python3 -BOS "$D/2026-12-28-periodic/replay.py"
+python3 -BOS "$D/2026-12-28-periodic/replay.py" --full
 # 六阶独立表、几何、预算和观测判据的小例子。第二条从空目录逐块重建
 python3 -BS "$D/2026-12-27-independent/replay.py"
 python3 -BS "$D/2026-12-27-independent/replay.py" --full
@@ -23,6 +26,8 @@ python3 -BOS "$D/2026-12-26-gap/crosscheck.py"
 # 低带、探针、通量排序、中性筛查、热平均、符号判据和双副本
 python3 -BOS "$D/2026-12-26-boundary/replay.py" --only pole probe flux reveal rotor signs replica --numerical
 ```
+
+[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)在 `papers` 分支。解压 `supplement.zip` 后在解压目录运行 `python3 -BOS verify.py --full`，从头重算两套六阶自旋表。
 
 [随文复现说明](paper/no-band-counting-2026-12-27/README.md)给出完整重建六阶表、逐字节比较输出和编译 PDF 的命令。
 

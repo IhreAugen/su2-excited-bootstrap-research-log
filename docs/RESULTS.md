@@ -2,6 +2,8 @@
 
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
+[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)改进了漂移预算。$`L\ge6`$ 时，$`r\le2/9`$ 的下界为 $`0.360`$，$`r\le0.22309`$ 时为 $`0.159`$，均从 $`r=0`$ 起算。[四向热迹](../research/2026-12-28-periodic.md)给出 116 行上取整证书。空间压力差在 $`L=6`$ 的十二阶系数约为 $`6.894514429746\times10^{-15}`$，不含高阶余量。
+
 [六阶逐块复算](../research/free-exploration/2026-12-27-independent/CERTIFICATE.md)对初稿第二个下界重新求小根。单用简表可取 $`0.056379080943`$，使用全部有理上界可取 $`0.056678325232`$。两者均覆盖 $`0\le r\le2/9,\ L\ge6`$ 和周期真空局域极限。
 
 本轮[论文初稿](../paper/no-band-counting-2026-12-27/manuscript.pdf)第 6 页汇总体积一致下界，第 10 页汇总低带定位结果。[随文算术输出](../paper/no-band-counting-2026-12-27/checks.txt)同时给出四个端点的余量和两个失败点的超额。
