@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [有限时长的配分函数比](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)不再依赖未知基态端权。待控制插入未命中概率后的闭环相对自由端开链的衰减率，并缩短目前很长的端点缓冲。
 * [全格热浴的反向比较](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md)已有对数尺度。待检验无散场配对能否去掉这一损失，以及各层给定历史的慢信号能否拼成低代价的当前物理函数。
 * [局部逆核](research/free-exploration/2026-12-26-boundary/signs/GREEN.md)已控制。因[有序反例](research/free-exploration/2026-12-26-boundary/signs/MASS.md)，返回物理信号须保留单位球约束，并估计产生有序层的外场概率。
 * [协变梯度的两侧尾界](research/free-exploration/2026-12-26-boundary/signs/TAIL.md)排除了用全域最低商直接取正常数。进一步检验局部逆算符在真空平均下的衰减及其与真实信号的比较。

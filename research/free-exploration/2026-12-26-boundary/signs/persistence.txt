@@ -1,0 +1,17 @@
+per link half-step log bound 38/3
+d 1/4 m 1 survival 1/2
+d 1/4 m 2 survival 3/8
+d 1/4 m 5 survival 81/512
+d 1/4 m 11 survival 59049/2097152
+d 1/20 m 1 survival 1/2
+d 1/20 m 2 survival 19/40
+d 1/20 m 5 survival 130321/320000
+d 1/20 m 11 survival 6131066257801/20480000000000
+d 1/500 m 1 survival 1/2
+d 1/500 m 2 survival 499/1000
+d 1/500 m 5 survival 62001498001/125000000000
+d 1/500 m 11 survival 957206097023388110011245001/1953125000000000000000000000
+layers 1 all missed 5/6
+layers 2 all missed 5/12
+layers 3 all missed 7/48
+layers 4 all missed 7/180

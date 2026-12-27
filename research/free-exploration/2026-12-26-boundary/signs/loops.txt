@@ -1,0 +1,13 @@
+message bounds 12288
+m 1 closed/open 9/23 rho^m 9/25
+m 2 closed/open 81/565 rho^m 81/625
+m 3 closed/open 729/14075 rho^m 729/15625
+m 4 closed/open 6561/351625 rho^m 6561/390625
+m 5 closed/open 59049/8789375 rho^m 59049/9765625
+m 6 closed/open 531441/219728125 rho^m 531441/244140625
+m 7 closed/open 4782969/5493171875 rho^m 4782969/6103515625
+m 8 closed/open 43046721/137329140625 rho^m 43046721/152587890625
+m 9 closed/open 387420489/3433227734375 rho^m 387420489/3814697265625
+free coordinate mean 1/64 second moment 65539/262144
+free coordinate mean 1/8 second moment 259/1024
+free coordinate mean 27/64 second moment 85219/262144

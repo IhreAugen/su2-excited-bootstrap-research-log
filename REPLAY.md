@@ -316,3 +316,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [反向比较的有限核对](research/free-exploration/2026-12-26-boundary/signs/reverse.py)检验字符乘法、双重交换子和奇频角矩。[双副本汇总](research/free-exploration/2026-12-26-boundary/replica/analyze.py)增加 `fine6`。
+
+## 2026-12-27　持续概率、端点遗忘和开闭链
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[持续概率例](research/free-exploration/2026-12-26-boundary/signs/persistence.py)用精确分数重放快慢两状态链。[开闭链核对](research/free-exploration/2026-12-26-boundary/signs/loops.py)遍历时变正矩阵并逐路计算带权周期迹和自由端矩阵元。

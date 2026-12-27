@@ -199,3 +199,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　反向热浴与第十四条生产链
 
 [降低高电谱动能和双重交换子](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md)给出全格反向比较，另附非局域检验例。[锚点加密](research/free-exploration/2026-12-26-boundary/replica/data/mesh/raw.sha256)增加 9216 行，累计 136704 行。
+
+## 2026-12-27　用真实时间上的连续未命中检验低能集中
+
+[持续概率](research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)区分均值和多次检验，把中性问题缩小到低动能函数是否集中于未命中区域。[开链闭环比较](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)给出有限时长充分条件，定量控制切向截窗、远端自由化和三球分格。
