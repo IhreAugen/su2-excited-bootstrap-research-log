@@ -8,17 +8,18 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* 优先在[局部块](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)内联合积分两侧切向链路，检验时长与 $`L`$ 同阶时反号核比对外边界的敏感度。若采用实际路径平均，直接测[两份相反初端](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)的可辨认性。已完成的双副本测量可用于诊断采样偏差，读数与该判据不同。
 * [剩余协方差](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)可控制逐层线性近似的贡献。待估计低能函数投影到这些线性读数后的误差，并区分共同初值偏差和真实的远距贡献。
 * [初端符号的耗散](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)给出应检验的路径下尾。待控制总耗散低于时间固定倍数的概率，或证明[局部反号核比](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)在时长 $`O(L)`$ 内有一致余量。
 * [局部桥归约](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)给出端点比较和自由转折窗口。均匀 $`r=1`$ 时，下一步要控制给定两端后中片的热浴谱底，以及原中片与整层反号中片的重叠。
 * [有限时长的配分函数比](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)不再依赖未知基态端权。待控制插入未命中概率后的闭环相对自由端开链的衰减率，并缩短目前很长的端点缓冲。
 * [全格热浴的反向比较](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md)已有对数尺度。待检验无散场配对能否去掉这一损失，以及各层给定历史的慢信号能否拼成低代价的当前物理函数。
 * [局部逆核](research/free-exploration/2026-12-26-boundary/signs/GREEN.md)已控制。因[有序反例](research/free-exploration/2026-12-26-boundary/signs/MASS.md)，返回物理信号须保留单位球约束，并估计产生有序层的外场概率。
-* [协变梯度的两侧尾界](research/free-exploration/2026-12-26-boundary/signs/TAIL.md)排除了用全域最低商直接取正常数。进一步检验局部逆算符在真空平均下的衰减及其与真实信号的比较。
-* [慢变强对齐](research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)有双端点加权的指数尾。下一步允许振幅集中，定量控制使局部协变梯度很小的稀有区域。
-* [树输运限制](research/free-exploration/2026-12-26-boundary/signs/TREE.md)已能处理给定过去一行及低能平方权。下一步是能读取已释放有向边的自适应方向，以及不靠一条树路磁化的高阶慢模。
+* [协变梯度的两侧尾界](research/free-exploration/2026-12-26-boundary/signs/TAIL.md)排除了用全域最低商直接取正常数。局部逆核的条件矩指数衰减已证，不能逐外场套用到真实条件协方差。
+* [慢变强对齐](research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)有双端点加权的指数尾。振幅可集中的情形已由时空盒估计处理。
+* [树输运限制](research/free-exploration/2026-12-26-boundary/signs/TREE.md)已能处理给定过去一行及低能平方权。分块单位方向已允许读取全历史，非线性集体慢模仍待控制。
 * [非负对偶权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)可用于估计给定当前行后看见足够总代价的概率。要越过[逐历史反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)，需证明更一般的低费用历史必有某种可在真空下排除的结构。
-* [双副本检验](research/free-exploration/2026-12-26-boundary/replica/README.md)继续区分初值记忆和真实条件相关，检查不同锚距、窗长、粒子数与深度。对全层判据需研究非加性奇函数的代价。
+* [双副本检验](research/free-exploration/2026-12-26-boundary/replica/README.md)已改变锚距、窗长、粒子数与深度。仍需对共同初值带来的剩余偏差给出可信上界。对全层判据需研究非加性奇函数的代价。
 * [逐层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)优先估计 $`J_L=\mathbb E\min(1,\sum_j\Gamma_{1,j})`$ 的下尾和总量，允许快层随机出现。若它趋零，用[夹层条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)检验不同历史能否共用同一张符号表。
 * [最低接触强度](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)下优先检验不借共同端点的内部连通，区分 $`b=1`$ 与 $`b\ge2`$。[开时间链](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)的长窗趋势只能用作诊断。若希望证明物理隙，需保留符号相消，不能仅数单份分量。
 * 优先检验[静态奇函数费用](research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (25) 的非恒定对偶权，或把它与真实切向变化的动能结合。若用长时末态检验，需控制半程无序对的相对密度或后半程互信息下降。[独立分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)排除了只靠高斯后验乘积结构的逆推。

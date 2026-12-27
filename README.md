@@ -3,8 +3,9 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [本轮结论与未解问题](research/2026-12-26-boundary.md) · [完整的十八条双副本链](research/free-exploration/2026-12-26-boundary/replica/README.md)
 - [线性读数的剩余协方差](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md) · [原始表独立汇总](research/free-exploration/2026-12-26-boundary/replica/row_audit.txt)
-- [真实时间符号耗散](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md) · [先积分相邻两张平面的局部核比](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)
+- [虚时间符号耗散](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md) · [先积分相邻两张平面的局部核比](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)
 - [局部桥的端点重叠及自由窗口常数](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md) · [双副本深度与自由对照](research/free-exploration/2026-12-26-boundary/replica/README.md)
 - [无需预设中性隙的连续未命中判据](research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md) · [开链和闭环的比值](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)
 - [全格单边热浴与连续动能](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md) · [双副本锚点加密](research/free-exploration/2026-12-26-boundary/replica/README.md)

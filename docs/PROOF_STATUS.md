@@ -4,13 +4,17 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　均匀 $`r=1`$ 模型的阶段结论
+
+单通量的[局部反号核比不等式](../research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)和[虚时间耗散判据](../research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)均无需预设中性隙。前者仍需对任意允许边界输入证明统一余量，后者需累计耗散的下尾估计。中性和单通量两个扇区都缺体积一致正下界。[局域低能模](../research/free-exploration/2026-12-26-boundary/signs/TAIL.md)是辅助二次型现象，不能据此推出规范模型无隙。
+
 ## 2026-12-27　扣除最近邻参考矩阵后的协方差
 
 [平方余项恒等式](../research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)将 $`\mathbb E\chi_0-1/4-\bar w^2`$ 写为条件协方差相对参考矩阵的归一化平方距离。用外部平均的一阶矩与动能分别作 Cauchy–Schwarz 可处理未知低能平方权。要约束一般奇函数，还需线性近似误差。
 
 ## 2026-12-27　有向初态的耗散与局部核比较
 
-[真实时间耗散](../research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)将有向初态和反号初态的可辨认性写成一个密度比的梯度积分。开时间有限窗下界只需该量的负指数矩及显式起始代价。[局部核比较](../research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)给出 $`m_{100,L}\ge\lfloor L/3\rfloor\log(1/R_L(T))/T`$。两者均未证明均匀一的体积一致正隙。
+[虚时间耗散](../research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)将有向初态和反号初态的可辨认性写成一个密度比的梯度积分。开时间有限窗下界只需该量的负指数矩及显式起始代价。[局部核比较](../research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)给出 $`m_{100,L}\ge\lfloor L/3\rfloor\log(1/R_L(T))/T`$。两者均未证明均匀一的体积一致正隙。
 
 ## 2026-12-27　有限局部桥与定向端点
 
@@ -18,7 +22,7 @@
 
 ## 2026-12-27　无需预设中性隙的单通量判据
 
-[多时刻检验](../research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)证明 $`m_{100,L}\ge(1-\rho)/(1+\kappa)`$，其中 $`\rho`$ 为每单位真实时间重新条件抽取、全部辅助层连续未命中的渐近概率根。[开闭时间比较](../research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)给出只含有限时长路径积分的充分条件和显式误差。所需收缩和中性谱隙都仍未证明。
+[多时刻检验](../research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)证明 $`m_{100,L}\ge(1-\rho)/(1+\kappa)`$，其中 $`\rho`$ 为每单位虚时间重新条件抽取、全部辅助层连续未命中的渐近概率根。[开闭时间比较](../research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)给出只含有限时长路径积分的充分条件和显式误差。所需收缩和中性谱隙都仍未证明。
 
 ## 2026-12-27　热浴谱底的反向推论
 

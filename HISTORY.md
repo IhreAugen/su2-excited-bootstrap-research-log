@@ -200,7 +200,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 
 [降低高电谱动能和双重交换子](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md)给出全格反向比较，另附非局域检验例。[锚点加密](research/free-exploration/2026-12-26-boundary/replica/data/mesh/raw.sha256)增加 9216 行，累计 136704 行。
 
-## 2026-12-27　用真实时间上的连续未命中检验低能集中
+## 2026-12-27　用虚时间上的连续未命中检验低能集中
 
 [持续概率](research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)区分均值和多次检验，把中性问题缩小到低动能函数是否集中于未命中区域。[开链闭环比较](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)给出有限时长充分条件，定量控制切向截窗、远端自由化和三球分格。
 
@@ -208,10 +208,14 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 
 [固定法向端点](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)后，把奇函数的均值损失与层内热浴分开。借助条件方差单调性，放回真实真空时不付额外桥密度因子。[两条对照](research/free-exploration/2026-12-26-boundary/replica/data/depth/raw.sha256)使正式记录累计 147648 行。
 
-## 2026-12-27　真实时间有向传播的两种检验
+## 2026-12-27　虚时间有向传播的两种检验
 
 [初态二元检验](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)将待控量改为真实开链上的累计耗散。[局部块的奇偶核](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)保留内部切向路径的抵消。记录首版人工测试核破坏反号对称的失败，保留为负例。
 
 ## 2026-12-27　补齐边长八的第二条链及独立复算
 
 [续跑文件](research/free-exploration/2026-12-26-boundary/replica/data/second8/raw.sha256)与日志通过暂停前缀核验。正式生产累计 159936 行。[另一套汇总](research/free-exploration/2026-12-26-boundary/replica/row_audit.py)复核 1037 组均值和标准误，保留首版误读字节数的失败记录。
+
+## 2026-12-27　续跑队列全部结束
+
+四组暂停任务在核对后原地恢复。接触图的 `s10t8b` 和双副本的 `6b, 8b, deep6` 已核验暂停前缀，保留原始字节。新增的[粒子数对照](research/free-exploration/2026-12-26-boundary/replica/data/particles/raw.sha256)结束后，正式记录累计为接触图 160128 行、双副本 168000 行。两条先导轨迹从源码重建，原始记录和日志均逐字节吻合。研究计划及[阶段结论](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)已将物理下界的未决输入与有限窗诊断分开。

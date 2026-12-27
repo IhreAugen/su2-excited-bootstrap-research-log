@@ -348,3 +348,28 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only repl
 ```
 
 [十进制复算](research/free-exploration/2026-12-26-boundary/replica/row_audit.py)先从生产链的 CSV 及日志重建主数值、分块误差与配对差，最后读主报告比对。[近邻余项](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)另用配对删块误差。
+
+## 2026-12-27　续算结束后的复核
+
+在仓库根目录运行通用对照或只核验本轮路径程序。
+
+```bash
+D=research/free-exploration/2026-12-26-boundary
+python3 -BOS "$D/replay.py" --numerical
+python3 -BOS "$D/replay.py" --only paths signs replica --numerical --full
+```
+
+重建两组[双副本先导轨迹](research/free-exploration/2026-12-26-boundary/replica/data/trial/raw.sha256)，在同一系统和编译环境逐字节比较。
+
+```bash
+set -e
+cd research/free-exploration/2026-12-26-boundary/replica
+out=$(mktemp -d)
+python3 -BOS sample.py "$out" short fast1
+for file in short.csv short.log fast1.csv fast1.log
+do
+  gzip -cd "data/trial/$file.gz" | cmp - "$out/$file"
+done
+```
+
+[原始表独立核对](research/free-exploration/2026-12-26-boundary/replica/row_audit.py)另从各层壳的原始贡献求和，已覆盖 18 条正式链。有限计算核验不代替解析推导。
