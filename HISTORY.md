@@ -129,3 +129,7 @@
 ### 2026-12-27　从单通量到中性激发
 
 对[一般本征函数](research/free-exploration/2026-12-26-boundary/heat/FULL.md)，正负部的范数无需相同。分别热平均到 Haar，耗散同时使用 Hessian 的迹和无迹部分。对 $`r=1`$ 的全物理隙，原体积指数系数 25.2 降至 1.605。对弱耦合，系数随 $`\sqrt r`$ 的比较也保留。独立重建了这次使用的压力矩阵。
+
+### 2026-12-27　保留跨面磁能
+
+按[磁势下尾](research/free-exploration/2026-12-26-boundary/patch/WALL.md)追踪整个传播，确认强制清空固定层的热平均有面积障碍。[独立随机的弯曲截面](research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)也可按粗标签排除若干类逐支比较。为用镜面正性专门检验一对低能密度，将[密度差](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)调成正比于 $`\Omega\psi`$。小图只留一对横边时，不足以发现把必要条件错误加强为掩码本身含截面的问题。增加到两对横边后得到反例。

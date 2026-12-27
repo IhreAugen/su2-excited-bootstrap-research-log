@@ -4,6 +4,11 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　局部重合与磁能
+
+* [特征线比较](../research/free-exploration/2026-12-26-boundary/patch/WALL.md)对任意传播时长控制本征态两支的磁能下尾。[逐支作用量](../research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)在文中给出的时长和选面条件下有面积下限。二者都只限制证明方法。
+* [两支密度改造](../research/free-exploration/2026-12-26-boundary/patch/PAIR.md)沿用镜面核的严格正性，给出逐掩码的必要条件。几何枚举同时检验奇、偶周期并区分掩码自身及与其镜像的并集。一般条件重抽的作用量和最小奇割的实际下界仍未证。
+
 ## 2026-12-27　全格去真空能量
 
 [正负部比较](../research/free-exploration/2026-12-26-boundary/heat/FULL.md)和[球面混合配方](../research/free-exploration/2026-12-26-boundary/heat/SPHERE.md)有解析证明稿。一般正耦合两行只用基本磁势界。$`r=1`$ 的加强行使用 $`P(29/20)\le0.28704`$。[独立重建](../research/free-exploration/2026-12-26-boundary/heat/comparison.py)重新生成 47740 项及 23716 个 Schur 补条目，并用整数消元核对全部 154 个顺序主子式。结果保留体积指数，不替代强耦合的一致界。

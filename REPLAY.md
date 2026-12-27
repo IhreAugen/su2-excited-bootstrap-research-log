@@ -177,3 +177,12 @@ python3 -BOS replay.py --only heat
 [时变双层](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)沿用上面的 heat 入口。加 `--numerical` 可另作对数时间网格积分。两圈几何、静态上界、时变有理上界和浮点核对合计实测后台墙钟 3.81 秒，用户 CPU 3.60 秒，峰值驻留 21381120 字节。
 
 [全格下界](research/free-exploration/2026-12-26-boundary/heat/FULL.md)在 heat 入口新增 `full.py` 和 `comparison.py`。原 `pressure/verify.py` 复跑与记录逐字节一致，墙钟 16.50 秒。单独运行 `comparison.py` 的独立装配与整数验正用时 116.88 秒，用户 CPU 114.14 秒，峰值驻留 269205504 字节。
+
+### 2026-12-27　局部斑块和重合
+
+```bash
+cd research/free-exploration/2026-12-26-boundary
+python3 -BOS replay.py --only patch
+```
+
+[有限图及有理核对](research/free-exploration/2026-12-26-boundary/patch/README.md)重放六组掩码、磁势阈值、拼接和加权割。后台实测墙钟 10.53 秒，用户 CPU 10.24 秒，峰值驻留 60932096 字节。

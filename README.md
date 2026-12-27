@@ -3,6 +3,7 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [截面选择与磁能损失](research/free-exploration/2026-12-26-boundary/patch/README.md) · [低能密度的镜面检验](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)
 - [不要求正负部等重的全物理隙下界](research/free-exploration/2026-12-26-boundary/heat/FULL.md) · [球面 Fisher 耗散](research/free-exploration/2026-12-26-boundary/heat/SPHERE.md)
 - [时变外场下的双层奇相关](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md) · [改进的时间表](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)
 - [单通量正负部的热平均](research/free-exploration/2026-12-26-boundary/heat/README.md) · [微分后的 Gauss 约束](research/free-exploration/2026-12-26-boundary/heat/DISSIPATION.md)

@@ -55,6 +55,7 @@ CHECKS = {
     'disorder': 'lower check entropy geometry square',
     'reveal': 'check chain masks',
     'heat': 'stars costs bridge full comparison',
+    'patch': 'fold budget',
     'paths': '',
 }
 NUMERICAL = [

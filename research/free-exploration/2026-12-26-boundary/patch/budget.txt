@@ -1,0 +1,10 @@
+pair check 241 arguments, including both junctions
+c, gradient, strict lower coefficient 8023/50000 5/4 383/10000
+c, gradient, strict lower coefficient 4092633/50000000 1 39/2500
+c, gradient, strict lower coefficient 19/200 9/8 23/1250
+dimension, cuts, least capacity 2 4 1
+dimension, cuts, least capacity 2 4 1
+dimension, cuts, least capacity 3 16 1
+dimension, cuts, least capacity 3 16 6/7
+dimension, cuts, least capacity 4 256 1
+dimension, cuts, least capacity 4 256 6/7

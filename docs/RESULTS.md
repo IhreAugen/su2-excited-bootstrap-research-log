@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　重合估计的损失
+
+当 $`r=1,\lambda\le1`$，选共用密度把固定层磁能均值归零，则[重合的 Jensen 下界](../research/free-exploration/2026-12-26-boundary/patch/WALL.md)不超过 $`e^{-0.0383L^2+1}`$。全格全部磁能均值归零时，相同方法给 $`e^{-0.0468L^3+1}`$（相应本征值至多一）。[小图核对](../research/free-exploration/2026-12-26-boundary/patch/fold.txt)还区分了两种路径切断条件。
+
 ## 2026-12-27　全物理隙的体积指数
 
 令 $`Y=e^{-D L^3}`$，则 $`m_L\ge Y e^{-2Y}/T_+`$。在 $`r=1`$ 可取 $`(T_+,D)=(2.012,1.605)`$。任意 $`r\gt0`$ 可分别取 $`(1.426,4.78r)`$ 或 $`(1.612/\sqrt r,11.42\sqrt r)`$。见[三行比较](../research/free-exploration/2026-12-26-boundary/heat/FULL.md)和[有理输出](../research/free-exploration/2026-12-26-boundary/heat/full.txt)。
