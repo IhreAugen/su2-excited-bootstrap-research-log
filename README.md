@@ -3,6 +3,7 @@
 固定格距 SU(2) Hamiltonian 激发谱 Bootstrap 的研究整理与复现包。主线是 **三空间维、完整电表示、无外荷 Gauss 物理空间**中的体积一致谱隙；另保留一个二维小环面的完整矩阵验证例。
 
 - **[研究计划与当前结果](RESEARCH_PLAN.md)**：先读这里，了解问题、方法、实际结果和下一步。
+- [有限读数和对数时间检验](research/free-exploration/2026-12-26-boundary/reveal/README.md) · [同通量第二个态](research/free-exploration/2026-12-26-boundary/reveal/SECOND.md) · [三个方向的符号](research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)
 - [开口截面与虚时间插入](research/free-exploration/2026-12-26-boundary/disorder/README.md) · [平直切面的纠缠下界](research/free-exploration/2026-12-26-boundary/disorder/SLAB.md) · [弱耦合的连续群平均](research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)
 - [12 月 27 日单通量下界](research/free-exploration/2026-12-26-boundary/membrane/README.md) · [电自旋路径](research/free-exploration/2026-12-26-boundary/electric/README.md) · [三支低能谱和位置复核](research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)
 - [虚时间跨界与耦合一的检验](research/2026-12-26-boundary.md) · [长圈轨迹与最低通量谱权](research/free-exploration/2026-12-26-boundary/holonomy/README.md) · [三取向与压力响应](research/free-exploration/2026-12-26-boundary/diagonal/README.md) · [原格上的非线性带荷历史](research/free-exploration/2026-12-26-boundary/gauge/README.md) · [所有剩余弱面同时加入](research/free-exploration/2026-12-26-boundary/stack/README.md) · [穿界层定理](research/free-exploration/2026-12-26-boundary/curtain/README.md) · [任意多处接触的条件](research/free-exploration/2026-12-26-boundary/curtain/MANY.md) · [低能谱与磁极点](research/free-exploration/2026-12-26-boundary/pole/README.md)

@@ -155,3 +155,12 @@ python3 -BOS replay.py --only disorder
 ```
 
 [本次入口](research/free-exploration/2026-12-26-boundary/disorder/README.md)只用标准库和仓库内的星算法。核对星矩阵、正代价、熵常数、几何及极小中心重叠的整数证书。本机单进程后台优先级实测墙钟 20.85 秒，用户 CPU 18.58 秒，峰值驻留 98844672 字节。另在该目录用 `python3 -BOS disorder/square.py --initial` 可重现最初精度不够的交错和。
+
+### 2026-12-27　有限读数与通量第二能量
+
+```bash
+cd research/free-exploration/2026-12-26-boundary
+python3 -BOS replay.py --only reveal
+```
+
+[记录](research/free-exploration/2026-12-26-boundary/reveal/README.md)包括常数、八字符、十二张图、Haar 矩、四态链的全部短记录及最坏噪声例。仅使用 Python 标准库。

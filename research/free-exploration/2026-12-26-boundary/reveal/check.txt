@@ -1,0 +1,22 @@
+heat osc upper 1779109/123480 67 log 2 lower 3752/81
+weighted sums after scaling 1027/96 43/7
+bridge prefactor ratio 1/100
+inverse Fourier row times 8 1 1 -1 -1
+inverse Fourier row times 8 1 -1 -1 1
+inverse Fourier row times 8 1 -3 3 -1
+generator row 2 4 2 times inverse times 8 8 0 0
+generator row 4 4 0 times inverse times 8 0 8 0
+generator row 6 0 2 times inverse times 8 0 0 8
+one-coordinate Haar moment comparisons 31
+graph L a visible components max 6 3 360 8 36
+graph L a visible components max 7 3 693 27 36
+graph L a visible components max 8 3 936 27 36
+graph L a visible components max 8 4 672 8 108
+graph L a visible components max 9 4 1215 27 36
+graph L a visible components max 11 4 1881 27 108
+graph L a visible components max 10 5 1080 8 240
+graph L a visible components max 11 5 1881 27 108
+graph L a visible components max 14 5 3150 27 240
+graph L a visible components max 14 7 2184 8 756
+graph L a visible components max 15 7 3645 27 240
+graph L a visible components max 20 7 6660 27 756

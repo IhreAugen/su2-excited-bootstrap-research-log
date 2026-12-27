@@ -109,3 +109,7 @@
 ### 2026-12-27　开口截面、连续规范旋转与方格检查
 
 将[删面代价](research/free-exploration/2026-12-26-boundary/disorder/DELETE.md)放到同一插入的两侧，利用中心翻转与边界磁势反对易，获得低谱压缩的指数界。由边界标签分块和对[连续规范群平均](research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)得到两种独立的纠缠下界。[孤立方格的中心交错和](research/free-exploration/2026-12-26-boundary/disorder/SQUARE.md)在 $`r=10^4`$ 初算为负，原误差不足以判号。保留初算并提高精度，加入完整残差、下界矩阵惯性检验和一维方程的独立渐近证明。
+
+### 2026-12-27　有限读数与通量第二能量
+
+为避免探针重叠随体积消失，把输入改为[稀疏网格上的定时读数](research/free-exploration/2026-12-26-boundary/reveal/README.md)，得到了对数时间的等价判据。四态试验中带噪读数的平均预测虽好，最坏字仍未通过条件门槛。原模型用给定每个字后的逐组耦合另证收缩。另由保留大值的中性函数证明通量第二态下界和假想失隙时的三符号极限。最大相关仍待控制。

@@ -4,6 +4,12 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　有限读数与通量激发
+
+* **解析证明。** [条件桥](../research/free-exploration/2026-12-26-boundary/reveal/BRIDGE.md)用整组重抽和固定读数的可见边收缩，给两端最大相关上界。[有限窗口](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)将它转换为等价判据。[第二能量](../research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)和[三符号模型](../research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)不假定强耦合带计数。
+* **精确有限核对。** [常数、字符和十二张图](../research/free-exploration/2026-12-26-boundary/reveal/check.txt)以及[四态反射](../research/free-exploration/2026-12-26-boundary/reveal/chain.txt)。有噪声的试验未通过预设的条件相关门槛，保留失败。
+* **未完成。** 尚无 $`r=1`$ 下两份记录间所需的最大相关上界。低八态结论以单通量相对中性隙趋零为前提。
+
 ## 2026-12-27　开口截面和量子侧信息
 
 * **解析证明。** [删面代价](../research/free-exploration/2026-12-26-boundary/disorder/DELETE.md)和[短虚时间插入](../research/free-exploration/2026-12-26-boundary/disorder/PULSE.md)给出中心翻转的低能谱权上界。物理纯态的[二元标签](../research/free-exploration/2026-12-26-boundary/disorder/LABELS.md)及[连续规范转动](../research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)都给出完整链路张量积内的纠缠下界。

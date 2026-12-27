@@ -53,6 +53,7 @@ CHECKS = {
     'membrane': 'verify frame star star_check',
     'electric': 'tilted tilted_check bounds',
     'disorder': 'lower check entropy geometry square',
+    'reveal': 'check chain',
     'paths': '',
 }
 NUMERICAL = [

@@ -4,6 +4,12 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　稀疏读数的窗口与第二能量
+
+[两份有限记录](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)的窗口长 $`R=O_b(\log L)`$，相隔 $`2R`$，最大相关为 $`\rho_L`$。已证 $`e^{-m_L R}\le1/(100L)+\rho_L^{1/4}`$，字母表及采样间隔只依赖隐藏分量大小上界 $`b`$。根号损失来自预测后反射。这个不等式尚未代入足够小的 $`\rho_L`$。
+
+[同一非零通量](../research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)最低两个能量满足 $`\lambda+\nu\ge\delta/2`$，其中 $`\delta`$ 为中性隙。若 $`\lambda/\delta\to0`$，则 $`\liminf\nu/\delta\ge1`$。
+
 ## 2026-12-27　开口截面和两侧重叠
 
 $`M`$ 为截面翻转改变的面数。按空间边取偏迹，$`b=2L^2`$ 为两道平直边界的顶点数，板内外各至少两层。
