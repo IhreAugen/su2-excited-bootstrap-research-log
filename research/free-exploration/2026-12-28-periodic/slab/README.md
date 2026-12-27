@@ -75,8 +75,7 @@ QJQ\ge D=t h+c_0\ge(3t+c_0)I\gt0
 ```
 作为 $`Q`$ 上的二次型。这里 $`h\ge3`$ 用的是中性压缩，长 2 单环的通量非零。任意中性向量唯一分解成 $`v\Phi_A+w`$，其中 $`v`$ 是标量，$`Qw=w`$。对 $`w`$ 完成平方，证明 $`J\ge0`$ 的充分条件为
 ```math
-e_A+b n_A\ \ge\
-\langle QJ\Phi_A,D^{-1}QJ\Phi_A\rangle .
+e_A+b n_A \ge \langle QJ\Phi_A,D^{-1}QJ\Phi_A\rangle .
 ```
 在 $`a_{k+1}=0`$ 约定下，用生成规则写 $`QJ\Phi_A=hY+Z`$。$`Y,Z`$ 仅含列 $`1,\ldots,k+1`$，其系数为
 ```math
