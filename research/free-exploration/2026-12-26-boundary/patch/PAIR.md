@@ -58,7 +58,7 @@ p_+-p_-=\frac2Z\,\Omega\psi,\qquad
 将切边规范固定为单位元，记单侧路径有序乘积的四个实分量为 $`p_\alpha`$。它们在严格内部顶点规范不变，两套端面全取负分别使分量变号。在单侧空间中，乘法 $`M_\alpha`$ 因此交换奇偶，且 $`\sum_\alpha p_\alpha^2=1`$。在镜面算符表示中
 
 ```math
-W[P]\Omega\ \longleftrightarrow\
+W[P]\Omega\quad\longleftrightarrow\quad
 \sum_{\alpha=0}^3 M_\alpha\Omega(s)M_\alpha^* .
 ```
 
