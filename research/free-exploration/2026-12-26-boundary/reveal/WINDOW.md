@@ -20,7 +20,7 @@ z=e^{-m_LR}&\le
 因此原模型的体积一致正物理隙，等价于对某个固定 $`c\gt0`$ 和所有充分大的 $`L`$，有 $`\rho_L\le L^{-c}`$。某一种合格的网格和读数满足即可。若证明了这样的衰减，则
 
 ```math
-\liminf_{L\to\infty}m_L\ \ge\
+\liminf_{L\to\infty}m_L\ \ge
 \frac{\xi}{8}\min(1,c/4)
 \quad\text{其中}\quad \xi=2^{-67b}/4.
 \tag{2}

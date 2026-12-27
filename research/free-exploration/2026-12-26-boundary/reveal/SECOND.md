@@ -89,7 +89,7 @@ U^2+V^2=z^2,\qquad (U')^2+(V')^2\le1+c^2.
 
 ```math
 \boxed{\displaystyle
-\frac{\nu}{\delta}\ \ge\
+\frac{\nu}{\delta}\ \ge
 \frac{\left(\sqrt{[1-4B^2u^2-(u+A^{-1})^2-A^{-2}]_+}
              -2B\sqrt{\epsilon}\right)_+^2}{1+c^2}.}
 \tag{3}

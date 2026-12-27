@@ -7,6 +7,7 @@
 ## 2026-12-27　有限读数与通量激发
 
 * **解析证明。** [条件桥](../research/free-exploration/2026-12-26-boundary/reveal/BRIDGE.md)用整组重抽和固定读数的可见边收缩，给两端最大相关上界。[有限窗口](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)将它转换为等价判据。[第二能量](../research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)和[三符号模型](../research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)不假定强耦合带计数。
+* **范围与反例。** [改变时间步长](../research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)得到任意固定 $`r\ge0`$ 的版本。任意端权下一般无法去掉对数窗长，自由真空不受这个反例限制。
 * **精确有限核对。** [常数、字符和十二张图](../research/free-exploration/2026-12-26-boundary/reveal/check.txt)以及[四态反射](../research/free-exploration/2026-12-26-boundary/reveal/chain.txt)。有噪声的试验未通过预设的条件相关门槛，保留失败。
 * **未完成。** 尚无 $`r=1`$ 下两份记录间所需的最大相关上界。低八态结论以单通量相对中性隙趋零为前提。
 

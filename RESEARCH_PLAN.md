@@ -9,6 +9,7 @@
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
 * [有限窗检验](research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)只看稀疏网格上的两份定时记录。长度为 $`O(\log L)`$，每次读数的精度固定。两份记录的最大相关按某个固定负幂下降，与体积一致正隙等价。已经证明给定记录后的端点收缩，下一步控制记录本身能传递多少信息，尤其检查逐条揭示隐藏边的方差损失。
+* [任意固定耦合](research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)也可用同一判据，采样频率依赖所取耦合上限。下一步区分真实真空端权与最坏端权。后者在自由点已有固定窗的反例。
 * [同通量内的第二能量](research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)受中性隙约束。若单通量相对中性隙趋零，低空间必有[三个符号及其乘积](research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)的结构，可用来设计反例检验。
 * [开口截面](research/free-exploration/2026-12-26-boundary/disorder/PULSE.md)的低谱压缩已能按边界长度指数控制，适用于给定边界外的量子侧信息。整截面没有变号面，仍须求真实符号的时间衰减。下一步检验是否能把多个短时插入接成对整个奇空间有效的估计，并排除只控制静态重叠的假象。
 * [所有正耦合下的切面](research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)用两侧波函数的最大乘积重叠衡量纠缠。保留规范群的连续变量能在大 $`r`$ 时控制自旋重数空间。它提供计算截断的必要检查，不能据此推定真实隙。
