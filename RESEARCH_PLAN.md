@@ -4,9 +4,9 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
-**已达节点。** [自旋分块与两盒比较](research/free-exploration/2026-12-28-periodic/half/README.md)给出 $`0\le r\le0.505`$ 时 $`\inf_{L\ge3}m_L\ge27/14600`$。在 $`r\le1/2`$ 下界为 $`6/335`$。两盒的总负能量差需乘上实际空间体积比再比较。[短盒的热尾和中性逆算子](research/free-exploration/2026-12-28-periodic/recouple/README.md)可用到 $`R=0.64`$，这个较大范围只涉及一个辅助盒。
+**已达节点。** [双时间比较](research/free-exploration/2026-12-28-periodic/separate/README.md)给出 $`0\le r\le0.507`$ 时 $`\inf_{L\ge3}m_L\ge9/1510`$。在 $`r\le1/2`$ 下界为 $`71/1340`$。两盒的总负能量差需乘上实际空间体积比再比较。[短盒的热尾和中性逆算子](research/free-exploration/2026-12-28-periodic/recouple/README.md)可用到 $`R=0.64`$，这个较大范围只涉及一个辅助盒。
 
-下一步在小盒计算十四阶真空压力，为六阶向量的剩余项补足动能矩阵，量化 0.505 以外真空能差与热尾各占多少预算。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。对 $`0.791\le r\le1`$，仅在该空间改进大盒试探向量无法通过现有门槛。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
+下一步在小盒计算十四阶真空压力，为六阶向量的剩余项补足动能矩阵，检验新双时间门槛能否与七阶大盒试探态合用。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。对 $`0.791\le r\le1`$，仅在该空间改进大盒试探向量无法通过原门槛 0.008145。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。
 

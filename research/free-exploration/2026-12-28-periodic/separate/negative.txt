@@ -1,0 +1,8 @@
+rejected start
+rejected stretch
+rejected increment
+rejected secant
+rejected secant data
+rejected missing interval
+rejected geometry
+rejected tail
