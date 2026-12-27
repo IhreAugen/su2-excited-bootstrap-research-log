@@ -203,3 +203,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　用真实时间上的连续未命中检验低能集中
 
 [持续概率](research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)区分均值和多次检验，把中性问题缩小到低动能函数是否集中于未命中区域。[开链闭环比较](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)给出有限时长充分条件，定量控制切向截窗、远端自由化和三球分格。
+
+## 2026-12-27　局部端点重叠和两条对照链
+
+[固定法向端点](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)后，把奇函数的均值损失与层内热浴分开。借助条件方差单调性，放回真实真空时不付额外桥密度因子。[两条对照](research/free-exploration/2026-12-26-boundary/replica/data/depth/raw.sha256)使正式记录累计 147648 行。

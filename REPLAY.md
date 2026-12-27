@@ -324,3 +324,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [持续概率例](research/free-exploration/2026-12-26-boundary/signs/persistence.py)用精确分数重放快慢两状态链。[开闭链核对](research/free-exploration/2026-12-26-boundary/signs/loops.py)遍历时变正矩阵并逐路计算带权周期迹和自由端矩阵元。
+
+## 2026-12-27　局部桥与较大深度
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs replica --numerical
+```
+
+[局部桥](research/free-exploration/2026-12-26-boundary/signs/local_bridge.py)检查跨缝面数和奇函数等号。[径向求积](research/free-exploration/2026-12-26-boundary/signs/overlap_check.py)对小规模直接乘积分母与 Fourier 表达式作交叉检查。[生产链](research/free-exploration/2026-12-26-boundary/replica/README.md)增加 `deep10` 与 `free12`。

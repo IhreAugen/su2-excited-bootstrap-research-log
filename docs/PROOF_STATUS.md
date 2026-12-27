@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　有限局部桥与定向端点
+
+[有向端点比较](../research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)只需一层法向链路与两张切向平面的条件桥，物理动能比较仍用 $`\kappa`$。自由对照中记 $`B=L^2 e^{-3H/2}\asymp\log L`$，则最坏端点的调和重叠为 $`(1+o(1))\sqrt{\pi/(32B)}e^{-8B}`$。相互作用下的同类估计仍缺失。[持续未命中](../research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)的变分比较上界常数降到 $`4/3`$。
+
 ## 2026-12-27　无需预设中性隙的单通量判据
 
 [多时刻检验](../research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)证明 $`m_{100,L}\ge(1-\rho)/(1+\kappa)`$，其中 $`\rho`$ 为每单位真实时间重新条件抽取、全部辅助层连续未命中的渐近概率根。[开闭时间比较](../research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)给出只含有限时长路径积分的充分条件和显式误差。所需收缩和中性谱隙都仍未证明。

@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　双副本加深与自由桥积分
+
+[双副本](../research/free-exploration/2026-12-26-boundary/replica/README.md)在 $`L=10`$ 从 64 轮加到 128 轮，$`\chi_0`$ 配对差为 $`-0.004918\pm0.006108`$。$`L=12`$ 自由对照四个滞后读数与解析值的最大差异为 1.551 个分块标准误。[另一套独立的自由桥积分](../research/free-exploration/2026-12-26-boundary/signs/overlap_check.txt)检查定向端点检验的临界尺度。
+
 ## 2026-12-27　闭环比值与错误的端点处理
 
 在[有限时间检验](../research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)中，插入未命中权的周期时间迹与开时间配分函数之比 $`R_m`$ 满足 $`\widehat\rho^m\le R_m\le e^{25N_e}\widehat\rho^{m-1}`$。另证固定端点仅抹去共同符号会在自由模型产生辅助慢信号。

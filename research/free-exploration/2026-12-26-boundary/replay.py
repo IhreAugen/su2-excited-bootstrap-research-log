@@ -56,7 +56,7 @@ CHECKS = {
     'reveal': 'check chain masks screen entropy',
     'heat': 'stars costs bridge full comparison',
     'patch': 'fold budget',
-    'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan scan_long amplify column lift graph_data product cycle dual_weights tree_tail suffix alignment tail green reverse persistence loops',
+    'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan scan_long amplify column lift graph_data product cycle dual_weights tree_tail suffix alignment tail green reverse persistence loops local_bridge overlap_check',
     'rotor': 'supports independent times volume transport transport_check moving_walk',
     'paths': '',
     'replica': 'harmonics analyze:analysis',

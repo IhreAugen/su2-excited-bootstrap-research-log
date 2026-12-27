@@ -1,0 +1,9 @@
+L 6 patch faces 72 72 144
+L 7 patch faces 98 98 196
+L 8 patch faces 128 128 256
+L 9 patch faces 162 162 324
+L 10 patch faces 200 200 400
+L 11 patch faces 242 242 484
+L 12 patch faces 288 288 576
+extremal odd variance equality n=1..7
+coarse exponent upper 267, matched-end variance 16 cost 8
