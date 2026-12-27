@@ -163,4 +163,4 @@ cd research/free-exploration/2026-12-26-boundary
 python3 -BOS replay.py --only reveal
 ```
 
-[记录](research/free-exploration/2026-12-26-boundary/reveal/README.md)包括常数、八字符、十二张图、Haar 矩、四态链的全部短记录及最坏噪声例。仅使用 Python 标准库。
+[记录](research/free-exploration/2026-12-26-boundary/reveal/README.md)包括常数、八字符、十二张图、Haar 矩、四态链的全部短记录及最坏噪声例。也重放 [masks.py](research/free-exploration/2026-12-26-boundary/reveal/masks.py) 的随机揭示、直和及切口检查。仅使用 Python 标准库。

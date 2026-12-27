@@ -4,6 +4,11 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　随机揭示与真实坏块
+
+* [方差导数](../research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)与[分割递推](../research/free-exploration/2026-12-26-boundary/reveal/PLANES.md)有解析证明。[离散例子](../research/free-exploration/2026-12-26-boundary/reveal/masks.txt)核对掩码恒等式和切口算术。
+* [反例](../research/free-exploration/2026-12-26-boundary/reveal/RARE.md)排除最大预测指标的体积一致指数矩、统一分位控制和二维根盒的固定最坏上界。允许 $`\log L`$ 量级损失的单通量判据仍待验证。
+
 ## 2026-12-27　有限读数与通量激发
 
 * **解析证明。** [条件桥](../research/free-exploration/2026-12-26-boundary/reveal/BRIDGE.md)用整组重抽和固定读数的可见边收缩，给两端最大相关上界。[有限窗口](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)将它转换为等价判据。[第二能量](../research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)和[三符号模型](../research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)不假定强耦合带计数。
