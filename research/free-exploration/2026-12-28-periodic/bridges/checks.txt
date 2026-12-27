@@ -1,0 +1,7 @@
+two states: even 41/50 odd 365/392 odd affinity 89/98
+exp(5 I) P^5 29659187456/30517578125 less than one
+three states: principal determinants 1 4 15 mixed minors 1 -1
+odd purity 154143/175561 negative cells 8
+all 28 cuts checked
+free at T=8: ceil x1e12 costs 3370836018 62459378 5118713404
+free physical m_L lower 1/20

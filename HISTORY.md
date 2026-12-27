@@ -287,3 +287,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[五阶短盒给出 0.4735](research/free-exploration/2026-12-28-periodic/fifth/README.md)
 
 补齐十二、十三阶的两路内积。保留首次余量选择失败，给出重验后的 16 行原门槛和 9 行旋转门槛。最宽区间覆盖 $`0\le r\le0.4735`$，此前端点 0.406 的下界升至 $`3/20`$。
+
+### 2026-12-28　[跨面关联与两盒误差](research/free-exploration/2026-12-28-periodic/bridges/README.md)
+
+写出等分、非等分切割的交换公式。把乘积试探密度和条件互信息接到短边判据，保留正定核反例及自由全物理空间的检验。
