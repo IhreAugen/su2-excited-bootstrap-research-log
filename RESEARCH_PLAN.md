@@ -8,11 +8,12 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [磁能与动能的支撑线](research/free-exploration/2026-12-26-boundary/rotor/MAGNETIC.md)可用于任意外场。静态时先按时间积分，真实双层时每个时刻分别支付。[三组下界](research/free-exploration/2026-12-26-boundary/rotor/README.md)已改进，下一步需要保留局部磁能和有符号的传播，不再靠延长热平均时间消除面积损失。
 * [符号图的条件律](research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)保留跨面磁能分布，但[最大分量的下界](research/free-exploration/2026-12-26-boundary/signs/STAR.md)排除了只调窗长或重复串联删键来闭合单份图的普通真空比较。后续重点是先保留不同路径的符号相消，检验双份交换，并减少对法向路径方向的读取。
 * [磁能障碍](research/free-exploration/2026-12-26-boundary/patch/WALL.md)和[粗截面计数](research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)表明，进一步压缩整层热平均的常数不能消除面积损失。重点转向[保留真空的重抽](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)和给定伴随群元后的加权割，检查能否在适应当前构型时控制代价。
-* [全物理隙](research/free-exploration/2026-12-26-boundary/heat/FULL.md)在 $`r=1`$ 的有限体积下界改成 $`2.012m_L e^{4.024m_L}\ge e^{-1.605L^3}`$。适用于任意 $`r\gt0`$ 的系数可取 $`11.42\sqrt r`$，前因子见表。推广到中性扇区依靠正负部各自归一。下一步检查哪些共用末态可以避免清空整个区域的磁能。
-* [时变热桥](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)解决了静态层估计不能用于真实历史的问题。现在能对任意端权、任意连续时变外场给出[传播比较](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)。还需量化典型外场的收益，尤其是能否避免热平均清空整层磁能。
-* [辅助热平均](research/free-exploration/2026-12-26-boundary/heat/README.md)把原格单通量下界的面积系数降到 1.33260，大格可用 1.31455。热平均清空了整层跨面磁能。下一步同时检验真实时变外场下的奇收缩和保留磁能的局部扰动。
+* [全物理隙](research/free-exploration/2026-12-26-boundary/rotor/VOLUME.md)在 $`r=1`$ 的有限体积比较为 $`2.204m_L e^{4.408m_L}\ge e^{-1.364L^3}`$。任意 $`r\gt0`$ 可取体积系数 $`9.618 r/(\sqrt r+0.727)`$ 和时间 2.139。还保留较短时间的[旧界](research/free-exploration/2026-12-26-boundary/heat/FULL.md)。
+* [时变热桥](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)解决了静态层估计不能用于真实历史的问题。现在能对任意端权、任意连续时变外场给出[传播比较](research/free-exploration/2026-12-26-boundary/rotor/MOVING.md)。还需量化典型外场的收益，尤其是能否避免热平均清空整层磁能。
+* [辅助热平均](research/free-exploration/2026-12-26-boundary/rotor/STATIC.md)给出单通量面积系数 1.098，$`L\ge24`$ 时可取 1.081。辨认热平均层的信息项仍然保留。
 * [逐条揭示](research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)已给出任意非线性信号的方差损失。新发现的[真实坏块反例](research/free-exploration/2026-12-26-boundary/reveal/RARE.md)表明，固定比例随机隐藏后，最强分量的预测指标会依概率发散。下一步改用局部动能支付小分量，检查仍允许的对数级损失和大块尾部。
 * [有限窗检验](research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)只看稀疏网格上的两份定时记录。长度为 $`O(\log L)`$，每次读数的精度固定。两份记录的最大相关按某个固定负幂下降，与体积一致正隙等价。已经证明给定记录后的端点收缩，尚需控制记录本身能传递多少信息。
 * [任意固定耦合](research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)也可用同一判据，采样频率依赖所取耦合上限。下一步区分真实真空端权与最坏端权。后者在自由点已有固定窗的反例。

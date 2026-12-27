@@ -1,0 +1,3 @@
+L 6 squared lower x 1e9 floor 911460595
+L 24 squared lower x 1e9 floor 917839387
+dyadic t intervals 1904 largest depth 11

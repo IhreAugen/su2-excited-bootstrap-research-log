@@ -4,6 +4,11 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　磁能和动作中的动能损失
+
+* [单层估计](../research/free-exploration/2026-12-26-boundary/rotor/MAGNETIC.md)用标量回返概率下界平方根对角块，单球全谐波有两套有理核验。无须冻结桥的时间变化，任意条件密度适用。
+* [单通量](../research/free-exploration/2026-12-26-boundary/rotor/STATIC.md)、[时变奇相关](../research/free-exploration/2026-12-26-boundary/rotor/MOVING.md)及[全隙](../research/free-exploration/2026-12-26-boundary/rotor/VOLUME.md)有解析推导和区间证书。一般正耦合行分段估计逆 Fisher 信息。不使用低能带数，仍有面积或体积损失，未证 $`r=1`$ 的体积一致正隙。
+
 ## 2026-12-27　符号图与原格连通性
 
 * [割重比较](../research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)及双份交换有解析证明稿。[平面穿越](../research/free-exploration/2026-12-26-boundary/signs/STAR.md)证明强度 $`b+W`$、$`b\ge2`$ 的单份图从普通真空得到的式 (14) 右端至多 $`O(L^{-1})`$。该障碍适用于任意半窗长、剪枝及保留平行分支的二度链消去。

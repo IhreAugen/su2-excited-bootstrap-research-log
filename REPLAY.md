@@ -195,3 +195,12 @@ python3 -BOS replay.py --only signs
 ```
 
 [有理核算和矩形枚举](research/free-exploration/2026-12-26-boundary/signs/README.md)两项重放实测后台墙钟 0.45 秒，用户 CPU 0.38 秒，峰值驻留 20955136 字节。解析结论另见[连通性证明](research/free-exploration/2026-12-26-boundary/signs/STAR.md)。
+
+### 2026-12-27　方格磁能与虚时间
+
+```bash
+cd research/free-exploration/2026-12-26-boundary
+python3 -BOS replay.py --only rotor --numerical
+```
+
+[模块](research/free-exploration/2026-12-26-boundary/rotor/README.md)生成 103 条支撑线、独立检查 1904 段、外包静态及双层积分、检验各耦合行和一般正耦合余项。去掉 `--numerical` 可跳过 NumPy 角度比较。五项合计实测后台墙钟 49.84 秒，用户 CPU 49.06 秒，峰值驻留 69664768 字节。

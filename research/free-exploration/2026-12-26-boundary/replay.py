@@ -57,10 +57,12 @@ CHECKS = {
     'heat': 'stars costs bridge full comparison',
     'patch': 'fold budget',
     'signs': 'plane plane_check',
+    'rotor': 'supports independent times volume',
     'paths': '',
 }
 NUMERICAL = [
     ('heat', 'crosscheck', 'crosscheck'),
+    ('rotor', 'angular', 'angular'),
     ('gauge', 'independent', 'independent'),
     ('curtain', 'quadrature', 'quadrature'),
     ('.', 'interface_checks', 'interface_checks'),

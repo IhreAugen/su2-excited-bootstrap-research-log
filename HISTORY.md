@@ -139,3 +139,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-27　保留磁能的符号条件律
 
 对[有限接触投影](research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)推导无外场条件律、单份和双份翻转比较。随后用[真空中平面穿越](research/free-exploration/2026-12-26-boundary/signs/STAR.md)否定单份图在 $`b\ge2`$ 时具有足够小分量的设想。任意窗长的上界均已纳入，长窗无需公共端点。保留小分量的条件推导，以便比较改变读数方式后的图。
+
+### 2026-12-27　直接控制条件密度的磁能
+
+建立带平行移动的方格[条件动能支撑](research/free-exploration/2026-12-26-boundary/rotor/MAGNETIC.md)，保留全部自旋。结合带权微分 Gauss 和加速起步的热桥，单通量、时变截面和全格三套估计分别更新。[复现说明](research/free-exploration/2026-12-26-boundary/rotor/README.md)保留被拒绝的配方参数、网格试算问题及独立核对。原热平均和压力证书继续保留。
