@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [最低接触强度](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)下优先检验不借共同端点的内部连通，区分 $`b=1`$ 与 $`b\ge2`$。[开时间链](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)的长窗趋势只能用作诊断。若希望证明物理隙，需保留符号相消，不能仅数单份分量。
 * 优先检验[静态奇函数费用](research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (25) 的非恒定对偶权，或把它与真实切向变化的动能结合。若用长时末态检验，需控制半程无序对的相对密度或后半程互信息下降。[独立分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)排除了只靠高斯后验乘积结构的逆推。
 * [带平行移动的传播](research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)已可逐对站点取范数并对空间求和。下一步检验真实单通量条件响应能否分解为这种有序乘积和可控余项，尤其注意依赖未来外场的系数不满足当前的 Markov 方程。
 * [中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)后，控制式 (18) 双侧中心化矩阵的幂衰减，或证明式 (26) 的逐盒预测系数按倍尺度可求和。保留一般非线性信号。用[固定远端](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)处理稀有外场的重复出现。

@@ -244,3 +244,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 增加[三站随机扫描和两站对偶](research/free-exploration/2026-12-26-boundary/signs/scan_long.py)、[三球块的偶矩法及独立投票](research/free-exploration/2026-12-26-boundary/signs/amplify.py)，见[有理矩阵核对](research/free-exploration/2026-12-26-boundary/signs/scan_long.txt)和[分块输出](research/free-exploration/2026-12-26-boundary/signs/amplify.txt)。
+
+## 2026-12-27　最低强度与接触图
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs --numerical
+```
+
+[单列常数](research/free-exploration/2026-12-26-boundary/signs/column.py)、[符号权枚举](research/free-exploration/2026-12-26-boundary/signs/lift.py)、[数据汇总](research/free-exploration/2026-12-26-boundary/signs/graph_data.py)和[独立核对](research/free-exploration/2026-12-26-boundary/signs/graph_check.py)。数值重放需 mpmath 和 C++17。默认只校验压缩前摘要与统计表，不重新生成生产链。[全批次命令](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)含原采样器对照，原核及更新顺序均保留。

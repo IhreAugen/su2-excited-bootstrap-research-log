@@ -1,0 +1,9 @@
+pivot 6 floor ppm 13960389
+pivot 5 floor ppm 10674475
+pivot 4 floor ppm 7836274
+pivot 3 floor ppm 5450553
+pivot 2 floor ppm 3477129
+pivot 1 floor ppm 1810625
+pivot 0 floor ppm 1819
+renewal test upper ppm 103557
+total exponent 1509/500

@@ -1,0 +1,2 @@
+1024 cells; mean inner and full sizes 10244/4777 258564/119425
+1024 cells; mean inner and full sizes 63201/23885 12861/4777

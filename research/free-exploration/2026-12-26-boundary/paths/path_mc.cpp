@@ -17,6 +17,9 @@ struct Rate {
 #include "slice_observer.hpp"
 
 class Sampler {
+    // Optional conditional path experiments. Ordinary sweep and CLI unchanged.
+    friend class ConditionalCopies;
+    friend class ContactObserver;
     Rng rng;
     int grid, ne, np;
     double dt,T,r;
@@ -176,7 +179,8 @@ class Sampler {
         }else rotate.accepted++;
     }
 public:
-    Sampler(uint64_t seed,double coupling,int steps,double step,bool warm,int mode):
+    Sampler(uint64_t seed,double coupling,int steps,double step,bool warm,int mode,
+            bool observe_corners=true):
             rng(seed),grid(steps),dt(step),T(grid*dt),r(coupling),ends(mode<0?0:mode){
         int n_space,n_time;
         check(grid>=8 && grid%8==0 && dt>0 && dt<=0.5 && r>=0,"parameters");
@@ -203,7 +207,7 @@ public:
         for(auto& l:temporal){std::cin>>l.index>>l.layer>>l.channel; --l.index;}
         check(bool(std::cin),"truncated shape");
         check(mode>=-1 && mode<=3,"end mode");
-        if(mode>=0&&mode!=3)corners.initialize(grid,dt,!ends);
+        if(observe_corners&&mode>=0&&mode!=3)corners.initialize(grid,dt,!ends);
         paths.resize(ne); anchor.resize(ne);
         for(int i=0;i<ne;i++){
             bool pinned=ends==3&&slice.sign[i];

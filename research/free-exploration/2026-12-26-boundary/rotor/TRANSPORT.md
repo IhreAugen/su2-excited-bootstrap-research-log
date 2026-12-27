@@ -6,7 +6,7 @@
 
 取原均匀三维周期格 $`L\ge6`$，$`r=1`$，$`G=-\sum_e\Delta_e/4-\sum_p W_p`$，$`W_p=\operatorname{Tr}(U_p)/2`$。真空为 $`\Omega`$，$`\mu=\Omega^2dU`$，正生成元 $`D=\Omega^{-1}(G-E_0)\Omega`$。横向二维周期格有 $`n=L^2`$ 个点。一层法向边记为 $`X_i\in S^3`$。对横向无向键 $`a=ij`$ 选择定向，相应磁面半迹为 $`X_i\cdot R_a X_j`$。$`R_a`$ 把一条法向边用两侧切向链路平移到另一条，形式为 $`x\mapsto UxV^{-1}`$。反向取逆。
 
-先看四维实向量。令 $`M_{ij}=R_a`$，$`M_{ji}=R_a^*`$，其余块为零。考虑
+以下取 $`\gamma\ge0`$。先看四维实向量。令 $`M_{ij}=R_a`$，$`M_{ji}=R_a^*`$，其余块为零。考虑
 
 ```math
  N=4I-M,\qquad

@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　公共端点与内部连通分开测量
+
+[开时间链](../research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)共 160128 行正式明细。$`L=10,T=8,b=1`$、硬标记时，$`H=1`$ 去掉公共端点后全相连 169/1344，接回后 1288/1344。$`H=4`$ 分别为 1227/1344 和 1228/1344。各层、各窗共享外层样本。另有[正向单线的证明](../research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)在真实双向真空中给出端点界。
+
 ## 2026-12-27　单通量与静态费用的线性比较
 
 取 $`N=\lfloor L/2\rfloor`$，$`\kappa=4e^{64/3}/3`$，$`\gamma`$ 为[有界奇函数费用](../research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (4) 的真实平均，得 $`\lambda\ge\gamma/(\delta^{-1/2}+\sqrt{\kappa N/L})^2`$。无需先估计长时标签。辅助反例中，$`L\operatorname{gap}(\mathscr L)`$ 趋于无穷而两种重抽在 $`L`$ 时的共同符号方差都可低至 $`C\exp(-cL^{7/4}/\log L)`$。

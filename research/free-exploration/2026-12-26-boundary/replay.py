@@ -56,11 +56,12 @@ CHECKS = {
     'reveal': 'check chain masks screen entropy',
     'heat': 'stars costs bridge full comparison',
     'patch': 'fold budget',
-    'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan scan_long amplify',
+    'signs': 'plane plane_check slab slab_check endpoint label label_check extrapolate scan scan_long amplify column lift graph_data',
     'rotor': 'supports independent times volume transport transport_check moving_walk',
     'paths': '',
 }
 NUMERICAL = [
+    ('signs', 'graph_check', 'graph_check'),
     ('heat', 'crosscheck', 'crosscheck'),
     ('rotor', 'angular', 'angular'),
     ('gauge', 'independent', 'independent'),

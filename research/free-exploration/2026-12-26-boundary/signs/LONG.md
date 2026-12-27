@@ -104,25 +104,25 @@ $`0\le\Gamma_N\le1`$。向量空间可固定为 $`\ell^2`$。先截到有限维�
 
 还可将 (5) 加强为对 $`\gamma`$ 线性的下界。为避免在截断点附近只得到平方根误差，令 $`c=\mu(|f|)`$，取 $`t\gt 1`$，将 $`tc f`$ 截到 $`[-1,1]`$。对 $`x\ge0`$ 有
 
-$
+```math
 (1-t^2 x^2)_+\le \frac{t^2}{t^2-1}(1-x)^2.
-$
+```
 
 在 $`tx\le1`$ 时清分母之差是 $`(1-t^2x)^2`$。代入 $`x=c|f|`$，利用 $`\mu(1-c|f|)^2=1-c^2`$，而动能至多放大 $`t^2`$ 倍，得到
 
-$
+```math
 \gamma\le \left(\frac{t^2}{(t^2-1)\delta}
                    +\frac{\kappa N t^2}{L}\right)\lambda .
-$
+```
 
 取 $`t^2-1=\sqrt{L/(\delta\kappa N)}`$ 给出
 
-$
+```math
 \boxed{\displaystyle
  \lambda\ge\frac{\gamma}
  {(\delta^{-1/2}+\sqrt{\kappa N/L})^2}.}
 \tag{5a}
-$
+```
 
 因此在已有中性隙下界时，只需对 (4) 的截断奇函数费用给出正下界。仅用后验判错的反向推断可能太强，见[独立分块反例](AMPLIFY.md)。
 

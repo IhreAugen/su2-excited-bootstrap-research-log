@@ -163,3 +163,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　检验共同符号的信息来源
 
 复核[长时标签](research/free-exploration/2026-12-26-boundary/signs/LONG.md)，明确互信息增长针对半程，补充分格的连续版本和固定中心窗外历史的选路界。用放大后截断的物理试探把静态费用的平方损失去掉。构造[固定强度的三球分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)，说明长时判别饱和未必给出单一慢函数。
+
+## 2026-12-27　最低接触强度和单份图计算
+
+由[接触测量](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)分开统计内部连通与端点影响。十条正式链和两个测试批次全部留存。核对暂停前缀、独立热核、原接口的七组输出和有限符号表。另以三次指定接触取得任意初值的密度下界，结合重置后的[命中更新式](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)证明对数窗障碍。
