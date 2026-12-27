@@ -4,6 +4,12 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　一个整层符号的恢复率
+
+[判据、重抽及异常方向](../research/free-exploration/2026-12-26-boundary/signs/MODES.md)给出能量比较。预定方向的规范平均有反向限制，冻结场邻域上四个实方向即使经过平均每站 $`L`$ 次重抽仍保留对数级积分响应。邻域概率可随体积下降。
+
+[单面反演](../research/free-exploration/2026-12-26-boundary/signs/LABEL.md)与[奇球谐外推](../research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)证明独立钟在 $`\tau\le a\log(L^2)`$、$`a\lt1/3`$ 时的判别饱和，后者覆盖任意连续外部。该结论不覆盖 $`\tau\asymp L`$ 或遍历每一站的确定顺序。获得单通量一致正隙仍缺正向估计。
+
 ## 2026-12-27　有向高斯观测和细网格的障碍
 
 [正配方](../research/free-exploration/2026-12-26-boundary/signs/THIN.md)、[割重失效](../research/free-exploration/2026-12-26-boundary/signs/SLAB.md)、[任意单时刻信号的方差损失](../research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)与[全观测的窗端误差](../research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)均有解析证明。细网格障碍在给定当前构型后成立，覆盖两种真空权重。适用对象是未先合并因子的逐表常数删减与原振幅割重。

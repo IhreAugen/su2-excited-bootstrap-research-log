@@ -1,0 +1,7 @@
+twice pole 1 -1 1 -1 monomials 1 4 6 20 35 40 80 120 149 220 270 348 455 560 660 816
+twice pole 2 0 0 0 monomials 1 1 4 4 10 10 20 20 35 35 56 56 84 84 120 120
+Gaussian means compared 96
+partial slot estimates 10098
+a 0 rho 3/4 b 1/16 update margin 1/8 test margin 1/8
+a 1/4 rho 1/8 b 5/32 update margin 1/16 test margin 1/16
+a 33/100 rho 1/200 b 133/800 update margin 1/400 test margin 1/400

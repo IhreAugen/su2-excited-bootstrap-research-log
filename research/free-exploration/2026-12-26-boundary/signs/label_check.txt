@@ -1,0 +1,8 @@
+slots 1 polarised traces 8 8 50
+slots 2 polarised traces -12 12 225
+slots 3 polarised traces -256/3 -64/3 0
+slots 4 polarised traces 120 160/3 -3125
+slots 5 polarised traces -576/5 -2368/5 0
+slots 6 polarised traces -1792/5 896/3 0
+slots 7 polarised traces 14336/15 2048/15 0
+quaternion cells 36

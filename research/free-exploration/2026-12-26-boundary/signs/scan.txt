@@ -1,0 +1,15 @@
+c 0 steps 1 ratio and gain floor x 1e6 2000000 44091
+c 0 steps 2 ratio and gain floor x 1e6 2000000 155202
+c 0 steps 4 ratio and gain floor x 1e6 1000000 155202
+c 0 steps 16 ratio and gain floor x 1e6 250000 155202
+c 0 steps 64 ratio and gain floor x 1e6 62500 155202
+c 4/5 steps 1 ratio and gain floor x 1e6 2000000 15232
+c 4/5 steps 2 ratio and gain floor x 1e6 2800000 117632
+c 4/5 steps 4 ratio and gain floor x 1e6 2696000 225111
+c 4/5 steps 16 ratio and gain floor x 1e6 1210417 299324
+c 4/5 steps 64 ratio and gain floor x 1e6 312499 299676
+c 9999/10000 steps 1 ratio and gain floor x 1e6 2000000 8
+c 9999/10000 steps 2 ratio and gain floor x 1e6 2999900 76
+c 9999/10000 steps 4 ratio and gain floor x 1e6 3499550 212
+c 9999/10000 steps 16 ratio and gain floor x 1e6 3872188 1027
+c 9999/10000 steps 64 ratio and gain floor x 1e6 3956372 4268

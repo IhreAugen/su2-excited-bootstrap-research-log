@@ -212,3 +212,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 本次增加[相邻权表和时间常数](research/free-exploration/2026-12-26-boundary/signs/slab.py)、[小方格的路径及割](research/free-exploration/2026-12-26-boundary/signs/slab_check.py)、[全观测的热核与分位数](research/free-exploration/2026-12-26-boundary/signs/endpoint.py)。分别比对[有理结果](research/free-exploration/2026-12-26-boundary/signs/slab.txt)、[有限枚举](research/free-exploration/2026-12-26-boundary/signs/slab_check.txt)和[核的区间](research/free-exploration/2026-12-26-boundary/signs/endpoint.txt)。含原有两项共五项。连续高斯后验的真实矩尾并未由这些检查算出。
+
+## 2026-12-27　二元取向检验
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+在该组五项基础上新增[实球谐](research/free-exploration/2026-12-26-boundary/signs/label.py)、[张量槽极化](research/free-exploration/2026-12-26-boundary/signs/label_check.py)、[极分解与外推](research/free-exploration/2026-12-26-boundary/signs/extrapolate.py)、[顺序重抽](research/free-exploration/2026-12-26-boundary/signs/scan.py)。记录为[实坐标](research/free-exploration/2026-12-26-boundary/signs/label.txt)、[矩阵](research/free-exploration/2026-12-26-boundary/signs/label_check.txt)、[外推系数](research/free-exploration/2026-12-26-boundary/signs/extrapolate.txt)和[两站枚举](research/free-exploration/2026-12-26-boundary/signs/scan.txt)。程序只核验有限代数和反例，未用取样估计替代任意体积证明。

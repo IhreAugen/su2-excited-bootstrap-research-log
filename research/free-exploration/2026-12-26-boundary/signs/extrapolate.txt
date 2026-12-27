@@ -1,0 +1,8 @@
+polar singular values 1 1 1 1 trace 4
+polar singular values 0 0 0 0 trace 8
+polar singular values 1 1/2 0 1 trace 16/3
+polar singular values 1/2 0 1/2 0 trace 20/3
+first, last degrees 5 7 cancelled 1 weight l1 6 next -35/2
+first, last degrees 11 15 cancelled 2 weight l1 167/2 next 715/2
+first, last degrees 17 25 cancelled 4 weight l1 62483/8 next 260015/8
+first, last degrees 31 45 cancelled 7 weight l1 172059649/8 next -13012606035/128

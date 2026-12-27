@@ -147,3 +147,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　从正权表转向有符号的坐标响应
 
 核验并接入独立推导的[接触稀释](research/free-exploration/2026-12-26-boundary/signs/THIN.md)和[逐渐观测](research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)。前者给出短窗横向界。随后从相邻表的七份高斯增量算出联合响应，在原周期格分色并在开方格做穿越，证明[充分细网格的割重障碍](research/free-exploration/2026-12-26-boundary/signs/SLAB.md)。逐项小概率估计起初只覆盖 $`2^{-40}`$，保留共用噪声的交叉项后放宽到 $`1/128`$。另用[单站桥的交叉比](research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)对全强度给出显式窗端误差，推得只需边缘矩的判据。大分量不说明物理隙趋零。
+
+## 2026-12-27　异常方向和对数时间下的取向辨认
+
+接入[局部重抽与二元检验](research/free-exploration/2026-12-26-boundary/signs/MODES.md)，补强冻结层的三方向转动估计以及边缘矩的反向比较。从任意外部的 $`\log\log n`$ 范围出发，先用真实两侧面元的不匹配作[高阶球谐反演](research/free-exploration/2026-12-26-boundary/signs/LABEL.md)，再用极分解与[奇数次数外推](research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)推到所有连续外部的 $`a\log n`$ 范围。记录首次矩阵检查中对权块实性的错误假设和修法。两点枚举表明只靠投影结构无法改小顺序重抽比较中的常数 4。
