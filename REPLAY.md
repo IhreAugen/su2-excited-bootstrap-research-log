@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+# 周期表的存档检查与面积率。完整计算在 rebuild.py 后加 --full --sanitize
+python3 -BOS "$D/2026-12-28-periodic/periods/rebuild.py" "$(mktemp -d)"
+python3 -BOS "$D/2026-12-28-periodic/periods/rate.py"
 # 混合网的全部有理数、单链路列和角圈反例
 python3 -BOS "$D/2026-12-28-periodic/networks/replay.py"
 # 四向热迹、高自旋截断、绕行首项。第二条还会独立重算边长 5、6 的波函数

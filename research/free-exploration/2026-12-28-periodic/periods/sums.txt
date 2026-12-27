@@ -1,0 +1,10 @@
+leading belt coefficients match at L=3..7
+first odd sheet matches at L=3, two-contact ring plus sheet matches at L=2
+Finite Taylor polynomials only. No estimate of the r=1 error.
+L  order  r=1 polynomial  scaled by 16*3*L^3*6  second_even/(L*first)
+2 10 7.371830695831e-04 1.698469792319e+00 --
+3 14 3.796020636865e-07 2.951785647226e-03 -0.0428558488
+4 14 3.214070224808e-10 5.924174238365e-06 -0.0433080710
+5 14 1.394465292803e-12 5.020075054090e-08 -0.0433677694
+6 14 5.101048989064e-15 3.173260555117e-10 -0.0433548889
+7 14 3.414485772383e-17 3.372965625391e-12 --

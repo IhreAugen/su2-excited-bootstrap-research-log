@@ -243,3 +243,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [截断误差](research/free-exploration/2026-12-28-periodic/THERMAL.md)将试验比值限制在有限电表示内。先分别检查单边热迹和整个低能投影，再用外荷下界识别一定体积内的运动学压缩真空。$`L=T=6`$ 时保留至自旋 3 的预算不足，至 $`7/2`$ 通过误差检验，未将误差检验当作热迹比值通过。
 
 [回到跨界关联](research/free-exploration/2026-12-28-periodic/networks/README.md)。从原块树和双插入网两条独立估计出发，把两类接触及重复出现的回路作同一递推。补计边长 6 的直方管，纠正交长卷积的系数次序并用另一种积分逐项核对。原有立方体和单网的结果保留。
+
+[小周期绕行与反号穿线](research/free-exploration/2026-12-28-periodic/periods/README.md)。独立几何复查 366036 个平移类，按奇数总阶修正实坐标算法的左右分割，两套有限能量输出完全相同。单层平面定为一个连续高度积分，证明面积率存在并给出有理区间。
