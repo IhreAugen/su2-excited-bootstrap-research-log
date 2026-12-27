@@ -195,3 +195,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　局部逆核与球面约束
 
 [按好区域的长度加权](research/free-exploration/2026-12-26-boundary/signs/GREEN.md)证明固定端点下的局部响应衰减。[改变快速周期的符号比例](research/free-exploration/2026-12-26-boundary/signs/MASS.md)后，给出了逐历史比较失败的显式构造。
+
+## 2026-12-27　反向热浴与第十四条生产链
+
+[降低高电谱动能和双重交换子](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md)给出全格反向比较，另附非局域检验例。[锚点加密](research/free-exploration/2026-12-26-boundary/replica/data/mesh/raw.sha256)增加 9216 行，累计 136704 行。

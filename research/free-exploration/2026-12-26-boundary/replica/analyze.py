@@ -13,7 +13,7 @@ sys.path.insert(0, str(HERE.parent/'paths'))
 from store_batches import verify
 
 BASE = ('free6','6a','8a','10a','10b','12a','12b','16a','16b','deep6')
-GROUPS = {'base': BASE, 'restart': ('6b',), 'controls': ('long6','fixed6',)}
+GROUPS = {'base': BASE, 'restart': ('6b',), 'controls': ('long6','fixed6',), 'mesh': ('fine6',)}
 
 
 def require(test, *label):

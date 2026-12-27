@@ -1,0 +1,3 @@
+double commutator columns 250 form identities 10
+Haar and angular moments k>=3 344
+squared amplitudes and odd test norms checked 5

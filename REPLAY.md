@@ -308,3 +308,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [有限检查](research/free-exploration/2026-12-26-boundary/signs/green.py)覆盖路径数、时空方格的线性插值、加权双线性恒等式和四元数乘法表。
+
+## 2026-12-27　高电谱和锚点加密
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs replica --numerical
+```
+
+[反向比较的有限核对](research/free-exploration/2026-12-26-boundary/signs/reverse.py)检验字符乘法、双重交换子和奇频角矩。[双副本汇总](research/free-exploration/2026-12-26-boundary/replica/analyze.py)增加 `fine6`。
