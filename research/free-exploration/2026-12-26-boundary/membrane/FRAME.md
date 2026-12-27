@@ -147,7 +147,7 @@ A n+\pi(\eta v-B_*/v)+B_*T/n .
 
 ```math
 \boxed{\displaystyle
-\lambda\ \ge\
+\lambda\ge
 \frac{233\lfloor L/5\rfloor}{600\pi\log(1+L^2)}
  \exp(-3.17145 L^2) .}
 \tag{6}
