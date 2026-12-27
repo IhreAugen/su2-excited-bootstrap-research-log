@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [全物理隙](research/free-exploration/2026-12-26-boundary/heat/FULL.md)在 $`r=1`$ 的有限体积下界改成 $`2.012m_L e^{4.024m_L}\ge e^{-1.605L^3}`$。适用于任意 $`r\gt0`$ 的系数可取 $`11.42\sqrt r`$，前因子见表。推广到中性扇区依靠正负部各自归一。下一步检查哪些共用末态可以避免清空整个区域的磁能。
 * [时变热桥](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)解决了静态层估计不能用于真实历史的问题。现在能对任意端权、任意连续时变外场给出[传播比较](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)。还需量化典型外场的收益，尤其是能否避免热平均清空整层磁能。
 * [辅助热平均](research/free-exploration/2026-12-26-boundary/heat/README.md)把原格单通量下界的面积系数降到 1.33260，大格可用 1.31455。热平均清空了整层跨面磁能。下一步同时检验真实时变外场下的奇收缩和保留磁能的局部扰动。
 * [逐条揭示](research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)已给出任意非线性信号的方差损失。新发现的[真实坏块反例](research/free-exploration/2026-12-26-boundary/reveal/RARE.md)表明，固定比例随机隐藏后，最强分量的预测指标会依概率发散。下一步改用局部动能支付小分量，检查仍允许的对数级损失和大块尾部。

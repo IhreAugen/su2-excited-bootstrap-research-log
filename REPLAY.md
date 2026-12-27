@@ -175,3 +175,5 @@ python3 -BOS replay.py --only heat
 [重放说明](research/free-exploration/2026-12-26-boundary/heat/README.md)包括两圈周期边枚举、有理时间界和已重跑的定向星输入。仅 heat 两项实测后台单进程墙钟 1.21 秒、用户 CPU 1.11 秒、峰值驻留 21200896 字节。含星输入可另用 `python3 -BOS replay.py --only membrane`。
 
 [时变双层](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)沿用上面的 heat 入口。加 `--numerical` 可另作对数时间网格积分。两圈几何、静态上界、时变有理上界和浮点核对合计实测后台墙钟 3.81 秒，用户 CPU 3.60 秒，峰值驻留 21381120 字节。
+
+[全格下界](research/free-exploration/2026-12-26-boundary/heat/FULL.md)在 heat 入口新增 `full.py` 和 `comparison.py`。原 `pressure/verify.py` 复跑与记录逐字节一致，墙钟 16.50 秒。单独运行 `comparison.py` 的独立装配与整数验正用时 116.88 秒，用户 CPU 114.14 秒，峰值驻留 269205504 字节。

@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　全物理隙的体积指数
+
+令 $`Y=e^{-D L^3}`$，则 $`m_L\ge Y e^{-2Y}/T_+`$。在 $`r=1`$ 可取 $`(T_+,D)=(2.012,1.605)`$。任意 $`r\gt0`$ 可分别取 $`(1.426,4.78r)`$ 或 $`(1.612/\sqrt r,11.42\sqrt r)`$。见[三行比较](../research/free-exploration/2026-12-26-boundary/heat/FULL.md)和[有理输出](../research/free-exploration/2026-12-26-boundary/heat/full.txt)。
+
 ## 2026-12-27　双层奇通道
 
 在 $`r=1`$ 给定任意连续外场的双向条件律下，$`\rho(t,t+15)\le\tanh(1.125L^2)`$，$`\rho(t,t+24)\le\tanh(1.1215L^2)`$。以[窗口串接](../research/free-exploration/2026-12-26-boundary/heat/SPEED.md)得到 $`m_{100,L}\ge\lfloor L/2\rfloor e^{-2.243L^2}/12`$，弱于直接使用原格本征函数。

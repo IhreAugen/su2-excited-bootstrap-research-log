@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　全格去真空能量
+
+[正负部比较](../research/free-exploration/2026-12-26-boundary/heat/FULL.md)和[球面混合配方](../research/free-exploration/2026-12-26-boundary/heat/SPHERE.md)有解析证明稿。一般正耦合两行只用基本磁势界。$`r=1`$ 的加强行使用 $`P(29/20)\le0.28704`$。[独立重建](../research/free-exploration/2026-12-26-boundary/heat/comparison.py)重新生成 47740 项及 23716 个 Schur 补条目，并用整数消元核对全部 154 个顺序主子式。结果保留体积指数，不替代强耦合的一致界。
+
 ## 2026-12-27　时变双层
 
 [热桥作用量](../research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)和[微分 Gauss 下的速度](../research/free-exploration/2026-12-26-boundary/heat/SPEED.md)给出时变条件奇收缩。正反向路径律、任意非负端权下磁势的上界和非单态的正交分解有解析证明稿。费用有[单向有理积分](../research/free-exploration/2026-12-26-boundary/heat/bridge.txt)，另有一套[浮点交叉检查](../research/free-exploration/2026-12-26-boundary/heat/crosscheck.txt)。固定窗收缩尚不能给出瞬时 Poincaré 常数的同等改进。

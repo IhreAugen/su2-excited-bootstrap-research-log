@@ -125,3 +125,7 @@
 ### 2026-12-27　时变热桥
 
 静态层隙不能直接移到时变夹层。[条件密度的连续性方程](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)保留热平均时损失的流速平方，再用 Hessian 的迹控制起步。只保留中间顶点时，[逐行耗散系数](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)相应改为 $`16/13`$。15 时间单位的端权比面积系数从 4.6 经过 3.02 降至 2.25。
+
+### 2026-12-27　从单通量到中性激发
+
+对[一般本征函数](research/free-exploration/2026-12-26-boundary/heat/FULL.md)，正负部的范数无需相同。分别热平均到 Haar，耗散同时使用 Hessian 的迹和无迹部分。对 $`r=1`$ 的全物理隙，原体积指数系数 25.2 降至 1.605。对弱耦合，系数随 $`\sqrt r`$ 的比较也保留。独立重建了这次使用的压力矩阵。
