@@ -300,3 +300,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [有理数与小盒检查](research/free-exploration/2026-12-26-boundary/signs/tail.py)包括桥核上界、球帽指数、路径图惯性、周期分盒及外延零边计数。正弦试探的逐边求和是浮点检查。
+
+## 2026-12-27　好盒距离与签名周期
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[有限检查](research/free-exploration/2026-12-26-boundary/signs/green.py)覆盖路径数、时空方格的线性插值、加权双线性恒等式和四元数乘法表。

@@ -1,0 +1,5 @@
+vertex cap 576 log path exponent lower 3907/54
+energy loss upper 1/20 of good mass
+integer square labelings 42
+weighted bilinear tests 400
+diagonal average 19/20 0 0 0 mass before smoothing 109/1250
