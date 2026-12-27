@@ -1,0 +1,7 @@
+2 states, 9 local derivatives checked
+4 states, 9 local derivatives checked
+6 states, 9 local derivatives checked
+10 states, 9 local derivatives checked
+14 states, 9 local derivatives checked
+20 states, 9 local derivatives checked
+volume exponent c1 below 13, free leading factor 4n

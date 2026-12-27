@@ -207,3 +207,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　局部端点重叠和两条对照链
 
 [固定法向端点](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)后，把奇函数的均值损失与层内热浴分开。借助条件方差单调性，放回真实真空时不付额外桥密度因子。[两条对照](research/free-exploration/2026-12-26-boundary/replica/data/depth/raw.sha256)使正式记录累计 147648 行。
+
+## 2026-12-27　真实时间有向传播的两种检验
+
+[初态二元检验](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)将待控量改为真实开链上的累计耗散。[局部块的奇偶核](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)保留内部切向路径的抵消。记录首版人工测试核破坏反号对称的失败，保留为负例。

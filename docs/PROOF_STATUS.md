@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　有向初态的耗散与局部核比较
+
+[真实时间耗散](../research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)将有向初态和反号初态的可辨认性写成一个密度比的梯度积分。开时间有限窗下界只需该量的负指数矩及显式起始代价。[局部核比较](../research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)给出 $`m_{100,L}\ge\lfloor L/3\rfloor\log(1/R_L(T))/T`$。两者均未证明均匀一的体积一致正隙。
+
 ## 2026-12-27　有限局部桥与定向端点
 
 [有向端点比较](../research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)只需一层法向链路与两张切向平面的条件桥，物理动能比较仍用 $`\kappa`$。自由对照中记 $`B=L^2 e^{-3H/2}\asymp\log L`$，则最坏端点的调和重叠为 $`(1+o(1))\sqrt{\pi/(32B)}e^{-8B}`$。相互作用下的同类估计仍缺失。[持续未命中](../research/free-exploration/2026-12-26-boundary/signs/PERSISTENCE.md)的变分比较上界常数降到 $`4/3`$。

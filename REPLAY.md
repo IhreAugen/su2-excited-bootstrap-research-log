@@ -332,3 +332,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [局部桥](research/free-exploration/2026-12-26-boundary/signs/local_bridge.py)检查跨缝面数和奇函数等号。[径向求积](research/free-exploration/2026-12-26-boundary/signs/overlap_check.py)对小规模直接乘积分母与 Fourier 表达式作交叉检查。[生产链](research/free-exploration/2026-12-26-boundary/replica/README.md)增加 `deep10` 与 `free12`。
+
+## 2026-12-27　初态耗散和局部核比
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+[有限状态微分](research/free-exploration/2026-12-26-boundary/signs/dissipation.py)与[核复合](research/free-exploration/2026-12-26-boundary/signs/patch_ratio.py)分别检验密度比导数和带符号传播。

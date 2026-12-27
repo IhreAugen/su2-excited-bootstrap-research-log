@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　时间耗散与固定两端的区别
+
+[自由点](../research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)固定格后以初端信息的耗散率恢复 $`3L/4`$。[两端同时取最坏值](../research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)在 $`T=(4/3)\log(L^2)+s`$ 出现非平凡的核比极限。
+
 ## 2026-12-27　双副本加深与自由桥积分
 
 [双副本](../research/free-exploration/2026-12-26-boundary/replica/README.md)在 $`L=10`$ 从 64 轮加到 128 轮，$`\chi_0`$ 配对差为 $`-0.004918\pm0.006108`$。$`L=12`$ 自由对照四个滞后读数与解析值的最大差异为 1.551 个分块标准误。[另一套独立的自由桥积分](../research/free-exploration/2026-12-26-boundary/signs/overlap_check.txt)检查定向端点检验的临界尺度。
