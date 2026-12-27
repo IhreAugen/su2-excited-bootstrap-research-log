@@ -295,3 +295,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[无截距的动能比较](research/free-exploration/2026-12-28-periodic/slope/README.md)
 
 在短盒中性压缩上重选图列及权重，给出五个端点和插值证明。区分负对角元与有限步搜索失败。短盒十三阶全表又经第三种收缩复算，3032 行均与归档相同，两种原始实现各通过 38 行地址及未定义行为检查。
+
+### 2026-12-28　[按整组链路自旋估计，体积一致隙越过 0.5](research/free-exploration/2026-12-28-periodic/half/README.md)
+
+新增[方格块范数和高区估计](research/free-exploration/2026-12-28-periodic/recouple/README.md)。两组程序独立计算角点、自由计数、正权重不等式、两盒多项式及传播费用。利用新的算子下界，沿用五阶和六阶试探空间，在 $`r\le1/2`$ 得 $`6/335`$，在 $`r\le0.505`$ 得 $`27/14600`$。同时保留两行预算不足的参数。

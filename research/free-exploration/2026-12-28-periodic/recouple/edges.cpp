@@ -1,0 +1,280 @@
+// Scalar comparison graph for a 2 x 3 x 3 torus. Each vertex is a full
+// Peter-Weyl label, including all its vertex intertwiners. Edges are not sites.
+#include <algorithm>
+#include <array>
+#include <cstdint>
+#include <cstdlib>
+#include <fstream>
+#include <iostream>
+#include <map>
+#include <set>
+#include <stdexcept>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+namespace {
+using V=std::array<int,3>;
+using Occupation=std::array<int,54>;
+using Word=std::string; // sorted edge multiset. Labels 0,...,53
+using i128=__int128_t;
+using Int=std::int64_t;
+constexpr Int scale=1000000000;
+
+void require(bool ok,const char *what){if(!ok)throw std::runtime_error(what);}
+int site(V x){return ((x[0]+10)%2*3+(x[1]+12)%3)*3+(x[2]+12)%3;}
+V xyz(int i){return {i/9,i/3%3,i%3};}
+V step(V x,int d){++x[d];return xyz(site(x));}
+int edge(V x,int d){return site(x)*3+d;}
+int casimir(int a){return a*(a+2);}
+int energy(const Word& x){
+    int q=0,n=0,prev=-1;
+    for(int i:x){
+        if(i!=prev)n=0;
+        q+=3+2*n++;
+        prev=i;
+    }
+    return q;
+}
+struct Face {std::array<int,4> path,sites;};
+struct Torus {
+    std::array<std::vector<std::pair<int,int>>,18> incidence;
+    std::vector<Face> squares;
+    Occupation parity{};
+    std::vector<Occupation> maps;
+    // For each edge, keep just the symmetries mapping it to the least
+    // possible label of its type (0 short, 1 long).
+    std::array<std::vector<int>,54> origins;
+
+    Torus(){
+        for(int i=0;i<18;++i){
+            V x=xyz(i);
+            for(int a=0;a<3;++a){
+                V y=step(x,a);
+                int e=edge(x,a),j=site(y);
+                incidence[i].push_back({e,j});
+                incidence[j].push_back({e,i});
+                if(!y[a])parity[e]=1<<a;
+                for(int b=a+1;b<3;++b){
+                    V z=step(x,b);
+                    squares.push_back({{e,edge(y,b),edge(z,a),edge(x,b)},
+                                       {i,j,site(step(y,b)),site(z)}});
+                }
+            }
+        }
+        for(int sw=0;sw<2;++sw)
+        for(int mask=0;mask<8;++mask)
+        for(int v=0;v<18;++v){
+            Occupation p{};
+            for(int e=0;e<54;++e){
+                V x=xyz(e/3),y=xyz(v);
+                int b=e%3;
+                if(sw){std::swap(x[1],x[2]);if(b)b=3-b;}
+                for(int a=0;a<3;++a)
+                    y[a]+=(mask>>a&1)?-x[a]-(a==b):x[a];
+                p[e]=edge(y,b);
+                if(p[e]==int(b!=0))origins[e].push_back(int(maps.size()));
+            }
+            require(std::set<int>(p.begin(),p.end()).size()==54,"not a permutation");
+            maps.push_back(p);
+        }
+        require(std::set<Occupation>(maps.begin(),maps.end()).size()==288,"group");
+    }
+
+    std::pair<Word,int> orbit(const Word& w)const{
+        if(w.empty())return {"",1};
+        Occupation n{};
+        for(int q:w)++n[q];
+        // Prefer edges of highest multiplicity. This restricts the choice of an
+        // anchor, not the isometry group relating the inputs.
+        int top=*std::max_element(n.begin(),n.end());
+        bool use_short=false;
+        for(int q:w)if(n[q]==top && q%3==0)use_short=true;
+        Word best,tmp(w.size(),0);
+        int fixed=0,prev=-1;
+        for(int q:w){
+            if(prev==q || n[q]!=top || use_short!=(q%3==0))continue;
+            prev=q;
+            for(int j:origins[q]){
+                for(size_t k=0;k<w.size();++k)tmp[k]=char(maps[j][int(w[k])]);
+                std::sort(tmp.begin(),tmp.end());
+                if(best.empty() || tmp<best){best=tmp;fixed=1;}
+                else if(tmp==best)++fixed;
+            }
+        }
+        require(fixed>0 && 288%fixed==0,"stabilizer");
+        return {best,288/fixed};
+    }
+    int charge(const Word& w)const{
+        int b=0;
+        for(int e:w)b^=parity[e];
+        // The two long directions are equivalent.
+        if(b==4 || b==5)b-=2;
+        return b;
+    }
+};
+
+struct Generate {
+    int limit,maximum;
+    const Torus& g;
+    std::vector<std::set<Word>> single,all;
+    Generate(const Torus& torus,int cut):limit(cut),maximum(cut/3),g(torus),
+        single(maximum+1),all(maximum+1){}
+
+    void walk(int x,Word& w){
+        if(int(w.size())==maximum)return;
+        for(auto [e,y]:g.incidence[x]){
+            if(!w.empty() && w.back()==e)continue;
+            w.push_back(char(e));
+            if(y==0 && w.front()!=e){
+                Word s=w;
+                std::sort(s.begin(),s.end());
+                if(energy(s)<=limit)single[w.size()].insert(s);
+            }
+            walk(y,w);
+            w.pop_back();
+        }
+    }
+    void build(){
+        Word w;
+        walk(0,w);
+        for(int j=2;j<=maximum;++j){
+            for(auto& s:single[j])all[j].insert(g.orbit(s).first);
+            if(j<=maximum/2){
+                single[j].clear();
+                for(auto& z:all[j])for(auto& p:g.maps){
+                    Word v=z;
+                    for(auto& c:v)c=char(p[int(c)]);
+                    std::sort(v.begin(),v.end());
+                    single[j].insert(v);
+                }
+            }
+            for(int a=2;2*a<=j;++a)
+                for(auto& u:all[j-a])for(auto& v:single[a]){
+                    Word s=u+v;
+                    std::sort(s.begin(),s.end());
+                    if(energy(s)<=limit)all[j].insert(g.orbit(s).first);
+                }
+            std::cerr<<"slots "<<j<<" orbits "<<all[j].size()<<std::endl;
+        }
+    }
+};
+
+// Return the largest numerator of the local recoupling norm squared.
+// c is the total spin of the two plaquette legs, in doubled units.
+int corner(const Torus& g,const Occupation& n,int site_id,int i,int j,int s,int t){
+    int v=0,largest=0;
+    for(auto [e,_]:g.incidence[site_id])if(e!=i && e!=j){
+        v+=n[e];largest=std::max(largest,n[e]);
+    }
+    int a=n[i],b=n[j];
+    require((a+b+v)%2==0,"odd vertex");
+    int lo=std::max({std::abs(a-b),std::abs(a+s-b-t),2*largest-v});
+    int hi=std::min({a+b,a+b+s+t,v});
+    if(lo>hi)return 0;
+    // Both endpoints have the required parity. The coefficient of c(c+2)
+    // is -st, so only one of them can maximize the squared norm.
+    int c=s*t>0?lo:hi;
+    int z=2*(a+1+s)*(b+1+t)-s*t*(casimir(c)-casimir(a)-casimir(b));
+    require(z>=0 && (c+v)%2==0,"invalid corner");
+    return z;
+}
+
+Int ceil_root(Int numerator,Int den){
+    require(numerator>0 && den>0 && 4*numerator<=den,"norm range");
+    Int lo=0,hi=scale/2;
+    i128 x=i128(numerator)*scale*scale;
+    while(hi-lo>1){
+        Int pivot=(hi+lo)/2;
+        if(i128(pivot)*pivot*den>=x)hi=pivot;else lo=pivot;
+    }
+    return hi;
+}
+
+struct Graph {
+    const Torus& g;
+    std::vector<Word> states;
+    std::vector<int> mult;
+    std::unordered_map<Word,int> number;
+    int low=0;
+    std::map<std::pair<int,int>,Int> bonds;
+    explicit Graph(const Torus& torus):g(torus){}
+
+    int add(const Word& z,int size){
+        auto [it,inserted]=number.try_emplace(z,int(states.size()));
+        if(inserted){states.push_back(z);mult.push_back(size);}
+        require(mult[it->second]==size,"orbit size");
+        return it->second;
+    }
+    void row(int id){
+        // The orbit list may grow, so preserve independent label storage.
+        Word w=states[id];
+        Occupation n{};
+        for(int e:w)++n[e];
+        for(auto& f:g.squares){
+            int live=0;
+            for(int i=0;i<4;++i)if(n[f.path[i]])live|=1<<i;
+            for(int mask=live;mask>=0;mask=mask?((mask-1)&live):-1){
+                std::array<int,4> s{};
+                for(int i=0;i<4;++i)s[i]=(mask>>i&1)?-1:1;
+                Int num=1,den=1024;
+                for(int i=0;i<4 && num;++i){
+                    int j=(i+3)%4,e=f.path[i];
+                    num*=corner(g,n,f.sites[i],e,f.path[j],s[i],s[j]);
+                    den*=(n[e]+1)*(n[e]+1+s[i]);
+                }
+                if(!num)continue;
+                Occupation after=n;
+                for(int i=0;i<4;++i)after[f.path[i]]+=s[i];
+                Word x;
+                for(int i=0;i<54;++i)x.append(after[i],char(i));
+                if(x.empty())continue; // orthogonal to the constants
+                auto [z,size]=g.orbit(x);
+                int j=add(z,size);
+                require(g.charge(w)==g.charge(z),"charge");
+                bonds[{id,j}]+=ceil_root(num,den);
+            }
+        }
+    }
+    void build(const Generate& gen){
+        for(auto& list:gen.all)for(auto& w:list){
+            auto [z,count]=g.orbit(w);
+            require(z==w,"canonical");
+            add(w,count);
+        }
+        low=int(states.size());
+        for(int i=0;i<low;++i)row(i);
+        for(const auto& [pair,v]:bonds){
+            auto [i,j]=pair;
+            if(j<low)require(v*mult[i]==bonds.at({j,i})*mult[j],"reverse");
+            require(v*mult[i]%mult[j]==0,"reverse denominator");
+        }
+    }
+    void write(std::ostream& out)const{
+        out<<low<<" "<<states.size()<<" "<<bonds.size()<<" "<<scale<<"\n";
+        for(int i=0;i<int(states.size());++i){
+            const auto& w=states[i];
+            out<<i<<" "<<mult[i]<<" "<<g.charge(w)<<" "<<energy(w)<<" "<<w.size();
+            for(int c:w)out<<" "<<c;
+            out<<"\n";
+        }
+        for(auto& [pair,z]:bonds)out<<pair.first<<" "<<pair.second<<" "<<z<<"\n";
+        require(bool(out),"output");
+    }
+};
+}
+int main(int argc,char** argv)try{
+    require(argc==2,"cut in quarter units");
+    int cut=std::stoi(argv[1]);
+    require(cut>=6 && cut<=36,"limit");
+    Torus g;
+    Generate rows(g,cut);
+    rows.build();
+    Graph bound(g);
+    bound.build(rows);
+    bound.write(std::cout);
+    return 0;
+}catch(const std::exception& e){
+    std::cerr<<e.what()<<"\n";
+    return 2;
+}

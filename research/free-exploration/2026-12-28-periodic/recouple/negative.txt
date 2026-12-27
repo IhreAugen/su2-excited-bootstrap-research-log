@@ -1,0 +1,6 @@
+rejected unit weights ('low', (Fraction(9, 20), 'first', Fraction(109, 100)), 0, -207107117779526816)
+rejected missing weight ('weights', (Fraction(9, 20), 'first', Fraction(109, 100)))
+rejected zero ('weights', (Fraction(9, 20), 'first', Fraction(109, 100)))
+rejected excess slope ('unseen labels', Fraction(16, 25), 'slope')
+rejected short time ('series radius',)
+rejected unit weights, Schur ('negative', Fraction(9, 20), 'first', 0)

@@ -8,12 +8,12 @@
 
 这里研究固定格距、连续时间的三维周期立方格。每条边保留完整 SU(2) 电表示，顶点满足无外荷 Gauss 约束。取 $`G_L=H_L/\kappa=\sum_e C_e-r\sum_p \tfrac12\operatorname{Tr}U_p`$，用 $`m_L`$ 表示 $`G_L`$ 的第一物理激发能与真空能之差。目标是让下界在 $`L\to\infty`$ 时仍严格为正。
 
-**当前结论**　[五阶短盒试探态给出的体积一致下界](research/free-exploration/2026-12-28-periodic/fifth/README.md)，其中最宽区间是
+**当前结论**　[自旋分块和两盒比较给出的体积一致下界](research/free-exploration/2026-12-28-periodic/half/README.md)，其中最宽区间是
 ```math
-0\le r\le 0.4735,\qquad L\ge3
-\quad\Longrightarrow\quad m_L\ge9/8000.
+0\le r\le 0.505,\qquad L\ge3
+\quad\Longrightarrow\quad m_L\ge27/14600.
 ```
-同一证明在 $`r\le0.47`$ 给出 $`1/115`$，在 $`r\le0.406`$ 给出 $`3/20`$，在 $`r\le0.35`$ 给出 $`19/80`$。[两立方盒的十六行证书](research/free-exploration/2026-12-28-periodic/boost/README.md)在 $`r\le1/3`$ 给出 $`0.11`$，在 $`r\le2/9`$ 给出 $`0.625`$。证明用完整的物理热迹覆盖全部中心通量。两个小盒中只需低次试探态的内积和剩余空间的算子下界。在重合区间，[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)在 $`L\ge6`$ 给出 $`0\le r\le 2/9`$ 时 $`m_L\ge0.360`$，在 $`0\le r\le0.22309`$ 仍有 $`m_L\ge0.159`$。此前的[独立复算](research/2026-12-27-independent.md)保留作对照。**均匀 $`r=1`$ 的体积一致正隙仍未证明。** [周期热迹判据](research/2026-12-28-periodic.md)明确了一个足够的有限盒比值。连续极限另需控制格距、耦合和能量单位。
+同一证明在 $`r\le1/2`$ 给出 $`6/335`$，在 $`r\le0.4735`$ 给出 $`13/228`$。[此前的五阶试探态](research/free-exploration/2026-12-28-periodic/fifth/README.md)在 $`r\le0.406`$ 给出 $`3/20`$，在 $`r\le0.35`$ 给出 $`19/80`$。[两立方盒的十六行证书](research/free-exploration/2026-12-28-periodic/boost/README.md)在 $`r\le1/3`$ 给出 $`0.11`$，在 $`r\le2/9`$ 给出 $`0.625`$。证明用完整的物理热迹覆盖全部中心通量。两个小盒中只需低次试探态的内积和剩余空间的算子下界。在重合区间，[第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)在 $`L\ge6`$ 给出 $`0\le r\le 2/9`$ 时 $`m_L\ge0.360`$，在 $`0\le r\le0.22309`$ 仍有 $`m_L\ge0.159`$。此前的[独立复算](research/2026-12-27-independent.md)保留作对照。**均匀 $`r=1`$ 的体积一致正隙仍未证明。** [周期热迹判据](research/2026-12-28-periodic.md)明确了一个足够的有限盒比值。连续极限另需控制格距、耦合和能量单位。
 
 原格 $`r=1`$ 的[自旋截断误差](research/free-exploration/2026-12-28-periodic/THERMAL.md)已可定量控制。例如每边取 $`j\le7/2`$，若两个有限物理热迹之比 $`Z_{12}^{[8]}(12)/Z_6^{[8]}(6)^{16}`$ 达到 $`49/50`$ 即足够。还需计算这个比值。
 

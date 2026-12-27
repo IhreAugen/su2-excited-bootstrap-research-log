@@ -1,0 +1,2 @@
+lambda 9/10 q 9743/100000 high 234229/50000 pairings 47740
+positive exact minors 154 scaled determinant bits 6865

@@ -1,0 +1,3 @@
+253/500 15 cost ceil x1e12 8380925185 exceeds 1629/200000
+507/1000 151/10 cost ceil x1e12 8704021928 exceeds 1629/200000
+rejected reduced loss and reduced bias at 1/2

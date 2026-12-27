@@ -1,0 +1,11 @@
+PASS dominance
+PASS heat
+PASS negative
+PASS channels
+PASS schur
+PASS local
+PASS count -O3
+PASS edges -O3
+PASS count -O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all
+PASS edges -O1 -g -fsanitize=address,undefined -fno-sanitize-recover=all
+All new proposals passed dominance. Same bytes as archive: True
