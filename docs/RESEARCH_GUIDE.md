@@ -47,8 +47,7 @@ a_0+a_1=\min_{0\preceq\gamma\preceq I,\ \operatorname{Tr}\gamma=2}
 
 ```math
 \begin{aligned}
-B_L&=s_L-2U_L\le m_L,\\
-m_L-B_L&=(E_{0,L}+E_{1,L}-s_L)+2(U_L-E_{0,L}).
+B_L&=s_L-2U_L\le m_L,\\ m_L-B_L&=(E_{0,L}+E_{1,L}-s_L)+2(U_L-E_{0,L}).
 \end{aligned}
 ```
 
