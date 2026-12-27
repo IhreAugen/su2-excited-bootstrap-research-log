@@ -1,0 +1,98 @@
+Independent coefficient reconstruction and controls, 2026-12-27
+Input revision c88e0b57ffed718763ff2aee206e26662e1de747
+macOS 26.4 arm64, Python 3.13.8, standard library
+Each runner processes one problem at a time. Some independent runs overlapped.
+Measured by /usr/bin/time -l, seconds and peak resident bytes
+independent solve --direct 6
+  83.65 real        83.02 user         0.49 sys
+  137822208  maximum resident set size
+uncompressed control
+  62.67 real        62.14 user         0.37 sys
+  150945792  maximum resident set size
+one-to-one archived spin comparison
+  261.94 real       258.40 user         1.66 sys
+  332939264  maximum resident set size
+python3 -BS replay.py
+  5.95 real         5.78 user         0.10 sys
+  95911936  maximum resident set size
+python3 -BOS replay.py --full
+  405.26 real       401.76 user         1.74 sys
+  339279872  maximum resident set size
+
+Output of full replay
+running generate
+running solve
+jobs.jsonl 86e7f0c3bc5f3202ed48f75a34876d92cd76d43fcd74e648b6e29553e7f9d35a
+waves.jsonl ed2ee7b868a33a4ed5ebe06fe0fd2e976fc47001d6f61a2ebe5112badce71e39
+running selftest
+quaternion words 10 projection evaluations 42
+even and odd scalar moments 0..13, one face, disconnected log, upper roots OK
+running geometry
+rooted torus counts 6 [1, 12, 158, 2148, 29685, 414780]
+rooted torus counts 7 [1, 12, 158, 2148, 29685, 414790]
+L 6 a 3 cuts [0, 3] max hidden 36 claimed bound 36
+L 7 a 3 cuts [0, 2, 4] max hidden 36 claimed bound 36
+L 8 a 4 cuts [0, 4] max hidden 108 claimed bound 108
+L 11 a 4 cuts [0, 3, 7] max hidden 108 claimed bound 108
+L 17 a 5 cuts [0, 4, 8, 12] max hidden 240 claimed bound 240
+L 7 a 7/2 cuts [0, 3] max hidden 108 claimed bound 525/8
+running windows
+binary z 1/4 noise correlation 0 gamma 1/4 a 0 rho 0
+binary z 1/4 noise correlation 2/3 gamma 5/32 a 1/9 rho 1/144
+binary z 1/4 noise correlation 1 gamma 0 a 1/4 rho 1/64
+binary z 16/25 noise correlation 0 gamma 16/25 a 0 rho 0
+binary z 16/25 noise correlation 2/3 gamma 80/161 a 64/225 rho 16384/140625
+binary z 16/25 noise correlation 1 gamma 0 a 16/25 rho 4096/15625
+original b=1 steps 206970558597722983247429674752650507996024329670570 R (display) 8.3594742891e+22
+all visible oscillation 3/16 q 1/8 contraction 19/32 limsup 64/13
+all visible steps 44 reads per link 43 R 11/32
+alphabet > 10^13, positive words > 10^362232
+one snapshot K 1630 alphabet 34645976000 variance coefficient 32/664225
+snapshot log10 word count (display) 6829.6950
+running budget
+A 1 ledger 4/3 decimal display only 1.33333333333 coarse 4/3
+A 2 ledger 161/117 decimal display only 1.37606837607 coarse 161/117
+A 3 ledger 120187167239832487/46068750000000000 decimal display only 2.60886538575 coarse 2609/1000
+A 4 ledger 32346496322667939345318168689/5543742647805862500000000000 decimal display only 5.83477595871 coarse 1167/200
+A 5 ledger 109470652244256614192723847402758239045696493/7717207773505431418731560346300000000000000 decimal display only 14.18526693296 coarse 7093/500
+A 6 ledger 26617054036621197195055010493559026048477675109275397526633777415757/730086456682678266576851876405680799994135472370534400000000000000 decimal display only 36.45740006952 coarse 1823/50
+test 1/5 s 65591363/182812500 d 37/100 slack 21322835509/213890625000000 gap 39/50
+test 21/100 s 250324924970169/650000000000000 d 203/500 slack 23385652344637569/169000000000000000000 gap 141/250
+test 11/50 s 37735176922531/91406250000000 d 23/50 slack 4926311394312049/213890625000000000000 gap 6/25
+test 2/9 s 362008391/863591625 d 491/1000 slack 1965425141/269440587000000 gap 27/500
+A6 room at last fixed d 1965425141/32448000000 decimal display only 0.0605715342
+fails 223/1000 B > 1/4 decimal display only 0.2504399771
+fails 223/1000 B > 1/4 decimal display only 0.2504390304
+fails 1/4 B > 1/4 decimal display only 0.2656045244
+fails 1/4 B > 1/4 decimal display only 0.2656033420
+coarse table
+last bracketing integers at scale 1000000000000 222351744091 222351744092
+gap at 2/9 rounded down 56379080943/1000000000000 d 981206973019/2000000000000
+display floor 56379080943 / 1000000000000
+rational ledger totals
+last bracketing integers at scale 1000000000000 222353125409 222353125410
+gap at 2/9 rounded down 3542395327/62500000000 d 183957604673/375000000000
+display floor 56678325232 / 1000000000000
+running plain
+uncompressed tasks 1365 nonzero blocks 36601 by degree [(1, 1), (2, 2), (3, 6), (4, 29), (5, 165), (6, 1162)]
+running compare
+distinct algebra tasks 1365 nonzero blocks by task 36601
+individual geometries with multiplicity 8365 nonzero blocks 210308
+rooted counts [(1, 1), (2, 12), (3, 158), (4, 2148), (5, 29685), (6, 414790)]
+sum 1 4/3 vacuum per link 0
+sum 2 161/117 vacuum per link -1/12
+sum 3 120187167239832487/46068750000000000 vacuum per link 0
+sum 4 32346496322667939345318168689/5543742647805862500000000000 vacuum per link 11/14976
+sum 5 109470652244256614192723847402758239045696493/7717207773505431418731560346300000000000000 vacuum per link 0
+sum 6 26617054036621197195055010493559026048477675109275397526633777415757/730086456682678266576851876405680799994135472370534400000000000000 vacuum per link -211396463/900766863360
+comparing against sha256 14507657db0a62e7ca56486357ed857167532178905feeebebf3f9a0f1559343
+excess rows 0 missing rows 0
+all weighted orbit tokens, embedding counts, and exact upper costs agree
+rows with different block tally 53 archived block total 210478
+example new count [((((((0, 1, 1), 1), ((0, 1, 3), 2), ((0, 1, 5), 1), ((1, 1, 2), 1)), 32), Fraction(48447854414331447418469267, 13174158826319400000000000000), 10), 1)]
+example archived count [((((((0, 1, 1), 1), ((0, 1, 3), 2), ((0, 1, 5), 1), ((1, 1, 2), 1)), 32), Fraction(48447854414331447418469267, 13174158826319400000000000000), 12), 1)]
+energy and pressure agree through order six, excluding the finite belt
+running by_spin
+checked rows 8365 archived blocks 210478 positive 210308 zero 170 rows with zeros 53
+zero channels in 53 rows, total 170
+completed full

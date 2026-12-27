@@ -73,6 +73,7 @@
 - [局域奇矩准确端点](../research/free-exploration/2026-12-25-local-gap/check.json)
 - [免计数下界总览](../research/2026-12-26-gap.md)
 - [漂移主控及必要条件](../research/free-exploration/2026-12-26-gap/DRIFT.md)
+- [波函数与字符投影的独立逐块复核](../research/free-exploration/2026-12-27-independent/CERTIFICATE.md)
 - [完整六阶账本复算](../research/free-exploration/2026-12-26-gap/full.txt)
 - [共边双面与非均匀拼接](../research/free-exploration/2026-12-26-gap/TILES.md)
 
@@ -224,6 +225,8 @@
 - [同一通量的第二个能量能降到哪里](../research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)
 - [如果单通量趋零，长时间还会留下哪些信号](../research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)
 - [在真实外部下平均，允许少量预测力很强的环境](../research/free-exploration/2026-12-26-boundary/reveal/TAIL.md)
+- [归一化末端预测、二态取等例与全边短窗](../research/free-exploration/2026-12-27-independent/OBSERVATION.md)
+- [单时刻读数的精度与误差](../research/free-exploration/2026-12-27-independent/SNAPSHOT.md)
 - [稀疏网格上有限读数的对数时间判据](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)
 - [在实际周期格上只删一组链路，再测零频预测误差](../research/free-exploration/2026-12-26-boundary/erase/README.md)
 - [共面邻接下的有限分量着色](../research/free-exploration/2026-12-26-boundary/erase/PALETTE.md)

@@ -229,3 +229,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　从研究记录整理成论文初稿
 
 以 [1526b73](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/1526b739adfcd759ad6ce26a150f8f085565f369) 为材料基线。新增[无需低能带计数的下界与虚时间判据](paper/no-band-counting-2026-12-27/README.md)。用同一真空变换串联生成元估计和两窗相关，分离有限证书、低带定位与全谱下界。附录给出六阶连通计算和条件桥的证明，另附独立求和程序与有理输出。原始研究文件、失败记录和 11 月稿保留原位。均匀耦合一处的体积一致正隙仍然开放。
+
+## 2026-12-27　六阶独立重建和观测误差
+
+以 [c88e0b5](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/c88e0b57ffed718763ff2aee206e26662e1de747) 为基线。新增[波函数重建、逐块比较和两种观测界](research/2026-12-27-independent.md)，保留初稿和原始表。原表中 53 行的块数差异全部由 170 个零块解释。原模型 $`0\le r\le2/9`$ 的下界提高到 $`0.056678325232`$。两窗结论加强到三次根，引入单时刻对照。$`r=1`$ 的跨窗衰减尚未证明。

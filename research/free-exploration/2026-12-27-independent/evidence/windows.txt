@@ -1,0 +1,12 @@
+binary z 1/4 noise correlation 0 gamma 1/4 a 0 rho 0
+binary z 1/4 noise correlation 2/3 gamma 5/32 a 1/9 rho 1/144
+binary z 1/4 noise correlation 1 gamma 0 a 1/4 rho 1/64
+binary z 16/25 noise correlation 0 gamma 16/25 a 0 rho 0
+binary z 16/25 noise correlation 2/3 gamma 80/161 a 64/225 rho 16384/140625
+binary z 16/25 noise correlation 1 gamma 0 a 16/25 rho 4096/15625
+original b=1 steps 206970558597722983247429674752650507996024329670570 R (display) 8.3594742891e+22
+all visible oscillation 3/16 q 1/8 contraction 19/32 limsup 64/13
+all visible steps 44 reads per link 43 R 11/32
+alphabet > 10^13, positive words > 10^362232
+one snapshot K 1630 alphabet 34645976000 variance coefficient 32/664225
+snapshot log10 word count (display) 6829.6950

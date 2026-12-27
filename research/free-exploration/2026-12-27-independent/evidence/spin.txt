@@ -1,0 +1,1 @@
+checked rows 8365 archived blocks 210478 positive 210308 zero 170 rows with zeros 53

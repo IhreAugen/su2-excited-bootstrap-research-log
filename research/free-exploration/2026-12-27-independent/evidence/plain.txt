@@ -1,0 +1,1 @@
+uncompressed tasks 1365 nonzero blocks 36601 by degree [(1, 1), (2, 2), (3, 6), (4, 29), (5, 165), (6, 1162)]

@@ -2,6 +2,8 @@
 
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
+[六阶逐块复算](../research/free-exploration/2026-12-27-independent/CERTIFICATE.md)对初稿第二个下界重新求小根。单用简表可取 $`0.056379080943`$，使用全部有理上界可取 $`0.056678325232`$。两者均覆盖 $`0\le r\le2/9,\ L\ge6`$ 和周期真空局域极限。
+
 本轮[论文初稿](../paper/no-band-counting-2026-12-27/manuscript.pdf)第 6 页汇总体积一致下界，第 10 页汇总低带定位结果。[随文算术输出](../paper/no-band-counting-2026-12-27/checks.txt)同时给出四个端点的余量和两个失败点的超额。
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
@@ -114,7 +116,7 @@
 
 ## 2026-12-27　稀疏读数的窗口与第二能量
 
-[两份有限记录](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)的窗口长 $`R=O_b(\log L)`$，相隔 $`2R`$，最大相关为 $`\rho_L`$。已证 $`e^{-m_L R}\le1/(100L)+\rho_L^{1/4}`$，字母表及采样间隔只依赖隐藏分量大小上界 $`b`$。根号损失来自预测后反射。这个不等式尚未代入足够小的 $`\rho_L`$。
+[两份有限记录](../research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)的窗口长 $`R=O_b(\log L)`$，相隔 $`2R`$，最大相关为 $`\rho_L`$。已证 $`e^{-m_L R}\le1/(100L)+\rho_L^{1/4}`$，字母表及采样间隔只依赖隐藏分量大小上界 $`b`$。[利用末端预测及其范数](../research/free-exploration/2026-12-27-independent/OBSERVATION.md)可将四次根换为三次根。这个不等式尚未代入足够小的 $`\rho_L`$。
 
 [同一非零通量](../research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)最低两个能量满足 $`\lambda+\nu\ge\delta/2`$，其中 $`\delta`$ 为中性隙。若 $`\lambda/\delta\to0`$，则 $`\liminf\nu/\delta\ge1`$。
 
@@ -172,7 +174,7 @@ $`M`$ 为截面翻转改变的面数。按空间边取偏迹，$`b=2L^2`$ 为两
 | 均匀，周期格及真空局域极限 | $`0\le r\le 1/5`$ | $`39/50`$ |
 | 同上 | $`0\le r\le21/100`$ | $`141/250`$ |
 | 同上 | $`0\le r\le11/50`$ | $`6/25`$ |
-| 同上 | $`0\le r\le2/9`$ | $`27/500`$ |
+| 同上 | $`0\le r\le2/9`$ | $`0.056678325232`$（初稿 $`27/500`$） |
 | 均匀，仅固定体积 | $`r\gt0`$ | $`2\sqrt r\exp[-3L^3(21\sqrt r/4+63/20)]`$ |
 | 非均匀，互不共边的双面块 | 块内等耦合任意非负，其他面至多 $`1/9600`$ | $`17/80`$ |
 

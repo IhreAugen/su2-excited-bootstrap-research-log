@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+# 六阶独立表、几何、预算和观测判据的小例子。第二条从空目录逐块重建
+python3 -BS "$D/2026-12-27-independent/replay.py"
+python3 -BS "$D/2026-12-27-independent/replay.py" --full
 # 论文附录 A 的逐行求和、余项和附录 B 的算术常数
 python3 -BS paper/no-band-counting-2026-12-27/check_bounds.py
 # 两能级证书、二维矩阵与历史原件

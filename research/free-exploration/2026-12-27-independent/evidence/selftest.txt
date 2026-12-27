@@ -1,0 +1,2 @@
+quaternion words 10 projection evaluations 42
+even and odd scalar moments 0..13, one face, disconnected log, upper roots OK

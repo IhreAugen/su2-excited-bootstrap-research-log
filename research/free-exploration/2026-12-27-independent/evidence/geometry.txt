@@ -1,0 +1,8 @@
+rooted torus counts 6 [1, 12, 158, 2148, 29685, 414780]
+rooted torus counts 7 [1, 12, 158, 2148, 29685, 414790]
+L 6 a 3 cuts [0, 3] max hidden 36 claimed bound 36
+L 7 a 3 cuts [0, 2, 4] max hidden 36 claimed bound 36
+L 8 a 4 cuts [0, 4] max hidden 108 claimed bound 108
+L 11 a 4 cuts [0, 3, 7] max hidden 108 claimed bound 108
+L 17 a 5 cuts [0, 4, 8, 12] max hidden 240 claimed bound 240
+L 7 a 7/2 cuts [0, 3] max hidden 108 claimed bound 525/8
