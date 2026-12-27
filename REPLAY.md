@@ -8,7 +8,7 @@
 
 ```sh
 D=research/free-exploration
-# 四向热迹、绕行首项。第二条还会独立重算边长 5、6 的波函数
+# 四向热迹、高自旋截断、绕行首项。第二条还会独立重算边长 5、6 的波函数
 python3 -BOS "$D/2026-12-28-periodic/replay.py"
 python3 -BOS "$D/2026-12-28-periodic/replay.py" --full
 # 六阶独立表、几何、预算和观测判据的小例子。第二条从空目录逐块重建

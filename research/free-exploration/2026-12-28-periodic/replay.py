@@ -31,6 +31,13 @@ def rows(s, start, column):
 
 def main(full):
     with TemporaryDirectory() as td:
+        csv = Path(td) / "thermal.csv"
+        run("thermal.py", csv)
+        compare("thermal.csv", csv.read_text())
+        compare("thermal.txt", run("thermal_audit.py", csv))
+        compare("energy.txt", run("energy.py"))
+        compare("spin_check.txt", run("spin_check.py"))
+        print("Thermal and spectral truncation bounds verified in two ways.", flush=True)
         path = Path(td) / "bounds.csv"
         first = run("purity.py", "--save", path)
         compare("purity.txt", first)

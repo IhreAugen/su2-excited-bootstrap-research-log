@@ -239,3 +239,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [论文分支](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper)保留综合稿并拆为三篇。第一篇的独立正文、两种六阶计算和离线复算包见 [fe75067](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/commit/fe750673c9a233c81d5e2c9846e66572bafe07cb)。第二、三篇为分稿。
 
 [研究主线](research/2026-12-28-periodic.md)转向完整周期热迹。在四向加倍间保留三个中间盒，放宽初始缺陷的充分条件。原格压力差的首项可由开带与闭带相减得到。仍缺 $`r=1`$ 的热迹比值。重启递推中超过适用范围的输入已改为显式失败，保留相邻失败点。
+
+[截断误差](research/free-exploration/2026-12-28-periodic/THERMAL.md)将试验比值限制在有限电表示内。先分别检查单边热迹和整个低能投影，再用外荷下界识别一定体积内的运动学压缩真空。$`L=T=6`$ 时保留至自旋 3 的预算不足，至 $`7/2`$ 通过误差检验，未将误差检验当作热迹比值通过。

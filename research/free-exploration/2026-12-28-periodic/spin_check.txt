@@ -1,0 +1,4 @@
+Verified 16 thermal barriers with logarithmic series.
+mu 0 L=6 K=8 energy error at most 15457566812048196400018944/16624999468898193058184922332051
+mu 1 L=6 K=8 energy error at most 273053711028136021159617/54687490283015197080654794336
+Backward pivots not used. Two decreased energy witnesses rejected.

@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 30565,
-      "sha256": "bd202f8353bda7c535b517de8ed8232fdae990f5ab69e92cc77905bc990134c0"
+      "bytes": 30928,
+      "sha256": "7835ba2b2e9995aa137a918290f35a9d1a5c9279d49587fb8ab2d03f1564bcb2"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 5531,
-      "sha256": "0ecc1bacc2757187cb9f4c44ff8884af722dbb201576075727d2ee3cf679bc94"
+      "bytes": 5809,
+      "sha256": "f61b7815ac065695280357fd623dc39d60eed8c564b2b17b3c84413a34505b9d"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 26589,
-      "sha256": "81ce5492743a831cca4f2d085e817261a00b7ec326f010721c7febc5837d3e0d"
+      "bytes": 26607,
+      "sha256": "336009311530dbb43b49e48c5038d98fa6087558631c2c4d989ba8a9746ac994"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 29856,
-      "sha256": "04c915fea54af28cc0cb3978f9d385893b6948209d5bb920d05bcca12ec3cd3d"
+      "bytes": 30159,
+      "sha256": "1bfa1fc8602905bf87f36900b211996e35bde51099fc0c7e58565daaa6a4aec4"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 33657,
-      "sha256": "64b6fc81bc7d635c254d620eaef31fc68322053d9a2863526b8257b2196f973d"
+      "bytes": 34142,
+      "sha256": "6db77101a9419191490e9837e723ac8c316da107bc9b80afba25dd786ed39658"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 27245,
-      "sha256": "1918cdfac53dde05c2946ff1722614b5b5cc9d5223bd0065bba0e4c6209380ff"
+      "bytes": 27640,
+      "sha256": "13b212dbcfa53b376d3ac5198bb1fb9b0a29635872f7411a66431585a4cf7ec3"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 2966,
-      "sha256": "821febe9325f184bc3d1d9eeca2288f567e16d741624c14668d0ae9f1d0b462a"
+      "bytes": 4220,
+      "sha256": "a2835dfec28b38b0c3d240a7e95982f2940cb572b7d82dc89fbb85d4ab409ac0"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -7805,8 +7805,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/replay.py",
-      "bytes": 2609,
-      "sha256": "bd5afe7f132e38150d32ae2da93b6be64c151d60a516f6c335f07c3909b44f72"
+      "bytes": 2982,
+      "sha256": "c56c36f74fca85a31f1671b5afd9e80d22298539ca5a2f850c68aeab5dc154e0"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/wave.txt",
@@ -7817,6 +7817,56 @@
       "path": "research/free-exploration/2026-12-28-periodic/wave_check.py",
       "bytes": 2462,
       "sha256": "ad73592000674088f9e266c573511225d86cf4156063e5d83188e7cd64a5bdb3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/ENERGY.md",
+      "bytes": 6429,
+      "sha256": "3dda6e4836523d28ffd5ccf30a15cf492c2d90fe86b975959bbec0c6fe176cc2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/THERMAL.md",
+      "bytes": 9146,
+      "sha256": "f55c468f65110ee0f7ee2edb6c964c31bbe21724437da9ec764af6cf2342f543"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/energy.py",
+      "bytes": 2672,
+      "sha256": "580eadb4f6efa4534eaf8fd519dd29ee528c22042859c845d4919460baf40640"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/energy.txt",
+      "bytes": 1526,
+      "sha256": "3d2beb2ab8b5853f1fecc9f9a57cd39870298f5c6f01aefebdbcc6fffdd8460c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/spin_check.py",
+      "bytes": 3820,
+      "sha256": "541dab801aea4925101d331ee05ed5bdb3a584514045bd66cc851c81013d874d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/spin_check.txt",
+      "bytes": 304,
+      "sha256": "8eb2e54c3272731edb5f5a2c0b810edb45b97a54b5c0b92c0648dc3c993065b9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/thermal.csv",
+      "bytes": 3786,
+      "sha256": "1147810d34d3da3b1d44cd9d4e63ca413439f09632e9943f39ba92064524f23d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/thermal.py",
+      "bytes": 1980,
+      "sha256": "a5278b146da2aa0f6bdadd02966720595594814f92b810d6fd83e2e2a2e0efba"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/thermal.txt",
+      "bytes": 624,
+      "sha256": "69f57994a046b3f42745ca7b36a99d81eaacee888f3eb03032bca676325b5a0f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/thermal_audit.py",
+      "bytes": 4801,
+      "sha256": "39526aca5ad2d032919c2141d65ff6e44fcc8c770ab12b50667ae6f52d39d0ce"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
