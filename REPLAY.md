@@ -8,6 +8,8 @@
 
 ```sh
 D=research/free-exploration
+# 三种绕行修正与零频谱区间。加 --full 重算到边长 8
+python3 -BOS "$D/2026-12-28-periodic/defect/replay.py"
 # 周期表的存档检查与面积率。完整计算在 rebuild.py 后加 --full --sanitize
 python3 -BOS "$D/2026-12-28-periodic/periods/rebuild.py" "$(mktemp -d)"
 python3 -BOS "$D/2026-12-28-periodic/periods/rate.py"

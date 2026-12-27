@@ -22,7 +22,7 @@
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)把 $`2/9`$ 处的下界推到 $`0.360`$，原综合稿留存。后续证明继续在 `main` 上记录。[四向热迹](research/2026-12-28-periodic.md)用一个有限盒检验直接控制所有物理激发。接下来要在 $`r=1`$ 约束小盒的激发热权和加倍时的每面真空压力差。后者已有 $`2L`$ 阶首项公式，还缺高阶误差。优先尝试能同时消去两个真空体积项的估计，保留两窗及分扇区路线。
 
-[小周期精确表](research/free-exploration/2026-12-28-periodic/periods/README.md)给出了直带之后的修正。下一步从单个空间层的传递算符提取第二项，检查已算四个边长上的负号有无一般证明。平面项已有[面积指数](research/free-exploration/2026-12-28-periodic/periods/PLANE.md)，两类首项都还缺固定耦合的余量。
+[小周期精确表](research/free-exploration/2026-12-28-periodic/periods/README.md)给出了直带之后的修正。[空间传递](research/free-exploration/2026-12-28-periodic/defect/TRANSFER.md)已给出第二项的完整三项分解，极限和 $`3\le L\le8`$ 的负号已证。接着对中间周期控制整个频带，并研究怎样把带上的多次修正一起求和。平面项已有[面积指数](research/free-exploration/2026-12-28-periodic/periods/PLANE.md)，两类首项都还缺固定耦合的余量。
 
 [磁插入的混合图](research/free-exploration/2026-12-28-periodic/networks/README.md)已可在边长 6 起同时容纳壳、局部无圈的网及多面接触。下一步将回路上同一顶点的伴随颜色实际算入，检查哪些图能和多面共边放在一起。角圈反例排除了只保留标量的简单推广。
 

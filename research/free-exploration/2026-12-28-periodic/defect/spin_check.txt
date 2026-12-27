@@ -1,0 +1,4 @@
+qubits 4 paths [(3, 0, 3), (3, 8, 3)]
+qubits 6 paths [(3, 0, 3, 0, 3), (3, 0, 3, 8, 3), (3, 8, 3, 0, 3), (3, 8, 3, 8, 3), (3, 8, 15, 8, 3)]
+side nonzero 60 zero 30 exactly matching exponential terms 576
+self nonzero 322 zero 98 exactly matching exponential terms 18328

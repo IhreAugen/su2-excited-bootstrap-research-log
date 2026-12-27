@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[直带修正](../research/free-exploration/2026-12-28-periodic/defect/README.md)
+
+若 $`b_L,d_L`$ 分别表示压力加倍差的 $`2L,2L+2`$ 阶系数，$`d_L/(L b_L)`$ 的极限在 $`[-0.042953670490,-0.042953669900]`$ 内。$`d_7\simeq-1.035614588194\cdot10^{-17}`$，$`d_8\simeq-6.053511836646\cdot10^{-20}`$。[分项分数](../research/free-exploration/2026-12-28-periodic/defect/joins.txt) · [有理数区间](../research/free-exploration/2026-12-28-periodic/defect/limit.txt)
+
 ## 2026-12-28　[压力差表](../research/free-exploration/2026-12-28-periodic/periods/pressure.csv)及[面积率](../research/free-exploration/2026-12-28-periodic/periods/PLANE.md)
 
 边长 3 到 7 算到十四阶，2 算到十阶。边长 6 的十二、十四阶在 1 处之和约为 $`5.101048989064\cdot10^{-15}`$。单独平面项计算至二十五阶，三十六阶有上下界。

@@ -245,3 +245,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [回到跨界关联](research/free-exploration/2026-12-28-periodic/networks/README.md)。从原块树和双插入网两条独立估计出发，把两类接触及重复出现的回路作同一递推。补计边长 6 的直方管，纠正交长卷积的系数次序并用另一种积分逐项核对。原有立方体和单网的结果保留。
 
 [小周期绕行与反号穿线](research/free-exploration/2026-12-28-periodic/periods/README.md)。独立几何复查 366036 个平移类，按奇数总阶修正实坐标算法的左右分割，两套有限能量输出完全相同。单层平面定为一个连续高度积分，证明面积率存在并给出有理区间。
+
+[绕行第二项](research/free-exploration/2026-12-28-periodic/defect/README.md)。先对空间层的非真空子空间作四阶展开，再取时间极限。自旋投影与球面热算子核对 510 种局部次序。新积分重建边长 3 到 6 的已有分数，另给 7、8 的新值。相对修正随周长线性增长，首项不能提供固定耦合的体积一致相对近似。
