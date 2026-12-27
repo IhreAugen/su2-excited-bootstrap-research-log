@@ -1,0 +1,5 @@
+degree-30 Haar moments, upper log ceiling x 1e12 343937488015
+K 7 3 8 ceiling x 1e12 211479647
+K 7 6 6 ceiling x 1e12 1820405174
+K 7 4 8 ceiling x 1e12 433487442
+16 endpoint pairs checked, 512 recurrences checked by direct ball logs

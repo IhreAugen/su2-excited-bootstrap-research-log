@@ -253,3 +253,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [横向换边和多次插入](research/free-exploration/2026-12-28-periodic/hopping/README.md)。在两个周期之间先消开链，再作分段求和。固定小正耦合时，两方向的简并解除，横向移动使指数率的首次修正由负变正。两套电算法独立于分段公式核对 12 个弯折环，走法数核对到 24 步。在耦合为一处，对保留的短段给出逐周期上界及指数率区间。
 
 [从固定加倍到任意伸长](research/free-exploration/2026-12-28-periodic/ratios/README.md)。以两权重的极值分布替代一般伸长中的粗界，用多个已走过的盒校验后续方向。保留 13 组条件、整数与 Arb 两份核验、失败步长及破坏证书的测试。最小的候选只需 $`3\to4`$ 两个盒。
+
+[加入四条绕路及热态熵](research/free-exploration/2026-12-28-periodic/entropy/README.md)。删去一条边后的带荷迹与整格迹之间可以量化差额。结合无外荷单态重数和独立面符号，原先在 $`L=T=6`$ 上预算不足的 $`2j\lt7`$ 截断已能用于两组判据。固定同一候选列分别移除三项改进，保留负余量。

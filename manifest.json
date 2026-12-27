@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 33181,
-      "sha256": "06d1c2acaa95831a082f525225454bca7e8d892d70bcc3d6f3ac5e49e122d1e3"
+      "bytes": 33549,
+      "sha256": "42b99f9d3729a6dbdc04b84449b7f2105810507d6fc8e2266115dd961413956f"
     },
     {
       "path": "LICENSE",
@@ -30,13 +30,13 @@
     },
     {
       "path": "REPLAY.md",
-      "bytes": 27484,
-      "sha256": "17089ec4d0150098868c0375200382339e2031b89143fa616cd8a8f48e9adb5f"
+      "bytes": 27604,
+      "sha256": "38280a696bc3b093fa3f505272750a473c4f848bff39325309ec63f445f99c5a"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 31655,
-      "sha256": "04aa8aabc429ca2da9e4045d4b998f1e6a38203304c12ef210d88120e20f2ebc"
+      "bytes": 31821,
+      "sha256": "395a6c11a3503756a39c7bbadbf97e80c1660ba22f2712e439e00d58c4875519"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 37067,
-      "sha256": "806fde5707f9a34cace871c543085df0f4d087a6ec3b4711c3da80f6fbaafcc1"
+      "bytes": 37459,
+      "sha256": "583efa18487ac17edb0a69c3c6b772ee8ede99084c6fd4cbf1156143d9d5a2be"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 30378,
-      "sha256": "aad85bf6f7e827daadb081810eb5f2daad024adc87ba7f0b86b75a3381fb527b"
+      "bytes": 30816,
+      "sha256": "7ce536ba0310ebaea32907c5af6e2cc9a2113b4a3cd63343557afe6fbbdc0ad7"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 10398,
-      "sha256": "a1eb2bb3b5a3e57a0f12b145add9ba4ecc24eed527c084c47e8748c13ef0e426"
+      "bytes": 11248,
+      "sha256": "ef7c2aae6e4dab1ee5af26f12cf3ecf27fe1b98f5ad4383877732b7d5876d85e"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -8367,6 +8367,76 @@
       "path": "research/free-exploration/2026-12-28-periodic/ratios/tests.txt",
       "bytes": 194,
       "sha256": "1f1a20c61b674ef9220064cde79c281e1a8720a1957b29d620790d9e7d5a82f0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/FREE.md",
+      "bytes": 6934,
+      "sha256": "6f54076362e382b6f848993bcb8060c5edbfd0cd931cc5daa026ec99a752d00d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/HOLE.md",
+      "bytes": 5148,
+      "sha256": "6ce2c0e74bf9cd4ed341570967e727d7a54939aae1cddd12af08197cf08703ac"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/README.md",
+      "bytes": 7131,
+      "sha256": "61b176057eabb655f09192350f1d578a801c8c1b4876c03938634fd007ef5baf"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/barriers.csv",
+      "bytes": 2782,
+      "sha256": "f09da981ac40cdd9e589002d5584e7cf216f71a3d717d9d3f56d47201e7e5eca"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/barriers.py",
+      "bytes": 2572,
+      "sha256": "a4980e3cd5ad299ead82220846b03e15359c4b0899f5a60aacf868d1629e5013"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/compare.py",
+      "bytes": 2210,
+      "sha256": "65952f0ae61b9c3c4c9c7df6cd9afc472efce8aa75b046b13d1071d365273a05"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/compare.txt",
+      "bytes": 1005,
+      "sha256": "579c45ecfba82f8374f688dbb81a4df2652a3b53260496f6d61d4a4335b92e5e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/controls.py",
+      "bytes": 2228,
+      "sha256": "33fbd661a3f0a96883d02821cae0823769435fa7b17fa697ab723d71e21ba9bb"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/controls.txt",
+      "bytes": 537,
+      "sha256": "1b01904ae553e6acb692349de7e6da11ee95fd986af03560ddd5d861b1fac363"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/independent.py",
+      "bytes": 4348,
+      "sha256": "14214921dd20e548d6e6be3c5c6f111f445141cf236f9744f72873c75362d313"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/independent.txt",
+      "bytes": 233,
+      "sha256": "f9b53db489b33e5546a94a08ac060218285f681c90b86238dd94b0f73face515"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/replay.py",
+      "bytes": 1337,
+      "sha256": "fb30ff798f6274f398af8a8c452f460a8314cd285715686c928f9eb7f40ccda7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/verify.py",
+      "bytes": 4891,
+      "sha256": "5e3426ee8290516d4acf98a865f86389c51cc2045162836934f7f3912c0ea9b6"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/entropy/verify.txt",
+      "bytes": 1832,
+      "sha256": "42ed6a51285d8beba3bc0f3ce27c7e1b74a400d70e64856a5b782a014efa194c"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
