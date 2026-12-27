@@ -8,6 +8,8 @@
 
 ```sh
 D=research/free-exploration
+# 论文附录 A 的逐行求和、余项和附录 B 的算术常数
+python3 -BS paper/no-band-counting-2026-12-27/check_bounds.py
 # 两能级证书、二维矩阵与历史原件
 python3 -BOS reproduce/verify_all.py
 # 奇矩和消元的六组参数
@@ -18,6 +20,8 @@ python3 -BOS "$D/2026-12-26-gap/crosscheck.py"
 # 低带、探针、通量排序、中性筛查、热平均、符号判据和双副本
 python3 -BOS "$D/2026-12-26-boundary/replay.py" --only pole probe flux reveal rotor signs replica --numerical
 ```
+
+[随文复现说明](paper/no-band-counting-2026-12-27/README.md)给出完整重建六阶表、逐字节比较输出和编译 PDF 的命令。
 
 最后一条还会运行数值对照，需要 NumPy、SciPy 和 mpmath。移除 `--numerical` 可以只核对所选模块的标准库部分。原始轨迹重建、六阶枚举重建和完整位置表复算见后文对应的分项命令。
 

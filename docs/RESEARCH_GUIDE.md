@@ -1,6 +1,6 @@
 # SU(2) 激发谱研究导读
 
-[首页](../README.md) · [按问题查证明](TOPIC_INDEX.md) · [证明状态](PROOF_STATUS.md) · [参数和原始数据](RESULTS.md) · [复现](../REPLAY.md)
+[论文初稿](../paper/no-band-counting-2026-12-27/manuscript.pdf) · [首页](../README.md) · [按问题查证明](TOPIC_INDEX.md) · [证明状态](PROOF_STATUS.md) · [参数和原始数据](RESULTS.md) · [复现](../REPLAY.md)
 
 **怎样知道一个比已测激发更低的态没有被漏掉？** 这是从早期两能级 Bootstrap 到现在虚时间研究的共同问题。在强耦合区，用一个方格激发真空，能找到能量接近 3 的试探态。要把这个能量当成谱底，还得排除探针没有覆盖的低能方向。体积增大时，这个排除过程付出的误差也必须受控。
 

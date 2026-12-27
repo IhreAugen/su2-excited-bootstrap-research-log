@@ -1,0 +1,612 @@
+% !TEX TS-program = xelatex
+% Article text and equations are the source. No calculation is run during typesetting.
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec,amsmath,amssymb,amsthm,xeCJK}
+\IfFontExistsTF{Songti SC}{%
+  \defaultCJKfontfeatures{}
+  \setCJKmainfont{Songti SC}[BoldFont={Songti SC Bold},ItalicFont={Songti SC}]
+  \setCJKmonofont{PingFang SC}
+  \setCJKsansfont{PingFang SC}[BoldFont={PingFang SC Semibold}]
+}{%
+  \setCJKmainfont{Noto Serif CJK SC}
+  \setCJKmonofont{Noto Sans CJK SC}
+  \setCJKsansfont{Noto Sans CJK SC}
+}
+\usepackage[margin=25mm,top=23mm,bottom=24mm,headheight=16pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{booktabs,array,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{112E48}
+\definecolor{teal}{HTML}{006759}
+\definecolor{muted}{HTML}{465E72}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={三维 SU(2) 哈密顿格点规范理论的物理谱隙},pdfsubject={无需低能带计数的下界与虚时间判据}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}三维 SU(2) 格点规范理论的物理谱隙}
+\fancyhead[R]{\small\sffamily\color{muted}\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\fancyfoot[L]{\footnotesize\color{muted}\sffamily 研究初稿\enspace / \enspace 2026 年 12 月 27 日}
+\fancyfoot[R]{\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\baselinestretch}{1.30}
+\setlength{\parindent}{2em}\setlength{\parskip}{4.2pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{1.7em}\raggedbottom
+\renewcommand{\arraystretch}{1.18}
+\renewcommand{\proofname}{证明}\renewcommand{\refname}{参考文献}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.1ex plus -.2ex minus -.1ex}{1.0ex}{\color{ink}\sffamily\Large\bfseries}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.65ex plus -.1ex minus -.1ex}{.6ex}{\color{teal}\sffamily\large\bfseries}}
+\makeatother
+\newtheoremstyle{plaincn}{8pt}{5pt}{\normalfont}{}{\color{ink}\bfseries\sffamily}{\enspace}{0pt}{}
+\theoremstyle{plaincn}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}{引理}
+\newtheorem{proposition}{命题}
+\newtheorem{corollary}{推论}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\Id}{\mathbf 1}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\vn}[1]{\left\lVert #1\right\rVert_v}
+\newcommand{\repo}[2]{\href{https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/1526b739adfcd759ad6ce26a150f8f085565f369/#1}{#2}}
+\newcommand{\source}[2]{\repo{research/free-exploration/#1}{#2}}
+\newcommand{\bd}[2]{\source{2026-12-26-boundary/#1}{#2}}
+\newcommand{\gapfile}[2]{\source{2026-12-26-gap/#1}{#2}}
+\numberwithin{equation}{section}
+\begin{document}
+\thispagestyle{empty}
+\noindent{\sffamily\small\color{teal}数学物理\quad / \quad 研究初稿\hfill 2026 年 12 月 27 日}\par
+\vspace{7mm}
+\noindent{\fontsize{21}{30}\selectfont\sffamily\bfseries\color{ink} 三维 SU(2) 哈密顿格点规范理论的物理谱隙}\par
+\vspace{2mm}
+\noindent{\Large\sffamily\color{teal} 无需低能带计数的下界与虚时间判据}\par
+\vspace{4mm}
+\noindent{\color{ink}\rule{\linewidth}{.65pt}}
+\begingroup\small
+\noindent\textbf{摘要}\quad
+在固定格距的三维周期立方格上，用有限组 Wilson 环测出一个低激发，仍有可能漏掉能量更低的物理态。我们用正真空作相似变换，把排除这类态的问题写成带权扩散的谱隙问题。对数真空的自旋分块估计给出直接作用于任意物理激发的下界。在 $0\le r<3/16$，由一次项和全阶卷积估计可证 $m_L\ge 3\sqrt{1-16r/3}$。合并同一连通多重集内的贡献并以有理数控制六阶以后的余项，可得
+\[
+  m_L\ge 27/500\qquad (L\ge6,\ 0\le r\le 2/9).
+\]
+该界对周期真空的物理局域极限仍然成立。我们还证明，同一小漂移条件即使用精确真空也无法达到 $r=1$。在此耦合下，长度正比于 $\log L$ 的两段有限精度记录给出正隙的等价判据。按中心通量分解后，中性部分归结为记录相关矩阵的范数，带通量部分可用一个局部层的反号核比控制。两个量随体积所需的衰减仍待证明。
+\par\medskip
+\noindent\textbf{关键词}\quad 哈密顿格点规范理论\quad 物理谱隙\quad 连通展开\quad 真空变换\quad 最大相关
+\par\endgroup
+\section{从一个激发到整个物理谱}\label{s:intro}
+设真空为 $\Omega$，取一个非平凡的自伴磁面算符 $A$。虚时间关联满足
+\[
+  \langle A\Omega,e^{-t(G-E_0)}A\Omega\rangle-
+  |\langle\Omega,A\Omega\rangle|^2
+  =\sum_{n\ge1}e^{-t(E_n-E_0)}|\langle\psi_n,A\Omega\rangle|^2 .
+\]
+长时间衰减率取决于右边第一个权重非零的能量。若第一激发与 $A\Omega$ 正交，精确知道整条关联曲线也无法从中读出这个激发。换成一组探针，问题便落在它们共同遗漏的子空间上。
+
+本文从两个方向处理这种遗漏。其一，利用电场的谱和 Gauss 约束，直接限制每个可能出现的本征值。其二，允许观测记录随体积增长，证明任何足够慢的模式都会在记录中留下定量可见的相关。两种方法分别估计同一个算符的生成元及其虚时间半群。
+
+第 \ref{s:two} 节说明有限证书和低带信息各自提供什么。第 \ref{s:vac} 至 \ref{s:limit} 节证明体积一致下界及其适用限制。第 \ref{s:words} 至 \ref{s:odd} 节给出虚时间判据，并把 $r=1$ 的剩余任务写成两个不等式。附录给出有限计算和条件路径估计的细节。
+
+\vspace{4mm}
+\begin{center}
+\begingroup\footnotesize\sffamily\color{ink}\setlength{\unitlength}{1mm}
+\begin{picture}(156,34)
+ \put(0,29){\makebox(38,4)[l]{最低点为零动量标量}}
+ \put(0,23){\makebox(38,4)[l]{三支低带定位}}
+ \put(0,17){\makebox(38,4)[l]{全谱正隙，解析主控}}
+ \put(0,11){\makebox(38,4)[l]{全谱正隙，六阶主控}}
+ \put(42,30.3){\color{muted}\rule{40.68mm}{1.45mm}}
+ \put(42,24.3){\color{muted}\rule{60mm}{1.45mm}}
+ \put(42,18.3){\color{teal}\rule{75mm}{1.45mm}}
+ \put(42,12.3){\color{teal}\rule{88.89mm}{1.45mm}}
+ \put(84.68,29){\makebox(0,4)[l]{$0.1017$}}
+ \put(104,23){\makebox(0,4)[l]{$0.15$}}
+ \put(119,17){\makebox(0,4)[l]{$3/16$（开）}}
+ \put(132.89,11){\makebox(0,4)[l]{$2/9$}}
+ \put(42,8){\line(1,0){100}}
+ \multiput(42,7)(20,0){6}{\line(0,1){2}}
+ \put(42,2){\makebox(0,4){$0$}}
+ \put(62,2){\makebox(0,4){$0.05$}}
+ \put(82,2){\makebox(0,4){$0.10$}}
+ \put(102,2){\makebox(0,4){$0.15$}}
+ \put(122,2){\makebox(0,4){$0.20$}}
+ \put(142,2){\makebox(0,4){$0.25$}}
+ \put(149,6){\makebox(0,4){$r$}}
+\end{picture}
+\par\noindent 图 1\quad 各结论的耦合上端。前两行取 $L\ge8$，后两行取 $L\ge6$。具体假设见定理 \ref{th:gap} 和第 \ref{s:disc} 节。
+\endgroup
+\end{center}
+\clearpage
+\section{模型、能级和漏态问题}\label{s:two}
+\subsection{归一化}
+取 $\Lambda_L=(\mathbb Z/L\mathbb Z)^3$，$L\ge6$。正向边集为 $\mathcal E$，基本面集为 $\mathcal P$，两者大小均为 $N=3L^3$。反向边取群逆。每条边保留完整的 $\SU$ 自由度，用概率 Haar 测度 $\mathrm dU$。在 Kogut--Susskind 哈密顿量的约定下 \cite{KS}，以 $\kappa>0$ 为能量单位，去掉无关的常数，
+\begin{equation}\label{eq:model}
+  G=H/\kappa=h-rW,\qquad h=\sum_e C_e,\quad
+  C_e=-\tfrac14\Delta_{S^3,e},\quad W=\sum_p W_p,\quad
+  W_p=\tfrac12\Tr U_{\partial p}.
+\end{equation}
+$S^3$ 取单位半径，故自旋 $j$ 的边能为 $c_j=j(j+1)$。$r\ge0$ 是磁项相对强度。始终取无外荷的物理空间 $\mathcal H=L^2(\SU^{\mathcal E},\mathrm dU)^{\SU^{\Lambda_L}}$，按重数记能级 $E_0,E_1,\ldots$，写 $m_L=E_1-E_0$。物理能隙为 $\kappa m_L$。
+
+当 $r=0$，自旋网络的非平凡支撑不能有度一顶点，否则该处没有不变张量。每个非空支撑含圈，最少四条边，每条至少耗能 $3/4$。等号恰由单个基本面的半自旋圈达到。因此 $m_L(0)=3$，每个动量有三个取向。问题在于打开磁项后，哪些结论还保留。
+
+\subsection{上界和下界所需的信息}
+有限色数的格点 Wilson 环 Bootstrap 利用圈方程约束可观测量 \cite{KZ}。在连续时间哈密顿框架中，真空矩也直接约束激发。记 $w=\langle W_p\rangle_\Omega$，$q_p=\langle W_p^2\rangle_\Omega$。逐边微分得 $[W_p,[G,W_p]]=2(1-W_p^2)$，因为在其四条边上，半迹都是单位四元数的线性坐标。以 $(W_p-w)\Omega$ 作试探向量便有
+\[
+              m_L\le (1-q_p)/(q_p-w^2).
+\]
+反方向的困难在于，一个谱为 $0,1,3,3,3$ 的矩阵，若三列探针只张成末三个坐标，全部矩都与能量 $1$ 无关。
+
+一种解决办法是对完整物理窗口中的压缩矩阵 $A$ 使用两份占据。设最低两级为 $a_0,a_1$，则
+\[
+ a_0+a_1=\min_{0\le D_2\le I,\ \Tr D_2=2}\Tr(AD_2)\ge 2y-z
+ \quad\text{若}\quad A+zP_\phi\ge yI,\ z\ge0 ,
+\]
+其中 $P_\phi$ 是秩一正交投影。在能量基中每个对角占据至多为一，且 $\Tr(P_\phi D_2)\le1$，故等式和估计同时成立。只有扣除被截掉的高自旋及其返回误差，才得到原空间中 $s_L\le E_0+E_1$。结合 $U_L\ge E_0$，
+\begin{equation}\label{eq:loss}
+ m_L-(s_L-2U_L)=(E_0+E_1-s_L)+2(U_L-E_0).
+\end{equation}
+两项误差同号。即使每个格点的真空能误差很小，总误差也可能淹没能隙。这使直接估计相对能量更有吸引力。\repo{docs/CERTIFICATE_INTERFACE.md}{有限窗口的返回估计}给出式 \eqref{eq:loss} 所需的具体修正。
+
+这个困难在\repo{results/finite_certificates.md}{有限证书数据}里可以直接看到。在 $L=6,8$、$r=1/64$ 的三维格上，两项受限对偶都没有给出正界，而下文的式 \eqref{eq:small} 在同一参数已经给出 $m_L\ge\sqrt{33}/2$。项目还在二维 $L=2$ 的小环面上完整构造了 63 维截断矩阵。那里最短绕行圈只有两条边，自由隙是 $3/2$，这一算例仅用于检验两份占据和高自旋恢复。
+\clearpage
+\section{同一真空下的两种谱隙表述}\label{s:vac}
+紧连通群上的自由热核严格正，有界实势的 Feynman--Kac 权重也严格正。因此 $G$ 在完整空间的最低本征值单重，有唯一归一化正本征函数 $\Omega$。椭圆正则性给出光滑性。唯一性使 $\Omega$ 继承规范、空间及中心对称性，特别是它在物理空间中。
+
+写 $\Pi f=f-\int f\dd U$，$F=\Pi\log\Omega$，$\mathrm d\mu=\Omega^2\dd U$。定义双线性型
+\[
+ \Gamma(f,u)=\tfrac12\{(hf)u+f(hu)-h(fu)\}
+ =\tfrac14\sum_e\nabla_e f\cdot\nabla_e u .
+\]
+对 $\Omega$ 和 $\Omega u$ 分别用乘积法则，得到
+\begin{align}
+ F&=\tfrac r3W+B(F,F),\qquad B(f,u)=h^{-1}\Pi\Gamma(f,u),\label{eq:vac}\\
+ D u&=\Omega^{-1}(G-E_0)(\Omega u)=hu-2\Gamma(F,u).\label{eq:d}
+\end{align}
+其中 $hW=3W$，逆只取在去掉 Haar 常数的子空间上。乘 $\Omega$ 是从 $L^2(\mu)$ 到 $L^2(\mathrm dU)$ 的酉映射，$D$ 在前一空间自伴，常数为零模。由分部积分，
+\begin{equation}\label{eq:poincare}
+ m_L=\inf_{u\ {\rm physical},\ \Var_\mu u>0}
+ \frac{\int\Gamma(\bar u,u)\dd\mu}{\Var_\mu u}.
+\end{equation}
+可在光滑函数上取下确界。相应的平稳可逆过程 $U(t)$ 有转移半群 $e^{-tD}$，因而
+\[
+ \EE_\mu[\bar f(U(0))f(U(t))]=\langle f,e^{-tD} f\rangle_\mu .
+\]
+式 \eqref{eq:d} 适于比较每个自旋块上的电能，最后一个等式适于研究慢模式如何跨越时间间隔。两者均已消去真空总能。
+
+\begin{theorem}[体积一致的物理隙]\label{th:gap}
+对模型 \eqref{eq:model} 的全部 $L\ge6$，有
+\begin{align}
+ m_L&\ge3\sqrt{1-16r/3} &&(0\le r<3/16),\label{eq:small}\\
+ m_L&\ge27/500 &&(0\le r\le2/9).\label{eq:big}
+\end{align}
+两式也适用于任一周期真空局域极限的物理 GNS 生成元。第二式使用附录 \ref{app:cluster} 的有限计算。
+\end{theorem}
+
+足够小的 $r$ 下，正隙的存在性也能从乘积真空的稳定性定理 \cite[定理 1]{Yar} 得到。将每个顶点发出的三条边编成一个格点，令 $h_y$ 是这三条边的电能和，$S=\{0,\hat e_1,\hat e_2,\hat e_3\}$。在完整空间把 $(16/3)G$ 分成局域项 $(4/3)\sum_{y\in x+S} h_y$ 和以 $x$ 为基点的三面扰动。前者在局域乘积真空外至少为一，在电场乘积基中对角。后者范数至多 $16r$。因此对充分小的 $r$，完整空间的统一隙也约束包含真空的物理空间。定理 \ref{th:gap} 进一步以物理自由隙 $3$ 为起点给出显式区间和常数。
+
+证明的关键在于式 \eqref{eq:d} 中两个输入的角色不同。仅真空 $F$ 可以按边平均，待排除的激发 $u$ 可以集中在任意小的支撑上。下一节构造一个对前者取平均、对后者逐块控制的范数估计。
+\clearpage
+\section{从一个真空估计控制所有激发}\label{s:norm}
+\subsection{顶点张量和逐边融合}
+采用自旋网络分解 \cite{Baez}。固定边标记 $\sigma=(j_e)$，用未乘维数因子的表示矩阵收缩顶点不变张量。所有顶点张量均为单位向量时称所得函数为一个原子。令 $\vn{u_\sigma}$ 为将它写成这些原子的线性组合时系数绝对值和的下确界，$\vn u=\sum_\sigma\vn{u_\sigma}$。记 $d_\sigma=\prod_e(2j_e+1)$，$m_v$ 为顶点不变空间维数。对允许的标记有
+\begin{equation}\label{eq:pn}
+ \norm{u_\sigma}_\infty\le\vn{u_\sigma}
+ \le \sqrt{d_\sigma\,\frac{\prod_v m_v}{\max_v m_v}}\ \norm{u_\sigma}_{2,\mathrm{Haar}} .
+\end{equation}
+左式把酉矩阵吸入端点，沿共享指标用 Cauchy--Schwarz 收缩。右式由 Peter--Weyl 正交性给出系数张量的 Hilbert 范数 $\sqrt{d_\sigma}\norm{u_\sigma}_2$，再将最大维数以外的顶点展开到正交基并用 Cauchy--Schwarz。固定体积时维数及块数随能量至多多项式增长，故光滑函数及其 $h$ 像的范数有限。
+
+记 $E_\sigma=\sum_e c_{j_e}$，取 $w_0=0,\ w_{1/2}=3/4,\ w_j=2c_j/3\ (j\ge1)$，$\widetilde E_\sigma=\sum_e w_{j_e}$。定义
+\[
+ q_e(f)=\tfrac23\sum_\sigma w_{j_e}\vn{f_\sigma},\qquad
+ q(f)=\frac1N\sum_e q_e(f)=\frac{2}{3N}\sum_\sigma\widetilde E_\sigma\vn{f_\sigma}.
+\]
+
+\begin{lemma}\label{lm:drift}
+设 $f,u$ 是光滑物理函数，且 $f$ 平移和立方对称。则
+\[
+ \vn{\Gamma(f,u)}\le q(f)\sum_\sigma\widetilde E_\sigma\vn{u_\sigma}
+ \le q(f)\vn{hu},\qquad q(B(f,u))\le q(f)q(u).
+\]
+\end{lemma}
+\begin{proof}
+在一条边上将输入 $j,k$ 融合至 $\ell$。微分使该通道乘上
+\[
+  g_\ell=(c_j+c_k-c_\ell)/2,\qquad
+  p_\ell=\frac{2\ell+1}{(2j+1)(2k+1)} .
+\]
+每个单位不变张量的单腿约化密度由 Schur 引理知为归一化单位阵。故固定这一腿的输出 $\ell$，端点其余腿的全部投影范数平方之和是 $p_\ell$。两端各吸收 $\sqrt{|g_\ell|}$，对所有输出指标作图收缩，得到因子 $\sum_\ell p_\ell|g_\ell|$。这里仅用单腿边缘，允许不同腿的投影相关。
+
+图收缩所用的不等式可以直接证明。把每条边标记视为一个求和变量。它恰在两个端点因子中出现。固定其余变量，对该变量作 Cauchy--Schwarz，用两端各自的平方和开方代替原因子后继续。所有变量求和完毕，得到各顶点二次范数的乘积。
+
+单边因子至多为 $2w_jw_k/3$。一腿为零时显然。$j=1/2$ 时两通道之和为 $c_k/(2k+1)$。若两腿均至少为一，取 $-\mathbf J\cdot\mathbf K$ 的归一化平方迹得 $\sum p_\ell g_\ell^2=c_jc_k/3$，再用 $c_jc_k\ge4$。逐边求和，用 $q_e(f)=q(f)$ 得首式。最后利用 $q(h^{-1}\Pi v)\le 2\vn{v}/(3N)$ 即得次式。
+\end{proof}
+\clearpage
+\subsection{排除任意低能本征值}
+设 $G\psi=(E_0+\lambda)\psi$，$\lambda>0$。函数 $u=\Pi(\psi/\Omega)$ 非零。先作真空变换再去掉 Haar 常数，得到 $(h-\lambda)u=2\Pi\Gamma(F,u)$。若 $\lambda<3$，物理支撑的最小电能给出
+\[
+ (1-\lambda/3)\vn{hu}
+ \le\sum_{\sigma\ne0}|E_\sigma-\lambda|\vn{u_\sigma}
+ \le 2q(F)\vn{hu}.
+\]
+约去正数即得
+\begin{equation}\label{eq:universal}
+                    m_L\ge3(1-2q(F)).
+\end{equation}
+$\lambda\ge3$ 时估计自动成立。此处用的是分块范数不等式，没有把 $D$ 当作 Haar 空间中的自伴算符。整个推导没有指定激发的动量、简并度或磁面重叠。
+
+\subsection{从解析主控到六阶主控}
+将式 \eqref{eq:vac} 展成 $F=\sum_{n\ge1}r^nf_n$，其中
+\[
+ f_1=W/3,\qquad f_n=\sum_{i=1}^{n-1} B(f_i,f_{n-i}) .
+\]
+单圈的归一化二价张量每个给出 $1/\sqrt{2}$，故 $\vn{W_p}=2$，$q(f_1)=4/3$。由引理 \ref{lm:drift}，级数的 $q$ 范数由方程 $\beta=4r/3+\beta^2$ 在零处消失的小根控制。在 $r<3/16$，$\beta=(1-\sqrt{1-16r/3})/2$，这就给出式 \eqref{eq:small}。
+
+提高适用区间的关键在于推迟取绝对值。同一组面经不同次序融合到相同标记时，先将带符号的系数相加。连通展开常用于计算强耦合谱系数 \cite{Clusters}，这里需要的是\textbf{真空系数的范数上界}。附录 \ref{app:cluster} 给出
+\[
+ q(f_i)\le A_i,\qquad (A_1,\dots,A_6)=(4/3,161/117,2.609,5.835,14.186,36.46).
+\]
+小数均表示有理数。置 $a_i=A_i r^i$，$s=\sum_{i=1}^6 a_i$，$J=\sum_{1\le i,j\le6,\ i+j>6}a_ia_j$。六阶以上的卷积可分为两个低阶、恰一个高阶、两个高阶三类。若
+\begin{equation}\label{eq:budget}
+         s<d<1/2,\qquad J\le(d-s)(1-d-s),
+\end{equation}
+则 $t\mapsto J+2st+t^2$ 将 $[0,d-s]$ 映入自身。从零递增迭代，任一固定阶的系数经有限步均已计入。因此全部尾和至多 $d-s$。
+
+对固定 $L$，$\sum_n r^n\vn{h f_n}\le9Nd/4$，因为 $c_j\le3w_j/2$。一阶生成元的矩阵范数至多 $j$，故函数、一阶导数和 $h$ 像均一致收敛。对有限部分和 $F_M$ 用 $h e^{F_M}=(hF_M-\Gamma(F_M,F_M))e^{F_M}$，由 $h$ 的闭性可取极限。式 \eqref{eq:vac} 给出正本征函数 $e^F$，归一化后恰为 $\Omega$。小根估计亦用同一论证。
+\clearpage
+\section{下界的数值、极限与方法边界}\label{s:limit}
+式 \eqref{eq:budget} 给出下表。每行的非负主控适用于从零直到该行端点的全部耦合。
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+上端 $r_*$ & $q(F)$ 上界 $d$ & $m_L$ 下界 $3(1-2d)$ & 六阶余项条件\\
+\midrule
+$1/5$ & $0.370$ & $0.780$ & 满足\\
+$21/100$ & $0.406$ & $0.564$ & 满足\\
+$11/50$ & $0.460$ & $0.240$ & 满足\\
+$2/9$ & $0.491$ & $0.054$ & 满足\\
+$223/1000,\ 1/4$ & --- & --- & 无解\\
+\bottomrule
+\end{tabular}
+\end{center}
+在 $2/9$，$s=362008391/863591625$，$(d-s)(1-d-s)-J=1965425141/269440587000000>0$。末行的 $s(1-s)+J>1/4$，超过 $d(1-d)$ 的最大值。失效的是这组余项估计，表中数据没有显示任何物理临界点。
+
+\subsection{固定格距的局域极限}
+常数试探态给出 $E_0\le0$，故 $\langle h\rangle\le rN$。由边对称性，$\langle C_e\rangle\le r$。固定有限边集 $X$，其局域密度矩阵在电能 $M$ 以上的质量 $\eta\le |X|r/M$，截断前后的迹范数差至多 $2\sqrt\eta+\eta$。低电能投影有限秩，经对角抽取可得局域正常的极限态 $\omega$。
+
+以有界局域规范不变算符生成物理代数。把单边无界电项放入相互作用绘景，面项仍有界、有限程。对共端点的边邻接距离，可用 $e^{-\mu_0 d}(1+d)^{-5}$，$\mu_0>0$，其可和性及卷积界来自三维体积增长及三角不等式。由文献 \cite[定理 3.4--3.5]{NSY}，开放盒的局域实时间演化在紧时间区间上一致收敛。将周期缝放到距 $X$ 正比于 $L$ 的位置，Duhamel 公式和同一传播界使缝的影响至多 $O_X(L^2 e^{-cL})$。局域正常性及有限盒强连续性给出极限 GNS 局域向量上的强连续性。
+
+对每个局域物理算符 $A$，在各体积减去真空均值。所得向量的实时间自相关收敛，即谱测度的特征函数收敛。若极限范数非零，归一化后由连续性定理得弱收敛。若有限体积有共同下界 $m_*>0$，极限谱测度仍支撑在 $[m_*,\infty)$。极限范数为零的向量可略去。中心化局域向量张成真空正交补的稠密子空间，故下界传给物理 GNS 生成元。定理 \ref{th:gap} 得证。\hfill$\square$
+
+\subsection{为什么不能只加阶}
+设 $P$ 投到全部基本面半自旋圈，$Q=\Pi-P$，$x=q(PF)$，$y=q(QF)$。两面的模二边界之和不可能是一个基本面边界，故 $PB(PF,PF)=0$。投影式 \eqref{eq:vac} 得 $4r/3\le x+2xy+y^2$。若 $x+y<1/2$，则 $2x+y<1$，右端不超过 $x+y$，必有 $r<3/8$。\gapfile{DRIFT.md}{细分返回通道的估计}还能把必要条件加强到 $r<13/40$。
+\clearpage
+\section{虚时间中慢模式的可见性}\label{s:words}
+以下固定 $r=1$。对每个方向 $a$，将穿过一张垂直于 $a$ 的对偶截面的所有法向边同时乘 $-I$，记作 $Z_a$。每个面有零条或两条边被翻转，故 $Z_a$ 与 $G$ 对易。平移截面产生的差正是两截面之间顶点的中心规范变换，在物理空间上作用为恒等。
+
+三个对易对合给出八个扇区。记 $\delta_L$ 为全偶扇区中去掉真空后的相对谱底，$\lambda^-_L$ 为全部 $Z_x=-1$ 物理态的相对谱底。每个非中性扇区至少有一个奇方向，通过立方旋转可将它转到 $x$ 方向。于是
+\begin{equation}\label{eq:sectors}
+                   m_L=\min\{\delta_L,\lambda^-_L\}.
+\end{equation}
+此等式只用对称性。我们将分别对不用分扇区的完整物理空间和全偶物理空间作下列构造。
+
+\subsection{两段有限记录}
+把同属一个基本面的边视作相邻。选定可见边集，其余边的每个连通分量大小至多为与 $L$ 无关的整数 $b\ge1$。全边可见是特例。也可沿三轴各选 $\lceil L/a\rceil$ 张尽量等距的平面，只看这些平面内的边，$a\ge3$ 固定，$L\ge2a$。未选顶点被切成边长至多 $a-1$ 的小盒。隐藏边接触某一小盒，不同盒所接触的隐藏边不能共面。含伸出盒子的边，每盒至多涉及 $b=3a(a-1)^2$ 条边。因此可见比例至多 $2\lceil L/a\rceil/L$，先选大 $a$ 即可把它压低。
+
+定义
+\begin{align}
+ p&=2^{-67b},\quad \xi=p/4,\quad B_*=4096b^2/p,\quad \tau=(4096B_*)^{-1},\notag\\
+ R&=2\tau\left\lceil 1+\frac{\log(2400B_*NL)}{\xi\tau}\right\rceil,\qquad
+ \gamma_L=1/(100L).\label{eq:mesh}
+\end{align}
+在单位 $S^3$ 上选取直径至多 $\tau/256$ 的有限可测分格。于 $[0,R]$ 内所有严格内部的 $j\tau$ 时刻，记录可见边的格号，合成一个字 $Y$。在 $[3R,4R]$ 内反向读取 $Y'$。$\tau$ 只决定观察时刻，磁势和动力学始终取连续时间。
+
+
+\begin{center}
+\begingroup\small\sffamily\color{ink}\setlength{\unitlength}{1mm}
+\begin{picture}(152,26)
+ \put(6,10){\line(1,0){140}}
+ \put(6,10){\color{teal}\rule{35mm}{2mm}}
+ \put(111,10){\color{teal}\rule{35mm}{2mm}}
+ \put(6,18){\makebox(35,5){第一窗 $Y$}}
+ \put(111,18){\makebox(35,5){第二窗 $Y'$}}
+ \put(7,15){\vector(1,0){33}}
+ \put(145,15){\vector(-1,0){33}}
+ \put(41,13){\makebox(70,5){中间传播 $e^{-2RD}$}}
+ \multiput(6,8.5)(35,0){5}{\line(0,1){4}}
+ \multiput(6,2.5)(35,0){1}{\makebox(0,4){$0$}}
+ \put(41,2.5){\makebox(0,4){$R$}}
+ \put(76,2.5){\makebox(0,4){$2R$}}
+ \put(111,2.5){\makebox(0,4){$3R$}}
+ \put(146,2.5){\makebox(0,4){$4R$}}
+\end{picture}
+\par\noindent 图 2\quad 箭头表示记录的次序。第二窗反序后，两窗向内侧端点的条件期望具有同一形式。
+\endgroup
+\end{center}
+记 $a_i=\Pr(Y=i)>0$，$v_i=\sqrt{a_i}$，$u_i=\Id_{\{Y=i\}}/v_i$，略去零概率字。设 $\mathcal A$ 表示规范群平均，若只取全偶空间则再对三个中心翻转平均。每次平均在整段轨迹上用\textbf{同一个}群元素逐时变换后重新读数。两窗的平均各自独立。定义
+\begin{equation}\label{eq:matrix}
+ M_{ij}=\EE[(\mathcal A u_i)(\mathcal A u_j)'],\qquad
+ \rho=\norm{M-vv^\top}_{2\to2}.
+\end{equation}
+撇号表示在第二窗按反向次序构造相同函数。两种平均分别记为 $\rho_{\rm phys}$ 和 $\rho_0$。平均在路径的 $L^2$ 上是正交投影，平均后的函数未必只依赖原字，故 $M$ 需要用变换后的历史定义。它仍是有限矩阵。原始两字的联合频数对应省略平均的另一种矩阵，见下文两窗判据的证明。
+\clearpage
+\subsection{有限观察为什么能检出任意慢模式}
+\begin{theorem}[两窗判据]\label{th:windows}
+分别令 $(\lambda,\rho)=(m_L,\rho_{\rm phys})$ 或 $(\delta_L,\rho_0)$。在式 \eqref{eq:mesh} 的观察方案下，$z=e^{-R\lambda}$ 满足
+\begin{equation}\label{eq:window}
+        z^2(z-\gamma_L)_+^2\ \le\ \rho\ \le\ z^2 .
+\end{equation}
+因此 $\liminf_{L\to\infty}\lambda>0$ 等价于存在 $\alpha>0$，使所有充分大的 $L$ 上 $\rho\le L^{-\alpha}$。这里 $b$ 必须固定。
+\end{theorem}
+
+\begin{lemma}[给定读数后的条件相关]\label{lm:bridge}
+固定任一正概率的字 $Y$，两端完整构型 $U(0),U(R)$ 的条件最大相关至多 $\gamma_L$。最大相关指两端各取均值为零、方差为一的实函数时，其乘积均值绝对值的上确界。
+\end{lemma}
+附录 \ref{app:bridge} 直接在固定端点的路径积分上证明此引理。它控制的是\textbf{给定中间读数以后}还剩多少关联。待估计的 $\rho$ 则测量\textbf{读数自身}跨两窗的关联，二者不能互换。
+
+\begin{proof}[定理 \ref{th:windows} 的证明]
+对 $c\perp v$，记 $w=\sum c_i u_i$，$g=\EE[\mathcal A w\mid U(R)]$。$g$ 位于所选的中心化物理子空间，$\norm g_2\le\norm w_2=\norm c_2$。平稳性、时间反射和 Markov 性给出
+\begin{equation}\label{eq:gram}
+  c^\top M c=\EE[(\mathcal A w)(\mathcal A w)']
+             =\langle g,e^{-2RD}g\rangle_\mu .
+\end{equation}
+同式也适用于常数，故 $Mv=v$，$M$ 为正半定 Gram 矩阵。由所选子空间的谱底立即得上界。
+
+取 $D$ 在该子空间能量为 $\lambda$ 的归一实本征函数 $f$，记 $f_t=f(U(t))$。令 $w=\EE[f_0\mid Y]$，则 $\norm w_2\le1$ 且均值为零。全协方差公式给出
+\[
+ \EE[w f_R]=z-\EE[\operatorname{Cov}(f_0,f_R\mid Y)]\ge z-\gamma_L.
+\]
+最后一步由引理 \ref{lm:bridge} 乘两端条件标准差、再作 Cauchy--Schwarz 得出。$f_R$ 对所取的群平均不变，故 $\langle g,f\rangle_\mu=\EE[w f_R]$。在式 \eqref{eq:gram} 中仅保留这个本征方向就得到下界。即使该能级简并，选其中一个方向也足够。
+
+若 $z>\gamma_L$，有 $(z-\gamma_L)^2\le z(z-\gamma_L)\le\sqrt\rho$。故总有 $z\le\gamma_L+\rho^{1/4}$。结合 $R/\log L\to8/\xi$ 及上界便得等价性。
+\end{proof}
+
+若直接取原字的归一化联合概率矩阵，下界的证明仍成立。上界要容许非物理荷，变为 $e^{-2R\min(m_L,1/8)}$。在任一带荷顶点，六条腿梯度平方和至少是共同转动梯度平方的 $1/6$，而最小非零 Casimir 为 $3/4$。真空测度规范不变，按顶点荷分解即可。
+\clearpage
+\section{用局部层的反号估计控制全部非中性态}\label{s:odd}
+取垂直于 $x$ 的一层 $n=L^2$ 条法向边，连同两侧平面内的 $4n$ 条切向边组成一个块。固定块外全部路径。块内面相互作用照旧，向两侧伸出的 $4n$ 个面各自在一条切向边上产生 $b_e(t)\cdot U_e$，其中 $|b_e(t)|\le1$。这是因为其余三个群元相乘仍为单位四元数。
+
+令 $K_b^T(x,y)$ 为该块相对于概率 Haar 的未归一化时间核，$x,y$ 代表全部 $5n$ 条边的端点数据。只把法向边同时反号记为 $S$，则 $K_b^T(Sx,Sy)=K_b^T(x,y)$。定义
+\begin{equation}\label{eq:odd}
+ \mathcal R_L(T)=\sup_{b,x,y}
+ \frac{|K_b^T(x,y)-K_b^T(x,Sy)|}{K_b^T(x,y)+K_b^T(x,Sy)} .
+\end{equation}
+上确界允许所有上述模长有界的连续外场。先积分两侧切向边的内部路径，再取绝对值。对固定 $L,T>0$，自由核在紧集上有正下界且作用量一致有界，故 $\mathcal R_L(T)<1$。
+
+\begin{proposition}\label{pr:odd}
+对每个 $T>0$，$\displaystyle \lambda^-_L\ge\frac{\lfloor L/3\rfloor}{T}\log\frac1{\mathcal R_L(T)}$。
+\end{proposition}
+\begin{proof}
+取层号 $0,3,\ldots,3(k-1)$，$k=\lfloor L/3\rfloor$。含周期缝在内，没有一个面接触两个所选块。给定块外路径和端点，传播核因而对所选块因子化。设 $\psi$ 为归一实最低奇态。由截面平移等价性，它对每一所选层的翻转都为奇。
+
+在 $\langle\psi,e^{-TG}\psi\rangle$ 中，对各块末端独立作反号平均，每个核变为奇部 $K_o=(K_b^T(x,y)-K_b^T(x,Sy))/2$。对应的加号核记为 $K_e$。由定义 $|K_o|\le\mathcal R_L(T)K_e$。两端换为 $|\psi|$ 后，各 $K_e$ 在积分中都可换回原核，因 $|\psi|$ 对每个翻转均不变。于是
+\[
+ e^{-T(E_0+\lambda^-_L)}
+ \le\mathcal R_L(T)^k\langle|\psi|,e^{-TG}|\psi|\rangle
+ \le\mathcal R_L(T)^k e^{-TE_0} .
+\]
+消去真空因子即得。这个证明同时适用于还有其他奇方向的态。
+\end{proof}
+
+将两种扇区估计合在一起，得到完全在有限体积上表述的界
+\[
+ m_L\ge\min\left\{
+ -\frac1R\log\min(1,\gamma_L+\rho_0^{1/4}),\
+ \frac{\lfloor L/3\rfloor}{T}\log\frac1{\mathcal R_L(T)}\right\}.
+\]
+其中 $R$ 已由式 \eqref{eq:mesh} 固定，$T$ 可以独立选取。
+
+\begin{corollary}[在均匀模型上足够的两个估计]\label{cor:both}
+设存在固定的 $\alpha,c>0$ 和 $0<\epsilon<1$，对所有充分大的 $L$，
+\begin{equation}\label{eq:targets}
+     \rho_0\le L^{-\alpha},\qquad \mathcal R_L(cL)\le1-\epsilon .
+\end{equation}
+则 $\displaystyle\liminf_{L\to\infty}m_L\ge
+\min\!\left\{\frac{\xi}{8}\min(1,\alpha/4),\
+             \frac{1}{3c}\log\frac1{1-\epsilon}\right\}>0$。
+\end{corollary}
+这是式 \eqref{eq:sectors}、定理 \ref{th:windows} 与命题 \ref{pr:odd} 的直接推论。两个前提都仍然开放。只用 $\rho_{\rm phys}$ 时，定理 \ref{th:windows} 已给出独立的充要条件。
+\clearpage
+\section{探针的可见性与尚待证明的估计}\label{s:disc}
+\subsection{谱线的位置和排除区间}
+第 \ref{s:two} 节的漏态问题有一个特别精确的解法。若 $0<a<b$，多项式 $x(x^2-a^2)(x^2-b^2)$ 在非负半轴仅于 $(a,b)$ 内为负。把 $x$ 换成 $G-E_0$。若其二次型在三维试探空间上负定，则该空间向 $(a,b)$ 谱投影的映射为单射。要证明这三态已经穷尽低谱，还需独立证明较大窗口至多容纳三态。
+
+这解释了\repo{research/2026-12-25-local-gap.md}{局域奇矩法}和\bd{pole/README.md}{磁响应极点法}与定理 \ref{th:gap} 的分工。前两者在更短区间给出谱的形状。以下引用项目中另证的结果，均不作为定理 \ref{th:gap} 的前提。
+\begin{center}\small
+\begin{tabular}{@{}p{.32\linewidth}p{.62\linewidth}@{}}
+\toprule
+范围 & 谱结构或定位结果\\
+\midrule
+$L\ge6,\ 0\le r\le3/40$ & $\big|m_L^2-(9-71r^2/70)\big|\le2570r^4$。\\
+$L\ge8,\ 0\le r\le0.15$ & 每个动量在 $(0,3.04]$ 内按重数有三态，均距 $3$ 至多 $0.025(r/0.15)^2$。\\
+极限，$0<r\le0.1226$ & 无限体积相应低带的谱为纯绝对连续。\\
+$L\ge8,\ 0<r\le0.1017$ & 最低点为零动量立方标量，极限谱底由这一支给出。\\
+\bottomrule
+\end{tabular}
+\end{center}
+例如 $L\ge8$、$r=0.1017$ 时，\bd{pole/refined.txt}{有理余项包围}给出
+\[
+              2.9982171035392855\le m_L\le2.9982454282774032 .
+\]
+标量级数开头为 $3-(71/420)r^2$，平方后恰好重现奇矩法的二阶系数。将\bd{pole/scalar.csv}{十二阶截断}代入 $r=1$ 约为 $2.69645$。该点既缺严格余项，也缺最低支排序。
+
+\subsection{可见性与一致性}
+在 $r>0$ 的固定有限格，\bd{probe/README.md}{沿三轴各走一步的开放线}的完整矩阵短历史，经端点规范平均并允许全部非线性测试，足以生成稠密的中性端点空间。另一方面，\bd{flux/README.md}{镜面正性与通量排序}给出 $\lambda^-_L=m_{100,L}$，相应最低态 $\Psi_x$ 唯一，直绕行半迹 $P_x$ 对它有非零重叠。但在 $r=1,\ L\ge58$，\bd{holonomy/WINDING.md}{谱权上界}为
+\[
+                   0<|\langle\Psi_x,P_x\Omega\rangle|^2\le e^{-3L/200000}.
+\]
+所以，哪怕探针在每个体积都能准确读出长时间衰减率，其有限时间信号仍可能迅速减弱。更具体地，即使对固定 $L$ 只有一条最低谱线，设权重为 $a_L$，它对关联的贡献为 $a_L e^{-\lambda^-_L t}$。从这一项单独作 $-t^{-1}\log$ 得到的值比真实能量多 $-t^{-1}\log a_L$。取 $t$ 正比于 $\log L$，上述权重界使这一修正至少为常数乘 $L/\log L$。固定体积上先取长时间，与体积增长时只看对数时间，给出的信息确实不同。
+
+定理 \ref{th:windows} 用随体积增长的记录空间换取显式的可见性估计，代价是矩阵可能极大。命题 \ref{pr:odd} 则直接利用波函数的奇性，避开了估计这条直线谱权的需要。
+\clearpage
+\subsection{跨边界关联的剩余问题}
+中性一侧，\bd{reveal/SCREEN.md}{近中心区域的传递估计}允许去掉一类罕见历史。例如在中间时间段，某时刻有一张平面内面积至少 $A\log L$ 的矩形，其 $|W_p|$ 平均至少为 $0.82$。也可去掉同等大小的共边连通区域，其中每个面群元到最近中心元的球面距离至多 $1/10$。对给定的负幂精度，可选足够大的 $A$，使这些历史的传递算子贡献低于该精度。估计作用于算子范数，舍弃后不重新归一化。剩下的关键是，普通构型上的大量弱相关能否在某个归一化线性组合中累积成慢模式。
+
+奇通量一侧，先在关闭磁项和外场的自由模型检验式 \eqref{eq:odd} 的尺度。切向核约去，令 $p_T(z)$ 为单边自由热核，$z$ 为两端四元数的内积。各站可以独立选相同的最坏端点，于是
+\[
+ \mathcal R_L^{(0)}(T)=
+ \tanh\left(\frac{n}{2}\sup_{|z|\le1}\left|\log\frac{p_T(z)}{p_T(-z)}\right|\right).
+\]
+球谐展开给出 $p_T(z)=1+4ze^{-3T/4}+O(e^{-2T})$，余项由高阶球谐维数乘指数之和一致控制。因此 $T=(4/3)\log n+s$ 时，此比值趋于 $\tanh(4e^{-3s/4})$。即使在独立边模型中，固定 $T$ 再令 $L$ 增大也会丢掉统一余量。推论 \ref{cor:both} 允许时间长到 $cL$，因为沿法向有正比于 $L$ 个相乘的因子。
+
+另一条路线保留真实的外部历史分布。\bd{signs/DISSIPATION.md}{初端符号耗散估计}比较同一切向历史下从 $a$ 与 $-a$ 出发的两份法向条件密度。两者差除以和记为 $u_s$，平均密度记为 $\nu_s$。设 $v_s=\nu_s(u_s^2)$，$I_s=\nu_s(|\nabla u_s|^2)/(4v_s(1-v_s))$，当 $v_s=0$ 时置 $I_s=+\infty$。已有估计为
+\[
+ (T+1)\lambda^-_L\ge-\log\EE_{\rm op} e^{-A_T}-c_1N,\qquad
+ A_T=\sum_{j=1}^L\int_4^T I_{j,s}\dd s,\quad T>4,
+\]
+其中 $\EE_{\rm op}$ 取两端自由的全格开时间路径，$c_1=1+\log12+(16+\log3)/2$。若能在 $T$ 为 $N$ 的充分大常数倍时证明 $\Pr_{\rm op}(A_T\le aT)\le e^{-dT}$，$a,d>0$ 一致，则负对数至少为 $\min(a,d)T-\log 2$。仅估平均耗散无法给出这个方向的不等式。
+
+\subsection{数值对照和结论}
+\bd{replica/README.md}{双副本实验}在 $r=1,L=6,T=8$ 下固定切向历史，让两份法向层从共同初态独立更新。32 轮后，两条 8 粒子链的每站重合为 $0.020252\pm0.000941$ 和 $0.020333\pm0.000861$，一条 16 粒子链为 $0.000052\pm0.000752$。误差为分块标准误，随机流、样本数和保留间隔均不同。更新轮数属于采样算法。这里既未测量反号初态的条件传播，也未控制 $A_T$ 的下尾。
+
+因此当前对原均匀模型的体积一致下界止于定理 \ref{th:gap} 的区间。向 $r=1$ 推进，需控制式 \eqref{eq:targets} 或直接控制 $\rho_{\rm phys}$。向连续极限推进，还需给出耦合与格距的轨迹，并控制沿该轨迹以物理能量单位计的谱隙及极限理论。
+\clearpage
+\appendix
+\section{六阶有限计算的构造和核查}\label{app:cluster}
+\subsection{哪些项必须合并}
+给每个基本面单独的形式耦合。按多重指标 $I$ 提取式 \eqref{eq:vac} 的系数，
+\[
+ F_{\mathbf e_p}=W_p/3,\qquad F_I=\sum_{0<J<I}B(F_J,F_{I-J}).
+\]
+$J$ 遍历所有非空真子多重集。不同的两个子集有两个次序，相同者只有一个，没有额外的二项式因子。若支撑按共边关系不连通，则任一划分或有一侧已经为零，或两侧无共同边可供 $\Gamma$ 微分。$h^{-1}\Pi$ 保持支撑包含关系，故归纳可知该项为零。
+
+二阶可以手算。同面项 $\Gamma(W_p,W_p)=1-W_p^2$ 去常数后为负的自旋一字符除以四，范数 $9/4$，$\widetilde E/E=2/3$。对不同共边面，合并两个次序后，公共边输出自旋 $0,1$ 各贡献至多 $3/2$。这是因为 $p_\ell|g_\ell|$ 两项均为 $3/16$，还要乘两个输入范数的乘积 $4$ 和次序数 $2$。能量比分别为 $1,35/39$。每面有十二个邻面，每边平均有六个无序对，故
+\[
+ q(f_2)\le\frac{2}{27}\left[\frac94\frac23+6\cdot\frac32
+                  \left(1+\frac{35}{39}\right)\right]=\frac{161}{117}.
+\]
+
+\subsection{自旋投影和积分}
+把半迹乘积写成有向边字。每条边及其逆均对四元数坐标线性。该边次数为 $n$ 的齐次多项式 $M$ 在球上满足
+\[
+ C_e M=\tfrac14 n(n+2)M-\tfrac14\Delta_{\mathbb R^4,e}M .
+\]
+低次项由逐对微分得到。若 $T(q)=\operatorname{Re}q$，对 $u\in\{1,i,j,k\}$ 有
+\[
+ \sum_u T(uA)T(uB)=T(A\bar B),\qquad
+ \sum_u uAu=-2\bar A,\qquad \sum_u uA\bar u=4T(A).
+\]
+因此可以用降次三角递推分离自旋块。具体地，若 $hM=E_M M+\sum c_A A$，投影到低能块 $\sigma$ 后有 $[M]_\sigma=\sum c_A[A]_\sigma/(E_\sigma-E_M)$。最高块用原字减去低块，保留完整边标记以区分简并。乘积投到能量 $E$ 时，$\Gamma$ 再乘 $(E_1+E_2-E)/2$。
+
+利用 $\int C_e M\dd U=0$ 递推平方积分，奇次数为零，空字为一。对同一 $I,\sigma$ 的全部项合并后才使用式 \eqref{eq:pn}。顶点重数由逐腿融合得到。精确平方根能整开则保留原值，其余用整数平方根向上舍入至小数点后十四位。乘以 $2\widetilde E_\sigma/3$ 后再按嵌入数求和。
+\clearpage
+\subsection{周期缝、嵌入数和独立检查}
+固定一个根面，枚举所有含根的共边连通集，再按空间群分轨道。若有 $k$ 个不同面、含根几何数为 $a$，则每条边的嵌入数为 $a/k$。这是因为根可落在 $k$ 个不同面上，且边数与面数相等。各面插入重数另行枚举，不能用总阶数替代 $k$。
+
+将一棵生成树从根抬到无限格。相邻面中心的任一坐标差至多一，等号要求在同一平面内沿该轴直行。顶点坐标跨度至多 $k$。当 $k\le6\le L$，额外周期认同只能在 $k=L=6$ 且五步全都沿同轴直行时发生。无限格的六面直条到环面首尾相接形成环带。计算保留原直条代价作上界，另将两种绕行的真实环带按 $2/6$ 加入。这一项含 64 个输出自旋块，嵌入前的上界为 $406445146076561/664016680044432000$。
+
+\begin{center}\small
+\begin{tabular}{@{}crrr@{}}
+\toprule
+$k$ 或阶数 $i$ & $L=6$ 含根集数 & $L=7$ 含根集数 & $q(f_i)$ 的上界 $A_i$\\
+\midrule
+1 & 1 & 1 & $4/3$\\
+2 & 12 & 12 & $161/117$\\
+3 & 158 & 158 & $2.609$\\
+4 & 2\,148 & 2\,148 & $5.835$\\
+5 & 29\,685 & 29\,685 & $14.186$\\
+6 & 414\,780 & 414\,790 & $36.46$\\
+\bottomrule
+\end{tabular}
+\end{center}
+中间两列按不同面数 $k$ 在环面上直接枚举，未作空间群约化。末列按总插入次数 $i$ 对所有 $k\le i$ 求和。两列几何计数在六阶相差十，正好对应两个方向各由六个位置缩为一个。
+
+\subsection{如何复算}
+\gapfile{clusters.txt}{逐项数据}的 8\,365 行依次给出不同面数、含根几何数、面的位置与方向、重数、输出块数和嵌入前上界。按每行的重数之和分组，乘 $a/k$ 求和并与 $A_i$ 比较，即可复核式 \eqref{eq:budget} 的输入。随文程序 \texttt{check\_bounds.py} 用等价的 $s-\sum_{i+j\le6}a_i a_j=s(1-s)+J$ 检查预算。它从头加总这些分数，未检验每一行如何生成。
+
+\gapfile{verify.py}{完整复算}使用\gapfile{clusters.py}{连通集生成程序}和\gapfile{trace_algebra.py}{迹代数}重新生成各阶，并直接在两个环面上计数。\gapfile{crosscheck.py}{交叉检查}用四元数生成元直接微分若干测试字，并与降次公式比较，还以单面偶矩的 Catalan 公式核对积分。\gapfile{full.txt}{保存的输出}同时保留 $0.223$ 和 $0.25$ 的失败记录。重算与原计算共享迹代数，独立样例覆盖部分恒等式，尚未用第二套代数实现重建全表。
+\clearpage
+\section{固定读数后，端点影响如何穿过一个窗口}\label{app:bridge}
+以下证明引理 \ref{lm:bridge}。比较的两套路径有相同的内部字，端点可以任意不同。我们先在中点估计总变差，最后才转成两端的最大相关。这个次序避免了对稀有读数概率作除法估计。
+
+\subsection{一条边的热核}
+令 $p_t$ 为单位三球上 $\Delta/4$ 的热核。$0<t\le1$ 时
+\begin{equation}\label{eq:heat}
+ \osc\log p_t\le15/t,\qquad |\nabla_y\log p_t(x,y)|\le16/t .
+\end{equation}
+证第一式时把度量放大到半径二，生成元即为新度量下的 $\Delta$。对正热解的对数 $f$，Bochner 公式、非负 Ricci 曲率及 Hessian 的迹不等式给出
+\[
+ J=-s\Delta f,\qquad
+ (\partial_s-\Delta-2\nabla f\cdot\nabla)J\le (J-2J^2/3)/s.
+\]
+先把热核时间平移一个小正数再取极限，由最大值原理得 $J\le3/2$。沿等速测地线积分 $f_s\ge|\nabla f|^2-3/(2s)$，配方后得
+\[
+ p_s(x,z)\le p_t(x,y)(t/s)^{3/2}
+       \exp\big(d(z,y)^2/(4(t-s))\big).
+\]
+取 $s=t/8$，用直径 $2\pi$，再用半群性在 $z$ 上卷积至 $t$。因为 $\tfrac32\log8+8\pi^2/7<15$，得第一式。
+
+回到单位三球。令 $u=\log p_{t/2+s}$，$\mathcal L=\Delta/4+\nabla u\cdot\nabla/2$。有 $(\partial_s-\mathcal L)u=-|\nabla u|^2/4$ 且 $(\partial_s-\mathcal L)|\nabla u|^2\le0$。对 $s|\nabla u|^2+4u$ 用最大值原理得 $(t/2)|\nabla\log p_t|^2\le4\osc\log p_{t/2}\le120/t$，得第二式。
+
+\subsection{整条路径的条件重抽}
+给定端点，真空端权消去。相对于独立自由桥，路径权正比于 $\exp(\int_0^R W(U(t))\dd t)$ 乘所有内部格号的指示函数。将每个隐藏连通分量视为一组，每条可见边独立成组。固定其他组，对一组的整条路径重新抽样。大小为 $k$ 的组所涉面势绝对值至多 $4k$，外部邻组至多 $12k$，隐藏组的邻居全可见。
+
+隐藏组走一个单位时间。由式 \eqref{eq:heat} 和势界，两个起点的核之比在 $e^{\pm23b}$ 之间。乘同一非负未来权并归一化后，两律共同质量至少 $e^{-46b}\ge p$。可见组走 $\tau$ 到内部读数节点。在目标格内，带势核的对数振幅至多 $16/256+8\tau\le1/8$。乘同一未来权再归一化，两行之比至多 $e^{1/4}$，共同质量至少 $1/2$。反向转移有相同估计。
+\clearpage
+\subsection{一次外部变化传播多远}
+时间段记作 $I_j=[j\tau,(j+1)\tau]$。先固定本组两端，只换一个邻组在 $I_\ell$ 上的外部数据。本组的权重仅乘一个依赖该段的因子，其对数在 $[-8k\tau,8k\tau]$。若似然比的最大最小比至多 $D_*$，归一化后的总变差至多 $(\sqrt{D_*}-1)/(\sqrt{D_*}+1)$。这由均值为一时将比值移到区间两端、再优化区间下端点得到。故该段的失配概率可压到 $\tanh(4k\tau)\le4k\tau$。
+
+耦合这一个段后，向前后分别传播。每步按共同部分耦合终点，一旦相遇，之后使用同一路径。步内按给定端点的桥补齐。要使整个 $I_j$ 一致，必须在它开始之前已经相遇。因此失配率还可乘以下因子，其中 $t=|j-\ell|$，
+\[
+ a_H(t)=(1-p)^{\lfloor(t-1)_+\tau\rfloor}\le4e^{-pt\tau},\qquad
+ a_V(t)=2^{-(t-1)_+}.
+\]
+若只改变两端点，令 $d_j=\min(j\tau,R-(j+1)\tau)$。来自两端的失配率合计至多 $2e^p e^{-pd_j}$ 或 $2\cdot2^{-d_j/\tau}$。多处变化时逐邻组、逐段及逐端点替换，沿中间路径律粘合耦合，失配率按并集界相加。中间外部路径可在段端点跳跃，因为只进入时间积分。路径空间为标准 Borel 空间，可用共同密度和正则条件律选择耦合。
+
+\subsection{轮流更新后比较中点}
+从两套端点各自的正确条件联合律出发，依相同次序逐组耦合重抽。两边各自的边缘律保持不变。把 $I_j$ 的整段失配率乘以 $e^{\xi d_j}$，对隐藏组和可见组分别取最大，记为 $H_*,V_*$，空类取零。更新的单组满足
+\[
+ H_{\rm new}\le6+B_*V_*,\qquad
+ V_{\rm new}\le6+384\tau\max(H_*,V_*).
+\]
+两端贡献至多六。隐藏传播的加权和满足
+$\tau\sum_{t\in\mathbb Z}4e^{-3p|t|\tau/4}\le4\tau+32/(3p)\le16/p$，
+再乘 $4b\cdot12b$ 即可。可见传播的加权和由 $e^{\xi\tau}\le9/8$ 得至多 $1+2(9/8)/(1-9/16)<8$，再乘 $4\tau\cdot12$。
+
+置 $Z=\max(H_* /(2B_*),V_*)$。新组在此尺度上至多为 $6+Z/2$，因为 $768B_*\tau\le1/2$。若轮初 $Z\le z$ 且 $z\ge12$，本轮不会超过 $z$，轮末至多 $6+z/2$。固定体积下反复迭代，极限上界为 12。取紧邻中点的段，对至多 $N$ 组求和，任意两套端点诱导的中点律之间总变差至多
+\begin{equation}\label{eq:eta}
+             \eta=24B_*N e^{-\xi(R/2-\tau)}\le\gamma_L .
+\end{equation}
+\clearpage
+\subsection{从总变差到二次范数}
+仅固定 $Y$，记首端、中点和末端为 $X,M_*,Z'$。式 \eqref{eq:eta} 对任意两套端点都成立，因此对末端按各自的条件律混合以后，从 $X$ 到 $M_*$ 的任意两行之间的总变差仍至多 $\eta$。从 $Z'$ 到 $M_*$ 同理。
+
+设 $K g=\EE[g(M_*)\mid X,Y]$。先到中点再按反向条件律返回的核 $KK^*$ 是正自伴算符。任意有界实函数的振幅每轮至多乘 $\eta$，故对中心化的 $f$ 有
+\[
+              \norm{(KK^*)^n f}_2\le\eta^n\osc f .
+\]
+若在中心化空间上有大于 $\eta$ 的谱，则某个有界中心化函数在 $[\eta+\varepsilon,\infty)$ 上有非零谱投影，和上式矛盾。于是 $\norm{K}\le\sqrt\eta$，末端相应的算符也有同一界。给定中点和 $Y$ 后左右两段独立，因端权各自只依赖一端，所有读数均逐时刻相乘。两个中心化条件期望复合得到 $\eta\le\gamma_L$，引理 \ref{lm:bridge} 得证。\hfill$\square$
+
+\section*{数据和证明的可追溯性}
+\markboth{数据和参考文献}{}
+本文采用\href{https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/1526b739adfcd759ad6ce26a150f8f085565f369}{研究仓库版本 \texttt{1526b73}} 的证明与数据。正文中的绿色文字链接指向这一固定版本。定理 \ref{th:gap} 可对照\source{2026-12-25-local-gap/PROOF.md}{顶点范数推导}和\gapfile{DRIFT.md}{六阶估计}。定理 \ref{th:windows} 将\bd{reveal/WINDOW.md}{有限字判据}、\bd{reveal/BRIDGE.md}{条件桥}和\bd{reveal/SCREEN.md}{中性投影}放在同一证明中。命题 \ref{pr:odd} 采用\bd{signs/PATCH_RATIO.md}{局部反号核}，将对称性论证直接用在整个奇空间。讨论中引用的谱线、稀有区域与耗散估计各有单独的证明，其结论不参与两条主定理的推导。
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{KS}
+J. Kogut and L. Susskind.
+\href{https://doi.org/10.1103/PhysRevD.11.395}{Hamiltonian formulation of Wilson's lattice gauge theories}.
+\textit{Phys. Rev. D} \textbf{11} (1975), 395--408.
+\bibitem{KZ}
+V. Kazakov and Z. Zheng.
+\href{https://arxiv.org/abs/2404.16925}{Bootstrap for Finite $N$ Lattice Yang--Mills Theory}.
+\textit{JHEP} \textbf{03} (2025), 099.
+\bibitem{Yar}
+D. A. Yarotsky.
+\href{https://arxiv.org/abs/math-ph/0412040}{Ground states in relatively bounded quantum perturbations of classical lattice systems}.
+arXiv:math-ph/0412040 (2004).
+\bibitem{Baez}
+J. C. Baez.
+\href{https://arxiv.org/abs/gr-qc/9411007}{Spin Network States in Gauge Theory}.
+\textit{Adv. Math.} \textbf{117} (1996), 253--272.
+\bibitem{Clusters}
+A. C. Irving, T. E. Preece and C. J. Hamer.
+\href{https://doi.org/10.1016/0550-3213(86)90567-5}{Cluster expansion approach to non-abelian lattice gauge theory in $(3+1)D$ (I). SU(2)}.
+\textit{Nucl. Phys. B} \textbf{270} (1986), 536--552.
+\bibitem{NSY}
+B. Nachtergaele, R. Sims and A. Young.
+\href{https://arxiv.org/abs/1810.02428}{Quasi-Locality Bounds for Quantum Lattice Systems. Part I. Lieb--Robinson Bounds, Quasi-Local Maps, and Spectral Flow Automorphisms}.
+\textit{J. Math. Phys.} \textbf{60} (2019), 061101.
+\end{thebibliography}
+\endgroup
+\end{document}

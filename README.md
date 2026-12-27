@@ -1,6 +1,8 @@
 # SU(2) excited-spectrum bootstrap research log
 
-**[从头读研究导读](docs/RESEARCH_GUIDE.md)** · [按问题查证明和数据](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [复现](REPLAY.md) · [历史](HISTORY.md)
+**[论文初稿 PDF · 三维 SU(2) 哈密顿格点规范理论的物理谱隙](paper/no-band-counting-2026-12-27/manuscript.pdf)** · [源码、证明与复算](paper/no-band-counting-2026-12-27/README.md)
+
+[研究导读](docs/RESEARCH_GUIDE.md) · [按问题查证明和数据](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [复现](REPLAY.md) · [历史](HISTORY.md)
 
 这里研究固定格距、连续时间的三维周期立方格。每条边保留完整 SU(2) 电表示，顶点满足无外荷 Gauss 约束。取 $`G_L=H_L/\kappa=\sum_e C_e-r\sum_p \tfrac12\operatorname{Tr}U_p`$，用 $`m_L`$ 表示 $`G_L`$ 的第一物理激发能与真空能之差。目标是让下界在 $`L\to\infty`$ 时仍严格为正。
 

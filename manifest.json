@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 28670,
-      "sha256": "2945d0d87b5b59d7c8877436e4da3aa2f9864e2d362f20d9b372478e947edfca"
+      "bytes": 29295,
+      "sha256": "d4d9b8803902d10a77e89c91406aa2783b9268c21d9ed5836c1a3e4a337eba48"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 4613,
-      "sha256": "6de67a1e6b18abf21102278ecc51cd91a2e4a1560ef9f61a464987debbfda0f8"
+      "bytes": 4808,
+      "sha256": "327a2704cbca72b046b0152d8ca22956e5d3d79079ff1928d71e336748b78d4a"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 25644,
-      "sha256": "ab3b26570a8d0e57679eb95f1d3f22d6ddcfb57601b3ed2780615f5469210d06"
+      "bytes": 25919,
+      "sha256": "4d20596a475f7027d00d2c96285e04a4c9a53e87a275c8be257000162d81f85a"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 28525,
-      "sha256": "809154fe1105d11d4534f8cfc8b0d13beb27703d8663b9e4fdd11396f9ebb473"
+      "bytes": 28737,
+      "sha256": "4a4724853ee81c86605bc7db9b0c59864837ad9be95b254d8da608ff01527d49"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 31641,
-      "sha256": "cbcf645d93c4402e1c23d4466b713100b91c5e17ed288db54a698407523be74e"
+      "bytes": 32219,
+      "sha256": "a25055b000c541d3aef4506f156e673fe4346e7e110106494151de2b38fd7736"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 26081,
-      "sha256": "b718d6a7a0edc2e3103fa8ac46019a148af09aaa6c13e0836a263346762b5115"
+      "bytes": 26361,
+      "sha256": "baf9977d6c78dca65f0de1127d06f3d35ee7364ef9ff08c3e48184768c456550"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7575,13 +7575,38 @@
     },
     {
       "path": "docs/RESEARCH_GUIDE.md",
-      "bytes": 23497,
-      "sha256": "c34f623df914e4b4f42513192535bd7a5bba7d84f6b8657ceb9dff4be70783d1"
+      "bytes": 23568,
+      "sha256": "ac93f849dd79cc5ce70f73fcb94a36b1550937aadd5e7f582f96d2d8858d8757"
     },
     {
       "path": "docs/TOPIC_INDEX.md",
       "bytes": 44786,
       "sha256": "6a82bc284f284ed78aa677ef4c86389a47f3d27d9058dd2b635f5053761d4940"
+    },
+    {
+      "path": "paper/no-band-counting-2026-12-27/README.md",
+      "bytes": 5444,
+      "sha256": "5d6b4cc258f922b5e8016a08d935f9a5856c4214de9131d01ea9cef67fa70d56"
+    },
+    {
+      "path": "paper/no-band-counting-2026-12-27/check_bounds.py",
+      "bytes": 4134,
+      "sha256": "34a8e8071ed81764cc95a6fb3d09bd334dd778da2fe7fdc5c1f02ed09cbe826f"
+    },
+    {
+      "path": "paper/no-band-counting-2026-12-27/checks.txt",
+      "bytes": 1393,
+      "sha256": "cf0d74840b7100c5b5f781b5df1ab89af2e87f532129dea77329855757805481"
+    },
+    {
+      "path": "paper/no-band-counting-2026-12-27/manuscript.pdf",
+      "bytes": 374784,
+      "sha256": "f27dd6eafc12fa4bfff775d333c255954b12b49b5144b80d90d22bd624635a59"
+    },
+    {
+      "path": "paper/no-band-counting-2026-12-27/manuscript.tex",
+      "bytes": 48880,
+      "sha256": "f954b89ee92ec9163a8ff49a91a1db525644c3a004ef5ee04c7f21a3badf6432"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

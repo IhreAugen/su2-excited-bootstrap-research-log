@@ -2,6 +2,8 @@
 
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
+本轮[论文初稿](../paper/no-band-counting-2026-12-27/manuscript.pdf)第 6 页汇总体积一致下界，第 10 页汇总低带定位结果。[随文算术输出](../paper/no-band-counting-2026-12-27/checks.txt)同时给出四个端点的余量和两个失败点的超额。
+
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
 ## 2026-12-27　粒子数对照及全部双副本记录

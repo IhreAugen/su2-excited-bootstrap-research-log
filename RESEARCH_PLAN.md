@@ -6,7 +6,7 @@
 
 ## 当前目标与验收标准
 
-[研究导读](docs/RESEARCH_GUIDE.md)解释各路线怎样接起来。[主题索引](docs/TOPIC_INDEX.md)按物理问题列出原始推导和反例。
+[论文初稿](paper/no-band-counting-2026-12-27/manuscript.pdf)把已得的全谱下界和虚时间等价判据放在同一真空变换下。第 9 页式 (7.2) 给出分扇区路线仍要证明的两个估计。[研究导读](docs/RESEARCH_GUIDE.md)解释各路线怎样接起来。[主题索引](docs/TOPIC_INDEX.md)按物理问题列出原始推导和反例。
 
 **当前目标是在均匀 $`r=1`$ 模型上证明 $`\inf_{L\ge6}m_L\gt0`$。** 强耦合区的[全谱下界](research/free-exploration/2026-12-26-gap/DRIFT.md)已经绕过低带计数，但现有漂移范数有必要条件限制。下一步集中在虚时间路径中跨边界信息的衰减。
 
