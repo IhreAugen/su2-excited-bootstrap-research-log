@@ -1,0 +1,3 @@
+star size 154 matched entries 47740 residual 23716
+lambda 3/5 unit cap 9553/250000 tail 766159/125000 rounded min pivot floor x 1e15 144330778582
+positive exact minors 154 scaled determinant bits 7321

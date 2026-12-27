@@ -1,0 +1,8 @@
+lines per initial loop [(5, 12), (7, 120), (9, 1134), (11, 1974)]
+classes (edge count, multiplicity) [((5, 1), 324), ((7, 1), 1863)]
+classes (edge count, multiplicity) [((5, 1), 324), ((7, 1), 3240), ((9, 1), 30618), ((11, 1), 53298)]
+joint classes 324
+squares per initial loop [(6, 10), (8, 132), (10, 1104), (12, 1914)]
+classes (edge count, multiplicity) [((6, 2), 486), ((8, 2), 2754)]
+classes (edge count, multiplicity) [((6, 3), 54), ((6, 6), 108), ((8, 3), 3240), ((8, 6), 162), ((10, 3), 29808), ((12, 3), 51678)]
+joint classes 0

@@ -1,0 +1,15 @@
+matched pressure 3 through 13 orders
+matched pressure 4 through 13 orders
+R 0.35 rejected comparison at eps .000016
+R 0.36 rejected comparison at eps .000024
+R 0.365 rejected comparison at eps .0000293
+R 0.3 rejected path 10 .000128 4.64 output
+R 0.368 rejected path 10 .0038 .204 tail rate
+last row R 0.369 dual
+last row loss 4.55 dual
+last row a7 1 comparison
+last row mu 0.454 excitation
+last row T 30 heat
+last row T 40 heat
+last row Tgap 0.24 route
+unchanged cap integer times in [28,40] 34 35

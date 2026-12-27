@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+# r <= 0.368 的十六行加强界。完整重算使用同一张重叠表
+python3 -BOS "$D/2026-12-28-periodic/boost/replay.py"
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/boost/replay.py" --full --sanitize
 # r <= 7/20 的体积一致隙。快速复跑及从头重建重叠表和六边星矩阵
 python3 -BOS "$D/2026-12-28-periodic/overlap/replay.py"
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/overlap/replay.py" --full --sanitize

@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[两壳修正和十六组下界](../research/free-exploration/2026-12-28-periodic/boost/README.md)
+
+对全体 $`L\ge3`$，从 $`r=0`$ 起算，右端点 $`2/9,1/4,1/3,0.35,0.368`$ 对应严格下界 $`0.625,0.465,0.110,0.059,0.007`$。最后一行用 $`T=34`$，[主核验](../research/free-exploration/2026-12-28-periodic/boost/check.txt)与[独立核验](../research/free-exploration/2026-12-28-periodic/boost/validate.txt)得到的缺陷上界分别为 $`0.003784693927,0.003774498592`$。
+
 ## 2026-12-28　[完整物理热迹已验证到 7/20](../research/free-exploration/2026-12-28-periodic/overlap/README.md)
 
 对 $`0\le r\le7/20`$，$`S_{3,4}(57)\le0.003800059092`$，独立上界为 $`0.003803649276`$。两者都小于 $`0.0039`$，故所有 $`L\ge3`$ 有 $`m_L\ge1/380`$。证明用 1237 行对数重叠、十四阶压力、两组局部矩阵与完整的高自旋热迹界。[固定参数的失败点](../research/free-exploration/2026-12-28-periodic/overlap/controls.txt)包括 0.351。
