@@ -146,3 +146,12 @@ python3 -BOS "$D/replay.py" --full --only membrane electric pole
 ```
 
 本机单线程实测墙钟 144.79 秒，用户 CPU 142.12 秒，峰值驻留字节 562593792。其余步骤分别见[截面标架与定向星](research/free-exploration/2026-12-26-boundary/membrane/README.md)、[四种电能比较](research/free-exploration/2026-12-26-boundary/electric/README.md)、[重建十四阶分位置表](research/free-exploration/2026-12-26-boundary/pole/README.md)及[五阶高壳列](research/free-exploration/2026-12-26-boundary/pole/ROOTED.md)。后两项完整重算使用 C++17 和 GMP。快速入口核对保存的高阶输入所给出的后续计算。
+
+### 2026-12-27　开口截面与边界标签
+
+```bash
+cd research/free-exploration/2026-12-26-boundary
+python3 -BOS replay.py --only disorder
+```
+
+[本次入口](research/free-exploration/2026-12-26-boundary/disorder/README.md)只用标准库和仓库内的星算法。核对星矩阵、正代价、熵常数、几何及极小中心重叠的整数证书。本机单进程后台优先级实测墙钟 20.85 秒，用户 CPU 18.58 秒，峰值驻留 98844672 字节。另在该目录用 `python3 -BOS disorder/square.py --initial` 可重现最初精度不够的交错和。

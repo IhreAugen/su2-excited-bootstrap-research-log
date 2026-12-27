@@ -1,0 +1,5 @@
+L 6 edges 648 masks 8 widths 3 wall sites 72 rank 70
+L 7 edges 1029 masks 8 widths 4 wall sites 98 rank 96
+L 8 edges 1536 masks 8 widths 5 wall sites 128 rank 126
+L 9 edges 2187 masks 8 widths 6 wall sites 162 rank 160
+L 11 edges 3993 masks 8 widths 8 wall sites 242 rank 240

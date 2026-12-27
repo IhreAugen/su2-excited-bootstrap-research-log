@@ -52,6 +52,7 @@ CHECKS = {
     'pole': 'band six audit certificate rooted:rooted_small power power_check refined confirm',
     'membrane': 'verify frame star star_check',
     'electric': 'tilted tilted_check bounds',
+    'disorder': 'lower check entropy geometry square',
     'paths': '',
 }
 NUMERICAL = [

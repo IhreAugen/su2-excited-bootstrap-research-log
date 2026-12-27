@@ -1,0 +1,29 @@
+pressure 6367/100000 kappa 4 energy density 0 rate floor x 10^9 10710531
+pressure 6367/100000 kappa 4 energy density 1/100 rate floor x 10^9 8289076
+pressure 6367/100000 kappa 7/4 energy density 0 rate floor x 10^9 16192801
+pressure 6367/100000 kappa 7/4 energy density 1/100 rate floor x 10^9 12531905
+pressure 6367/100000 kappa 1 energy density 0 rate floor x 10^9 21421062
+pressure 6367/100000 kappa 1 energy density 1/100 rate floor x 10^9 16578152
+all edges clock 171/1000 rate 409/50000 mgf slack 0.0000395751
+slab clock 203/1000 rate 1923/100000 mgf slack 0.0000092128
+neighbors 0 1 clock 63/250 1-bias 0.0211932077 floor 2119/100000
+neighbors 0 2 clock 113/500 1-bias 0.0375941669 floor 3759/100000
+neighbors 1 1 clock 233/1000 1-bias 0.0412421050 floor 1031/25000
+neighbors 1 2 clock 43/200 1-bias 0.0577079070 floor 577/10000
+neighbors 2 2 clock 203/1000 1-bias 0.0748580934 floor 1497/20000
+vn bits at L=6, floor 30981/400000 odd link floor 1497/40000
+pressure 8179/100000 kappa 4 energy density 0 rate floor x 10^9 15594054
+pressure 8179/100000 kappa 4 energy density 1/100 rate floor x 10^9 12823443
+pressure 8179/100000 kappa 7/4 energy density 0 rate floor x 10^9 23575994
+pressure 8179/100000 kappa 7/4 energy density 1/100 rate floor x 10^9 19387224
+pressure 8179/100000 kappa 1 energy density 0 rate floor x 10^9 31188109
+pressure 8179/100000 kappa 1 energy density 1/100 rate floor x 10^9 25646887
+all edges clock 91/500 rate 977/100000 mgf slack 0.0000496988
+slab clock 217/1000 rate 1167/50000 mgf slack 0.0000387181
+neighbors 0 1 clock 143/500 1-bias 0.0307067772 floor 307/10000
+neighbors 0 2 clock 32/125 1-bias 0.0542631627 floor 2713/50000
+neighbors 1 1 clock 32/125 1-bias 0.0542631627 floor 2713/50000
+neighbors 1 2 clock 117/500 1-bias 0.0735493021 floor 3677/50000
+neighbors 2 2 clock 27/125 1-bias 0.0899938052 floor 8999/100000
+vn bits at L=6, floor 117347/1200000 odd link floor 8999/200000
+product energy, short time and Haar integral verified

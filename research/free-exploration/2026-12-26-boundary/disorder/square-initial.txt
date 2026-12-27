@@ -1,0 +1,9 @@
+r 1 columns 34 shift 0.08194182338 max Schmidt squared 0.9737466383 scaled 0.9737466383 center 0.9476942971
+r 4 columns 34 shift 1.097340443 max Schmidt squared 0.7594918133 scaled 2.148167246 center 0.5423585848
+r 16 columns 47 shift 8.841287628 max Schmidt squared 0.3726112943 scaled 2.980890355 center 0.04913311592
+r 100 columns 60 shift 80.10450297 max Schmidt squared 0.1097064653 scaled 3.469223045 center 6.517816693e-06
+r 1000 columns 86 shift 934.2320553 max Schmidt squared 0.02076203931 scaled 3.692070702 center 5.91714262e-21
+r 10000 columns 151 shift 9789.180965 max Schmidt squared 0.003762702429 scaled 3.762702429 center -7.987423487e-58
+r 100000 columns 242 shift 99330.49226 max Schmidt squared 0.0006730890373 scaled 3.785057812 center 1.225465168e-58
+r 1000000 columns 424 shift 997879.9922 max Schmidt squared 0.0001199176568 scaled 3.792129271 center 2.473454073e-59
+integer tests: full residual <= 1e-22, one level below trial energy + 1

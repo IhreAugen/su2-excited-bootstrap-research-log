@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 13842,
-      "sha256": "90cf1199c111519a409bf716c64829f1877a94b0ad7665e1d8fb93fbcf479489"
+      "bytes": 14523,
+      "sha256": "d962a56f1fc6384e4c1b1b4d7ff6566db7e4a135c4c91b2e3cafc68b31c81006"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 6390,
-      "sha256": "10dc656b06ac97728bfd0aeb7bbef026b257269d9aa45c8745955be20d1511ed"
+      "bytes": 6687,
+      "sha256": "b557e9dfd27122c50c29e9cb210abe0db64f98f06f3a9e80af359aeaba2e54e1"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 10789,
-      "sha256": "50db0d7a81f6ed53ca541fd2aacf27e5e5b935382b314f2a3c41fcf754c46837"
+      "bytes": 11361,
+      "sha256": "4b1bd233c2fa761f1860cdf9c419d7dd056ab9a1a5ed78c67223f94eaafb28da"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 16380,
-      "sha256": "6a84faa27e78085a56343bfd60c390429904f374980df978d58db9e5415ad65b"
+      "bytes": 17050,
+      "sha256": "e01d289adcce44eb15f37c59ec057cb315942b07d0cebeaf8e57e326c2ac5b2f"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 13647,
-      "sha256": "4e5b9668c9bfead59d1814c9bc0f1c9aabfe420ef052c38c1c717b5d88a7f819"
+      "bytes": 14620,
+      "sha256": "35af686663e9161869de61f1edd1290dcdaec85112d32ff879d9372eba8da683"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 12043,
-      "sha256": "650d6ffb6525e6960ce7cdbdb0fd7c567cd33b95e6f37290061aef70ab0baac1"
+      "bytes": 13066,
+      "sha256": "9e69ef1668d0f6e363aab1b897e4140d546028491dc85018ad7f768840952b10"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -2060,8 +2060,8 @@
     },
     {
       "path": "research/2026-12-26-boundary.md",
-      "bytes": 15396,
-      "sha256": "9b9e20ea55e3cb7cbce8d933a1a43a989199de72379281ad9d9d7c5922dff0ef"
+      "bytes": 15955,
+      "sha256": "05a24e61afe4f4997967d20d3de8ba12b402883b15e9d30dc4cc8253a6209031"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/BLOCKS.md",
@@ -4650,8 +4650,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/replay.py",
-      "bytes": 9557,
-      "sha256": "a8dd82e532dc1f7f1790cdd31217e2b853b58b967b881c47e77bd168eb846c91"
+      "bytes": 9612,
+      "sha256": "c9c6b94fca403ecf76c0a9d99e4c4925d426efddcde33e1c9f86714ee5525acd"
     },
     {
       "path": "research/free-exploration/2026-12-26-boundary/seams/CONDITIONAL.md",
@@ -6037,6 +6037,111 @@
       "path": "research/free-exploration/2026-12-26-boundary/pole/spatial-ten/spatial_norms.csv",
       "bytes": 1220,
       "sha256": "666e139100136e45e6f7dcf2bf8cb27ebe0b817b3bc26eada7b4806877ad032f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/COUPLING.md",
+      "bytes": 5668,
+      "sha256": "484b080d2157bccc293519cf1458def6558abac827c24648aa1af8e06ecb96fe"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/DELETE.md",
+      "bytes": 4506,
+      "sha256": "5228db8a9221fcac4fd1a35b268153fa76022d821249e0b0b935479f6722f4ee"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/FOREST.md",
+      "bytes": 5390,
+      "sha256": "0855d304a5e740ffd0c5497bca3293709871973bfb9bc57c8648623163d312fa"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/LABELS.md",
+      "bytes": 5950,
+      "sha256": "afc4e17c07771aa733eb0c05d04a954e4d8e55d45d151c7555c01ce693a2000b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/PULSE.md",
+      "bytes": 4816,
+      "sha256": "efa64c52ede645cdcd76028f63550e7b08a2a193f514bc4a574b9a1f3f8ac09b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/README.md",
+      "bytes": 3813,
+      "sha256": "b400ea30b3366571e2000f7a869bfeaa5dd397eadc73ea431546ed5d54255954"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/SLAB.md",
+      "bytes": 4856,
+      "sha256": "f1c8e316bfdefe7d3e1038858e4677b554b0d6364d8edd238aa28b89c4dcb44d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/SQUARE.md",
+      "bytes": 6364,
+      "sha256": "9309b8174e7cc450f4e2bbd8db6a85ae3b554f898ea7e5105fd4112ad4a2946b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/check.py",
+      "bytes": 2537,
+      "sha256": "d0494f27e3384dc9d2d1b88493a25a5a7e50f23a25227b4fc07d7e682e9b8948"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/check.txt",
+      "bytes": 311,
+      "sha256": "172e5504286f92113e023ef45046e166af1f6c634103000b43415ff67dbe1f68"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/entropy.py",
+      "bytes": 3453,
+      "sha256": "4155583759985ae3928bb06c3655ace853b5ae9d9955b9937d24689d5ad5186f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/entropy.txt",
+      "bytes": 1978,
+      "sha256": "3a5cb361831d2f8686af93391552989e9673b9507534b7394229f644d99db588"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/geometry.py",
+      "bytes": 4331,
+      "sha256": "db325e5967e97da2588d1229dd159a7c607c92581a230c8d0a47628dfd952e4b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/geometry.txt",
+      "bytes": 276,
+      "sha256": "a2dbd852eb3d573767c63359047678d7ce5afe80a1004c172bf8daf569b6056a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/lower.py",
+      "bytes": 2643,
+      "sha256": "fe3e6eaa40a5fdc8390884000291bf0afe59032332def0151a26e9f1e54cb8af"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/lower.txt",
+      "bytes": 303,
+      "sha256": "88b626032835bc59534e2d8e0ce2605e26107c1c4adec7f36156bbcb652682b1"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/scan.py",
+      "bytes": 1186,
+      "sha256": "f6162697acda78ead8f8d5390d4dbb283ab54f00a670e2f49cc81c729aa884ca"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/scan.txt",
+      "bytes": 2012,
+      "sha256": "dc3fcac4668eb87d82e1de3fa93ae948b9edcb8d6260b4fa5ff826d24fcff7fc"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/square-initial.txt",
+      "bytes": 964,
+      "sha256": "5381cbb07cbb7fad87117586e980021e35a623ded0f57a4298a639cd2547966f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/square.py",
+      "bytes": 4303,
+      "sha256": "3d8eb209d24064468fa1ea150bc8a853c4b75c5d5c05b0c02cfc360ea3a3ab08"
+    },
+    {
+      "path": "research/free-exploration/2026-12-26-boundary/disorder/square.txt",
+      "bytes": 1293,
+      "sha256": "d7c834350eabc89ac0af84de344102826a6fe7f871ec39e2fe713570d596cd8f"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

@@ -4,6 +4,12 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　开口截面和量子侧信息
+
+* **解析证明。** [删面代价](../research/free-exploration/2026-12-26-boundary/disorder/DELETE.md)和[短虚时间插入](../research/free-exploration/2026-12-26-boundary/disorder/PULSE.md)给出中心翻转的低能谱权上界。物理纯态的[二元标签](../research/free-exploration/2026-12-26-boundary/disorder/LABELS.md)及[连续规范转动](../research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)都给出完整链路张量积内的纠缠下界。
+* **精确计算。** [两套星矩阵](../research/free-exploration/2026-12-26-boundary/disorder/check.txt)逐项核对 21218 项。[独立方格检验](../research/free-exploration/2026-12-26-boundary/disorder/SQUARE.md)保留初算的符号错误和扩大精度后的整数残差。
+* **适用边界。** 整截面的拓扑标签可以完全确定。开口插入所得的长时间上界会饱和。三维谱隙的一致正性仍待证明。
+
 ## 2026-12-27　通量、低能路径与带谱
 
 * **解析证明稿。** [整层翻转](../research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)用端点规范不变性和有向条件符号。保留压力与辅助转动的全部代价，只得到固定体积非零通量下界。[电自旋尾](../research/free-exploration/2026-12-26-boundary/electric/TILT.md)依赖三轴的两侧重复、动能权重和单面带宽。大尺寸改进另用对角周期盒的压力极限。两者都在原均匀一上。

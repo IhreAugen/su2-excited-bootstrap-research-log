@@ -8,6 +8,8 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [开口截面](research/free-exploration/2026-12-26-boundary/disorder/PULSE.md)的低谱压缩已能按边界长度指数控制，适用于给定边界外的量子侧信息。整截面没有变号面，仍须求真实符号的时间衰减。下一步检验是否能把多个短时插入接成对整个奇空间有效的估计，并排除只控制静态重叠的假象。
+* [所有正耦合下的切面](research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)用两侧波函数的最大乘积重叠衡量纠缠。保留规范群的连续变量能在大 $`r`$ 时控制自旋重数空间。它提供计算截断的必要检查，不能据此推定真实隙。
 * [单通量下界](research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)的指数现在按截面面积计。下一步优先检查[真实切向历史下的条件奇相关](research/free-exploration/2026-12-26-boundary/membrane/SIGN.md)。若已控制中性谱，只须固定时间间隔下有一致正概率使单层奇相关与一相差至少 $`b/L`$。任意冻结外场都通过的版本已被排除。
 * [电自旋尾界](research/free-exploration/2026-12-26-boundary/electric/TILT.md)在原格上控制任意给定的边集。[同时对位置求和](research/free-exploration/2026-12-26-boundary/electric/PATHS.md)后排除了低能态中概率不消失的近直绕行路径。要扩展到任意绕行，还需控制弯折多、选择数随长度指数增长的图样。
 * 中性方向仍用[短历史完备性](research/free-exploration/2026-12-26-boundary/probe/README.md)检验长时间衰减。优先处理多个互相重叠的小闭圈。单面线性响应无法覆盖这项。

@@ -4,6 +4,17 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　开口截面和两侧重叠
+
+$`M`$ 为截面翻转改变的面数。按空间边取偏迹，$`b=2L^2`$ 为两道平直边界的顶点数，板内外各至少两层。
+
+| 条件 | 结论 | 证明 |
+| --- | --- | --- |
+| 均匀一，$`L\ge6`$ | 删去任意 $`M`$ 张面，能量代价至少 $`0.06367 M`$ | [立方体平均和两取向星](../research/free-exploration/2026-12-26-boundary/disorder/DELETE.md) |
+| 同上，$`M\gt0`$ | 翻转真空后落回 $`[0,M/50]`$ 的谱权至多 $`e^{-0.01656 M}`$ | [短时间共轭](../research/free-exploration/2026-12-26-boundary/disorder/PULSE.md) |
+| 同上，平直切面 | 真空的 von Neumann 熵至少 $`0.07745 b`$ bit | [标签和方向](../research/free-exploration/2026-12-26-boundary/disorder/SLAB.md) |
+| $`r\ge1`$，物理谱窗 $`[0,E]`$ | 两侧乘积态的最大重叠平方至多 $`e^{E/(5\sqrt r)}(39r^{-3/4})^{b-2}`$ | [森林上的 Haar 平均](../research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)，上界小于一时有效 |
+
 ## 2026-12-27　均匀一与分位置极点
 
 三空间维、无外荷、完整电表示。各行的谱阈值和适用范围分开列出。

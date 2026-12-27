@@ -1,0 +1,5 @@
+deleted orientations 1 columns 103 normal equations 10609 projection entries 1380
+Gram residual minimum diagonal surplus times 10^15, floor 99
+deleted orientations 2 columns 103 normal equations 10609 projection entries 736
+Gram residual minimum diagonal surplus times 10^15, floor 99
+all entries matched 21218

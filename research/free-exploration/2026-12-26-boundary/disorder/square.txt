@@ -1,0 +1,9 @@
+r 1 columns 37 residual <= 10^-25 shift 0.08194182338 max Schmidt squared 0.9737466383 scaled 0.9737466383 center 9.4769429710E-1 rate 0.0537233001
+r 4 columns 40 residual <= 10^-26 shift 1.097340443 max Schmidt squared 0.7594918133 scaled 2.148167246 center 5.4235858475E-1 rate 0.3059139504
+r 16 columns 59 residual <= 10^-28 shift 8.841287628 max Schmidt squared 0.3726112943 scaled 2.980890355 center 4.9133115918E-2 rate 0.7533055032
+r 100 columns 90 residual <= 10^-32 shift 80.10450297 max Schmidt squared 0.1097064653 scaled 3.469223045 center 6.5178166930E-6 rate 1.1940971101
+r 1000 columns 179 residual <= 10^-49 shift 934.2320553 max Schmidt squared 0.02076203931 scaled 3.692070702 center 5.9171426201E-21 rate 1.4728761447
+r 10000 columns 451 residual <= 10^-104 shift 9789.180965 max Schmidt squared 0.003762702429 scaled 3.762702429 center 1.1899810312E-69 rate 1.5870443405
+r 100000 columns 1190 residual <= 10^-277 shift 99330.49226 max Schmidt squared 0.0006730890373 scaled 3.785057812 center 9.7210396092E-225 rate 1.6311260705
+r 1000000 columns 3424 residual <= 10^-824 shift 997879.9922 max Schmidt squared 0.0001199176568 scaled 3.792129271 center 2.9597161754E-716 rate 1.6475658332
+integer tests: full residual, unique isolated level, center > 10^12 x residual bound
