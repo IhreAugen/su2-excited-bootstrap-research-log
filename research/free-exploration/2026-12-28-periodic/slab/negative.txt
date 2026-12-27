@@ -1,0 +1,5 @@
+2-x^2, R=.4, 1.82, pivot constant floor x1e12 -231545904894
+insufficient residual allowance 1.795 at R=.4, eps=.000313, endpoint floor x1e12 -11180471415
+too much pressure loss 1.95 at R=.4, eps=.000313, endpoint floor x1e12 -33110712
+R=.407 T=15 eps=.000391, budget floor x1e12 9090424779
+order three does not certify the Rayleigh floor through .57

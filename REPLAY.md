@@ -8,6 +8,10 @@
 
 ```sh
 D=research/free-exploration
+# r <= 0.406 的八行证书。加 --upstream 还会核对重叠与投影两套上游输入
+python3 -BOS "$D/2026-12-28-periodic/slab/replay.py"
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/slab/replay.py" --full --sanitize
+
 # 短周期的 2370 列和完整热尾。默认从存档投影重建，可加 --full --sanitize
 python3 -BOS "$D/2026-12-28-periodic/projections/replay.py"
 

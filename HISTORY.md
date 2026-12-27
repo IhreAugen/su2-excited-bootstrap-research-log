@@ -271,3 +271,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[短盒的 2370 列和高能余空间](research/free-exploration/2026-12-28-periodic/projections/README.md)
 
 补齐长度 2、3 的中心通量，证明平移算子在常数正交补和中性压缩子空间的两条界。保留两份精确收缩源码、非零投影表、逐行占优权重和五项拒绝试验。
+
+### 2026-12-28　[全体积的耦合端点 0.406](research/free-exploration/2026-12-28-periodic/slab/README.md)
+
+四阶和六阶两个试探态配合短边热迹，给出每个周期 $`L\ge3`$ 的八组下界。重算 1,621 个轨道、412 组积分，保留首版 Schur 修正的失败、完整复算及 448 位区间检验。
