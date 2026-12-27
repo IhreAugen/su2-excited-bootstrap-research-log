@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[长方盒判据](../research/free-exploration/2026-12-28-periodic/thin/README.md)
+
+以 54、81 条边两盒的真实物理热迹作输入。对数缺陷至多 $`0.001,0.005,0.009`$ 分别足以推出 $`Tm_L\ge3,1.1,0.1`$。总计核验 565 步与 608 个有限段周期实例。
+
 ## 2026-12-28　[两壳修正和十六组下界](../research/free-exploration/2026-12-28-periodic/boost/README.md)
 
 对全体 $`L\ge3`$，从 $`r=0`$ 起算，右端点 $`2/9,1/4,1/3,0.35,0.368`$ 对应严格下界 $`0.625,0.465,0.110,0.059,0.007`$。最后一行用 $`T=34`$，[主核验](../research/free-exploration/2026-12-28-periodic/boost/check.txt)与[独立核验](../research/free-exploration/2026-12-28-periodic/boost/validate.txt)得到的缺陷上界分别为 $`0.003784693927,0.003774498592`$。

@@ -1,0 +1,2 @@
+448 bits 11 paths 565 steps
+physical finite periods 608 by route 21 29 38 51 67 67 67 67 67 67 67

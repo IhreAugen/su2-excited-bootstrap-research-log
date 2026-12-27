@@ -8,6 +8,11 @@
 
 ```sh
 D=research/free-exploration
+# 单短边的条件判据与六项拒绝测试
+python3 -BOS "$D/2026-12-28-periodic/thin/paths.py"
+python3 -BOS "$D/2026-12-28-periodic/thin/negative.py"
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/thin/audit.py"
+
 # r <= 0.368 的十六行加强界。完整重算使用同一张重叠表
 python3 -BOS "$D/2026-12-28-periodic/boost/replay.py"
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/boost/replay.py" --full --sanitize
