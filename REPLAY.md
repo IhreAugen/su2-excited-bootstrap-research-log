@@ -2,6 +2,18 @@
 
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
 
+## 第一篇论文的复算
+
+[补充包、程序说明与输入](paper/01-uniform-physical-gap/)包含快速核算和从头生成。需要 Python 3.10 以上版本及标准库。在仓库根目录或解压后的补充包根目录运行下列命令。
+
+```sh
+python3 -BOS paper/01-uniform-physical-gap/verify.py
+python3 -BOS paper/01-uniform-physical-gap/test_certificate.py
+python3 -BOS paper/01-uniform-physical-gap/verify.py --full
+```
+
+末条依次重建两套系数，核验未压缩模板及全部自旋块。计算输出和失败点见[验证记录](paper/01-uniform-physical-gap/verification.txt)。以下历史命令保留原版本。
+
 ## 按结论选择复跑范围
 
 以下命令从仓库根目录运行，彼此独立。历史证书入口不自动执行后来的研究目录。选定的模块重算有限输入并比较存档，不能代替解析证明。

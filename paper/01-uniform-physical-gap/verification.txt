@@ -1,0 +1,88 @@
+Paper I verification on macOS 26.4, arm64, Python 3.13.8, 2026-12-28 local
+Unmodified cluster and wave solvers from revision 867b96e43f1df361d46ce726a81ef1110bbe36a2.
+Serial driver. Wall times and memory depend on platform. The run includes recomputation from scratch.
+The geometry control also reports an intentional counterexample with nonintegral spacing for a separate observation problem.
+
+$ /usr/bin/time -l python3 -BOS -u verify.py --full
+stdout
+Running generate
+time 1.173
+Running solve
+tasks 1365 rows 8365 elapsed 86.360
+Running full Casimir recursion
+Independent integer checks passed.
+Both ledgers match their saved files.
+Running selftest
+even and odd scalar moments 0..13, one face, disconnected log, upper roots OK
+Running geometry
+L 7 a 7/2 cuts [0, 3] max hidden 108 claimed bound 525/8
+rooted torus counts 6 [1, 12, 158, 2148, 29685, 414780]
+rooted torus counts 7 [1, 12, 158, 2148, 29685, 414790]
+Running plain
+uncompressed tasks 1365 nonzero blocks 36601 by degree [(1, 1), (2, 2), (3, 6), (4, 29), (5, 165), (6, 1162)]
+Running compare
+example archived count [((((((0, 1, 1), 1), ((0, 1, 3), 2), ((0, 1, 5), 1), ((1, 1, 2), 1)), 32), Fraction(48447854414331447418469267, 13174158826319400000000000000), 12), 1)]
+excess rows 0 missing rows 0
+rows with different block tally 53 archived block total 210478
+Running by_spin
+checked rows 8365 archived blocks 210478 positive 210308 zero 170 rows with zeros 53
+Zero channels (rows, blocks) (53, 170)
+Geometry {'rows': 8365, 'blocks': 210308, 'columns': 36601, 'shapes': 5164, 'templates': 1365, 'roots': [1, 12, 158, 2148, 29685, 414790], 'belt': [64, '406445146076561/664016680044432000']}
+Outward-rounded constants 4/3 161/117 2609/1000 1167/200 7093/500 1823/50
+hand certified lower bound in thousandths 325
+1/5 certified lower bound in thousandths 1166
+21/100 certified lower bound in thousandths 977
+11/50 certified lower bound in thousandths 550
+2/9 certified lower bound in thousandths 360
+223/1000 certified lower bound in thousandths 216
+22309/100000 certified lower bound in thousandths 159
+2231/10000 no scalar certificate lower bound in thousandths -
+1/4 no scalar certificate lower bound in thousandths -
+Published certificate verified.
+
+stderr and timing
+0 0 0.0
+1 4/3 1.3333333333333333
+2 161/117 1.376068376068376
+3 120187167239832487/46068750000000000 2.6088653857513497
+4 32346496322667939345318168689/5543742647805862500000000000 5.834775958705486
+5 109470652244256614192723847402758239045696493/7717207773505431418731560346300000000000000 14.185266932955873
+6 26617054036621197195055010493559026048477675109275397526633777415757/730086456682678266576851876405680799994135472370534400000000000000 36.45740006952344
+      766.80 real       761.41 user         3.35 sys
+           348520448  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               99459  page reclaims
+                  26  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 316  voluntary context switches
+              219289  involuntary context switches
+         91820926673  instructions retired
+         16681130256  cycles elapsed
+            72483320  peak memory footprint
+
+$ python3 -BOS test_certificate.py
+test_bad_sixth_order_and_tail (__main__.Tests.test_bad_sixth_order_and_tail) ... ok
+test_failed_points (__main__.Tests.test_failed_points) ... ok
+test_fusion_direct (__main__.Tests.test_fusion_direct) ... ok
+test_hand (__main__.Tests.test_hand) ... ok
+test_missing_periodic_geometry (__main__.Tests.test_missing_periodic_geometry) ... ok
+test_printed_witnesses (__main__.Tests.test_printed_witnesses) ... ok
+test_single_plaquette (__main__.Tests.test_single_plaquette) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.216s
+
+OK
+
+Build notes
+Tectonic 0.17.0, XeTeX, cached bundle. First pass missed cmr17 metrics and cmex8.pfb.
+The final source uses Latin Modern text via fontspec and a scalable cmex10 extension face.
+Rebuilt without TeX warnings. First lint pass flagged the ambiguous name l in the geometry loop.
+Renamed it to side. Static checks and the full run above used the corrected driver.
