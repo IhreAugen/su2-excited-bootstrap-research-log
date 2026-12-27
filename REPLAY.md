@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+python3 -BOS $D/2026-12-28-periodic/rotations/integer.py
+python3 -BOS $D/2026-12-28-periodic/rotations/negative.py
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/rotations/balls.py
 python3 -BOS $D/2026-12-28-periodic/spinors/replay.py --full --sanitize
 python3 -BOS $D/2026-12-28-periodic/odd3/replay.py --full --sanitize
 # r <= 0.406 的八行证书。加 --upstream 还会核对重叠与投影两套上游输入

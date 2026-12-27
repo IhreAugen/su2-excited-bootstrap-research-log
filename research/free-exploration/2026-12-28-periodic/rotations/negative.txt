@@ -1,0 +1,7 @@
+excess input rejected at ('incoming', 1)
+excess gap rejected at rate
+dropped sizes rejected at interval
+future predecessor rejected at input
+short terminal step rejected at doubling
+time below T rejected at parameters
+fixed coordinate fails at step 5 old (212, 4, 4, 3) current (275, 4, 4, 4)

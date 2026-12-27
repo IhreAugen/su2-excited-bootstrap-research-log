@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 36573,
-      "sha256": "1b110f52e25825688a295f1c80e5d0078a6a8e8740ee7c862c98d9206ab34b9f"
+      "bytes": 36877,
+      "sha256": "20d4bb0824dce511e0817ec990ceec86d76ab98495a29cfc37db10c59abba5a6"
     },
     {
       "path": "LICENSE",
@@ -30,8 +30,8 @@
     },
     {
       "path": "REPLAY.md",
-      "bytes": 29200,
-      "sha256": "67df7e50cb6bb69776443c8e58180cec357869760cb23bb696f0326da0b2d1eb"
+      "bytes": 29427,
+      "sha256": "ead5ae1cf22e2f7c57c1776cf1a43dbe9da8210be63b848450719e49282821c1"
     },
     {
       "path": "RESEARCH_PLAN.md",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 41186,
-      "sha256": "6aa6a7426e650c64041ddabe0b8c2762db09c9e7a8d7cb398301b32ea6759fe7"
+      "bytes": 41510,
+      "sha256": "bc6eb99c35462a4cbeca4aaeaef80507152cf498e2a60cc2b195edb843e4b3d0"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 34136,
-      "sha256": "cf0e223d17d6a67a6533f06e412efcdd00644b0dd4aac17ee4085cb8fea8aa0b"
+      "bytes": 34425,
+      "sha256": "13c91286a8174a82dacb5e2481a86cd63627d4a15f3a0d910f9129cadfba948c"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 14462,
-      "sha256": "3de89d1db4bfb6172e0a6e22356b86b6caa540ebdcc14e4d9d9ec78f726d2d9b"
+      "bytes": 14779,
+      "sha256": "947d5b89038cb43836222ec8a09ff1e0f0a4776f8d2962a540c96d6c739b25bd"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -9172,6 +9172,51 @@
       "path": "research/free-exploration/2026-12-28-periodic/spinors/sample.txt.gz",
       "bytes": 231,
       "sha256": "1e8f50d42877458743492a83967188b65789550a94f45843226e7267130274f8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/README.md",
+      "bytes": 5583,
+      "sha256": "177819a66e5d1a685631551574f595c3c18f14737270bcbdfc1a7db0ad884206"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/balls.py",
+      "bytes": 3134,
+      "sha256": "b79981235c6f00cf90936e5557822cf295e0efa7d0b63af9644a8e87640cea55"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/balls.txt",
+      "bytes": 99,
+      "sha256": "bfd16e3955fb1679829b1455eb340115af47527630458ac3de789fbd10d9b712"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/integer.py",
+      "bytes": 2767,
+      "sha256": "9502a2b7d4f1a838d85671abd38a7d0e23be4c6a19d551fa444418f9713b3af8"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/integer.txt",
+      "bytes": 693,
+      "sha256": "089ebb81edbe8f8f4c97e74357e4a0f0f0cadd0eb1fd4a3c4561ccb7336c0da6"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/negative.py",
+      "bytes": 1641,
+      "sha256": "811da90cd01205fededf2aad29307092701c73c5f4b351a52e14878a1bfddf6f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/negative.txt",
+      "bytes": 293,
+      "sha256": "e1e054c17d7b03b2b9cc178eed3bf76ac6b6458914a6616dba0c3dd111d101ce"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/paths.json",
+      "bytes": 35753,
+      "sha256": "3fcd1f86447175591a404e9292cb89dce81e28fc6c998a3e785636d361a46be9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/rotations/suggest.py",
+      "bytes": 3935,
+      "sha256": "e64cdcf30439751813dde6d3ca423744da923c2ce8b31470d47babece242062b"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

@@ -279,3 +279,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[逐边谐波相乘](research/free-exploration/2026-12-28-periodic/spinors/README.md)与[三周期奇项](research/free-exploration/2026-12-28-periodic/odd3/README.md)
 
 给出投影的反对称微分公式。新旧算法在 412 组短盒内积和 19 组十四阶压力上相同。独立遍历四类奇同调的所有支撑，重算边长三的十五阶系数，保留完整词、轨道、分数与编译入口。
+
+### 2026-12-28　[置换空间轴的前驱比较](research/free-exploration/2026-12-28-periodic/rotations/README.md)
+
+用旧盒最短空间边作前驱，单独选取时间比。保持同一大盒真空信息，误差预算从 0.006 提高到 0.008145，保留原表、14 条新路径及两路核验。
