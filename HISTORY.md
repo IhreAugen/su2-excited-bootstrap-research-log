@@ -307,3 +307,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[把真空能差和热激发分开估计](research/free-exploration/2026-12-28-periodic/separate/README.md)
 
 原来因传播费用不足而失败的 0.506 和 0.507 两行通过了新的双时间检验。前一阶段的参数、失败结果和代码均保留。对 $`L\ge3`$，在 $`r\le0.5`$ 的下界由 $`6/335`$ 提至 $`71/1340`$，在 $`r\le0.507`$ 得 $`9/1510`$。
+
+### 2026-12-28　[按电能配对并利用谱的两端](research/free-exploration/2026-12-28-periodic/kinetic/README.md)
+
+[端点配对与迹响应](research/free-exploration/2026-12-28-periodic/pairing/README.md)给出十阶热幂系数和逆动能矩。弦界利用磁项相反符号的算子下界，配合大盒七阶数据，把体积一致下界推至 $`r=0.528`$。0.529 起四行未过预算。
