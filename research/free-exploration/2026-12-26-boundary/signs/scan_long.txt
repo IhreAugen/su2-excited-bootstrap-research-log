@@ -1,0 +1,12 @@
+scan [1, 5, 2, 11] ranks [7, 7, 7]
+scan [77, 1, 2, 4] ranks [7, 7, 7]
+scan [10, 3, 8, 1] ranks [7, 7, 7]
+odd primal = dual 1/5 1 22/25
+odd primal = dual 1/5 3 1
+odd primal = dual 1/5 10 1
+odd primal = dual 9/10 1 29/200
+odd primal = dual 9/10 3 67/200
+odd primal = dual 9/10 10 1
+odd primal = dual 99/100 1 299/20000
+odd primal = dual 99/100 3 697/20000
+odd primal = dual 99/100 10 209/2000

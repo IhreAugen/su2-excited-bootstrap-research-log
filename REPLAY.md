@@ -236,3 +236,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only roto
 ```
 
 增加[二次式最小值](research/free-exploration/2026-12-26-boundary/rotor/transport.py)、[独立分段证书与 Casimir](research/free-exploration/2026-12-26-boundary/rotor/transport_check.py)、[有序乘积与指数常数](research/free-exploration/2026-12-26-boundary/rotor/moving_walk.py)，原始输出见[支撑表](research/free-exploration/2026-12-26-boundary/rotor/transport.txt)、[二分表](research/free-exploration/2026-12-26-boundary/rotor/transport_check.txt)和[张量积检查](research/free-exploration/2026-12-26-boundary/rotor/moving_walk.txt)。
+
+## 2026-12-27　静态重抽和分块反例
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs
+```
+
+增加[三站随机扫描和两站对偶](research/free-exploration/2026-12-26-boundary/signs/scan_long.py)、[三球块的偶矩法及独立投票](research/free-exploration/2026-12-26-boundary/signs/amplify.py)，见[有理矩阵核对](research/free-exploration/2026-12-26-boundary/signs/scan_long.txt)和[分块输出](research/free-exploration/2026-12-26-boundary/signs/amplify.txt)。

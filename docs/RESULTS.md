@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　单通量与静态费用的线性比较
+
+取 $`N=\lfloor L/2\rfloor`$，$`\kappa=4e^{64/3}/3`$，$`\gamma`$ 为[有界奇函数费用](../research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (4) 的真实平均，得 $`\lambda\ge\gamma/(\delta^{-1/2}+\sqrt{\kappa N/L})^2`$。无需先估计长时标签。辅助反例中，$`L\operatorname{gap}(\mathscr L)`$ 趋于无穷而两种重抽在 $`L`$ 时的共同符号方差都可低至 $`C\exp(-cL^{7/4}/\log L)`$。
+
 ## 2026-12-27　带平行移动的时间率
 
 每邻边跳率为 1。两侧均动态时，[有符号传播](../research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)的率至少为 0.541057。取固定次数后先对站点块取 Hilbert–Schmidt 范数，按[同路径二阶矩](../research/free-exploration/2026-12-26-boundary/rotor/MOVING_WALK.md)，可同时取得空间率 $`1/8`$ 和时间率 0.3772。只有一张切向面活动时两项时间率分别为 0.408516 与 0.2377。

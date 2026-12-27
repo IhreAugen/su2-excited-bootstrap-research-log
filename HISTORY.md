@@ -159,3 +159,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　恢复计算与横向传播
 
 按保留文件核对暂停的四组进程与输出前缀后原地恢复。另接续[平行移动的分部积分](research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)，补出全部球谐和单侧外场证明。用[时间有序乘积](research/free-exploration/2026-12-26-boundary/rotor/MOVING_WALK.md)控制同场二阶矩。若逐条行走先取绝对值，正交转动只剩标量行走，无法得到相同衰减。
+
+## 2026-12-27　检验共同符号的信息来源
+
+复核[长时标签](research/free-exploration/2026-12-26-boundary/signs/LONG.md)，明确互信息增长针对半程，补充分格的连续版本和固定中心窗外历史的选路界。用放大后截断的物理试探把静态费用的平方损失去掉。构造[固定强度的三球分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)，说明长时判别饱和未必给出单一慢函数。

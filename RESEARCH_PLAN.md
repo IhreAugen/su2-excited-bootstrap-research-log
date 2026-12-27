@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* 优先检验[静态奇函数费用](research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (25) 的非恒定对偶权，或把它与真实切向变化的动能结合。若用长时末态检验，需控制半程无序对的相对密度或后半程互信息下降。[独立分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)排除了只靠高斯后验乘积结构的逆推。
 * [带平行移动的传播](research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)已可逐对站点取范数并对空间求和。下一步检验真实单通量条件响应能否分解为这种有序乘积和可控余项，尤其注意依赖未来外场的系数不满足当前的 Markov 方程。
 * [中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)后，控制式 (18) 双侧中心化矩阵的幂衰减，或证明式 (26) 的逐盒预测系数按倍尺度可求和。保留一般非线性信号。用[固定远端](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)处理稀有外场的重复出现。
 * [单通量的二元检验](research/free-exploration/2026-12-26-boundary/signs/MODES.md)优先估计完整扫描的逐站方差增量，或以 $`\tau=L`$ 估计共同取向的剩余方差。对 $`n=L^2`$、$`\tau\le a\log n`$、$`a\lt1/3`$ 的独立钟，[所有外部均近乎完整泄露取向](research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)。低秩方向只有在计入局部条件方差或控制剩余响应后才可消去。
