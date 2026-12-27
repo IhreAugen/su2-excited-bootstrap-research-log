@@ -1,0 +1,6 @@
+only the free diagonal 9
+classes 853 rows 2370 sizes [(1, 561), (2, 230), (4, 14), (6, 5), (8, 9), (9, 3), (12, 1), (18, 14), (36, 9), (72, 6), (144, 1)]
+alpha .075 .062 .070 .068 .072 .078 .080 .083 .065 .060 .055
+.50 .015 {'negative diagonal': 5, 'dominance': 6}
+.54 .03 {'negative diagonal': 4, 'dominance': 7}
+.57 .03 {'negative diagonal': 4, 'dominance': 7}

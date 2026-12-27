@@ -291,3 +291,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[跨面关联与两盒误差](research/free-exploration/2026-12-28-periodic/bridges/README.md)
 
 写出等分、非等分切割的交换公式。把乘积试探密度和条件互信息接到短边判据，保留正定核反例及自由全物理空间的检验。
+
+### 2026-12-28　[无截距的动能比较](research/free-exploration/2026-12-28-periodic/slope/README.md)
+
+在短盒中性压缩上重选图列及权重，给出五个端点和插值证明。区分负对角元与有限步搜索失败。短盒十三阶全表又经第三种收缩复算，3032 行均与归档相同，两种原始实现各通过 38 行地址及未定义行为检查。

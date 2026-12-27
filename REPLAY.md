@@ -8,6 +8,7 @@
 
 ```sh
 D=research/free-exploration
+python3 -BOS $D/2026-12-28-periodic/slope/replay.py
 python3 -BOS $D/2026-12-28-periodic/bridges/checks.py
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/fifth/replay.py --alternate
 # 从几何重算十三阶另加 --full --sanitize
