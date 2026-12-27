@@ -340,3 +340,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [有限状态微分](research/free-exploration/2026-12-26-boundary/signs/dissipation.py)与[核复合](research/free-exploration/2026-12-26-boundary/signs/patch_ratio.py)分别检验密度比导数和带符号传播。
+
+## 2026-12-27　从壳层和原始分块复算
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only replica --numerical
+```
+
+[十进制复算](research/free-exploration/2026-12-26-boundary/replica/row_audit.py)先从生产链的 CSV 及日志重建主数值、分块误差与配对差，最后读主报告比对。[近邻余项](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)另用配对删块误差。

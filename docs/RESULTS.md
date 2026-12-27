@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　边长八的格点的独立初值与重新汇总
+
+[双副本 8b](../research/free-exploration/2026-12-26-boundary/replica/README.md)在 $`h=64`$ 得 $`\chi_0=0.303462\pm0.003607`$。与 32 轮的配对差 $`-0.028557\pm0.005361`$，第一壳以外为 $`-0.027806\pm0.004505`$。该链的剩余协方差代入值 $`0.026224\pm0.003624`$ 含共同初值误差。
+
 ## 2026-12-27　时间耗散与固定两端的区别
 
 [自由点](../research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)固定格后以初端信息的耗散率恢复 $`3L/4`$。[两端同时取最坏值](../research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)在 $`T=(4/3)\log(L^2)+s`$ 出现非平凡的核比极限。

@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [剩余协方差](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)可控制逐层线性近似的贡献。待估计低能函数投影到这些线性读数后的误差，并区分共同初值偏差和真实的远距贡献。
 * [初端符号的耗散](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)给出应检验的路径下尾。待控制总耗散低于时间固定倍数的概率，或证明[局部反号核比](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)在时长 $`O(L)`$ 内有一致余量。
 * [局部桥归约](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)给出端点比较和自由转折窗口。均匀 $`r=1`$ 时，下一步要控制给定两端后中片的热浴谱底，以及原中片与整层反号中片的重叠。
 * [有限时长的配分函数比](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)不再依赖未知基态端权。待控制插入未命中概率后的闭环相对自由端开链的衰减率，并缩短目前很长的端点缓冲。

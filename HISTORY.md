@@ -211,3 +211,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　真实时间有向传播的两种检验
 
 [初态二元检验](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)将待控量改为真实开链上的累计耗散。[局部块的奇偶核](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)保留内部切向路径的抵消。记录首版人工测试核破坏反号对称的失败，保留为负例。
+
+## 2026-12-27　补齐边长八的第二条链及独立复算
+
+[续跑文件](research/free-exploration/2026-12-26-boundary/replica/data/second8/raw.sha256)与日志通过暂停前缀核验。正式生产累计 159936 行。[另一套汇总](research/free-exploration/2026-12-26-boundary/replica/row_audit.py)复核 1037 组均值和标准误，保留首版误读字节数的失败记录。
