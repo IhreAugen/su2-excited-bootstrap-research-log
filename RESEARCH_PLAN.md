@@ -4,9 +4,9 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
-**已达节点。** [54 与 81 条边上的证明](research/free-exploration/2026-12-28-periodic/slab/README.md)给出 $`0\le r\le0.406`$ 时 $`\inf_{L\ge3}m_L\ge1/150`$。在 $`r\le0.368`$ 下界为 $`1/10`$。两盒的总负能量差需乘上实际空间体积比再比较。[短盒的热尾和中性逆算子](research/free-exploration/2026-12-28-periodic/projections/README.md)可用到 $`R=0.57`$，这个较大范围只涉及一个辅助盒。
+**已达节点。** [短盒五阶的证明](research/free-exploration/2026-12-28-periodic/fifth/README.md)给出 $`0\le r\le0.4735`$ 时 $`\inf_{L\ge3}m_L\ge9/8000`$。在 $`r\le0.406`$ 下界为 $`3/20`$。两盒的总负能量差需乘上实际空间体积比再比较。[短盒的热尾和中性逆算子](research/free-exploration/2026-12-28-periodic/projections/README.md)可用到 $`R=0.57`$，这个较大范围只涉及一个辅助盒。
 
-下一步将小盒的试探态由四阶提高到五阶和六阶，检验剩余真空能误差是否能继续下降。保留[两个立方盒](research/free-exploration/2026-12-28-periodic/boost/README.md)作为控制组，补算七阶向量的精确范数。首要目标仍是 $`r=1`$。
+下一步在小盒计算十四阶真空压力，为六阶向量的剩余项补足动能矩阵，检验能否覆盖耦合 0.5。保留[两个立方盒](research/free-exploration/2026-12-28-periodic/boost/README.md)作为控制组，补算七阶向量的精确范数。首要目标仍是 $`r=1`$。
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。
 

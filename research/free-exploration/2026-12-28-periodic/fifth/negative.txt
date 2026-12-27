@@ -1,0 +1,6 @@
+R .46 loss 1.06031 scaled pivot endpoint floor x1e12 -22920421
+R .462 loss 1.08106 scaled pivot endpoint floor x1e12 -47659784
+R .465 loss 1.11352 scaled pivot endpoint floor x1e12 -76405698
+R .466 loss 1.12471 eps .0002548 pivot endpoint floor x1e12 -89159360
+R .466 loss 1.126 eps .0002500 pressure endpoint floor x1e12 -7968680
+R .466 eps .0002548 best at T 23 from 16..30, S bound floor x1e12 9165210492

@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[一致隙至 0.4735](../research/free-exploration/2026-12-28-periodic/fifth/README.md)
+
+短盒改用五阶向量。$`0\le r\le0.4735`$ 时对每个 $`L\ge3`$ 有 $`m_L\ge9/8000`$。在 $`r\le0.47`$ 下界为 $`1/115`$，在 $`r\le0.406`$ 为 $`3/20`$。原时间比和置换前驱共核验 25 行。
+
 ## 2026-12-28　[短边误差预算放宽](../research/free-exploration/2026-12-28-periodic/rotations/README.md)
 
 用 $`\delta=(3/2)\log Z_{2,3,3}(T)+TE_0(3,3,3)`$。当 $`\delta\le0.006`$ 时 $`Tm_L\ge0.4`$，当 $`\delta\le0.008145`$ 时 $`Tm_L\ge0.005`$，均覆盖全部 $`L\ge3`$。

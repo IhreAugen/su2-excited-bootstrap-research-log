@@ -283,3 +283,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[置换空间轴的前驱比较](research/free-exploration/2026-12-28-periodic/rotations/README.md)
 
 用旧盒最短空间边作前驱，单独选取时间比。保持同一大盒真空信息，误差预算从 0.006 提高到 0.008145，保留原表、14 条新路径及两路核验。
+
+### 2026-12-28　[五阶短盒给出 0.4735](research/free-exploration/2026-12-28-periodic/fifth/README.md)
+
+补齐十二、十三阶的两路内积。保留首次余量选择失败，给出重验后的 16 行原门槛和 9 行旋转门槛。最宽区间覆盖 $`0\le r\le0.4735`$，此前端点 0.406 的下界升至 $`3/20`$。
