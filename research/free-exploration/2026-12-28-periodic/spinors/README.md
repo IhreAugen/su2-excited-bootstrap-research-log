@@ -10,7 +10,7 @@
 ```math
 D=\partial_{11}\partial_{22}-\partial_{12}\partial_{21}.
 ```
-在 $`U=\left(\begin{smallmatrix}a+ib&c+id\\-c+id&a-ib\end{smallmatrix}\right)`$ 下，$`4D`$ 等于四个实坐标的平直 Laplace 算子。次数 $`n`$ 的谐波就是 $`D`$ 的齐次核，对应 $`h_e=n(n+2)/4`$。
+在 $`(U_{11},U_{12},U_{21},U_{22})=(a+ib,c+id,-c+id,a-ib)`$ 下，$`4D`$ 等于四个实坐标的平直 Laplace 算子。次数 $`n`$ 的谐波就是 $`D`$ 的齐次核，对应 $`h_e=n(n+2)/4`$。
 
 **引理。** 代入 $`U=xy^tJ`$ 后，次数 $`n`$ 的谐波和 $`x,y`$ 各自次数 $`n`$ 的多项式空间同构。任一齐次多项式在该锥上的取值只取决于其最高谐波部分。
 
