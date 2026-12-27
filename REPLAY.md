@@ -1,6 +1,25 @@
 # 复跑说明
 
-[研究总览](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
+[研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
+
+## 按结论选择复跑范围
+
+以下命令从仓库根目录运行，彼此独立。历史证书入口不自动执行后来的研究目录。选定的模块重算有限输入并比较存档，不能代替解析证明。
+
+```sh
+D=research/free-exploration
+# 两能级证书、二维矩阵与历史原件
+python3 -BOS reproduce/verify_all.py
+# 奇矩和消元的六组参数
+python3 -BOS "$D/2026-12-25-local-gap/replay.py"
+# 六阶漂移的账本核验及另一套有限检查
+python3 -BOS "$D/2026-12-26-gap/verify.py"
+python3 -BOS "$D/2026-12-26-gap/crosscheck.py"
+# 低带、探针、通量排序、中性筛查、热平均、符号判据和双副本
+python3 -BOS "$D/2026-12-26-boundary/replay.py" --only pole probe flux reveal rotor signs replica --numerical
+```
+
+最后一条还会运行数值对照，需要 NumPy、SciPy 和 mpmath。移除 `--numerical` 可以只核对所选模块的标准库部分。原始轨迹重建、六阶枚举重建和完整位置表复算见后文对应的分项命令。
 
 ## 1. 环境与入口
 

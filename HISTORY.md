@@ -1,6 +1,6 @@
 # 研究历史与尝试记录
 
-[研究总览](RESEARCH_PLAN.md) · [当前结果](docs/RESULTS.md) · [复现](REPLAY.md)
+[研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [当前结果](docs/RESULTS.md) · [复现](REPLAY.md)
 
 以下按可核实的版本和逻辑先后组织。`stage15` 是阶段名，不把它自动解释成日期；未单独保存实验日期的项目不补造日期。旧原件按原字节归档。
 
@@ -219,3 +219,9 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　续跑队列全部结束
 
 四组暂停任务在核对后原地恢复。接触图的 `s10t8b` 和双副本的 `6b, 8b, deep6` 已核验暂停前缀，保留原始字节。新增的[粒子数对照](research/free-exploration/2026-12-26-boundary/replica/data/particles/raw.sha256)结束后，正式记录累计为接触图 160128 行、双副本 168000 行。两条先导轨迹从源码重建，原始记录和日志均逐字节吻合。研究计划及[阶段结论](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)已将物理下界的未决输入与有限窗诊断分开。
+
+## 2026-12-27　按物理问题重排研究入口
+
+以 `8cce120` 为整理基线。新增[从两能级证书到虚时间的导读](docs/RESEARCH_GUIDE.md)和[主题索引](docs/TOPIC_INDEX.md)。首页提炼当前结论，原始研究页、证书、反例与数值记录保留原位。计划区分直接控制全谱与分别处理两扇区的验收条件，结果表标明 11 月六阶余项和后来标量极点系数的关系。
+
+在基线独立副本按[分项入口](REPLAY.md)重放早期核心 7 项、奇矩 6 组共 120 个字段、漂移预算及交叉检查、7 个虚时间和低带模块的选定检查。有限核验通过。本次只整理已有成果，未增加新的物理能隙声明。

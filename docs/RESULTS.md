@@ -1,6 +1,6 @@
 # 结果、参数与计算完成度
 
-[研究总览](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
+[研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
@@ -242,7 +242,7 @@ B_L=\frac{6891923013880687639840895770267779707}
 
 最新端点、体积阈值和计划尺寸保存在 [rows.json](../legacy/stage15/core/rows.json)。例如 $`r=1/2500`$ 的首个充分体积计划为 $`L=69,M=15,J=38518,N=577770`$；对应一般高阶 $`U`$ 和完整窗口矩阵未展开。窗口增长规则不代表算法可在这些尺寸上直接穷举。
 
-完整六阶系数没有计算完成。当前已计算局部单、双面六阶通道，余项常数 $`C_6`$ 也不能被标作六阶 Taylor 系数。
+11 月原算法完成了局部单、双面六阶通道，留下的是余项常数 $`C_6`$。12 月的[磁响应算法](../research/free-exploration/2026-12-26-boundary/pole/README.md)另行计算了[零动量标量能量表](../research/free-exploration/2026-12-26-boundary/pole/scalar.csv)，给出 $`[r^6]m_{\rm sc}=8657612911787552929031/148128400309592102400000`$ 及后续至十二阶的系数。旧稿的余项常数与这些系数用途不同。
 
 ## 4. 实际资源与未完成任务
 

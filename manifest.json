@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 27883,
-      "sha256": "af2fef5e049466b6a5600ad66a82e4c448c176cdd4f6eee4cadefa78f911039a"
+      "bytes": 28670,
+      "sha256": "2945d0d87b5b59d7c8877436e4da3aa2f9864e2d362f20d9b372478e947edfca"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 12320,
-      "sha256": "009ca3dc9bb9ecb3a05af1504d67db89322656ff54aea13ff9a76ad7629cea52"
+      "bytes": 4613,
+      "sha256": "6de67a1e6b18abf21102278ecc51cd91a2e4a1560ef9f61a464987debbfda0f8"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 24553,
-      "sha256": "a82d93ac4c25dd0739a2c5b5f58bec0bfc81df1ef07ccba23bd6e87bb8481233"
+      "bytes": 25644,
+      "sha256": "ab3b26570a8d0e57679eb95f1d3f22d6ddcfb57601b3ed2780615f5469210d06"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 26379,
-      "sha256": "0ea2fa17cd5df0431da013ae0594ac85de3e617d64d53cc875e8b8eb40216894"
+      "bytes": 28525,
+      "sha256": "809154fe1105d11d4534f8cfc8b0d13beb27703d8663b9e4fdd11396f9ebb473"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 31260,
-      "sha256": "e3ab09f75ecec9f599761ebe0cb66e4a52f5b8c7d35303d2363ca5649f1dd40d"
+      "bytes": 31641,
+      "sha256": "cbcf645d93c4402e1c23d4466b713100b91c5e17ed288db54a698407523be74e"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 25707,
-      "sha256": "ea1ab161958e3a403b6e2129eecc141c24aa1baf678ce3ef8276574db97f220f"
+      "bytes": 26081,
+      "sha256": "b718d6a7a0edc2e3103fa8ac46019a148af09aaa6c13e0836a263346762b5115"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7572,6 +7572,16 @@
       "path": "research/free-exploration/2026-12-26-boundary/replica/data/particles/raw.sha256",
       "bytes": 152,
       "sha256": "337e4fc9f636b116f55a590c12eab3e4a3de6e0d2a76c14f6474ca4c1fb387b5"
+    },
+    {
+      "path": "docs/RESEARCH_GUIDE.md",
+      "bytes": 23497,
+      "sha256": "d1051e8f5107e00aa4afc53e31f7ed137dcc46205fceea7185efd7399452b0c1"
+    },
+    {
+      "path": "docs/TOPIC_INDEX.md",
+      "bytes": 44786,
+      "sha256": "6a82bc284f284ed78aa677ef4c86389a47f3d27d9058dd2b635f5053761d4940"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

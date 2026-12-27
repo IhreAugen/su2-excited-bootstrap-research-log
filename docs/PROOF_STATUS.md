@@ -1,8 +1,8 @@
 # 证明依赖与当前复核范围
 
-[研究总览](../RESEARCH_PLAN.md) · [有限结果](RESULTS.md) · [本轮运行记录](../logs/2026-12-10/reproduction_review.json)
+[研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [有限结果](RESULTS.md) · [本轮运行记录](../logs/2026-12-10/reproduction_review.json)
 
-本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
+本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
 ## 2026-12-27　均匀 $`r=1`$ 模型的阶段结论
 
@@ -189,7 +189,7 @@
 | 三维有限受限对偶 | 两变量、三标量约束；真空试探能和电尾 | 全部有理量、分母、目标及约束通过 | [独立验证器](../legacy/note_20261119/verify_dual_entries.py)；[对偶证明](../legacy/note_20261119/source/certificates.tex) |
 | 低能谱投影尾与压缩 | Sylvester 方程、全窗耦合、两分支 | 审查了空间比较、量词和上下界方向；预算可重算 | [尾界审读](../legacy/note_20261119/audit_tail_dual.md) |
 | 统一强耦合 gap | 带根 Fourier 范数、真空级数与完整补空间逆的证明稿 | 有限常数及代数检查通过；未从零重证每个函数空间估计 | [vacuum.tex](../legacy/note_20261119/source/vacuum.tex)；[基础审读](../legacy/note_20261119/audit_foundations.md) |
-| 二、四阶系数和六阶余项 | 有理群积分、连通几何、动量比较与全阶主控 | 20 项有限重放通过；完整六阶系数没有算出 | [Schur 证明](../legacy/note_20261119/source/schur.tex)；[六阶记录](../legacy/stage15/sixth/独立复核.md) |
+| 二、四阶系数和六阶余项 | 有理群积分、连通几何、动量比较与全阶主控 | 20 项有限重放通过，11 月原算法未算出完整六阶系数 | [Schur 证明](../legacy/note_20261119/source/schur.tex)；[六阶记录](../legacy/stage15/sixth/独立复核.md) |
 | 极窄谱窗 | 系数、补空间余项、所有动量和体积移植的合成 | 端点与宽度算术可复算；谱含义依赖整条分析链 | [precision.tex](../legacy/note_20261119/source/precision.tex) |
 | 同一真空的 GNS 谱底 | 局域动力学、谱流、谱测度与第一带识别 | 有证明稿；本轮未重做全部谱流常数和收敛模 | [infinite.tex](../legacy/note_20261119/source/infinite.tex) |
 | 所有大体积的任意精度生成 | 公平枚举、有限阶系数和严格余项的终止论证 | 低阶见证已实跑；高阶矩阵及一般高阶试探能未展开 | [连通后端](../legacy/linked_supplement/README.md) |
@@ -213,7 +213,7 @@ J_{F_M}\ge\tau(r)(I-P_{F_M}),
 
 - 二维矩阵有独立 Haar 重建和第二套不变配对基底；两套检查共用准确惯性消元例程，因此不称为完全独立的两套端到端软件。
 - 三维两变量问题的“准确最优”只针对该受限对偶族；不是原巨大 SDP 的准确最优。
-- 精确四阶系数与全阶余项常数是不同对象。六阶脚本明确保留 `full_sixth_coefficient: null`。
+- 精确四阶系数与全阶余项常数是不同对象。11 月脚本保留 `full_sixth_coefficient: null`。后来用磁响应提取的[零动量标量能量表](../research/free-exploration/2026-12-26-boundary/pole/scalar.csv)另列，有限系数的一致性与[全阶尾和谱排序](../research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)需要分别核查。
 - 一阶电能有界及局部 trace-norm 收敛不保证高阶电矩收敛。尾矩、算符词定义域、二次型核心与图范数核心的论证分别保留在 [电矩补篇](../legacy/note_20261119/source/electric_moments.tex)。
 - 有限体积统一 gap 的 GNS 传递可通过有界局部谱测度进行；直接无界词矩方案仍需要自己的核心完备性。
 - 早期重叠块/条件谱与 T25–T38 的原始文件不在本次恢复的快照中。本发布只记录后文回顾，不把早期预算列为本轮重新审计完成的结果。

@@ -4,45 +4,88 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
+## 当前目标与验收标准
+
+[研究导读](docs/RESEARCH_GUIDE.md)解释各路线怎样接起来。[主题索引](docs/TOPIC_INDEX.md)按物理问题列出原始推导和反例。
+
+**当前目标是在均匀 $`r=1`$ 模型上证明 $`\inf_{L\ge6}m_L\gt0`$。** 强耦合区的[全谱下界](research/free-exploration/2026-12-26-gap/DRIFT.md)已经绕过低带计数，但现有漂移范数有必要条件限制。下一步集中在虚时间路径中跨边界信息的衰减。
+
+| 选择 | 当前要控制的量 | 对完整目标的作用 |
+| --- | --- | --- |
+| 同时处理全部物理态 | [两窗最大相关](research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)按 $`L`$ 的负幂衰减，或[时空盒](research/free-exploration/2026-12-26-gap/TIME.md)在保留跨界磁项后通过条件方差阈值 | 任一项足够 |
+| 先处理单通量 | 在 $`T=cL`$ 证明[局部反号核比](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)与 1 有固定间距，或控制[开时间累计耗散的下尾](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md) | 可独立证明 $`m_{100,L}`$ 的一致下界 |
+| 同时研究中性扇区 | 对[筛查后的记录矩阵](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)证明幂衰减，或证明逐尺度预测系数可求和 | 给出 $`m_{0,L}`$ 的一致下界，与单通量结果合用 |
+
+数值上优先比较两种相反初端的传播。现有[双副本批次](research/free-exploration/2026-12-26-boundary/replica/README.md)可检验共同初值偏差，但它的内层更新次数和物理虚时间是两个变量。
+
 ## 12 月 27 日进展
 
-第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
+以下保留本轮的具体尝试。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
+
+<details>
+<summary>直接检验全谱与中性扇区</summary>
+
+* [有限窗检验](research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)只看稀疏网格上的两份定时记录。长度为 $`O(\log L)`$，每次读数的精度固定。两份记录的最大相关按某个固定负幂下降，与体积一致正隙等价。已经证明给定记录后的端点收缩，尚需控制记录本身能传递多少信息。
+* [任意固定耦合](research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)也可用同一判据，采样频率依赖所取耦合上限。下一步区分真实真空端权与最坏端权。后者在自由点已有固定窗的反例。
+* [中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)后，控制式 (18) 双侧中心化矩阵的幂衰减，或证明式 (26) 的逐盒预测系数按倍尺度可求和。保留一般非线性信号。用[固定远端](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)处理稀有外场的重复出现。
+* [逐条揭示](research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)已给出任意非线性信号的方差损失。新发现的[真实坏块反例](research/free-exploration/2026-12-26-boundary/reveal/RARE.md)表明，固定比例随机隐藏后，最强分量的预测指标会依概率发散。下一步改用局部动能支付小分量，检查仍允许的对数级损失和大块尾部。
+* 中性方向仍用[短历史完备性](research/free-exploration/2026-12-26-boundary/probe/README.md)检验长时间衰减。优先处理多个互相重叠的小闭圈。单面线性响应无法覆盖这项。
+
+</details>
+
+<details>
+<summary>单通量的局部核、路径耗散和静态比较</summary>
 
 * 优先在[局部块](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)内联合积分两侧切向链路，检验时长与 $`L`$ 同阶时反号核比对外边界的敏感度。若采用实际路径平均，直接测[两份相反初端](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)的可辨认性。已完成的双副本测量可用于诊断采样偏差，读数与该判据不同。
-* [剩余协方差](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)可控制逐层线性近似的贡献。待估计低能函数投影到这些线性读数后的误差，并区分共同初值偏差和真实的远距贡献。
 * [初端符号的耗散](research/free-exploration/2026-12-26-boundary/signs/DISSIPATION.md)给出应检验的路径下尾。待控制总耗散低于时间固定倍数的概率，或证明[局部反号核比](research/free-exploration/2026-12-26-boundary/signs/PATCH_RATIO.md)在时长 $`O(L)`$ 内有一致余量。
 * [局部桥归约](research/free-exploration/2026-12-26-boundary/signs/LOCAL_BRIDGE.md)给出端点比较和自由转折窗口。均匀 $`r=1`$ 时，下一步要控制给定两端后中片的热浴谱底，以及原中片与整层反号中片的重叠。
 * [有限时长的配分函数比](research/free-exploration/2026-12-26-boundary/signs/LOOPS.md)不再依赖未知基态端权。待控制插入未命中概率后的闭环相对自由端开链的衰减率，并缩短目前很长的端点缓冲。
 * [全格热浴的反向比较](research/free-exploration/2026-12-26-boundary/signs/REVERSE.md)已有对数尺度。待检验无散场配对能否去掉这一损失，以及各层给定历史的慢信号能否拼成低代价的当前物理函数。
+* [单通量下界](research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)的指数现在按截面面积计。下一步优先检查[真实切向历史下的条件奇相关](research/free-exploration/2026-12-26-boundary/membrane/SIGN.md)。若已控制中性谱，只须固定时间间隔下有一致正概率使单层奇相关与一相差至少 $`b/L`$。任意冻结外场都通过的版本已被排除。
+* [同通量内的第二能量](research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)受中性隙约束。若单通量相对中性隙趋零，低空间必有[三个符号及其乘积](research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)的结构，可用来设计反例检验。
+* [非负对偶权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)可用于估计给定当前行后看见足够总代价的概率。要越过[逐历史反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)，需证明更一般的低费用历史必有某种可在真空下排除的结构。
+* [逐层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)优先估计 $`J_L=\mathbb E\min(1,\sum_j\Gamma_{1,j})`$ 的下尾和总量，允许快层随机出现。若它趋零，用[夹层条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)检验不同历史能否共用同一张符号表。
+* 优先检验[静态奇函数费用](research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (25) 的非恒定对偶权，或把它与真实切向变化的动能结合。若用长时末态检验，需控制半程无序对的相对密度或后半程互信息下降。[独立分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)排除了只靠高斯后验乘积结构的逆推。
+
+</details>
+
+<details>
+<summary>测量与反例，包括共同初值、符号图和辅助逆核</summary>
+
+* [剩余协方差](research/free-exploration/2026-12-26-boundary/replica/RESIDUAL.md)可控制逐层线性近似的贡献。待估计低能函数投影到这些线性读数后的误差，并区分共同初值偏差和真实的远距贡献。
+* [双副本检验](research/free-exploration/2026-12-26-boundary/replica/README.md)已改变锚距、窗长、粒子数与深度。仍需对共同初值带来的剩余偏差给出可信上界。对全层判据需研究非加性奇函数的代价。
+* [最低接触强度](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)下优先检验不借共同端点的内部连通，区分 $`b=1`$ 与 $`b\ge2`$。[开时间链](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)的长窗趋势只能用作诊断。若希望证明物理隙，需保留符号相消，不能仅数单份分量。
+* [符号图的条件律](research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)保留跨面磁能分布，但[最大分量的下界](research/free-exploration/2026-12-26-boundary/signs/STAR.md)排除了只调窗长或重复串联删键来闭合单份图的普通真空比较。后续重点是先保留不同路径的符号相消，检验双份交换，并减少对法向路径方向的读取。
+* [单通量的二元检验](research/free-exploration/2026-12-26-boundary/signs/MODES.md)优先估计完整扫描的逐站方差增量，或以 $`\tau=L`$ 估计共同取向的剩余方差。对 $`n=L^2`$、$`\tau\le a\log n`$、$`a\lt1/3`$ 的独立钟，[所有外部均近乎完整泄露取向](research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)。低秩方向只有在计入局部条件方差或控制剩余响应后才可消去。
+* [逐渐增加观测强度](research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)，先将一次坐标按当前行取条件均值，再估计该投影协方差。优先检查[各强度的分位数](research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)，保留高响应方向与真实信号的相关。对正半窗步长都至多 $`1/128`$ 的[逐表正删减](research/free-exploration/2026-12-26-boundary/signs/SLAB.md)，原加权割不再列为一致下界的候选。
 * [局部逆核](research/free-exploration/2026-12-26-boundary/signs/GREEN.md)已控制。因[有序反例](research/free-exploration/2026-12-26-boundary/signs/MASS.md)，返回物理信号须保留单位球约束，并估计产生有序层的外场概率。
 * [协变梯度的两侧尾界](research/free-exploration/2026-12-26-boundary/signs/TAIL.md)排除了用全域最低商直接取正常数。局部逆核的条件矩指数衰减已证，不能逐外场套用到真实条件协方差。
 * [慢变强对齐](research/free-exploration/2026-12-26-boundary/signs/ALIGNMENT.md)有双端点加权的指数尾。振幅可集中的情形已由时空盒估计处理。
 * [树输运限制](research/free-exploration/2026-12-26-boundary/signs/TREE.md)已能处理给定过去一行及低能平方权。分块单位方向已允许读取全历史，非线性集体慢模仍待控制。
-* [非负对偶权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)可用于估计给定当前行后看见足够总代价的概率。要越过[逐历史反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)，需证明更一般的低费用历史必有某种可在真空下排除的结构。
-* [双副本检验](research/free-exploration/2026-12-26-boundary/replica/README.md)已改变锚距、窗长、粒子数与深度。仍需对共同初值带来的剩余偏差给出可信上界。对全层判据需研究非加性奇函数的代价。
-* [逐层代价](research/free-exploration/2026-12-26-boundary/signs/PRODUCT.md)优先估计 $`J_L=\mathbb E\min(1,\sum_j\Gamma_{1,j})`$ 的下尾和总量，允许快层随机出现。若它趋零，用[夹层条件投影](research/free-exploration/2026-12-26-boundary/signs/STITCH.md)检验不同历史能否共用同一张符号表。
-* [最低接触强度](research/free-exploration/2026-12-26-boundary/signs/COLUMN.md)下优先检验不借共同端点的内部连通，区分 $`b=1`$ 与 $`b\ge2`$。[开时间链](research/free-exploration/2026-12-26-boundary/signs/MEASURE.md)的长窗趋势只能用作诊断。若希望证明物理隙，需保留符号相消，不能仅数单份分量。
-* 优先检验[静态奇函数费用](research/free-exploration/2026-12-26-boundary/signs/LONG.md)式 (25) 的非恒定对偶权，或把它与真实切向变化的动能结合。若用长时末态检验，需控制半程无序对的相对密度或后半程互信息下降。[独立分块例子](research/free-exploration/2026-12-26-boundary/signs/AMPLIFY.md)排除了只靠高斯后验乘积结构的逆推。
 * [带平行移动的传播](research/free-exploration/2026-12-26-boundary/rotor/TRANSPORT.md)已可逐对站点取范数并对空间求和。下一步检验真实单通量条件响应能否分解为这种有序乘积和可控余项，尤其注意依赖未来外场的系数不满足当前的 Markov 方程。
-* [中性筛查](research/free-exploration/2026-12-26-boundary/reveal/SCREEN.md)后，控制式 (18) 双侧中心化矩阵的幂衰减，或证明式 (26) 的逐盒预测系数按倍尺度可求和。保留一般非线性信号。用[固定远端](research/free-exploration/2026-12-26-boundary/reveal/DISTANT.md)处理稀有外场的重复出现。
-* [单通量的二元检验](research/free-exploration/2026-12-26-boundary/signs/MODES.md)优先估计完整扫描的逐站方差增量，或以 $`\tau=L`$ 估计共同取向的剩余方差。对 $`n=L^2`$、$`\tau\le a\log n`$、$`a\lt1/3`$ 的独立钟，[所有外部均近乎完整泄露取向](research/free-exploration/2026-12-26-boundary/signs/UNIFORM.md)。低秩方向只有在计入局部条件方差或控制剩余响应后才可消去。
-* [逐渐增加观测强度](research/free-exploration/2026-12-26-boundary/signs/GAUSS.md)，先将一次坐标按当前行取条件均值，再估计该投影协方差。优先检查[各强度的分位数](research/free-exploration/2026-12-26-boundary/signs/ENDPOINT.md)，保留高响应方向与真实信号的相关。对正半窗步长都至多 $`1/128`$ 的[逐表正删减](research/free-exploration/2026-12-26-boundary/signs/SLAB.md)，原加权割不再列为一致下界的候选。
+
+</details>
+
+<details>
+<summary>热平均、面积损失与有限体积下界</summary>
+
 * [磁能与动能的支撑线](research/free-exploration/2026-12-26-boundary/rotor/MAGNETIC.md)可用于任意外场。静态时先按时间积分，真实双层时每个时刻分别支付。[三组下界](research/free-exploration/2026-12-26-boundary/rotor/README.md)已改进，下一步需要保留局部磁能和有符号的传播，不再靠延长热平均时间消除面积损失。
-* [符号图的条件律](research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)保留跨面磁能分布，但[最大分量的下界](research/free-exploration/2026-12-26-boundary/signs/STAR.md)排除了只调窗长或重复串联删键来闭合单份图的普通真空比较。后续重点是先保留不同路径的符号相消，检验双份交换，并减少对法向路径方向的读取。
 * [磁能障碍](research/free-exploration/2026-12-26-boundary/patch/WALL.md)和[粗截面计数](research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)表明，进一步压缩整层热平均的常数不能消除面积损失。重点转向[保留真空的重抽](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)和给定伴随群元后的加权割，检查能否在适应当前构型时控制代价。
 * [全物理隙](research/free-exploration/2026-12-26-boundary/rotor/VOLUME.md)在 $`r=1`$ 的有限体积比较为 $`2.204m_L e^{4.408m_L}\ge e^{-1.364L^3}`$。任意 $`r\gt0`$ 可取体积系数 $`9.618 r/(\sqrt r+0.727)`$ 和时间 2.139。还保留较短时间的[旧界](research/free-exploration/2026-12-26-boundary/heat/FULL.md)。
 * [时变热桥](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)解决了静态层估计不能用于真实历史的问题。现在能对任意端权、任意连续时变外场给出[传播比较](research/free-exploration/2026-12-26-boundary/rotor/MOVING.md)。还需量化典型外场的收益，尤其是能否避免热平均清空整层磁能。
 * [辅助热平均](research/free-exploration/2026-12-26-boundary/rotor/STATIC.md)给出单通量面积系数 1.098，$`L\ge24`$ 时可取 1.081。辨认热平均层的信息项仍然保留。
-* [逐条揭示](research/free-exploration/2026-12-26-boundary/reveal/RANDOM.md)已给出任意非线性信号的方差损失。新发现的[真实坏块反例](research/free-exploration/2026-12-26-boundary/reveal/RARE.md)表明，固定比例随机隐藏后，最强分量的预测指标会依概率发散。下一步改用局部动能支付小分量，检查仍允许的对数级损失和大块尾部。
-* [有限窗检验](research/free-exploration/2026-12-26-boundary/reveal/WINDOW.md)只看稀疏网格上的两份定时记录。长度为 $`O(\log L)`$，每次读数的精度固定。两份记录的最大相关按某个固定负幂下降，与体积一致正隙等价。已经证明给定记录后的端点收缩，尚需控制记录本身能传递多少信息。
-* [任意固定耦合](research/free-exploration/2026-12-26-boundary/reveal/SCALE.md)也可用同一判据，采样频率依赖所取耦合上限。下一步区分真实真空端权与最坏端权。后者在自由点已有固定窗的反例。
-* [同通量内的第二能量](research/free-exploration/2026-12-26-boundary/reveal/SECOND.md)受中性隙约束。若单通量相对中性隙趋零，低空间必有[三个符号及其乘积](research/free-exploration/2026-12-26-boundary/reveal/SIGNS.md)的结构，可用来设计反例检验。
+
+</details>
+
+<details>
+<summary>切面纠缠、电通量路径与强耦合低带</summary>
+
 * [开口截面](research/free-exploration/2026-12-26-boundary/disorder/PULSE.md)的低谱压缩已能按边界长度指数控制，适用于给定边界外的量子侧信息。整截面没有变号面，仍须求真实符号的时间衰减。下一步检验是否能把多个短时插入接成对整个奇空间有效的估计，并排除只控制静态重叠的假象。
 * [所有正耦合下的切面](research/free-exploration/2026-12-26-boundary/disorder/FOREST.md)用两侧波函数的最大乘积重叠衡量纠缠。保留规范群的连续变量能在大 $`r`$ 时控制自旋重数空间。它提供计算截断的必要检查，不能据此推定真实隙。
-* [单通量下界](research/free-exploration/2026-12-26-boundary/membrane/FRAME.md)的指数现在按截面面积计。下一步优先检查[真实切向历史下的条件奇相关](research/free-exploration/2026-12-26-boundary/membrane/SIGN.md)。若已控制中性谱，只须固定时间间隔下有一致正概率使单层奇相关与一相差至少 $`b/L`$。任意冻结外场都通过的版本已被排除。
 * [电自旋尾界](research/free-exploration/2026-12-26-boundary/electric/TILT.md)在原格上控制任意给定的边集。[同时对位置求和](research/free-exploration/2026-12-26-boundary/electric/PATHS.md)后排除了低能态中概率不消失的近直绕行路径。要扩展到任意绕行，还需控制弯折多、选择数随长度指数增长的图样。
-* 中性方向仍用[短历史完备性](research/free-exploration/2026-12-26-boundary/probe/README.md)检验长时间衰减。优先处理多个互相重叠的小闭圈。单面线性响应无法覆盖这项。
 * [低能带的解析控制](research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md)在 $`L\ge8`$ 时达到 $`r=0.15`$，绝对连续性到 0.1226，标量谱底到 0.1017。[新核验](research/free-exploration/2026-12-26-boundary/pole/CHECKS.md)包含十四阶分位置的两套计算。这里的排序证明与不需排序的全谱下界分别保留。
+
+</details>
 
 ## 12 月 26 日进展
 
@@ -123,9 +166,9 @@ B_L=\min\{s_A-2U-\epsilon_0-\epsilon_1,\ \Lambda-2d_0\}
 
 上述二维实例确实生成了完整矩阵。账本中标为受限族最优的 6 个三维条目，已求出该受限族的最优参数；9 组更早条目仅为固定参数见证。这些是不同的计算，不能用同一个“SDP规模”概括。[参数与失败行](docs/RESULTS.md)
 
-## 4. 解析证明稿达到的范围
+## 4. 11 月稿件的解析范围
 
-11 月 19 日 note 给出如下主张及证明依赖：
+以下按 11 月 19 日稿件当时的假设列出。后续低带范围和最新判据见[研究导读](docs/RESEARCH_GUIDE.md)。
 
 - 在 $`0\le r\le3/100,L\ge6`$，统一物理 gap 下界 $`39/25`$；按总残差转换为原全格两能级证书时有明确损失。
 - 三维标量低带的展开系数为
@@ -159,7 +202,7 @@ e_4=-\frac{12097402853}{63567504000}.
 
 零耦合时 $`w=0,q=1/4`$，上界恰为 $`3`$。早期报告已使用同类单方格 Dirichlet/方差上界；最近的 Lin 对照是把它重新提炼成真空矩 SDP 的接口。**用独立真空矩 SDP 优化并认证这两个输入，目前尚未完成。** 有限激发算符族的最小 Rayleigh 商给上界；全空间下界仍需原两能级证书或完整二次型比较。[推导与认证方式](docs/MOMENT_GAP_UPPER_BOUND.md)
 
-## 6. 下一步及验收标准
+## 6. 持续跟进的证明与证书问题
 
 **下界优先。** 在原格上处理局部转动平均后剩下的中性历史，特别是不同时间窗、自旋混合以及等时闭圈之间的关联。分层估计另需保留四奇激发回到真空的符号和相对动能，检验能否在平行面和相邻穿界层同时打开时压低局部激发费用。只有所有剩余耦合都恢复、可作用到稠密探针族且衰减率与体积无关，才算完成均匀格目标。求和中的重数与接触数必须显式保留。[六边条件反例](research/free-exploration/2026-12-26-boundary/stars/README.md)已排除一种逐邻居最坏边界估计。下列真空矩和原证书任务保留。
 
