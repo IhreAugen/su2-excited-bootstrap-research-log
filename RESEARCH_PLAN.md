@@ -22,6 +22,8 @@
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)把 $`2/9`$ 处的下界推到 $`0.360`$，原综合稿留存。后续证明继续在 `main` 上记录。[四向热迹](research/2026-12-28-periodic.md)用一个有限盒检验直接控制所有物理激发。接下来要在 $`r=1`$ 约束小盒的激发热权和加倍时的每面真空压力差。后者已有 $`2L`$ 阶首项公式，还缺高阶误差。优先尝试能同时消去两个真空体积项的估计，保留两窗及分扇区路线。
 
+[磁插入的混合图](research/free-exploration/2026-12-28-periodic/networks/README.md)已可在边长 6 起同时容纳壳、局部无圈的网及多面接触。下一步将回路上同一顶点的伴随颜色实际算入，检查哪些图能和多面共边放在一起。角圈反例排除了只保留标量的简单推广。
+
 [高自旋的局部控制](research/free-exploration/2026-12-28-periodic/THERMAL.md)已把起点缩成每边 $`j\le7/2`$ 的两个有限物理热迹。下一步优先降低两个热迹比较时按体积增长的压力误差，考查较小起步盒与去真空后的热权。直接张量积仍很大。
 
 ## 12 月 27 日进展

@@ -8,6 +8,8 @@
 
 ```sh
 D=research/free-exploration
+# 混合网的全部有理数、单链路列和角圈反例
+python3 -BOS "$D/2026-12-28-periodic/networks/replay.py"
 # 四向热迹、高自旋截断、绕行首项。第二条还会独立重算边长 5、6 的波函数
 python3 -BOS "$D/2026-12-28-periodic/replay.py"
 python3 -BOS "$D/2026-12-28-periodic/replay.py" --full

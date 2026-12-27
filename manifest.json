@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 30928,
-      "sha256": "7835ba2b2e9995aa137a918290f35a9d1a5c9279d49587fb8ab2d03f1564bcb2"
+      "bytes": 31271,
+      "sha256": "1f1b679baa4f86275c9264f17be27c882c73b00f8b952f4ecb4e7c3fe474c637"
     },
     {
       "path": "LICENSE",
@@ -30,13 +30,13 @@
     },
     {
       "path": "REPLAY.md",
-      "bytes": 26607,
-      "sha256": "336009311530dbb43b49e48c5038d98fa6087558631c2c4d989ba8a9746ac994"
+      "bytes": 26724,
+      "sha256": "f070ec60faf067d6a47064b9d51609489d830c7048ed8ab7d6940bebb6738a2b"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 30159,
-      "sha256": "1bfa1fc8602905bf87f36900b211996e35bde51099fc0c7e58565daaa6a4aec4"
+      "bytes": 30490,
+      "sha256": "2f0a43eb2731f873a6c6b6db18a3e46c27ad2e1a96adf9bf68f287654cf9bf0c"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 34142,
-      "sha256": "6db77101a9419191490e9837e723ac8c316da107bc9b80afba25dd786ed39658"
+      "bytes": 34597,
+      "sha256": "a1b1cd4d9fbaa781b03efa95eed8caf1f24403c998e0753b361b39dfca69d88f"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 27640,
-      "sha256": "13b212dbcfa53b376d3ac5198bb1fb9b0a29635872f7411a66431585a4cf7ec3"
+      "bytes": 27971,
+      "sha256": "190fba2106b9b9084652bf35e47c760b68dc44728e0ac8f1ac7e4ae7d5a4ebf0"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 4220,
-      "sha256": "a2835dfec28b38b0c3d240a7e95982f2940cb572b7d82dc89fbb85d4ab409ac0"
+      "bytes": 5369,
+      "sha256": "5b99b9f3059ea9e33e70d80ee20707f3ac979d0dc7ab523bc0b92161fd2100df"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -7867,6 +7867,56 @@
       "path": "research/free-exploration/2026-12-28-periodic/thermal_audit.py",
       "bytes": 4801,
       "sha256": "39526aca5ad2d032919c2141d65ff6e44fcc8c770ab12b50667ae6f52d39d0ce"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/INLET.md",
+      "bytes": 6461,
+      "sha256": "bc440f2dbdc597346a2c10d84d68943f31862102abdc5321656988f92b2e6c77"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/LOOPS.md",
+      "bytes": 5585,
+      "sha256": "d7120d8eee512c73ce189069a45a229f0c8d6bf71eeaeef9cfbd2a2da164bf40"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/README.md",
+      "bytes": 8974,
+      "sha256": "5d549d79164fa81276a3130cb93dea5478311498eafb82241b5044997ee04060"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/budget.py",
+      "bytes": 6471,
+      "sha256": "89886e30d5255b2439771239814c0cff3842534e9786efc52f05ac8f1ee83256"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/budget.txt",
+      "bytes": 2414,
+      "sha256": "86fd056f21b43caf7d8052c17820fa241c7140d9ea66f5a52042b4d53120555d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/check.py",
+      "bytes": 3515,
+      "sha256": "2ab01b5b44731b7143832f1014b64ac210a4883037d2ae6b0926a880fbf95a23"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/check.txt",
+      "bytes": 1124,
+      "sha256": "169692902e8439bdc3f3f00de4cd0bd90c747584fb2e440555917533c710b21e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/replay.py",
+      "bytes": 765,
+      "sha256": "c3f66421e7d5c6c7f05f1cb4da99c9c701f37dbf5acd11eb3ba5b15b6e9e7561"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/slots.py",
+      "bytes": 9041,
+      "sha256": "ed6825da298d8072b144248c91a6b6f834bbda8e1f77d58240ddafaf768992ae"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/networks/slots.txt",
+      "bytes": 7164,
+      "sha256": "70fe1c8dbcbb4223e9055954dc681cae48741d34efa04724e47cd1d1d11a7005"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

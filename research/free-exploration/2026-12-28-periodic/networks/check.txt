@@ -1,0 +1,24 @@
+volumes [(1, 1), (2, 3), (3, 15), (4, 86), (5, 534), (6, 3481), (7, 596), (8, 1)]
+volume 1 projection filter 1 accepted 1
+volume 2 projection filter 3 accepted 3
+volume 3 projection filter 15 accepted 15
+volume 4 projection filter 86 accepted 86
+volume 5 projection filter 534 accepted 510
+volume 6 projection filter 3481 accepted 3109
+volume 7 projection filter 596 accepted 386
+volume 8 projection filter 1 accepted 1
+volume 9 projection filter 0 accepted 0
+area 6 boundaries 1 corner 1 flat 0
+area 10 boundaries 3 corner 4 flat 2
+area 14 boundaries 15 corner 27 flat 16
+area 16 boundaries 3 corner 5 flat 6
+area 18 boundaries 83 corner 190 flat 118
+area 20 boundaries 48 corner 108 flat 104
+area 22 boundaries 480 corner 1322 flat 876
+area 24 boundaries 493 corner 1376 flat 1192
+area 26 boundaries 2985 corner 9544 flat 6782
+dual and face counts agree 4111
+cut vs density 549959888509081952678014060339555945087/126519963370130567345844643402928832000000
+maximum site count in small-case contradiction 54
+direct overlap through degree 159 ceiling in billionths 916236375
+failed crude linear comparison 201201800/3428943

@@ -1,0 +1,45 @@
+volume 1 projection filter 1 accepted 1
+volume 2 projection filter 3 accepted 3
+volume 3 projection filter 15 accepted 15
+volume 4 projection filter 86 accepted 86
+volume 5 projection filter 534 accepted 510
+volume 6 projection filter 3481 accepted 3109
+volume 7 projection filter 596 accepted 386
+volume 8 projection filter 1 accepted 1
+volume 9 projection filter 0 accepted 0
+area 6 boundaries 1 corner 1 flat 0
+area 10 boundaries 3 corner 4 flat 2
+area 14 boundaries 15 corner 27 flat 16
+area 16 boundaries 3 corner 5 flat 6
+area 18 boundaries 83 corner 190 flat 118
+area 20 boundaries 48 corner 108 flat 104
+area 22 boundaries 480 corner 1322 flat 876
+area 24 boundaries 493 corner 1376 flat 1192
+area 26 boundaries 2985 corner 9544 flat 6782
+gamma 2723/4000 tilt 601/1600 area weight 1003/2723 detour factor 6/5
+cube ceiling in billionths 4346824
+all small tubes ceiling in billionths 87
+local states 654 maximum 996958708523/1000000000000
+bend lengths [(3, 1), (4, 1), (5, 3), (6, 3)]
+flat lengths [(4, 3), (5, 4), (6, 2)]
+bend weighted one-end mass 172729357862589/97656250000000
+lifted 10..26 ceiling in billionths 4371221
+all areas >=28 ceiling in billionths 14956026
+total ceiling in billionths 23674156
+flat weighted one-end mass 92072689593363/48828125000000
+lifted 10..26 ceiling in billionths 2249027
+all areas >=28 ceiling in billionths 16998302
+total ceiling in billionths 19247415
+a 1/200 event 1003/1000 network B 9/50 shell C 17/250 moment allowance 3/125 s 491/200 x 1006009/4000000
+degree 1 polynomial coefficient 3728293994557917547495239931111447959981852516251477214694356608746376900718419040926096093119/80647201575047539619856426659396106885103696713446799591297586416914070087681624694273432716000
+shell ratio ceiling in billionths 974015254
+degree 2 polynomial coefficient 1039851171437735624353421335053959/183064623466532310634419377680761500
+shell ratio ceiling in billionths 320622311
+degree 3 polynomial coefficient 3054406623649376187/25223377977261031603172
+shell ratio ceiling in billionths 0
+exponents and coefficients [('-25/16', '3789/6400'), ('-17/16', '-1263/1600'), ('7/16', '16419/32000'), ('15/16', '-421/1000'), ('39/16', '421/4000')]
+series through degree 70 worst degree 21
+largest ratio ceiling in billionths 916236375
+infinite tail initial ratio ceiling in billionths 945941887
+first mark 1333609/4550000 maximum at 502
+two marks ceiling in billionths 53912983413
