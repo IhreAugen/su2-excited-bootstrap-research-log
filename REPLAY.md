@@ -276,3 +276,11 @@ python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only sign
 ```
 
 [对偶核验](research/free-exploration/2026-12-26-boundary/signs/dual_weights.py)检查奇空间有理主元、互补松弛和负权截断的反例。[周期核验](research/free-exploration/2026-12-26-boundary/signs/cycle.py)计算四元数平均、预留符号、可独立留出的边数及标量红外和余量。
+
+## 2026-12-27　树路后缀和双副本对照
+
+```bash
+python3 -BOS research/free-exploration/2026-12-26-boundary/replay.py --only signs replica --numerical
+```
+
+[树路核对](research/free-exploration/2026-12-26-boundary/signs/tree_tail.py)检查 12 棵周期树中各组新末段未被更早路径使用，以及 Fourier 和的分数门槛。[双副本重放](research/free-exploration/2026-12-26-boundary/replica/README.md)新增 `long6` 与 `fixed6`。

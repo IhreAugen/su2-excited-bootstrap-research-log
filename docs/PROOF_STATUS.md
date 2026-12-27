@@ -4,6 +4,10 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　非线性树路读数与低能平方权
+
+[短窗尾界](../research/free-exploration/2026-12-26-boundary/signs/TREE.md)对预选树和逐站有界、Haar 中心化的单条路径函数，控制条件二阶矩达到固定正数的外场。固定多项式大小字典时，归一化 $`f`$ 的平方权在该集合至多 $`C_p[L^{-p}+\sqrt{\log L}\,\mathcal E(f)/L]`$。选择规则须避开被释放平面的短窗，允许使用另一平面和法向资料。该结果无需中性隙。
+
 ## 2026-12-27　非负最优权与有限切片障碍
 
 [逐构型非负权](../research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)给出 $`\lambda\ge J_L/(2/\delta+\kappa+2\sqrt{\kappa(2-J_L)/\delta})`$。另由[受限符号更新](../research/free-exploration/2026-12-26-boundary/signs/RESERVE.md)分离有低能偶延拓的慢模。充分大偶格上，[任意有限张切向时间片](../research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)仍与全层奇费用指数小的连续历史相容。这族构造在给定完整初值后概率指数小。典型真空下的一致代价和中性隙仍未证。

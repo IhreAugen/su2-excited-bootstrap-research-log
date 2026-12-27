@@ -179,3 +179,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ## 2026-12-27　最优权符号和切向历史
 
 证明[非负权](research/free-exploration/2026-12-26-boundary/signs/WEIGHTS.md)和独立的谱函数比较，收紧全层代价的常数。加入[预留层更新及标量磁化证明](research/free-exploration/2026-12-26-boundary/signs/RESERVE.md)，将[反例](research/free-exploration/2026-12-26-boundary/signs/CYLINDER.md)扩到任意有限个切向时间片，单列构造事件的概率和未知物理态平方权下的代价。
+
+## 2026-12-27　树路径短窗界与两条对照链
+
+[按深度揭示树路](research/free-exploration/2026-12-26-boundary/signs/TREE.md)将宏观信号排除扩到非线性单路径读数，用短时桥密度比把完整过去行放回条件。另将[加长时间与固定表的原始数据](research/free-exploration/2026-12-26-boundary/replica/data/controls/raw.sha256)并入聚合复核，正式记录累计 127488 行。

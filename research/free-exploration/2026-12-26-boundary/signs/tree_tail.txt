@@ -1,0 +1,16 @@
+threshold 1 m0 50 R at h=1/2 700
+threshold 1/4 m0 58 R at h=1/2 812
+threshold 1/40 m0 70 R at h=1/2 980
+threshold 1/80 m0 74 R at h=1/2 1036
+period 13 depth cutoff 2 tree 0 shallow 5 colors 26 largest 11
+period 13 depth cutoff 2 tree 1 shallow 5 colors 22 largest 10
+period 13 depth cutoff 2 tree 73 shallow 5 colors 22 largest 11
+period 16 depth cutoff 3 tree 0 shallow 13 colors 47 largest 8
+period 16 depth cutoff 3 tree 1 shallow 8 colors 41 largest 8
+period 16 depth cutoff 3 tree 73 shallow 8 colors 44 largest 8
+period 25 depth cutoff 4 tree 0 shallow 25 colors 78 largest 13
+period 25 depth cutoff 4 tree 1 shallow 10 colors 74 largest 11
+period 25 depth cutoff 4 tree 73 shallow 10 colors 73 largest 12
+period 32 depth cutoff 5 tree 0 shallow 41 colors 129 largest 13
+period 32 depth cutoff 5 tree 1 shallow 12 colors 110 largest 13
+period 32 depth cutoff 5 tree 73 shallow 13 colors 117 largest 13
