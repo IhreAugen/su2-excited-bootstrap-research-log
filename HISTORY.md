@@ -249,3 +249,5 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 [绕行第二项](research/free-exploration/2026-12-28-periodic/defect/README.md)。先对空间层的非真空子空间作四阶展开，再取时间极限。自旋投影与球面热算子核对 510 种局部次序。新积分重建边长 3 到 6 的已有分数，另给 7、8 的新值。相对修正随周长线性增长，首项不能提供固定耦合的体积一致相对近似。
 
 [全周期负号与首个有限周长修正](research/free-exploration/2026-12-28-periodic/frequency/README.md)。先按外端点合并内部事件，保留 Hilbert–Schmidt 范数中的交叉项。普通三次幂的残差过大，改用六次试探多项式。保留 67 个指数模态、六个有理函数、零频及非零频率的核对。通过平方迹和 Beta 积分把 $`L=9`$ 的比较延伸至全部大周期。
+
+[横向换边和多次插入](research/free-exploration/2026-12-28-periodic/hopping/README.md)。在两个周期之间先消开链，再作分段求和。固定小正耦合时，两方向的简并解除，横向移动使指数率的首次修正由负变正。两套电算法独立于分段公式核对 12 个弯折环，走法数核对到 24 步。在耦合为一处，对保留的短段给出逐周期上界及指数率区间。

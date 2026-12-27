@@ -1,0 +1,10 @@
+Rayleigh excess at 0.00649 >= 793623 x 1e-12
+Tr g K_0 174379/1690317720
+per-step majorants 12997125327043/1953125000000000 1123810846201990237/122070312500000000000000
+absolute sum L=6 below 937 /10^16
+scaled by 16*3*6^3*6 below 5827 /10^12
+ratio 614 614
+interval 0 1/16 Schur margin >= 7861784 x 1e-12
+interval 1/16 1/4 Schur margin >= 45291393 x 1e-12
+interval 1/4 1 Schur margin >= 161620989 x 1e-12
+interval 1 4 Schur margin >= 685075406 x 1e-12

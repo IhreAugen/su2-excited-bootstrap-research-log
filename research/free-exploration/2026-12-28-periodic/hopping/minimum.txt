@@ -1,0 +1,3 @@
+minimizer x times 100000 in 4237660 4237661
+value x 10^7 in 3998050 3998056
+crossing x times 100000 in 10527782 10527785

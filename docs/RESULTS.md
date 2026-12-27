@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[绕行中的换边](../research/free-exploration/2026-12-28-periodic/hopping/README.md)
+
+足够小的固定正耦合下，完整压力差的幂次为 $`L^{-5/2}`$，去掉 $`r^2\beta`$ 的指数底数在 $`r^2=0`$ 处斜率介于 0.032494454061 与 0.032494454652。$`x=Lr^2`$ 固定时，真空差相对首项的极限在 $`x\in[42.37660,42.37661]`$ 取最小值，介于 0.3998050 与 0.3998056。另有[耦合为一的短段求和上界](../research/free-exploration/2026-12-28-periodic/hopping/UNIT.md)。
+
 ## 2026-12-28　[全周期符号与斜率](../research/free-exploration/2026-12-28-periodic/frequency/README.md)
 
 $`R_L=-d_L/(L b_L)`$。$`0\lt R_3\lt R_\infty`$，而 $`L\ge4`$ 时 $`0.0004\lt L(R_L-R_\infty)\lt0.006`$。该缩放差的极限在 $`(0.0038,0.0040)`$ 内。[核的完整分数](../research/free-exploration/2026-12-28-periodic/frequency/quadratics.json.xz) · [区间余量](../research/free-exploration/2026-12-28-periodic/frequency/certificate.txt)
