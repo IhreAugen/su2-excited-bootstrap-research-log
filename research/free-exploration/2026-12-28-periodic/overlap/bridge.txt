@@ -1,0 +1,16 @@
+matched pressure 3 through 13 orders
+matched pressure 4 through 13 orders
+R T loss a7 charge higher difference 7/20 57 25/2 7/10 9/40 143/500 197/10000000
+electric shift sign/r degree 13 Bernstein floor x 10000000000 17514978463
+small-box Schur multiplier degree 14 Bernstein floor x 10000000000 956585845
+small-box Schur difference/r^14 degree 14 Bernstein floor x 10000000000 57371757
+large-box norm upper degree 14 Bernstein floor x 10000000000 10000000000
+negative large-box energy/r^2 degree 12 Bernstein floor x 10000000000 160000000000
+large-box comparison degree 28 Bernstein floor x 1000000000000000 192917974
+larger electric energies degree 14 Bernstein floor x 10000000000 9757537
+loop denominator 0 degree 14 Bernstein floor x 10000000000 1908937537
+loop denominator 1 degree 14 Bernstein floor x 10000000000 9908937537
+loop denominator 2 degree 14 Bernstein floor x 10000000000 12575604204
+loop Schur degree 56 Bernstein floor x 10000000000 42851294
+excited x 1e12 charged and higher 72700440 6762008
+S upper x 1e12 3800059092 slack floor x 1e12 99940908 implied gap 1/380

@@ -1,0 +1,5 @@
+lower triangular entries 47740 full Schur complement 23716
+lambda 1/2 q 1269/50000 tail 166307/25000
+positive exact minors 154 scaled determinant bits 7420
+lambda 3/4 q 797/12500 tail 33641/6250
+positive exact minors 154 scaled determinant bits 7200

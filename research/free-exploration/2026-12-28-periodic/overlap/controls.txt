@@ -1,0 +1,13 @@
+matched pressure 3 through 13 orders
+matched pressure 4 through 13 orders
+not certified 0 .351 small-box Schur
+not certified 1 53 thermal x 1e10 floor 39324322
+not certified 1 62 thermal x 1e10 floor 39399250
+not certified 2 12.45 small-box Schur
+not certified 3 0 large-box comparison
+not certified 3 1 large-box comparison
+not certified 4 .23 loop Schur
+not certified 5 .287 larger electric
+not certified 6 .00001958 large-box comparison
+positive times under the rational certificate, tested from 51 to 64
+[54, 55, 56, 57, 58, 59, 60, 61]

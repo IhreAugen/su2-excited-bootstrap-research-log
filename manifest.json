@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 34212,
-      "sha256": "7c0b4391cbe84ace078088aa9d29085ebd7240e00896ca6912aeb79e2c74e8a3"
+      "bytes": 34734,
+      "sha256": "1ac451a6799eb564ad96885a51fc2c6405dbd51d3e0a8390b7d49e3521f3ff08"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 5900,
-      "sha256": "ebd0ed73ecb36745bc2c1f177d13adf1cfe66db3051caccb7a5703df42dbc14b"
+      "bytes": 6549,
+      "sha256": "51617fa09ef886c3c05ec7716576ae23c9ead69df21f175f6bb05c0f2b48acf1"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 27830,
-      "sha256": "cf08cb3cf4ae94a628baf8f234ba585a3c8f8b9b897b753971e67e16a5b996cd"
+      "bytes": 28106,
+      "sha256": "433fe6b343e0e5673f6aeeafdd3e998f3e8cc35eb637bc1f5b799a02c3d3ab77"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 32246,
-      "sha256": "88341ef5b45e648053d2dabe984b95773ca36b71c7c992ae5662ff8b64859e93"
+      "bytes": 32639,
+      "sha256": "631c6cb1f5ec2d04024472495e4682f6f72b48a85884975cc88904533ac778e2"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 38397,
-      "sha256": "6356e537b301df2e9e3cf64ca9648a8cd491616317dc24152559269e65a0cdfd"
+      "bytes": 38859,
+      "sha256": "a25cf0b3e3c93432bcb8c5ad3cab31c94ba02059c3113c0673f45cda6915dba6"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 31485,
-      "sha256": "19c5fd4facfa0e02dee74efcb8f45eb3e6107c4afd297cd53ea7a6e4197a3a4b"
+      "bytes": 31991,
+      "sha256": "66f1c0a52edd4d0ffa850bf04b2f01975b0a179fb9e26c54bd2dbdbed9b65a03"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 11882,
-      "sha256": "5977c739e4c87cafda75c9dbd9e0516cf5f9b03846c366045241cc3f41ea0535"
+      "bytes": 12564,
+      "sha256": "92c683a72644b41b766bd52b90d85fa418b766e0f551993bf5e7809f367989e3"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -8547,6 +8547,136 @@
       "path": "research/free-exploration/2026-12-28-periodic/hinges/tilt.py",
       "bytes": 3996,
       "sha256": "d3974d6d21896b77a66422053d4a3b42589942238fbefdef5221b54582f75504"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/FLUX.md",
+      "bytes": 6981,
+      "sha256": "4dac4f0c442345be82bcb72c73b114cc52f41bae93554897657e1a09c660fc36"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/GRAM.md",
+      "bytes": 6254,
+      "sha256": "3154584d7e467f4f936744453ff86e06dd772172c78db371bb378fc68817628f"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/README.md",
+      "bytes": 3600,
+      "sha256": "8434ce2b0ebd9fbacf3e74883eddf4a12b846fa4f98c646a6bc9f4d911a82e2c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/REPLAY.md",
+      "bytes": 4832,
+      "sha256": "c91e9c45b78876dbc3b5340cc30aae0839e1c8345817baf651b39aee049a196b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/SCHUR.md",
+      "bytes": 5724,
+      "sha256": "fba67762ff5379af46b6cc0ac26c96ce5d7b33bb2a736a03829ed49615983be0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/alternate.py",
+      "bytes": 7795,
+      "sha256": "db3e7f6b942859d8a4820ed51e6daeda5be3477ab52c26d3b8c3346f78788e8c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/alternate.txt",
+      "bytes": 110,
+      "sha256": "224a4bb7499cd4507fac70d1f9d8eec16d7511942940fbdc82ee8724250e8390"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/assemble.py",
+      "bytes": 4707,
+      "sha256": "2376fd44362196e6de3ca682e37b974d9d4fe2ec0851ae6a1817950939b188f9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/assemble.txt",
+      "bytes": 460,
+      "sha256": "b3d2083de5e097ab090556f46e6ece0673f8a26d1f1180098b0c9bd9e315a162"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/bridge.py",
+      "bytes": 3327,
+      "sha256": "ed01341b18768ec7ad05dbb2ff116927a9c8647d6622532fb3d7327782c5120b"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/bridge.txt",
+      "bytes": 1086,
+      "sha256": "745496dd39506e1038d77160ce92a22edcc6d1f38de31bec451e5d01b1da0070"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/build.py",
+      "bytes": 3209,
+      "sha256": "00fb9c5b8bbf2b9fd594b4e515d0c56ed62e9ee07725a0c8bf44260e9487a178"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/coefficients.txt.gz",
+      "bytes": 281647,
+      "sha256": "f77488510ab914a6877fb3eac8363839886c06f8718f934a1e01135c756db324"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/controls.py",
+      "bytes": 1428,
+      "sha256": "df5bbc4a40278b3928779ca09b8dc00806654e28ebb345c1469fad16b020ad2c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/controls.txt",
+      "bytes": 541,
+      "sha256": "3d503180ed95389075e0c3c61707653ff4295d120fdddf047102ad5a6386732c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/entries.json",
+      "bytes": 95,
+      "sha256": "6e2f584d9847ea0f199b963c31441bfab109de64c752836393075fe82776ecbe"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/forms.py",
+      "bytes": 3772,
+      "sha256": "0800eb74659f58a9d1450384e51639d1c02595e1c837c27ff50c9d22a4432dc2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/geometry.py",
+      "bytes": 3231,
+      "sha256": "1e0592df9670f6258906e5ef2f14647b566faa0b947bd7b070b841c02cfc2d42"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/geometry.txt",
+      "bytes": 187,
+      "sha256": "5c697e78c7386d6bc0b3c4dcde09d3a7acd5533b36d36fa8132c4a4b452f8fe2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/gram.csv",
+      "bytes": 22076,
+      "sha256": "cf7d5f9c181f3e636c6d2c4811d2a1e9708c8811d314c667bc31f7d4f7b32aa4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/inputs.py",
+      "bytes": 3072,
+      "sha256": "24c75176c13c315a9c0d305771c76816e2a97d805e5bd85a0869d8bdbfe05ed4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/marginals.cpp",
+      "bytes": 3044,
+      "sha256": "dd35ff2b74951d5391f0b350222e4e9e3f5513f28f7f51443ff89477be0dc25e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/replay.py",
+      "bytes": 2648,
+      "sha256": "8d2b91baff7c3e08840adce646a8e295cf513879507b423289f1229cde3af7ff"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/resolvent.cpp",
+      "bytes": 4147,
+      "sha256": "a49aa4721832b0dca19b19604521348968b68ae6accd84e69693a51ad4cb1346"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/star.py",
+      "bytes": 1391,
+      "sha256": "5707ed52e7965cf1b0486719bb5b479b38e33dfc0033100b8c718aa14e09f3bc"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/overlap/star.txt",
+      "bytes": 250,
+      "sha256": "a949d0965e725f795663ba19efcc9e51c2ff055b53f14bcda1922fb1bfb66477"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

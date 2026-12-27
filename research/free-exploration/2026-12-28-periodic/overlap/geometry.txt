@@ -1,0 +1,3 @@
+L 3 short cycles [(3, 27), (4, 81), (5, 324)] plaquettes 81
+line-face parity classes 2187 16 times weight at 4h [(15, 12), (21, 276), (23, 36)]
+L 4 short cycles [(4, 240)] plaquettes 192

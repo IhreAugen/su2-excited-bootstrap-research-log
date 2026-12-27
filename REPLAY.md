@@ -8,6 +8,10 @@
 
 ```sh
 D=research/free-exploration
+# r <= 7/20 的体积一致隙。快速复跑及从头重建重叠表和六边星矩阵
+python3 -BOS "$D/2026-12-28-periodic/overlap/replay.py"
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/overlap/replay.py" --full --sanitize
+
 # 全周期频率证书，完整重建需 python-flint
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/frequency/replay.py" --full
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO "$D/2026-12-28-periodic/hopping/replay.py" --full
