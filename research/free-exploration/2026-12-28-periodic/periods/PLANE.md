@@ -15,7 +15,7 @@ P_L-P_L^-=\frac23 C_L r^m+O_L(r^{m+2}).
 当 $`L`$ 为奇数时，$`C_L`$ 也等于 $`P_L-P_{2L}`$ 的第一个奇次系数。面积率存在，而且
 ```math
 \frac{\pi}{3\sqrt{2e}}e^{-2G/\pi}
-\ \le\ \lim_{L\to\infty}C_L^{1/L^2}\
+\ \le\ \lim_{L\to\infty}C_L^{1/L^2}
 \le\ \frac{\sqrt2}{3}e^{-2G/\pi},
 \qquad G=\sum_{k\ge0}\frac{(-1)^k}{(2k+1)^2}.
 \tag{2}
@@ -87,7 +87,7 @@ I_L\ge J_b^K 2^{N-1} e^{-(2\lambda+4\sqrt b)M_b}.
 
 最后，由离散 Fourier 对角化及矩阵树恒等式，
 ```math
-\frac{\log\tau}m\ \longrightarrow\
+\frac{\log\tau}m\ \longrightarrow
 \int_{[-\pi,\pi]^2}\log(4-2\cos x-2\cos y)
 \frac{dx\,dy}{(2\pi)^2}=\frac{4G}{\pi}.
 ```
