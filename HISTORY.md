@@ -135,3 +135,7 @@
 按[磁势下尾](research/free-exploration/2026-12-26-boundary/patch/WALL.md)追踪整个传播，确认强制清空固定层的热平均有面积障碍。[独立随机的弯曲截面](research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)也可按粗标签排除若干类逐支比较。为用镜面正性专门检验一对低能密度，将[密度差](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)调成正比于 $`\Omega\psi`$。小图只留一对横边时，不足以发现把必要条件错误加强为掩码本身含截面的问题。增加到两对横边后得到反例。
 
 GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)把行尾的单个空格转义加倍。将箭头两侧改为显式数学间距，重新核对实际返回内容。
+
+### 2026-12-27　保留磁能的符号条件律
+
+对[有限接触投影](research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)推导无外场条件律、单份和双份翻转比较。随后用[真空中平面穿越](research/free-exploration/2026-12-26-boundary/signs/STAR.md)否定单份图在 $`b\ge2`$ 时具有足够小分量的设想。任意窗长的上界均已纳入，长窗无需公共端点。保留小分量的条件推导，以便比较改变读数方式后的图。

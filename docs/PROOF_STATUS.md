@@ -4,6 +4,11 @@
 
 本发布区分四种状态：**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**、**未完成或失败**。前两种需要不同的检查，不能用脚本退出码互相替代。
 
+## 2026-12-27　符号图与原格连通性
+
+* [割重比较](../research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)及双份交换有解析证明稿。[平面穿越](../research/free-exploration/2026-12-26-boundary/signs/STAR.md)证明强度 $`b+W`$、$`b\ge2`$ 的单份图从普通真空得到的式 (14) 右端至多 $`O(L^{-1})`$。该障碍适用于任意半窗长、剪枝及保留平行分支的二度链消去。
+* [联合代价](../research/free-exploration/2026-12-26-boundary/signs/COST.md)使用既有删面与动能不等式。纬度配方和正多项式独立核验局部动能输入。真实加权式 (12)、双份图或先相消后取绝对值的算法不由上述结论排除。
+
 ## 2026-12-27　局部重合与磁能
 
 * [特征线比较](../research/free-exploration/2026-12-26-boundary/patch/WALL.md)对任意传播时长控制本征态两支的磁能下尾。[逐支作用量](../research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)在文中给出的时长和选面条件下有面积下限。二者都只限制证明方法。

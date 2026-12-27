@@ -8,6 +8,7 @@
 
 第一目标仍是三维原均匀格 $`r=1`$ 的体积一致正隙。利用[通量排序](research/free-exploration/2026-12-26-boundary/flux/README.md)，需要同时控制中性去真空谱底和单通量能量。两者都还缺一致估计。
 
+* [符号图的条件律](research/free-exploration/2026-12-26-boundary/signs/GRAPH.md)保留跨面磁能分布，但[最大分量的下界](research/free-exploration/2026-12-26-boundary/signs/STAR.md)排除了只调窗长或重复串联删键来闭合单份图的普通真空比较。后续重点是先保留不同路径的符号相消，检验双份交换，并减少对法向路径方向的读取。
 * [磁能障碍](research/free-exploration/2026-12-26-boundary/patch/WALL.md)和[粗截面计数](research/free-exploration/2026-12-26-boundary/patch/LOCAL.md)表明，进一步压缩整层热平均的常数不能消除面积损失。重点转向[保留真空的重抽](research/free-exploration/2026-12-26-boundary/patch/PAIR.md)和给定伴随群元后的加权割，检查能否在适应当前构型时控制代价。
 * [全物理隙](research/free-exploration/2026-12-26-boundary/heat/FULL.md)在 $`r=1`$ 的有限体积下界改成 $`2.012m_L e^{4.024m_L}\ge e^{-1.605L^3}`$。适用于任意 $`r\gt0`$ 的系数可取 $`11.42\sqrt r`$，前因子见表。推广到中性扇区依靠正负部各自归一。下一步检查哪些共用末态可以避免清空整个区域的磁能。
 * [时变热桥](research/free-exploration/2026-12-26-boundary/heat/BRIDGE.md)解决了静态层估计不能用于真实历史的问题。现在能对任意端权、任意连续时变外场给出[传播比较](research/free-exploration/2026-12-26-boundary/heat/SPEED.md)。还需量化典型外场的收益，尤其是能否避免热平均清空整层磁能。

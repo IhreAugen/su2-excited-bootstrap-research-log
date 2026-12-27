@@ -1,0 +1,11 @@
+coefficients 663/95 -7837/100 70244/285 -136/3 -646/15
+angle interval 0 1/4 quadratic 927/4
+angle interval 1/4 1/2 quadratic 212
+angle interval 1/2 1 quadratic 156
+angle interval 1 5/4 quadratic 479/4
+angle interval 5/4 8/5 quadratic 1494/25
+single rotor 19/90 active face 1801/900 horizontal face 217627/900000 rates 144/25 6/25
+hitting transform below 3/500 product floor x 1e6 1015139
+vertical test 6/25 step mass 18267/20000 upper 23/25
+vertical test 23/100 step mass 54771/57500 upper 24/25
+central width 400 short-path tail x 1e9 (ceiling) 302564

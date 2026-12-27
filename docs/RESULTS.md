@@ -4,6 +4,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-27　原单份图的失败
+
+[硬标记图](../research/free-exploration/2026-12-26-boundary/signs/STAR.md)中，时间断键可以用自由运动首次碰到赤道实现。横向代价 0.24、活动链路代价 5.76 给出的对偶路径每步上界为 0.91335。保留 0.01 的竖向指数率后仍小于 0.96。除指数小概率外，一个分量含至少 $`L^2/5000`$ 个零时刻读数。[独立有限检验](../research/free-exploration/2026-12-26-boundary/signs/plane_check.txt)在 8192 个矩形小图上检查了两组原图和对偶图的连通事件。
+
 ## 2026-12-27　重合估计的损失
 
 当 $`r=1,\lambda\le1`$，选共用密度把固定层磁能均值归零，则[重合的 Jensen 下界](../research/free-exploration/2026-12-26-boundary/patch/WALL.md)不超过 $`e^{-0.0383L^2+1}`$。全格全部磁能均值归零时，相同方法给 $`e^{-0.0468L^3+1}`$（相应本征值至多一）。[小图核对](../research/free-exploration/2026-12-26-boundary/patch/fold.txt)还区分了两种路径切断条件。

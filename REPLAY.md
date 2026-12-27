@@ -186,3 +186,12 @@ python3 -BOS replay.py --only patch
 ```
 
 [有限图及有理核对](research/free-exploration/2026-12-26-boundary/patch/README.md)重放六组掩码、磁势阈值、拼接和加权割。后台实测墙钟 10.53 秒，用户 CPU 10.24 秒，峰值驻留 60932096 字节。
+
+### 2026-12-27　符号图与对偶路径
+
+```bash
+cd research/free-exploration/2026-12-26-boundary
+python3 -BOS replay.py --only signs
+```
+
+[有理核算和矩形枚举](research/free-exploration/2026-12-26-boundary/signs/README.md)两项重放实测后台墙钟 0.45 秒，用户 CPU 0.38 秒，峰值驻留 20955136 字节。解析结论另见[连通性证明](research/free-exploration/2026-12-26-boundary/signs/STAR.md)。
