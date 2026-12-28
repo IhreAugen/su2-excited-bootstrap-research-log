@@ -1,0 +1,44 @@
+2026-12-28    SU(2) fixed lattice spacing    degree 17
+All pressure coefficients are totals. No extrapolation to r=1.
+
+First runs in separate directories. Seconds below are /usr/bin/time user CPU,
+RSS is in bytes. Jobs at different priorities and with suspension are incomparable.
+A direct              1636 words   7938.00 user   631341056 RSS
+A overlap 8,9         1636 words   4918.93 user   444727296 RSS
+B additional direct    277 words    313.53 user   296386560 RSS
+B additional overlap   277 words    189.07 user   224559104 RSS
+Short geometry through 17    2700.37 user  229376000 RSS
+Cubic geometry through 17       75.92 user  149405696 RSS
+
+A17 overlap restarted with 1086 complete rows. SHA-256 of the original prefix
+746c25ea948c9131f0c6fe353e2695cefe2889a8a214a6c535648f1cb5a390e2 matched.
+The combined direct and overlap summaries in check17.txt passed.
+The source programs generated both geometries, including independent counts
+and signed bijections. The cubic and short encodings were also compared
+between the two grouping routines on the saved representatives.
+
+Cubic classes with odd support, orbits, labelled embeddings
+14    324     64894     80717877
+15    513       251       206145
+16   1701    716842    913231584
+17   2592      3352      3477006
+The short degree 16 geometry has 962078 orbits and 258859458 embeddings,
+205562 signed words. The cubic table has 79051 words including 70381
+from the short list. These counts do not certify degree 16 integrals.
+
+replay17.py --flint --groups --sanitize passed (ASan/UBSan for the two
+grouping checks, not the earlier full enumeration or the exact solvers).
+Both full 17 tables matched pure Python Fraction and python-flint 0.9.0.
+The validator rejected a duplicate energy layer, a wrong pressure and an
+odd edge. replay17.py --sample passed in both representations and modes
+for the first, middle, and last input in each of the two actual streams.
+No full 17 rerun with the second vertex contraction was performed.
+
+Checks of related lower orders
+All 25534 A words through degree 15 matched earlier direct pressures and the
+available columns through wave degree 7. First reporting of the floor used
+fmpq // int and stopped with TypeError. The full assembly was rerun with
+fmpq.floor(). It produced 675 and 587 nonzero log-overlap coefficients
+through total degree 15 respectively. The 460 extra B words were checked
+with both contractions. No separate word-by-word direct pass for those
+460 is claimed in this assembly.
