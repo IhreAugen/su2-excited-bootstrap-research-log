@@ -118,9 +118,9 @@ def heat(R, T):
     return total
 
 
-def cells(A, B, layers, R, loss, eps):
+def cells(A, B, layers, R, loss, eps, *, electric=None):
     p, N, H, W = A
-    t = rates(R)[1]
+    t = rates(R)[1] if electric is None else None
     b = P(p[:15]) + loss * x**14 * (4 - 3 * x * x / R**2)
     v = [
         P([1]),
@@ -150,7 +150,7 @@ def cells(A, B, layers, R, loss, eps):
         if not q:
             continue
         h = Q(q, 4)
-        s = (t * q + Q(61, 250) * max(q - 37, 0)) / 4
+        s = (t * q + Q(61, 250) * max(q - 37, 0)) / 4 if electric is None else electric(R, q)
         vec = [(h + b) * a - d for a, d in zip(v + [P([])], add, strict=True)]
         for j, c in enumerate(v):
             vec[j + 1] -= x * c * h

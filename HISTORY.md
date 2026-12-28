@@ -335,3 +335,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[分时输入、全体积区间至 0.60395 与七阶空间限制](research/free-exploration/2026-12-28-periodic/anchors/README.md)
 
 不用同一个标量同时负担立方盒激发和空间缺陷。到 0.6 的下界从 $`2/275`$ 提到 $`200/10683`$。另以短盒第七列加强大盒试探空间的排除结果。[记录并改正](research/free-exploration/2026-12-28-periodic/anchors/geometry_guard.txt)一次把短盒长方向绕行重数写成 9 的错误。初始热迹由短盒推导时，七阶空间在 $`[0.758,1]`$ 无法通过当前判据。若独立控制立方盒真实激发热迹，排除区间为 $`[0.793,1]`$。
+
+### 2026-12-28　[逐轨道两组正权和同层标量的严格分离](research/free-exploration/2026-12-28-periodic/profiles/README.md)
+
+在同一电能层内按标号轨道选择不同的乘子，用两组整数取代对有变号项的两个逆矩阵分别取界。单一短盒到 0.69794，体积一致到 0.6124。高能热尾按占用数奇偶拆分。保留 [12 组超支](research/free-exploration/2026-12-28-periodic/profiles/application.txt)、两组第 104 行失败以及[无效逆差的反例](research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)。

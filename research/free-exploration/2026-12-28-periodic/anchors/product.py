@@ -31,12 +31,12 @@ def entry(s):
     return exact(path["start"]), exact(path["gap"]), first, route(path)
 
 
-def tests(R, e, u, T, s):
+def tests(R, e, u, T, s, *, thermal=heat):
     x, g, first, n = entry(s)
     verify(0 < u <= T, "cooling")
-    early = (arb(u * e) + 3 * heat(R, u) / 2).exp()
+    early = (arb(u * e) + 3 * thermal(R, u) / 2).exp()
     M = Q(19, 10) * T
-    late = arb(M * e) + 3 * heat(R, M) / 2
+    late = arb(M * e) + 3 * thermal(R, M) / 2
     verify(early - 1 < (-arb(x * u / T)).exp(), "early")
     a = (1 + (-arb(x * u / T)).exp()).log() - early.log()
     b = arb(s * 19 / 10) - late

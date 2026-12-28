@@ -7,7 +7,9 @@
 令 $`A=(2,3,3),B=(3,3,3)`$，写 $`B_X=-\min G_X`$，$`G_X=h-rW`$。在 $`B`$ 上令 $`b_k`$ 为波方程产生的 $`\psi_0,\ldots,\psi_k`$ 张成空间中负能量的最大值。允许系数任意且依赖 $`r`$。定义
 ```math
 D_k=B_A-\tfrac23 b_k,\qquad
-H_X(v)=\log Z_X(v)-v B_X,\qquad
+H_X(v)=\log Z_X(v)-v B_X.
+```
+```math
 D_k^*(v)=\tfrac32\log Z_A(v)-v b_k=\tfrac32(vD_k+H_A(v)).
 ```
 以下排除只针对[当前 24 条路径](../separate/paths.json)及明确指定的输入。令 $`s,x`$ 为所选路径的 `budget` 和 `start`，$`\ell(x)=\log(1+e^{-x})`$。两种检验均需对某个允许的 $`\alpha\ge1`$ 和 $`T\gt0`$ 满足

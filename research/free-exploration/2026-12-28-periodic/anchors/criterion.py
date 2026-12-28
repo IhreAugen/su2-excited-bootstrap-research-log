@@ -34,24 +34,24 @@ def tests(R, e, u, T, s, fee=cost):
     return first, second, z, g / T
 
 
-def propose(R):
+def propose(R, *, polynomial=polys, fee=cost):
     """Float proposal only. A rejected proposal need not minimise either inequality."""
     from math import expm1, log
 
-    w = pen(R, polys)
-    e = cost_bound(R, polys(R, w))
+    w = pen(R, polynomial)
+    e = cost_bound(R, polynomial(R, w))
     choices = []
     anchors = []
     for m in range(120, 320):
         u = Q(m, 10)
-        f = float(cost(R, e, u))
+        f = float(fee(R, e, u))
         if f < 0.6:
             anchors.append((u, -log(expm1(f))))
     for item in paths():
         s, x, g = map(Q, (item["budget"], item["start"], item["gap"]))
         b, u = min((max(float(v), float(v * x) / y), v) for v, y in anchors)
         T = Q(int(1000 * b) + 1, 1000)
-        f, z, _, gap = tests(R, e, u, T, s)
+        f, z, _, gap = tests(R, e, u, T, s, fee)
         need(f > 0 and gap == g / T, "rounding")
         choices.append((z <= 0, -gap if z > 0 else -s, -z, u, T, s))
     fail, neg, _, u, T, s = min(choices)

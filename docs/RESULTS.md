@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[两组轨道权重与体积一致下界至 0.6124](../research/free-exploration/2026-12-28-periodic/profiles/README.md)
+
+在 $`0\le r\le0.6124`$ 有 $`\inf_{L\ge3}m_L\ge15/21284`$，周期物理 GNS 也成立。到 0.61 给 $`250/20809`$，到 0.6 给 $`425/9662`$。在单一短盒 $`(2,3,3)`$ 中，$`0\le r\le0.69794`$ 给 $`3/100000`$。[固定比较矩阵的严格分离](../research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)排除了只按电能选参数的同一比较。
+
 ## 2026-12-28　[分时输入给出体积一致正隙至 0.60395](../research/free-exploration/2026-12-28-periodic/anchors/README.md)
 
 在所有 $`L\ge3`$ 及周期极限的物理 GNS 表示，$`0\le r\le0.60395`$ 时有 $`m_L\ge15/22168`$，到 0.603 有 $`40/5491`$，到 0.6 有 $`200/10683`$。大盒只用现有七阶空间时，[分时判据的必要条件](../research/free-exploration/2026-12-28-periodic/anchors/LIMITS.md)在 $`[0.793,1]`$ 无法满足。

@@ -4,11 +4,11 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
-**已达节点。** [分时输入与双时间比较](research/free-exploration/2026-12-28-periodic/anchors/README.md)给出 $`0\le r\le0.60395`$ 时 $`\inf_{L\ge3}m_L\ge15/22168`$。到 0.6 有 $`200/10683`$。在 $`r\le1/2`$ 下界为 $`5/27`$。两盒的总负能量差需乘上实际空间体积比再比较。[短盒的热尾和中性逆算子](research/free-exploration/2026-12-28-periodic/filters/SCHUR.md)可用到 $`R=0.67`$，这个较大范围只涉及一个辅助盒。
+**已达节点。** [逐轨道支撑和分时热迹](research/free-exploration/2026-12-28-periodic/profiles/README.md)给出 $`0\le r\le0.6124`$ 时 $`\inf_{L\ge3}m_L\ge15/21284`$。到 0.6 有 $`425/9662`$。在 $`r\le1/2`$ 下界为 $`5/27`$。两盒的总负能量差需乘上实际空间体积比再比较。仅在 $`(2,3,3)`$ 上，分段中性支撑至 0.68，物理正隙至 0.69794。[按电能层选乘子的限制](research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)在后一端点严格成立。
 
 [周期真空极限](research/free-exploration/2026-12-28-periodic/limit/README.md)已从四向窗口导出局域迹范数收敛、纯性和物理 GNS 隙。后续更强参数可以沿用同一传递引理，需分别记录各行空间指数率。
 
-十四与十五阶真空压力和十二阶电能分布已经核验。[同点括号归约](research/free-exploration/2026-12-28-periodic/straight/README.md)已通过整表比较。电能分界到九的热尾、两种新增压缩和十四阶分布已经复核。下一步计算两盒的十六、十七阶真空压力和第八列分布，检验七阶短盒和八阶立方盒试探。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。即使另有立方盒精确激发热迹，现有七阶大盒试探在 $`0.793\le r\le1`$ 仍无法通过[分时判据](research/free-exploration/2026-12-28-periodic/anchors/LIMITS.md)。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
+十四与十五阶真空压力和十二阶电能分布已经核验。[同点括号归约](research/free-exploration/2026-12-28-periodic/straight/README.md)已通过整表比较。电能分界到九的热尾、两种新增压缩和十四阶分布已经复核。下一步计算两盒的十六、十七阶真空压力和第八列分布，检验七阶短盒和八阶立方盒试探，并提高空间传播可承受的真空能差。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。即使另有立方盒精确激发热迹，现有七阶大盒试探在 $`0.793\le r\le1`$ 仍无法通过[分时判据](research/free-exploration/2026-12-28-periodic/anchors/LIMITS.md)。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。
 

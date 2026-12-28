@@ -19,14 +19,14 @@ def inputs():
 
 
 @cache
-def weights(R):
+def weights(R, electric=None):
     A, C, B = inputs()
-    t = supports(R)["slope"]
+    t = supports(R)["slope"] if electric is None else None
     pairs = [defaultdict(Q) for _ in range(3)]
     for (i, j, e), c in C.items():
         if not e:
             continue
-        s = (t * e + GAIN * max(0, e - 37)) / 4
+        s = (t * e + GAIN * max(0, e - 37)) / 4 if electric is None else electric(R, e)
         value = c / s
         for tab in pairs:
             tab[i, j] += value
@@ -37,10 +37,10 @@ def weights(R):
 SHORT = ("0", ".00595", ".01375", ".01034", ".06539", ".1276", ".59977")
 
 
-def polys(R, loss, amplitude=4):
+def polys(R, loss, amplitude=4, *, electric=None):
     A, C, B = inputs()
     p, N, H, W = A
-    B0, B1, B2 = weights(R)
+    B0, B1, B2 = weights(R, electric)
     b = Poly(p[:15]) + loss * mon(14) * (amplitude - (amplitude - 1) * r * r / (R * R))
     k = 6
     a = trial(k, SHORT)
