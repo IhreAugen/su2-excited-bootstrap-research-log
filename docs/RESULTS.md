@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[均匀耦合一的单位面压力及斜切面关联](../research/free-exploration/2026-12-28-periodic/cube2/README.md)
+
+$`0.082047272023687\le P_X(1)\le0.0836548`$ 对任意三个周期至少为 2 的长方格成立。上界允许逐面变号。对 $`L\ge6`$ 的立方格，[两侧加性观测的相关系数](../research/free-exploration/2026-12-28-periodic/cube2/ANGLE.md)至多为 0.62269493，单侧基本表示响应至多为 0.52851656。
+
 ## 2026-12-28　[两组轨道权重与体积一致下界至 0.6124](../research/free-exploration/2026-12-28-periodic/profiles/README.md)
 
 在 $`0\le r\le0.6124`$ 有 $`\inf_{L\ge3}m_L\ge15/21284`$，周期物理 GNS 也成立。到 0.61 给 $`250/20809`$，到 0.6 给 $`425/9662`$。在单一短盒 $`(2,3,3)`$ 中，$`0\le r\le0.69794`$ 给 $`3/100000`$。[固定比较矩阵的严格分离](../research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)排除了只按电能选参数的同一比较。

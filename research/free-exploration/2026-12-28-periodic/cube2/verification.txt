@@ -1,0 +1,50 @@
+2026-12-28. Local runs on macOS arm64. Python 3.13.8, Apple clang 21.0.0, C++17, GMP.
+Integers and Fraction for the first certificate, python-flint 0.9.0 for the alternate.
+NumPy 2.4.6 and SciPy 1.17.1 used for design only. Computations single threaded.
+
+Full two-period cube, connected words with both sides through order 7.
+Packed bracket evaluator, 9698 words, 1755.28 wall s, 1742.20 user s, 4.67 system s,
+230703104 bytes peak resident. Uncompressed output SHA-256
+50990cee93d3353bbede9b8c4111431cb64ea7020e86dd242cccaa802d988b3e
+The order-5 and order-6 restrictions agree on 355 and 1927 words respectively.
+Shared input across boxes checked by signed word after removing the local record ID.
+3057 entire outputs agree. The computations share the spinor conventions.
+
+Rebuilt bracket and validated monomial executables, 24 words as listed in replay.SAMPLE.
+Both agree byte for byte with the corresponding lines in the full computation.
+Same sample with address and undefined behavior sanitizers, four builds
+endpoint, coordinate, bracket with validation, polynomial with validation.
+All four agree. 67623 bytes, SHA-256
+63e5d6b790d3c8b701ca9c28ee348903e37486fb64d11be670c4b67fb1636495
+Geometry generation also run with sanitizers. The sample does not check every word.
+
+python3 -BOS replay.py
+PASS graded expansion and shared words
+PASS lower
+PASS cycles
+PASS support
+PASS pressure
+PASS response
+PASS angular
+
+replay.py --alternate --geometry --upstream --supplied <uncompressed output>
+All preceding checks, plus
+PASS external word archive
+PASS crosscheck
+PASS independent moments, matrix pencil and projected energy
+PASS star and alternate star
+PASS coverage, census, all blocks and signed input
+
+python3 -BO replay.py --design
+All basic checks plus PASS fresh pairs and trial vectors.
+16 accepted parameter rows. The row slacks of the two proofs differ, see POLAR.md.
+At lambda=1 the alternate test without polar savings gives 732 nonpositive rows
+for this witness. The final projected cost and energies agree to all reported places.
+
+Development failures and corrections
+- Inconsistent handling of the final newline in the word key gave zero shared words.
+  Both sides now preserve line endings. A count mismatch causes a hard failure.
+- Floating iteration without a denominator floor produced nonfinite proposals.
+  Proposals are clipped with a relative floor and must pass exact verification.
+- An early inline sample imported a different replay module after a path insertion.
+  The path is restored after loading dependencies. Four builds rechecked as above.

@@ -8,6 +8,8 @@
 
 [周期真空极限](research/free-exploration/2026-12-28-periodic/limit/README.md)已从四向窗口导出局域迹范数收敛、纯性和物理 GNS 隙。后续更强参数可以沿用同一传递引理，需分别记录各行空间指数率。
 
+[最短周期的十六组压力界](research/free-exploration/2026-12-28-periodic/cube2/README.md)适用于各周期至少为 2 的长方格。优先用 $`\lambda=1.035`$ 的 $`b=0.0901013`$ 代替星支撑，检验单个短盒到 $`r=1`$ 的谱隙并重算热尾。[两侧加性读数的角度](research/free-exploration/2026-12-28-periodic/cube2/ANGLE.md)已收紧，下一步需处理跨时刻的中性分量。
+
 十四与十五阶真空压力和十二阶电能分布已经核验。[同点括号归约](research/free-exploration/2026-12-28-periodic/straight/README.md)已通过整表比较。电能分界到九的热尾、两种新增压缩和十四阶分布已经复核。下一步计算两盒的十六、十七阶真空压力和第八列分布，检验七阶短盒和八阶立方盒试探，并提高空间传播可承受的真空能差。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。即使另有立方盒精确激发热迹，现有七阶大盒试探在 $`0.793\le r\le1`$ 仍无法通过[分时判据](research/free-exploration/2026-12-28-periodic/anchors/LIMITS.md)。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。

@@ -339,3 +339,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[逐轨道两组正权和同层标量的严格分离](research/free-exploration/2026-12-28-periodic/profiles/README.md)
 
 在同一电能层内按标号轨道选择不同的乘子，用两组整数取代对有变号项的两个逆矩阵分别取界。单一短盒到 0.69794，体积一致到 0.6124。高能热尾按占用数奇偶拆分。保留 [12 组超支](research/free-exploration/2026-12-28-periodic/profiles/application.txt)、两组第 104 行失败以及[无效逆差的反例](research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)。
+
+### 2026-12-28　[跨界符号、极分解和真空压力](research/free-exploration/2026-12-28-periodic/cube2/README.md)
+
+在 $`(2,2,2)`$ 计算 9,698 个词，逐顶点保留三种不对易配对，在大偶盒保留孤立方环和矩形环的正贡献。$`r=1`$ 的体积一致压力上界从 0.12444 降至 0.0836548。用反对称导数的反射符号和两个通道的总二阶矩，将一类跨界关联上界从 0.87684353 降至 0.62269493。保留[原始数据与失败记录](research/free-exploration/2026-12-28-periodic/cube2/verification.txt)。

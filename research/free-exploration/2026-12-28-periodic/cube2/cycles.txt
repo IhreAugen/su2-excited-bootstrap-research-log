@@ -1,0 +1,2 @@
+LP vertices 14
+edge and trial floors x1e15 421794593545 82047272023687

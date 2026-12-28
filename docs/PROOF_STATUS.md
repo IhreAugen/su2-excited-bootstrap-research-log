@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[最短周期上界与孤立环下界](../research/free-exploration/2026-12-28-periodic/cube2/README.md)
+
+[符号比较](../research/free-exploration/2026-12-28-periodic/cube2/SIGNED.md)和[对向漂移非正](../research/free-exploration/2026-12-28-periodic/cube2/OPPOSITE.md)均覆盖奇周期。十六组压力界经两套有理程序验证，共用同一份十四阶词表。已证的跨界角度适用于单时刻读数的和，多时刻乘积仍需控制。
+
 ## 2026-12-28　[逐轨道支撑、逆矩阵比较与谱隙](../research/free-exploration/2026-12-28-periodic/profiles/README.md)
 
 22 组逐轨道证书经压缩图和原图两种整数程序复核。复用其中一组延伸至短盒 $`r=0.69794`$，并由 12 个顺序主子式证明[按层取值的限制](../research/free-exploration/2026-12-28-periodic/profiles/minors.txt)。体积一致结果到 0.6124，16 组通过，另 12 组晚时刻预算未通过。

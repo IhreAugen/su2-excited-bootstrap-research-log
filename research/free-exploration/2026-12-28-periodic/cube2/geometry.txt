@@ -1,0 +1,16 @@
+graph 72569a15b196e66a27159418e1d02c1479f15bcbaec4182f94e08e51d10f0f7e
+orbits 1717 27615 physical labels 365062 dimension 2776240
+polar transitions 40791 corners 65285
+bonds 90083 local cases 344 highest weights 78 charge-free census 2776240
+covered 2 24 / 4 150 / 6 1152 / 8 8862 / 10 63744 / 12 408146 / 14 2294856
+degree 2 signed groups 1 embeddings 24
+degree 4 signed groups 4 embeddings 150
+degree 6 signed groups 12 embeddings 1152
+degree 8 signed groups 59 embeddings 8862
+degree 10 signed groups 279 embeddings 63744
+degree 12 signed groups 1572 embeddings 408146
+degree 14 signed groups 7771 embeddings 2294856
+connected orbits 11349 signed groups 9698
+feed.in 1c7dd4d9ac0f8deffb20e3a6be6373506f3710f6b0c0d0417e3f71d19861a26a
+weights.csv 6e6503789ac07a2641ccfa029a916ab43762ec6e0d66ff95f4dc8ea00930fccc
+orbits matched 11349 candidates tried 14222 groups verified 9698
