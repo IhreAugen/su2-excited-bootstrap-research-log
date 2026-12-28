@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-28　[分时输入给出体积一致正隙至 0.60395](../research/free-exploration/2026-12-28-periodic/anchors/README.md)
+
+在所有 $`L\ge3`$ 及周期极限的物理 GNS 表示，$`0\le r\le0.60395`$ 时有 $`m_L\ge15/22168`$，到 0.603 有 $`40/5491`$，到 0.6 有 $`200/10683`$。大盒只用现有七阶空间时，[分时判据的必要条件](../research/free-exploration/2026-12-28-periodic/anchors/LIMITS.md)在 $`[0.793,1]`$ 无法满足。
+
 ## 2026-12-28　[逐电能逆算子与体积一致下界至 0.60085](../research/free-exploration/2026-12-28-periodic/tiers/README.md)
 
 对所有 $`L\ge3`$ 及周期物理 GNS 极限，$`0\le r\le0.60085`$ 时有 $`m_L\ge3/4460`$，到 0.6 有 $`2/275`$，到 0.59 有 $`71/1950`$，到 0.58 有 $`57/905`$。见[全部参数](../research/free-exploration/2026-12-28-periodic/tiers/table.csv)。

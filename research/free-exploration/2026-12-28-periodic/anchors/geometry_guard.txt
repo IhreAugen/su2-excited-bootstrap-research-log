@@ -1,0 +1,4 @@
+A 9 6 6 B 9 9 9
+coarse grid floors_x1e12
+invalid geometry 124699137 477
+correct geometry, proof fails -75195492 474

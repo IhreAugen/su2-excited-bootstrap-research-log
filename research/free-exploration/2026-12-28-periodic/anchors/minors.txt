@@ -1,0 +1,9 @@
+direct logarithms 1600 cells and one cube estimate
+moments layers terms 473 96 675
+late 6 .695 .001645 12
+late 7 .793 .001645 10
+early 6 .665 .00104 13
+early 7 .758 .00104 13
+point 6 1 .05329 1
+point 7 1 .017925 1
+leading minors 733

@@ -1,0 +1,9 @@
+early 3000 cells floor_x1e12 worst 62624369 2375
+late floor_x1e12 85577897
+mode order start defect windows
+late 6 139/200 329/200000 12
+late 7 793/1000 329/200000 10
+early 6 133/200 13/12500 13
+early 7 379/500 13/12500 13
+point 6 1 5329/100000 1
+point 7 1 717/40000 1

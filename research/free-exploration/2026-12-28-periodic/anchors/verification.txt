@@ -1,0 +1,14 @@
+paths 24 earliest 249309/125000 delay 2 fails
+same-time ceilings x1e12 11025876620 9732200778 budget 879/100000
+PASS rejected reversed times
+PASS geometry_guard
+PASS obstruction
+PASS criterion
+PASS convergence
+accepted 17 cost control 4
+PASS minors
+PASS product
+PASS equal margins
+PASS proposal
+PASS dependencies
+PASS rechecked fresh intervals 50
