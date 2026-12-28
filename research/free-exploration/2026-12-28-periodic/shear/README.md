@@ -1,6 +1,6 @@
 # 平移半个时间周期给出的体积一致谱隙
 
-[空间不等式](SHIFT.md) · [热迹重数](COUNT.md) · [全部参数](table.csv) · [有理算术](model.txt) · [区间复核](alternate.txt) · [失败记录](verification.txt) · [复算](#复算)
+[空间不等式](SHIFT.md) · [热迹重数](COUNT.md) · [全部参数](table.csv) · [有理算术](model.txt) · [区间复核](alternate.txt) · [失败记录](verification.txt) · [七阶变分空间的限制](CEILING.md) · [复算](#复算)
 
 **定理。** 固定格距、连续时间，取三维均匀 SU(2) 周期立方格上的
 ```math

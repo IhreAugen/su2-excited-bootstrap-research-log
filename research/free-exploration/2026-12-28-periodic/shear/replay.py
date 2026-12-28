@@ -63,6 +63,7 @@ def census(work, sanitize):
 
 def main(options):
     check("occupation")
+    check("ceiling")
     paths = check("rational")[1:]
     check("transfer_test")
     check("local")
@@ -70,6 +71,7 @@ def main(options):
     passed = sum(Q(t[-1]) > 0 for t in full)
     print("certified", passed, "rejected", len(full) - passed, flush=True)
     if options.alternate:
+        check("reverse_check")
         other = check("complex_pair")[1:]
         for x, y in zip(paths, other, strict=True):
             need(x[:2] == y[:2] and int(x[6]) == int(y[2]) + 3, "periods")
@@ -81,6 +83,13 @@ def main(options):
         root = Path(d)
         if options.census or options.sanitize:
             census(root, options.sanitize)
+        if options.vectors:
+            name = root / "new.csv"
+            run("ceiling", name)
+            from ceiling import run as verify_vectors
+
+            verify_vectors(name)
+            print("PASS fresh obstruction witnesses", flush=True)
         if options.design:
             name = root / "new.json"
             run("make", name)
@@ -102,6 +111,6 @@ def main(options):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    for k in ("census", "sanitize", "design", "alternate", "upstream"):
+    for k in ("census", "sanitize", "design", "alternate", "upstream", "vectors"):
         p.add_argument("--" + k, action="store_true")
     main(p.parse_args())

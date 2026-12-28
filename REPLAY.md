@@ -9,6 +9,7 @@
 ```sh
 D=research/free-exploration
 python3 -BO $D/2026-12-28-periodic/shear/replay.py --census --design
+python3 -BO $D/2026-12-28-periodic/shear/replay.py --vectors
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/shear/replay.py --alternate --upstream
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/lever/replay.py --alternate --design --upstream
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/cube2/replay.py --alternate --geometry --upstream

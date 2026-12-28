@@ -1,0 +1,7 @@
+direct time cells and floor_1e12 10000 44841045
+moments layers terms 473 96 675
+positive leading minors 672
+cube 6 154
+cube 7 144
+early 6 182
+early 7 192

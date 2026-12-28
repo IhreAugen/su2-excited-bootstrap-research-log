@@ -1,0 +1,8 @@
+direct margin floor_1e12 30940628
+first 30 margins minimum floor_1e12 58058011386
+large times reference lower, derivative lower/upper in 1e-12 1000346381879 59732895 59732896
+mode order begin cost intervals
+cube 6 7371/10000 3017/1000000 11
+cube 7 21/25 3017/1000000 9
+early 6 3519/5000 469/250000 13
+early 7 321/400 469/250000 12

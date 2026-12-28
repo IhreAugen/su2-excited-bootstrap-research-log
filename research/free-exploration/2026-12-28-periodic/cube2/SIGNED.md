@@ -4,9 +4,9 @@
 
 设 $`X`$ 为任意三维周期长方格，各周期 $`l_i\ge2`$，$`V=l_1l_2l_3`$，$`N=3V`$。边长为 2 时，从相邻两点沿同一正向出发的边仍是两个独立变量。用归一 Haar 测度、$`h=-\sum_e\Delta_{S^3,e}/4`$、$`W_p=\operatorname{Tr}(U_p)/2`$。静态实耦合记为 $`s=(s_p)`$，取
 ```math
-G_X(s)=h-\sum_p s_p W_p,\qquad
-Z_X(T;s)=\operatorname{Tr}_{\rm phys}\exp(-TG_X(s)),\qquad
-P_X(s)=-\inf\operatorname{spec}G_X(s)/N .
+\begin{aligned}
+G_X(s)&=h-\sum_p s_p W_p,\\ Z_X(T;s)&=\operatorname{Tr}_{\rm phys}\exp(-TG_X(s)),\\ P_X(s)&=-\inf\operatorname{spec}G_X(s)/N .
+\end{aligned}
 ```
 物理迹是全 Gauss 不变迹，包括全部中心通量。记 $`C=(2,2,2)`$。
 

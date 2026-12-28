@@ -52,3 +52,12 @@ Earlier failed searches, no proof decisions
   are in the neighbouring .txt files. Replays agreed except for the elapsed
   seconds in the last column of the non-cube rows of triples.txt.
   These diagnostics do not exclude other paths or sharper inequalities.
+
+Converse for the 28 fixed paths (CEILING.md)
+  python3 -BO replay.py --vectors
+  uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO replay.py --alternate
+  Passed on the stored rational witnesses and a fresh eigensolver run. The
+  second calculation reconstructs the moments, checks 672 positive leading
+  minors and compares the two log bounds over 10,000 time intervals.
+  Units are total negative energies. The exclusion concerns this input test
+  and these spaces. It gives no upper bound on the physical gap.

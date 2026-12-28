@@ -31,7 +31,7 @@ def prove_window(k, d, a, b, v):
         positive(B, k, r, c)
 
 
-def choose(dst):
+def choose(dst, *, specs=cases):
     """Midpoint eigenvectors only suggest rational witnesses."""
     from scipy.linalg import eigh
     import numpy as np
@@ -55,7 +55,7 @@ def choose(dst):
 
     with open(dst, "x") as f:
         writer = csv.writer(f, lineterminator="\n")
-        for name, k, a, d in cases():
+        for name, k, a, d in specs():
             print("select", name, k, a, d, flush=True)
             solve(name, k, d, a, Q(1))
 
