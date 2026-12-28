@@ -8,6 +8,7 @@
 
 ```sh
 D=research/free-exploration
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/lever/replay.py --alternate --design --upstream
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/cube2/replay.py --alternate --geometry --upstream
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/profiles/replay.py --alternate --design --upstream
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/anchors/replay.py --alternate --design --upstream

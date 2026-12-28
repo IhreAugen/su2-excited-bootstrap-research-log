@@ -21,9 +21,9 @@ def edges(data):
     )
 
 
-def propose(data, bonds, case):
+def propose(data, bonds, case, *, forms=geometry):
     scale, labels, _, levels = data
-    used, p, w, high = geometry(case, labels, levels)
+    used, p, w, high = forms(case, labels, levels)
     P = np.array([float(p[labels[i][2]]) for i in used])
     W = np.array([float(w[labels[i][2]]) for i in used])
     i, j, q, t = bonds

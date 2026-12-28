@@ -54,10 +54,10 @@ def geometry(case, labels, levels):
     )
 
 
-def verify(data, case, pairs):
+def verify(data, case, pairs, *, forms=geometry):
     """Eliminate every attached high orbit. Residual divided by x_i^2 is an energy."""
     scale, labels, rows, levels = data
-    used, p, w, d = geometry(case, labels, levels)
+    used, p, w, d = forms(case, labels, levels)
     a = case[0] / scale
     u = {q: a * a / t for q, t in d.items()}
     den = lcm(*(v.denominator for v in [a, *p.values(), *w.values(), *u.values()]))

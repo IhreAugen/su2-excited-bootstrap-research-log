@@ -34,7 +34,7 @@ def tests(R, e, u, T, s, fee=cost):
     return first, second, z, g / T
 
 
-def propose(R, *, polynomial=polys, fee=cost):
+def propose(R, *, polynomial=polys, fee=cost, minimum=120):
     """Float proposal only. A rejected proposal need not minimise either inequality."""
     from math import expm1, log
 
@@ -42,7 +42,7 @@ def propose(R, *, polynomial=polys, fee=cost):
     e = cost_bound(R, polynomial(R, w))
     choices = []
     anchors = []
-    for m in range(120, 320):
+    for m in range(minimum, 320):
         u = Q(m, 10)
         f = float(fee(R, e, u))
         if f < 0.6:

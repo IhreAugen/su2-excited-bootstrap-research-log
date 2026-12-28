@@ -1,0 +1,58 @@
+2026-12-28, macOS arm64, Python 3.13.8. All new numerical runs limited to one thread.
+Stored pairs generated with NumPy 2.4.6 and SciPy 1.17.1 and then verified with integers.
+39.47 s wall, 37.56 s user, 0.49 s system, 540180480 bytes maximum resident (make.py).
+The uncondensed verification of the 38 rows took 18.06 s wall, 17.56 s user,
+0.39 s system, 454443008 bytes maximum resident (raw_check.py).
+Timings exclude generating the graph, word tables and pressure certificates.
+
+Executed separately, with logs compared in replay.py
+python3 -BOS replay.py
+python3 -BO replay.py --regenerate
+python-flint 0.9.0, replay.py --alternate --design --supplied <original graph36>
+python-flint 0.9.0, replay.py --alternate --upstream
+PASS operator_rows
+PASS rejected
+PASS spectrum
+PASS uniform_gap
+PASS window_test
+accepted 34 late failures 11
+PASS alternate_check
+PASS two reconstructions, four compression minima in heat, interval margins
+PASS regenerate intervals
+PASS exact elimination by energy
+PASS raw_check
+PASS uncondensed and condensed inequalities
+PASS fresh witness pairs
+PASS shortest torus, star and previous interval
+
+Original graph produced in the 36-quarter calculation. Its condensation was rebuilt
+and checked against filters/low.gz and condensed.txt before the uncondensed audit.
+The --full switch is a separate route to reproduce the previously generated geometry.
+The alternate and direct implementations share the graph model, trial parameters,
+the word archives and the propagation paths. Coefficients, inequalities, occupation
+majorants, full interval signs and transcendental bounds have independent checks.
+
+The optional inputs of profiles/rows.py, profiles/original.py, profiles/iterate.py,
+tiers/combined.py and anchors/criterion.py preserve all previous defaults.
+Regression runs in profiles
+PASS --alternate --design --supplied <original graph36>, including all prior principal minors
+PASS --regenerate, including all prior integer weight checks
+
+Failures retained
+1. Six proposals for q>12 based on an incomplete sector pilot or insufficient rounding
+   slack failed. failed.gz retains regenerated candidate pairs, and rejected.txt
+   reports their first strict negative row, its sector, energy and normalized margin.
+   A scratch pilot omitted a scale factor on condensed high terms and was interrupted.
+   The final proposals use the original implementation with the full graph.
+2. At r=1, 4.483 r^2 is too demanding for the displayed seventh-order trial.
+   The actual inequality verified on the whole interval uses 4.469 r^2.
+3. A pressure correction with the old amplitude 4 passed the endpoint at 0.66
+   while its reduced polynomial was negative at zero. The replacement 10
+   passed full interval checks on all 45 parameter rows.
+4. An initial power-basis test of the bias polynomial at 0.658 ran into the
+   1/4096 subdivision limit. Reversing the affine coordinate, so that the small
+   right endpoint is the constant term, works with the original subdivision limit.
+5. A local file named intervals.py was shadowed by slab/intervals.py during
+   a negative control. Renamed to uniform_gap.py and reran all controls.
+6. The 11 late-budget failures from 0.66070 through 0.70 use gap=0 as a marker.
+   Only strictly accepted rows appear in window_test.txt.

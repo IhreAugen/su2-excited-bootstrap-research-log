@@ -37,14 +37,14 @@ def weights(R, electric=None):
 SHORT = ("0", ".00595", ".01375", ".01034", ".06539", ".1276", ".59977")
 
 
-def polys(R, loss, amplitude=4, *, electric=None):
+def polys(R, loss, amplitude=4, *, electric=None, short=SHORT, long=LONG):
     A, C, B = inputs()
     p, N, H, W = A
     B0, B1, B2 = weights(R, electric)
     b = Poly(p[:15]) + loss * mon(14) * (amplitude - (amplitude - 1) * r * r / (R * R))
     k = 6
-    a = trial(k, SHORT)
-    u = trial(7, LONG)
+    a = trial(k, short)
+    u = trial(7, long)
     v = a + [Poly(0)]
     Y = [Poly(0)] + [v[i] - r * v[i - 1] for i in range(1, k + 2)]
     Z = [Poly(0)] + [

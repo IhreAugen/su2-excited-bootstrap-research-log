@@ -4,11 +4,11 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
-**已达节点。** [逐轨道支撑和分时热迹](research/free-exploration/2026-12-28-periodic/profiles/README.md)给出 $`0\le r\le0.6124`$ 时 $`\inf_{L\ge3}m_L\ge15/21284`$。到 0.6 有 $`425/9662`$。在 $`r\le1/2`$ 下界为 $`5/27`$。两盒的总负能量差需乘上实际空间体积比再比较。仅在 $`(2,3,3)`$ 上，分段中性支撑至 0.68，物理正隙至 0.69794。[按电能层选乘子的限制](research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)在后一端点严格成立。
+**已达节点。** [最短周期压力与分时热迹](research/free-exploration/2026-12-28-periodic/lever/README.md)给出 $`0\le r\le0.66069`$ 时 $`\inf_{L\ge3}m_L\ge5/4026`$。到 0.65 有 $`160/2929`$。在 $`r\le1/2`$ 下界为 $`3300/8807`$。两盒的总负能量差需乘上实际空间体积比再比较。仅在 $`(2,3,3)`$ 上，分段中性支撑至 0.8，物理正隙至 1.005。此前的[按电能层选乘子的限制](research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)适用于指定的星形比较矩阵。
 
 [周期真空极限](research/free-exploration/2026-12-28-periodic/limit/README.md)已从四向窗口导出局域迹范数收敛、纯性和物理 GNS 隙。后续更强参数可以沿用同一传递引理，需分别记录各行空间指数率。
 
-[最短周期的十六组压力界](research/free-exploration/2026-12-28-periodic/cube2/README.md)适用于各周期至少为 2 的长方格。优先用 $`\lambda=1.035`$ 的 $`b=0.0901013`$ 代替星支撑，检验单个短盒到 $`r=1`$ 的谱隙并重算热尾。[两侧加性读数的角度](research/free-exploration/2026-12-28-periodic/cube2/ANGLE.md)已收紧，下一步需处理跨时刻的中性分量。
+[最短周期的十六组压力界](research/free-exploration/2026-12-28-periodic/cube2/README.md)适用于各周期至少为 2 的长方格。在 $`\lambda=1.035`$ 处代入 $`b=0.0901013`$，短盒已覆盖 $`r=1`$，下界为 $`3/200`$。还要提高这个下界及真空能精度，放宽体积传播容许的误差。[两侧加性读数的角度](research/free-exploration/2026-12-28-periodic/cube2/ANGLE.md)已收紧，下一步需处理跨时刻的中性分量。
 
 十四与十五阶真空压力和十二阶电能分布已经核验。[同点括号归约](research/free-exploration/2026-12-28-periodic/straight/README.md)已通过整表比较。电能分界到九的热尾、两种新增压缩和十四阶分布已经复核。下一步计算两盒的十六、十七阶真空压力和第八列分布，检验七阶短盒和八阶立方盒试探，并提高空间传播可承受的真空能差。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。即使另有立方盒精确激发热迹，现有七阶大盒试探在 $`0.793\le r\le1`$ 仍无法通过[分时判据](research/free-exploration/2026-12-28-periodic/anchors/LIMITS.md)。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
 

@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[短盒至 1.005，立方体积一致至 0.66069](../research/free-exploration/2026-12-28-periodic/lever/README.md)
+
+38 组整数权重均通过消元图和原图验证。七阶真空试探给短盒 $`B_A\ge4.469r^2`$。在 45 行两时刻证书中，有理程序与 FLINT / Arb 的判号及早晚两项余量的下取整相同，34 行通过并传递至局部极限。保留 [6 组失败权重](../research/free-exploration/2026-12-28-periodic/lever/rejected.txt)和 [11 组晚时刻超支参数](../research/free-exploration/2026-12-28-periodic/lever/uniform_gap.txt)。
+
 ## 2026-12-28　[最短周期上界与孤立环下界](../research/free-exploration/2026-12-28-periodic/cube2/README.md)
 
 [符号比较](../research/free-exploration/2026-12-28-periodic/cube2/SIGNED.md)和[对向漂移非正](../research/free-exploration/2026-12-28-periodic/cube2/OPPOSITE.md)均覆盖奇周期。十六组压力界经两套有理程序验证，共用同一份十四阶词表。已证的跨界角度适用于单时刻读数的和，多时刻乘积仍需控制。

@@ -343,3 +343,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[跨界符号、极分解和真空压力](research/free-exploration/2026-12-28-periodic/cube2/README.md)
 
 在 $`(2,2,2)`$ 计算 9,698 个词，逐顶点保留三种不对易配对，在大偶盒保留孤立方环和矩形环的正贡献。$`r=1`$ 的体积一致压力上界从 0.12444 降至 0.0836548。用反对称导数的反射符号和两个通道的总二阶矩，将一类跨界关联上界从 0.87684353 降至 0.62269493。保留[原始数据与失败记录](research/free-exploration/2026-12-28-periodic/cube2/verification.txt)。
+
+### 2026-12-28　[完整辅助盒的单位耦合正隙与立方体积一致推广](research/free-exploration/2026-12-28-periodic/lever/README.md)
+
+用 $`207/200`$ 的最短周期压力控制所有高自旋。$`(2,3,3)`$ 的短盒到 1 给出 $`3/200`$。分离九个最低非零电态，调整余项的耦合多项式后，全体积和物理 GNS 隙到 0.66069 给出 $`5/4026`$。上一端点 0.6124 的下界由 $`15/21284`$ 提到 $`320/2103`$。留存[全部复算与失败记录](research/free-exploration/2026-12-28-periodic/lever/verification.txt)。

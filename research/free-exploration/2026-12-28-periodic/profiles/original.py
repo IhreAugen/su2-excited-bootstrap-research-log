@@ -11,7 +11,18 @@ sys.path.insert(0, str(HERE.parent / "filters"))
 from uncut import raw_graph, demand  # noqa: E402
 
 
-def verify_raw(graph, which, r, target, line):
+def verify_raw(
+    graph,
+    which,
+    r,
+    target,
+    line,
+    *,
+    reference=Fraction(1),
+    pressure=Fraction(83997, 12500),
+    lower=Fraction(4483, 1000),
+):
+    """pressure is a total upper bound on the negative vacuum energy at reference."""
     scale, size, energy, charge, rows = graph
     border = len(rows)
     ids = []
@@ -19,7 +30,7 @@ def verify_raw(graph, which, r, target, line):
         if which == "ramp":
             ok = charge[i] == 0
         else:
-            ok = energy[i] > {"gap": 0, "gt12": 12, "gt27": 27}[which]
+            ok = energy[i] > {"gap": 0, "gt6": 6, "gt12": 12, "gt27": 27}[which]
         if ok:
             ids.append(i)
 
@@ -28,10 +39,10 @@ def verify_raw(graph, which, r, target, line):
         if which == "ramp":
             a = h * (1 - target) + Fraction(223, 50) * r * r
             if q > 37:
-                a -= (1 - r - target) * (q - 37) / 4
+                a -= (1 - r / reference - target) * (q - 37) / 4
         else:
-            a = h + Fraction(4483, 1000) * r * r - target
-        return a * scale / r, (h + Fraction(83997, 12500)) * scale
+            a = h + lower * r * r - target
+        return a * scale / r, (h + pressure) * scale / reference
 
     top = max(energy)
     raw = [diagonals(q) for q in range(top + 1)]
