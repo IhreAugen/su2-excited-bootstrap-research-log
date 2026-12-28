@@ -24,7 +24,7 @@ def catalogue(rows):
     return out
 
 
-def verify(c):
+def verify(c, *, refine=None):
     demand(2 * SCALE < factorial(65) * 16**65 and 9 * SCALE < 4 * 3**217, "Taylor remainders")
     s, g, x = map(Q, [c["budget"], c["gap"], c["start"]])
     demand(min(s, g, x) > 0 and s < phi(x)[0], "start")
@@ -74,7 +74,8 @@ def verify(c):
     def K(a, t):
         k = a - 1
         demand(0 <= k < len(E) and t >= 1, "spatial step")
-        j, i, w = spatial[a, t]
+        j, i, w, *extra = spatial[a, t]
+        demand(len(extra) <= 1 and (not extra or refine is not None), "refinement")
         used.add((a, t))
         w = Q(w)
         demand(type(j) is int and type(i) is int and -1 <= j <= i <= k and i >= 0 and w > 0, "split")
@@ -91,7 +92,12 @@ def verify(c):
         cost += t * D(max(j, 0), i) * V[k] / V[i]
         cost += sum(K(b, t) * V[k] / V[b] for b in range(i + 1, a))
         demand(cost < two(w, p)[0], ("stretch", a, t, j, i))
-        return two(w * p, q)[1]
+        old = two(w * p, q)[1]
+        if not extra:
+            return old
+        u = Q(extra[0])
+        demand(1 <= u and 2 * u <= t and p <= 2, "half-period")
+        return min(old, refine(cost, H(k, u), p, q, w))
 
     demand(len(c["energy"]) == n, "step count")
     for a, row in enumerate(c["energy"], 1):

@@ -1,5 +1,6 @@
 """Independent traversal. Propagate products instead of log costs, and check each period."""
 
+from fractions import Fraction
 from itertools import permutations
 from math import prod
 from pathlib import Path
@@ -14,7 +15,7 @@ from interval import exact, moment, check  # noqa: E402
 ctx.prec = 512
 
 
-def audit(item):
+def audit(item, *, refine=None):
     s, g, x = map(exact, (item["budget"], item["gap"], item["start"]))
     check(s > 0 and g > 0 and x > 0 and s.exp() < 1 + (-x).exp(), "initial heat")
     X = [(3, 3, 3)]
@@ -46,7 +47,7 @@ def audit(item):
         return z
 
     for a, (t0, t1, z, d) in enumerate(item["energy"], 1):
-        for b, time, j, i, w in item["space"]:
+        for b, time, j, i, w, *extra in item["space"]:
             if b != a:
                 continue
             t = exact(time)
@@ -68,7 +69,14 @@ def audit(item):
                 cost = cost ** stretch(step) * ratios[step, time]
             r = (-exact(w)).exp()
             check(cost * moment(r, p) < 1, ("spatial", b, time))
-            ratios[b, time] = 1 / moment(r**p, stretch(b))
+            bound = 1 / moment(r**p, stretch(b))
+            if extra:
+                check(len(extra) == 1 and refine is not None, "refinement")
+                check(1 <= Fraction(extra[0]) <= Fraction(time) / 2 and base[axis] <= 2 * length, "half-period")
+                new = refine(cost, Z(a - 1, extra[0]), p, stretch(b), r)
+                if new < bound:
+                    bound = new
+            ratios[b, time] = bound
         u, t, r, d = exact(t0), exact(t1), (-exact(z)).exp(), exact(d)
         check(1 <= u < t and 0 < r < 1 and d > 0, "temporal data")
         r1 = t / u

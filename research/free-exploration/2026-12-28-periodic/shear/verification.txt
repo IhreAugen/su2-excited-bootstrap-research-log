@@ -1,0 +1,54 @@
+Half-period spatial shear, physical heat on 233 and the resulting volume bounds
+2026-12-28. Apple silicon, Python 3.13, python-flint 0.9.0. Numerical libraries single-threaded.
+
+Executed from this directory
+  python3 -BOS replay.py
+  python3 -BO replay.py --census --design
+  uv run --isolated --offline --with python-flint==0.9.0 python3 -BO replay.py --alternate --upstream
+  python3 -BOS replay.py --sanitize
+  python3 -BO ../separate/replay.py --design
+  python3 -BO experiments/triples.py
+  python3 -BO experiments/aggregate.py
+
+All completed successfully. The isolated dependency was already cached. The historical
+separate paths regenerate byte-equivalent JSON data with the optional hooks inactive.
+A combined --alternate --design on that historical subdirectory initially stopped at
+the NumPy import in a flint-only environment. The design and arithmetic reruns above
+use the environments they need. The first Arb check of an equality of decimal
+half-times failed because the enclosing intervals overlap. This timing comparison
+now uses the stored rational times directly. Logarithms and powers still use Arb.
+
+Results
+  28 spatial paths, including s=0.01505 with g=0.014. All 28 give gt >= 19 and
+  gt/(4h) >= 1/300 at their tail time. All use the half-shift.
+  45 parameter rows. Both arithmetic implementations agree on every decision and
+  the two margins floored in units of 1e-12. There are 36 positive gap statements.
+  At 0.69154, the early and late floors are 4954236 and 2255457.
+  At 0.69155, the late floor is -5468988. Nine late failures remain in table.csv.
+  A gap field of zero marks a rejected row. No upper bound on the actual gap follows.
+  Raw operator weights, short-box moments and pressure polynomials come from lever.
+  Its full graph rebuild and the microscopic high-order contractions were not rerun
+  as part of the above commands. Their run records are linked from README.md.
+
+Independent checks
+  The edge sweep in both orders and a second contraction through the two 3x3
+  layers agree exactly on all 109 free dimension rows through q=60.
+  The order-zero edge sweep and the two-layer sweep took 3.78 and 4.45 user CPU
+  seconds in the initial -O3 run. The other edge order took 4.00 user CPU seconds.
+  All three also ran with address and undefined-behaviour sanitizers.
+  The 18-vertex spectrum calculation and direct 108-edge propagation give the
+  same thermal comparisons through different sums. Both use the same free table.
+  Four finite classical spin examples compare the two cuts by exact integer matrix
+  products. The two-slice example rules out pairing without a frequency restriction.
+  Altering the half-time, removing the shift, lowering an energy allowance and
+  inflating the exponent each invalidate a certificate. Ninety rational powers
+  also passed direct integer cross-multiplication tests.
+
+Earlier failed searches, no proof decisions
+  experiments/triples.py enlarges the set of predecessor boxes.
+  experiments/aggregate.py combines several pressure increments before cooling.
+  Both used the old 3,4,6,9,... schedule without a half-shift. Neither of those
+  searches sustained a positive speed at 0.009. Their raw floating-point records
+  are in the neighbouring .txt files. Replays agreed except for the elapsed
+  seconds in the last column of the non-cube rows of triples.txt.
+  These diagnostics do not exclude other paths or sharper inequalities.

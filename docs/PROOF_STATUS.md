@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[半个时间周期的空间接缝](../research/free-exploration/2026-12-28-periodic/shear/SHIFT.md)
+
+实传递核的奇时间频率成对。四的倍数切分上由相同商格的两种描述得到一个新的空间伸长不等式。28 条路径、45 组模型输入经有理数与区间算术检验，36 行给出正下界。[自由谱维数](../research/free-exploration/2026-12-28-periodic/shear/COUNT.md)算到 $`4h=60`$，两种独立收缩一致。保留[反例与 9 个失败参数](../research/free-exploration/2026-12-28-periodic/shear/verification.txt)。
+
 ## 2026-12-28　[短盒至 1.005，立方体积一致至 0.66069](../research/free-exploration/2026-12-28-periodic/lever/README.md)
 
 38 组整数权重均通过消元图和原图验证。七阶真空试探给短盒 $`B_A\ge4.469r^2`$。在 45 行两时刻证书中，有理程序与 FLINT / Arb 的判号及早晚两项余量的下取整相同，34 行通过并传递至局部极限。保留 [6 组失败权重](../research/free-exploration/2026-12-28-periodic/lever/rejected.txt)和 [11 组晚时刻超支参数](../research/free-exploration/2026-12-28-periodic/lever/uniform_gap.txt)。

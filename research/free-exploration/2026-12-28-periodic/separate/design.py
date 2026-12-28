@@ -93,6 +93,9 @@ class Trial:
         self.space = []
         self.cover = []
 
+    def estimate(self, p, q, cost):
+        return shifted(p, q, cost)
+
     def step(self, to, staggered=False):
         k = len(self.vol) - 1
         x, y, z = self.sizes[k]
@@ -106,7 +109,7 @@ class Trial:
         K = np.full(len(T), BIG)
         choice = np.full((len(T), 3), 0.0)
         for j, a in candidates:
-            value, xi = shifted(x / a, q, self.cost[j + 1])
+            value, xi = self.estimate(x / a, q, self.cost[j + 1])
             mask = value < K
             choice[mask, 0] = j
             choice[mask, 1] = self.at[j + 1][mask]
@@ -232,7 +235,14 @@ def extract(trial, g):
             add_heat(j, i)
         for step in range(b + 1, a):
             add_space(step, i)
-        spaces[a, i] = [a, t(i), j, b, digits(x)]
+        row = [a, t(i), j, b, digits(abs(x))]
+        if x < 0:
+            m = int(np.searchsorted(T, T[i] / 2, side="right")) - 1
+            if m < 0:
+                raise ArithmeticError("no half-period")
+            add_heat(k, m)
+            row.append(t(m))
+        spaces[a, i] = row
 
     energies = []
     for k, (d, (i, j, z)) in enumerate(trial.energy):

@@ -1,0 +1,10 @@
+width twisted untwisted double 2 4608388 5984644 11573243397136
+width twisted untwisted double 3 7259689988 13121480836 30437361270053073424
+width twisted untwisted double 4 11559121946884 30018882996484 83467721140003137796515856
+width twisted untwisted double 5 18645303332527748 69646171141147396 235264164977329114799264996402704
+unpaired counterexample 1 1
+rejected unavailable half-time
+rejected remove half-shift
+rejected energy
+rejected exponent
+direct cross-products 90
