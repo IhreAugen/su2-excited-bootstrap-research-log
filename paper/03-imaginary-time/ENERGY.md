@@ -5,8 +5,7 @@
 **定理 3。** 取[第 1 节](PERIODIC.md)的固定格距 Hamiltonian，在 Gauss 不变空间保留所有中心通量。对每个 $`L\ge3`$ 和周期真空的物理 GNS 表示，
 ```math
 \begin{aligned}
-0\le r\le 0.62 &\quad\Longrightarrow\quad m\ge \frac{25\log5}{2216},\\
-0\le r\le 0.66069 &\quad\Longrightarrow\quad m\ge\frac5{4026}.
+0\le r\le 0.62 &\quad\Longrightarrow\quad m\ge \frac{25\log5}{2216},\\ 0\le r\le 0.66069 &\quad\Longrightarrow\quad m\ge\frac5{4026}.
 \end{aligned}
 ```
 第一行的**有限体积传播**可用定理 1 手核。第二行需要第 4 节的双时间比较。另有 $`m_{2,3,3}\ge3/200`$ 覆盖 $`0\le r\le1`$，仅适用于该辅助盒。
@@ -46,8 +45,7 @@ G_A(r)\succeq(1-r/\lambda)h-54b_*r/\lambda,\qquad B_A\ge cr^2 .
 ```math
 \begin{aligned}
 e^{H_A(v)}-1\le U(v)={}&9e^{-\beta_0 v}+138e^{-\beta_6 v}
-+162214e^{-\beta_{12}v}+9092226e^{-\beta_{27}v}\\
-&+3009348e^{-\nu_{37}v}+19658439e^{-\nu_{38}v}
++162214e^{-\beta_{12}v}+9092226e^{-\beta_{27}v}\\ &+3009348e^{-\nu_{37}v}+19658439e^{-\nu_{38}v}
 +e^{-\nu_{39}v}\sum_{j\ge13}a_jz^{j-13}.
 \end{aligned}
 ```

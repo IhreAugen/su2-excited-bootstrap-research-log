@@ -7846,7 +7846,7 @@
     {
       "path": "paper/03-imaginary-time/ENERGY.md",
       "bytes": 8947,
-      "sha256": "8a4d0b81677cdf0942eaada8a2b7497dd32bd8347ebe0914892c07d0a10f7c76"
+      "sha256": "2ae32182075ef9cde772c0d7560fdf491635c641442fd88b28869ca51903416a"
     },
     {
       "path": "paper/03-imaginary-time/witness.py",
