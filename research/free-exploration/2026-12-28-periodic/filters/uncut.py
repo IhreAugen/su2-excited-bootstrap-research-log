@@ -49,7 +49,7 @@ def run(data, r, which, x, low):
             return c[i] == 1
         if which == "slope":
             return c[i] == 0
-        return e[i] > {"other": 6, "bulk": 12}[which]
+        return e[i] > {"other": 6, "bulk": 12, "gt24": 24, "gt27": 27}[which]
 
     def factor(q):
         if q >= 37:

@@ -1,0 +1,22 @@
+endpoint 7, per-word archive, full output sha256
+1fcb918eec404e091cbee1ec62d206b634097014a90028c8346c8e22c156130f  -
+replay.py --alternate --sanitize --supplied graph36
+PASS graded, from per-word spectra
+PASS weights
+PASS split
+PASS control
+PASS combined
+PASS windows
+accepted 14 failed 3
+PASS blocks
+PASS independent heat ceilings and propagation
+PASS direct
+PASS endpoint 10 False 6e8e3a9d3d266ff1fc4b427614e25cdb575bd0e1304390b570bbb706a0fc5f0f
+PASS coordinate 10 False 6e8e3a9d3d266ff1fc4b427614e25cdb575bd0e1304390b570bbb706a0fc5f0f
+PASS endpoint 10 True 6e8e3a9d3d266ff1fc4b427614e25cdb575bd0e1304390b570bbb706a0fc5f0f
+PASS coordinate 10 True 6e8e3a9d3d266ff1fc4b427614e25cdb575bd0e1304390b570bbb706a0fc5f0f
+replay.py --design
+PASS weight design, interval proposal
+replay.py --alternate --upstream
+PASS independent heat ceilings and propagation
+PASS filters and upstream

@@ -55,7 +55,7 @@ def read(path=None):
 def factor(name, r, q):
     if q > CUT:
         return F
-    if name in ("slope", "bulk") or (name == "other" and r >= Q(".64")):
+    if name in ("slope", "bulk", "gt24", "gt27") or (name == "other" and r >= Q(".64")):
         return isqrt(F * F * q // (CUT + 1))
     exp = 4 if name == "first" else 3
     a, b = 0, F + 1
@@ -77,6 +77,8 @@ def take(name, s, e):
         return e > 6
     if name == "bulk":
         return e > 12
+    if name in ("gt24", "gt27"):
+        return e > int(name[2:])
     raise ValueError(name)
 
 

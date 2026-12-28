@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[十四阶电能分布及两道热迹分界](../research/free-exploration/2026-12-28-periodic/tiers/README.md)
+
+已证。新增两个压缩的四组整数权重。25373 个词对应 1082042 个热核有理系数，还原后有 96 个半正定电能层。两种聚合与区间算法的[有理主证书](../research/free-exploration/2026-12-28-periodic/tiers/combined.txt)和[分层复算](../research/free-exploration/2026-12-28-periodic/tiers/blocks.txt)同意 14 行通过和 3 行预算未通过。最宽区间费用 $`0.008788243468\lt0.00879`$。
+
 ## 2026-12-28　[九以下电能与能量分段下界](../research/free-exploration/2026-12-28-periodic/filters/SCHUR.md)
 
 已证。用两个算法核对 5276200 个自旋标号的重数表和 1883638 条轨道耦合，分别在原图及 Schur 补检验 32 组整数权重。[14 组体积一致下界](../research/free-exploration/2026-12-28-periodic/filters/uniform6.txt)与[独立区间结果](../research/free-exploration/2026-12-28-periodic/filters/secondary.txt)的费用上界一致，末行 $`0.008787200282\lt0.00879`$。其余三组费用未通过。

@@ -8,6 +8,8 @@
 
 ```sh
 D=research/free-exploration
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/tiers/replay.py --alternate --upstream --sanitize
+# 两种端点积分从头重算 25373 个词可用 tiers/replay.py --full
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/filters/replay.py --alternate --upstream
 python3 -BOS $D/2026-12-28-periodic/filters/replay.py --full
 python3 -BOS $D/2026-12-28-periodic/straight/replay.py --full --sanitize
