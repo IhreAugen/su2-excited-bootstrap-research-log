@@ -8,6 +8,7 @@
 
 ```sh
 D=research/free-exploration
+python3 -BOS $D/2026-12-28-periodic/straight/replay.py --full --sanitize
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/sixth/replay.py --alternate --upstream --design
 python3 -BOS $D/2026-12-28-periodic/longer/replay.py --geometry --sanitize
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/pairing/replay.py --order 6 --alternate --sanitize

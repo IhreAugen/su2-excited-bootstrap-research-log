@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 40325,
-      "sha256": "3178cbef25c37f548beed471000ce51af67938666afaa934853584e43c3f4cbf"
+      "bytes": 40682,
+      "sha256": "855db896a0f09815bdde53a78e9c15e2cac0fd9201d3e4187b666cd56552a37b"
     },
     {
       "path": "LICENSE",
@@ -30,13 +30,13 @@
     },
     {
       "path": "REPLAY.md",
-      "bytes": 30923,
-      "sha256": "802a240e06697763e6a91b8f88d46a86b46aa5db36ffe28621e57faf1ceff885"
+      "bytes": 30996,
+      "sha256": "e88a939379ca079a3d33f418b72c94fc66785348610ebc72e733bf78f0688294"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 33432,
-      "sha256": "a9edd72255c83a19b57ba753a520b949dec50df4b4d2c04953186bce8e4e7b88"
+      "bytes": 33542,
+      "sha256": "dbfab3edc9f415fd1b328519e3d4efa2543b94eb584288c12b7f7646b53dfd7c"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 45999,
-      "sha256": "2761b4d69c34d4155d7887093dfdb9954ce7641c844d91e966e9d517886b746d"
+      "bytes": 46279,
+      "sha256": "550aeaee1e562fdd403720deaf50893ee3532448261c9df771916664a48de66d"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 18212,
-      "sha256": "9673d212dd04be3cfae6c5b5cbc68d374ad42e1f5983a487e57be83a790cb884"
+      "bytes": 18390,
+      "sha256": "175eecc2bfbf184769fbc1318f2054de13d2bd66d42c80cbe3ab824545bfd068"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -10042,6 +10042,36 @@
       "path": "research/free-exploration/2026-12-28-periodic/sixth/verify.py",
       "bytes": 1024,
       "sha256": "b70c7fdf7038b344ed5576bf7b59b0b5e72640ec085ffc80a9a666c64841645d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/straight/README.md",
+      "bytes": 3639,
+      "sha256": "c6a16dad03b0b01c3759d5198714769cea1fd7c4df83bd03f88001223989ede6"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/straight/check.cpp",
+      "bytes": 1667,
+      "sha256": "ff6ef5f565ac50f47d7974e223a242d9292eac8e312267d8f32898b9aa440417"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/straight/generate.py",
+      "bytes": 2777,
+      "sha256": "f7b39f79b00484e738092b438ac9ae474d8406b91727621541efe48e093061aa"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/straight/replay.py",
+      "bytes": 2272,
+      "sha256": "eca82bdc20d442e9fb0ef80728780b0a6ff05a3e5feacbb8c203deb32e08885c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/straight/straight.hpp",
+      "bytes": 1770,
+      "sha256": "8e72dd08690e4104b4fc184876cbf08692f5a005d31db2655450e562fd75f971"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/straight/verification.txt",
+      "bytes": 299,
+      "sha256": "e00ff338f48c185c05c8ed377e0ec9b1970d899c653fa337007cc1bfaf84edf5"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

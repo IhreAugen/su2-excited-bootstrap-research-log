@@ -8,7 +8,7 @@
 
 [周期真空极限](research/free-exploration/2026-12-28-periodic/limit/README.md)已从四向窗口导出局域迹范数收敛、纯性和物理 GNS 隙。后续更强参数可以沿用同一传递引理，需分别记录各行空间指数率。
 
-十四与十五阶真空压力和十二阶电能分布已经核验。下一步检查逐电能的余项估计、十六阶真空压力及高能热尾，优先缩小已知费用中可单独控制的部分。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。对 $`0.791\le r\le1`$，仅在该空间改进大盒试探向量无法通过原门槛 0.008145。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
+十四与十五阶真空压力和十二阶电能分布已经核验。[同点括号归约](research/free-exploration/2026-12-28-periodic/straight/README.md)已通过整表比较。下一步检查逐电能的余项估计、十六阶真空压力及高能热尾，优先缩小已知费用中可单独控制的部分。[完整七阶变分空间](research/free-exploration/2026-12-28-periodic/fullgram/README.md)已给出。对 $`0.791\le r\le1`$，仅在该空间改进大盒试探向量无法通过原门槛 0.008145。并行研究更强的传播条件和直接的盒间比较。首要目标仍是 $`r=1`$。
 
 [相邻盒判据](research/free-exploration/2026-12-28-periodic/ratios/README.md)把最小候选降至边长 3 的热迹和边长 4 的试探能量。借助[热态熵和缺边估计](research/free-exploration/2026-12-28-periodic/entropy/README.md)，边长 3、时长 8、每边保留到 $`j=3`$ 时，检验 $`\log Z_3^{[7]}(8)-648p_{\rm trial}\le0.00102245`$ 已足够。下一步要为这两个量求方向正确且足够窄的界。未使用截断模型的空间反射正性。
 

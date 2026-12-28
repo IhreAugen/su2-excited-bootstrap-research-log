@@ -319,3 +319,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[短盒六阶与体积一致下界至 0.576](research/free-exploration/2026-12-28-periodic/sixth/README.md)
 
 确认短盒 22341 个十四阶词和 161 个十五阶词。三套程序逐项核查 3013 个词的电能分布。补上逆动能矩的第六行列，保留旧的五阶参数，重新验证 35 组参数和 5 组主动破坏测试。
+
+### 2026-12-28　[顶点化简与原表逐字节比较](research/free-exploration/2026-12-28-periodic/straight/README.md)
+
+保留旧求解器，在临时副本中加入 Plücker 关系。核对局部仿射展开、两种配对的整张十二阶表、75 个十四阶真空系数及坏输入。一般等价性由逐边次数守恒和行列式展开证明。

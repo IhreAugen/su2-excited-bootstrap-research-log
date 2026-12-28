@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[同点调和括号的归约](../research/free-exploration/2026-12-28-periodic/straight/README.md)
+
+二分量行列式关系保持逐边电表示。已证每条归约分支终止。两种配对完整复算了 3013 行，局部仿射展开检查 3876 种乘积。
+
 ## 2026-12-28　[短盒第六列与十四次余项](../research/free-exploration/2026-12-28-periodic/sixth/README.md)
 
 已证。逐词确认[两个真空能系数](../research/free-exploration/2026-12-28-periodic/longer/README.md)及[十二阶电能分布](../research/free-exploration/2026-12-28-periodic/pairing/TWELFTH.md)，用 $`H_{77}/63`$ 在唯一需要的正项处下估 $`N_{77}`$。26 个全区间的 Bernstein 与分段区间验证均通过，末行 $`0.008767225943\lt0.00878`$。另 9 组费用未达标。

@@ -1,0 +1,8 @@
+affine 3876 changed 1501 rejected 4
+endpoint 9 rejected 3 sanitized False
+coordinate 9 rejected 3 sanitized False
+forward 3 rejected 3 sanitized False
+affine 3876 changed 1501 rejected 4
+endpoint 9 rejected 3 sanitized True
+coordinate 9 rejected 3 sanitized True
+forward 3 rejected 3 sanitized True
