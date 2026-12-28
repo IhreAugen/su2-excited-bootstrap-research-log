@@ -6,7 +6,7 @@
 
 ## 论文分支
 
-[第一篇](paper/01-uniform-physical-gap/)集中写全物理谱下界。手算、六阶计算及局域极限传递分开核验。新输出权把 $`2/9`$ 处的下界提高到 $`0.360`$，已核验到 $`r=0.22309`$。投递前需署名作者审阅与确认期刊声明。[第二篇](paper/02-low-bands/)的下一项工作是从几何面词独立重建位置核。[第三篇](paper/03-imaginary-time/PERIODIC.md)加入[真空能差和分层热尾](paper/03-imaginary-time/ENERGY.md)，体积一致隙至 0.66069。接着检验更高阶残差与空间传播的损失。后续研究保存在 [main](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/main)，以下保留分支创建时的研究背景。
+[第一篇](paper/01-uniform-physical-gap/)集中写全物理谱下界。手算、六阶计算及局域极限传递分开核验。新输出权把 $`2/9`$ 处的下界提高到 $`0.360`$，已核验到 $`r=0.22309`$。投递前需署名作者审阅与确认期刊声明。[第二篇](paper/02-low-bands/)的下一项工作是从几何面词独立重建位置核。[第三篇](paper/03-imaginary-time/PERIODIC.md)加入[真空能差和分层热尾](paper/03-imaginary-time/ENERGY.md)，体积一致隙至 0.66069。[半周期平移](paper/03-imaginary-time/HALF.md)进一步推至 0.69154，接着检验更高阶残差和多频率比较。后续研究保存在 [main](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/main)，以下保留分支创建时的研究背景。
 
 ## 当前目标与验收标准
 
