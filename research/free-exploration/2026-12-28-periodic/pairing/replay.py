@@ -100,4 +100,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("alternate", "full", "sanitize"):
         parser.add_argument("--" + key, action="store_true")
-    run(5, parser.parse_args())
+    parser.add_argument("--order", type=int, choices=(5, 6), default=5)
+    options = parser.parse_args()
+    run(options.order, options)

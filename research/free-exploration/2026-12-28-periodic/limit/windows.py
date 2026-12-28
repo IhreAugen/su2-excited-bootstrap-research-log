@@ -40,11 +40,11 @@ def ratios():
                 demand(n - R >= R and n <= 4 * R and n // 4 <= R, "length")
 
 
-def rates():
+def rates(table=HERE.parent / "kinetic" / "table.csv"):
     book = paths()
     done = set()
     print("R T g t h minimum_period exponent_per_link_floor_x1e9")
-    with (HERE.parent / "kinetic" / "table.csv").open() as f:
+    with table.open() as f:
         for row in csv.DictReader(f):
             r, T, s, gap = map(Q, [row[k] for k in ("R", "T", "budget", "gap")])
             (item,) = [c for c in book if Q(c["budget"]) == s]

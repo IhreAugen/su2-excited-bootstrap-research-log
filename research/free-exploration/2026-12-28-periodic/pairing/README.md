@@ -1,6 +1,6 @@
 # 在相同电表示上配对左右波函数
 
-[应用](../kinetic/README.md) · [一次磁乘](../spinors/README.md) · [短盒多重次数](../slab/WORDS.md) · [分层数据](tenth.txt.gz) · [逆矩阵元](inverse.txt)
+[十阶应用](../kinetic/README.md) · [十二阶数据与核验](TWELFTH.md) · [一次磁乘](../spinors/README.md) · [短盒多重次数](../slab/WORDS.md) · [分层数据](tenth.txt.gz) · [逆矩阵元](inverse.txt)
 
 为了控制 $`Q(G+b)Q`$ 的逆，需要计算
 ```math

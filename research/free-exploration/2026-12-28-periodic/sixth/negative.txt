@@ -1,0 +1,14 @@
+577/1000 253/10 cost bound x1e12 (ceiling) 9034313063 largest budget 879/100000
+289/500 128/5 cost bound x1e12 (ceiling) 9329860038 largest budget 879/100000
+579/1000 129/5 cost bound x1e12 (ceiling) 9637889632 largest budget 879/100000
+29/50 26 cost bound x1e12 (ceiling) 9959152238 largest budget 879/100000
+117/200 273/10 cost bound x1e12 (ceiling) 11783043179 largest budget 879/100000
+59/100 143/5 cost bound x1e12 (ceiling) 14047566618 largest budget 879/100000
+3/5 159/5 cost bound x1e12 (ceiling) 20481298006 largest budget 879/100000
+61/100 363/10 cost bound x1e12 (ceiling) 31741996795 largest budget 879/100000
+31/50 42 cost bound x1e12 (ceiling) 52318713956 largest budget 879/100000
+rejected residual
+rejected bias
+rejected budget
+rejected gap
+rejected time
