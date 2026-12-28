@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [I　显式物理谱隙下界](01-uniform-physical-gap/) | 任意激发除以真空后的漂移方程 | [16 页英文独立稿](01-uniform-physical-gap/article.pdf)、[LaTeX](01-uniform-physical-gap/article.tex)、[离线证书](01-uniform-physical-gap/supplement.zip)。$`L\ge6`$，手算推至 $`r=1/5`$，计算辅助推至 $`0.22309`$ |
 | [II　最低三支能带](02-low-bands/) | 基本面图空间、补空间、动量比较 | 中文分稿。分别列出低带完整性、绝对连续性和最低点排序所需的三组证据，仍待独立重建位置表 |
-| [III　虚时间与周期热迹](03-imaginary-time/PERIODIC.md) | 四向传递、真空能差与热尾 | 中文分稿。$`L\ge3`$，计算辅助推至 $`r=0.576`$，保留[两窗判据及反例](03-imaginary-time/README.md) |
+| [III　虚时间与周期热迹](03-imaginary-time/PERIODIC.md) | 四向传递、真空能差与热尾 | 中文分稿。$`L\ge3`$，[计算辅助推至 0.66069](03-imaginary-time/ENERGY.md)，保留[两窗判据及反例](03-imaginary-time/README.md) |
 
 第一篇可以单独审阅。它不依赖后两篇的任何态数或衰减假设。第二篇在更窄的参数区间给出精细的能量位置。第三篇可以独立于低能带计数。进一步推至均匀模型的单位耦合仍是研究问题。
 

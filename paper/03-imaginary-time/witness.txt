@@ -1,0 +1,4 @@
+single ceil D * 10^12 4440020097 floor slack * 10^12 59979903
+early ceil D * 10^12 9189323608 floor slack * 10^12 606691380
+late ceil D * 10^12 16698648507 floor slack * 10^12 2351493
+certified propagation input, g/T = 5/4026

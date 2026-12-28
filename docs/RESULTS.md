@@ -2,7 +2,7 @@
 
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
-[第三篇的周期热迹证明](../paper/03-imaginary-time/PERIODIC.md)给 $`L\ge3,\ 0\le r\le0.576`$ 时 $`m_L\ge3/2480`$。单用手核的传播部分已能与 $`r\le0.55`$ 的小盒证书合用。
+[第三篇的周期热迹证明](../paper/03-imaginary-time/PERIODIC.md)与[定理 3](../paper/03-imaginary-time/ENERGY.md)给 $`L\ge3,\ 0\le r\le0.66069`$ 时 $`m_L\ge5/4026`$，同一隙传给周期真空的物理 GNS 表示。手核传播与 $`r\le0.62`$ 的小盒证书合用得到 $`25\log5/2216`$。
 
 [论文分支的第一篇](../paper/01-uniform-physical-gap/)对 $`L\ge6`$、$`0\le r\le2/9`$ 给出 $`m_L\ge0.360`$，对 $`0\le r\le0.22309`$ 给出 $`m_L\ge0.159`$。见[精确证书](../paper/01-uniform-physical-gap/certificate.json)。以下列出既往结果便于比较。
 

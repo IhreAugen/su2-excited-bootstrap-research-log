@@ -4,6 +4,8 @@
 
 ## 第三篇的四向传播
 
+在项目根目录运行 `python3 -BOS paper/03-imaginary-time/witness.py`。定理 3 的输入、非回退路计数和 `998ba18` 的外部复算入口见[短盒压力与热尾](paper/03-imaginary-time/ENERGY.md)。
+
 在项目根目录运行 `python3 -BOS paper/03-imaginary-time/four_axes.py`。逐行结果见[整数表](paper/03-imaginary-time/four_axes.txt)。双时间证书和短盒计算锁定在[研究主线 87229fd](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/87229fda9a9c73dece35bd9843233c0d6b6c81e2/research/free-exploration/2026-12-28-periodic/sixth/README.md)，复算指令另见[第 7 节](paper/03-imaginary-time/PERIODIC.md)。
 
 ## 第一篇论文的复算
