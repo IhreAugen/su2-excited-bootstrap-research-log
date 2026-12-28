@@ -1,0 +1,46 @@
+2026-12-28. macOS arm64, Python 3.13.8. BLAS and OpenMP thread limits 1.
+Exact checks use integers and Fraction. The second route uses python-flint 0.9.0
+and Arb (512 bits). The path search uses NumPy 2.4.6. Wall times include
+concurrent validation of a separate word archive.
+
+python3 -BOS replay.py
+PASS charges transport physical controls
+29.50 real, 28.55 user, 0.28 sys. Maximum resident set size 132448256 bytes.
+
+python3 -BO replay.py --design --groups
+PASS charges transport physical controls plan
+PASS displaced cuts and C++ regrouping, byte-identical paths and table.
+57.84 real, 56.42 user, 0.40 sys. Maximum resident set size 132448256 bytes.
+
+uv run --isolated --offline --with python-flint==0.9.0 python3 -BO replay.py --alternate --upstream
+PASS charges transport physical controls independent
+PASS matched integer margins including failures 10
+PASS previous certificates (tangent, variance, shear, lever and separate
+using the checks called by the --alternate --upstream chain).
+744.70 real, 638.60 user, 22.35 sys. Maximum resident set size 321044480 bytes.
+The recheck started at background priority. The timing is for this run only.
+The independent program sums from word data, uses factorial expansion for
+connected overlaps, tests all 30 polynomial systems in shifted intervals,
+uses products instead of log costs and checks integer periods for all 11 paths.
+The same original Haar integrals, trial constants and geometric orbit files
+enter both calculations. No degree 16 or 17 data are used.
+
+Controls and failed attempts
+- Of 25534 Haar words, 11 combine different winding classes. Labeling each
+  canonical word with a single magnetic sign fails, e.g. word 3010.
+- At R=0.707 a floating pilot with the old path budget 0.01505 and both
+  early improvements needed about 0.015071001. The first-step inequality
+  changes the available paths. Trial budgets 0.01516 and 0.01517 gave no
+  accepted path in the tested schedule. Neither observation excludes
+  different times or schedules.
+- Removing either group improvement at the frozen R=0.7072 times fails the
+  early test. Removing the magnetic first step fails the first time secant.
+  Three rows (0.70725, 0.7075, 0.708) fail the ordinary late test. Both
+  programs reproduce the signed floors at 10^12 scale. A positive gap for
+  the first failed row, a doubled gap, an understated pressure bound and
+  an invalid polygon are rejected by the tests in controls.py.
+- A prototype passed separate error fields to demand instead of a single
+  tuple. After this was fixed, both implementations checked the polygons.
+  A pre-release rename also shadowed the input iterator with a string,
+  causing TypeError in charges.split on both extended runs. Separate loop
+  names restore the stream. The successful checks above used the fixed code.

@@ -1,0 +1,22 @@
+R t T 442/625 1089/100 1399/125 target_minus_bound_floor_x1e12
+magnetic 0 electric 0 -2699853831
+magnetic 0 electric 1 -2059390557
+magnetic 1 electric 0 -610964741
+magnetic 1 electric 1 11027367
+rejected old space estimate secant
+rejected larger gap gap or failure
+rejected understated double pressure polynomial
+rejected wrapping a failed row gap or failure
+rejected cut beyond polygon simple polygon
+mixed count 11 index zero one both
+3010 18 0 42
+3012 12 12 0
+12910 216 0 504
+14255 144 144 0
+19292 72 72 0
+25228 144 0 288
+25245 72 0 144
+25294 216 0 720
+25354 72 72 0
+25359 144 144 0
+25533 24 24 0

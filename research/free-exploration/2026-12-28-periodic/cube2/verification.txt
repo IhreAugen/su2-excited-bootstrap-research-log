@@ -48,3 +48,19 @@ Development failures and corrections
   Proposals are clipped with a relative floor and must pass exact verification.
 - An early inline sample imported a different replay module after a path insertion.
   The path is restored after loading dependencies. Four builds rechecked as above.
+
+2026-12-28. Full polynomial_checked run, after the sample above.
+Reproduction from this directory: python3 -BO replay.py --full polynomial
+Ran the compiled polynomial_checked 7 with the uncompressed feed on stdin.
+9698 rows, input SHA-256 1c7dd4d9ac0f8deffb20e3a6be6373506f3710f6b0c0d0417e3f71d19861a26a
+First 8021 completed rows, 47247698 bytes, SHA-256
+08807e7ec696d20ae656543cdea80a56ee89fc3f9bc6708fa2fa6791cd4ee5f3
+All 9698 rows, 56096563 bytes, SHA-256
+50990cee93d3353bbede9b8c4111431cb64ea7020e86dd242cccaa802d988b3e
+cmp with bracket output succeeded. Separate direct comparison against
+decompressed feed.in.gz and waves.xz also succeeded. Shared geometry, spinor
+conventions and wave recurrence. This replaces the sample limitation only for
+the nonsanitized bracket vs polynomial comparison.
+/usr/bin/time -l reported 6414.63 real, 6517.46 user, 78.62 sys, peak resident
+220790784 bytes. The run spanned a pause and scheduling changes. The reported
+CPU and real times are retained as observed and are unsuitable for a speed ratio.

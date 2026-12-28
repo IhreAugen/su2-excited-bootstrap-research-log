@@ -1,0 +1,2 @@
+words nontrivial mixed connected_and_pressure 25534 2138 11 356
+embeddings zero one both 30417104 718152 2679

@@ -367,3 +367,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[十七阶绕行项](research/free-exploration/2026-12-28-periodic/eighth/SEVENTEEN.md)
 
 保留短盒和立方盒原始几何、输入、积分和两套汇总程序。两盒共享 1388 个相同的有向词，另外 277 个立方盒词单独计算。三种损坏数据均被核验拒绝。
+
+### 2026-12-28　[扭转探针的体积一致谱隙](research/free-exploration/2026-12-28-periodic/twist/README.md)
+
+将耦合上端从 0.7055 推至 0.7072，给出 $`m_L\ge15/11192`$ 以及周期真空物理 GNS 下界。保留未通过的三组参数、去掉分组的对照与混合绕行反例。十六阶独立计算按已完成批次封存。

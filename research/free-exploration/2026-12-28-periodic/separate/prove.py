@@ -24,7 +24,7 @@ def catalogue(rows):
     return out
 
 
-def verify(c, *, refine=None):
+def verify(c, *, refine=None, first=None):
     demand(2 * SCALE < factorial(65) * 16**65 and 9 * SCALE < 4 * 3**217, "Taylor remainders")
     s, g, x = map(Q, [c["budget"], c["gap"], c["start"]])
     demand(min(s, g, x) > 0 and s < phi(x)[0], "start")
@@ -97,7 +97,8 @@ def verify(c, *, refine=None):
             return old
         u = Q(extra[0])
         demand(1 <= u and 2 * u <= t and p <= 2, "half-period")
-        return min(old, refine(cost, H(k, u), p, q, w))
+        bound = first if a == 1 and first is not None else refine
+        return min(old, bound(cost, H(k, u), p, q, w))
 
     demand(len(c["energy"]) == n, "step count")
     for a, row in enumerate(c["energy"], 1):

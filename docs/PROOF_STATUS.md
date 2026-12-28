@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[三种接缝与第一次伸长](../research/free-exploration/2026-12-28-periodic/twist/README.md)
+
+[短盒](../research/free-exploration/2026-12-28-periodic/twist/SIGNED.md)逐词核对绕行数。25534 词中有 11 词混合不同绕行类。正电通量热迹从压缩余维减少九项。[最大分组](../research/free-exploration/2026-12-28-periodic/twist/EARLY.md)控制初始周期热迹。[四类重数](../research/free-exploration/2026-12-28-periodic/twist/FIRST.md)只在横截面为 $`3\times3`$ 的第一步使用。两种程序核对十组时间比较和十一条路径，最宽区间到 0.7072。没有使用十六阶断点或十七阶数据。$`r=1`$ 的体积一致结论仍待证明。
+
 ## 2026-12-28　[单独核验第十七阶](../research/free-exploration/2026-12-28-periodic/eighth/check17.txt)
 
 直接递推与连通重叠的电能导数逐词相等。每个奇重支撑在面积 9 的平面上有非零投影。已核对符号、有理重数、交叉复用和有限盒总和。十六阶的完整内积及八阶试探的算子余项仍待验证。

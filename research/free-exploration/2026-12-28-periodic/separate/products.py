@@ -15,7 +15,7 @@ from interval import exact, moment, check  # noqa: E402
 ctx.prec = 512
 
 
-def audit(item, *, refine=None):
+def audit(item, *, refine=None, first=None):
     s, g, x = map(exact, (item["budget"], item["gap"], item["start"]))
     check(s > 0 and g > 0 and x > 0 and s.exp() < 1 + (-x).exp(), "initial heat")
     X = [(3, 3, 3)]
@@ -73,7 +73,8 @@ def audit(item, *, refine=None):
             if extra:
                 check(len(extra) == 1 and refine is not None, "refinement")
                 check(1 <= Fraction(extra[0]) <= Fraction(time) / 2 and base[axis] <= 2 * length, "half-period")
-                new = refine(cost, Z(a - 1, extra[0]), p, stretch(b), r)
+                improved = first if a == 1 and first is not None else refine
+                new = improved(cost, Z(a - 1, extra[0]), p, stretch(b), r)
                 if new < bound:
                     bound = new
             ratios[b, time] = bound
