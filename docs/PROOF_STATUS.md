@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[谱切线与四阶矩](../research/free-exploration/2026-12-28-periodic/tangent/TRACE.md)
+
+由平均电能控制每个本征态，用逐边自旋与中心奇偶给四阶矩。两次非嵌套压缩分别按余维 28、46 界定谱序号，原始跃迁图独立复核。保留了[算子取最大值和两个短方向的反例](../research/free-exploration/2026-12-28-periodic/tangent/controls.txt)。新热迹适用于 $`[0.68,R]`$，较小耦合接续上一组下界。$`R=0.706`$ 等四行在列明的时刻失败。
+
 ## 2026-12-28　[双边算子余项](../research/free-exploration/2026-12-28-periodic/variance/DUAL.md)和[磁能方差热尾](../research/free-exploration/2026-12-28-periodic/variance/TRACE.md)
 
 在 $`4h\ge35`$ 压缩后对有限矩阵用 Golden–Thompson，不在单个矩阵元上使用迹不等式。原图复核三组新比较，独立算术复算 13 行多项式和早晚余量。[七阶逐词坐标法](../research/free-exploration/2026-12-28-periodic/tiers/verification.txt)已完成全表复核。[同一路径的对照](../research/free-exploration/2026-12-28-periodic/variance/controls.txt)保留三个失败输入。

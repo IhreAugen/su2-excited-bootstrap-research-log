@@ -1,0 +1,12 @@
+max shortcut, quadratic form at (1,1) -1/2
+2x2x3 unordered pairs and distinct sums 630 621
+R t T s 7/10 2117/200 11149/1000 7/500
+second early_floor_x1e12 -16442170489
+fourth early_floor_x1e12 -1404350406
+both early_floor_x1e12 6134725
+R 1411/2000 reduced origin old new floors_x1e12 -83302687176 250929312824
+rejected halved energy difference
+rejected doubled mass
+rejected outside domain
+rejected too early
+rejected using a failed row

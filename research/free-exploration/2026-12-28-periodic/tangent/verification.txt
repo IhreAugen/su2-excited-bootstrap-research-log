@@ -1,0 +1,47 @@
+2026-12-28, macOS arm64, Python 3.13.8, BLAS threads limited to one.
+These elapsed times include concurrent background generation of higher-order inputs.
+The order-eight calculation does not enter these bounds.
+
+python3 -BOS replay.py
+PASS orbit fourth enclose controls
+11.81 real, 11.25 user, 0.18 sys. Maximum resident set size 280494080 bytes.
+
+python3 -BO replay.py --graph <regenerated graph36> --design
+PASS orbit fourth enclose controls direct
+PASS fresh comparison rows, integer weights identical
+PASS regenerated all 12 rows
+30.54 real, 29.81 user, 0.45 sys. Maximum resident set size 542572544 bytes.
+Source enumeration, orbit reduction and CG bounds are shared with filters/ and recouple/.
+For each raw high vertex, direct.py reconstructs the reverse multiplicities and
+rounds the positive test vector up. No condensed Schur matrix is read there.
+The search hit 1599 iterations on orbit 3. Only integer inequalities certify the result.
+
+uv run --isolated --offline --with python-flint==0.9.0 python3 -BO replay.py --alternate --upstream
+PASS interval, independent thermal margins 12/12 (including four late failures)
+PASS previous variance, shear, lever and separate checks invoked by these flags
+131.15 real, 127.12 user, 1.58 sys. Maximum resident set size 320012288 bytes.
+The FLINT calculation reconstructs the input by word and layer before evaluating
+the comparison in another basis of polynomials. The Arb implementation checks
+the heat majorant, route and integer lengths. Both use the same geometry,
+floor claims and inequalities. This does not mechanize the analytic proof.
+
+Failures retained
+- Two simultaneous lower bounds cannot in general be combined by entrywise
+  maximum. The two-short-axis example also fails the parity separation.
+- The first extrapolation kept 1+15y. Its reduced polynomial was negative near
+  zero from the sampled point 0.703. At 0.7055 the reduced constant term is
+  below -0.083. See controls.txt. Adding 8 y^4 retains the right endpoint.
+- The initially sparse contraction omitted keys with exact zero coefficients
+  and raised KeyError (1,2). The matrices now initialize all entries to zero.
+  A compatibility check mistakenly included the new envelope and failed.
+  With extra=0, controls.py compares all coefficients of the old formula at 0.7.
+- The first formatting pass removed a transitive import of prove. The initial
+  baseline and alternate launches stopped on ImportError. The direct import
+  and all three reruns above succeeded.
+- An exploratory scan at 0.70 ended with a stray token after printing its 75
+  candidate rows. At 0.705, removing all q<=9 failed at a trial floor 1.18.
+  At 0.708, the same generator after deleting the 18 or 36 plaquettes
+  (and q<=6 in both) failed at 1.22 and 1.36 respectively. None of these
+  rejected candidates supplies a converse to the sufficient inequalities.
+- The last four parameter rows fail on their specified late comparisons only.
+  They carry gap=0 as a failure marker.
