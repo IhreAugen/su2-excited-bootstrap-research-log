@@ -20,3 +20,23 @@ PASS weight design, interval proposal
 replay.py --alternate --upstream
 PASS independent heat ceilings and propagation
 PASS filters and upstream
+
+Additional full cross-check on 2026-12-28
+  Recomputed all 25373 short-torus words by the coordinate (MONOMIALS) form
+  of the straightened pairing algorithm. The program retained the same
+  wave equation and changed the Haar integral. The executable has the
+  Coordinates::polynomial and MetricByParts<Coordinates> symbols. The source
+  agrees bytewise with straight/generate.py's coordinate.cpp.
+  Order 6 matched all 3013 words. At order 7 the two batches of 3032
+  and 22341 rows matched the bracket outputs byte for byte. Concatenating
+  them also matched the decompressed seven.xz (118866850 bytes).
+  SHA256 of all rows
+  1fcb918eec404e091cbee1ec62d206b634097014a90028c8346c8e22c156130f
+  SHA256 of the final 22341 rows
+  7cf3653b60d684496fadec19a1bc92a57d77224eeeffdfba7f5402945e0cbc5f
+  Rerun both methods with python3 -BOS replay.py --full.
+  The present calculations were launched in batches, not by that wrapper.
+  The last batch used 11530.05 user and 78.74 system seconds, peak RSS
+  64913408 bytes. The time utility reported 1420.24 real seconds, inconsistent
+  with the CPU counter and file creation/last-write times 10:11:16 to
+  13:40:18 UTC+8. We do not use that reading as a wall-time benchmark.

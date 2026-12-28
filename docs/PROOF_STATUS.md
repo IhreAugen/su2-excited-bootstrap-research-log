@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[双边算子余项](../research/free-exploration/2026-12-28-periodic/variance/DUAL.md)和[磁能方差热尾](../research/free-exploration/2026-12-28-periodic/variance/TRACE.md)
+
+在 $`4h\ge35`$ 压缩后对有限矩阵用 Golden–Thompson，不在单个矩阵元上使用迹不等式。原图复核三组新比较，独立算术复算 13 行多项式和早晚余量。[七阶逐词坐标法](../research/free-exploration/2026-12-28-periodic/tiers/verification.txt)已完成全表复核。[同一路径的对照](../research/free-exploration/2026-12-28-periodic/variance/controls.txt)保留三个失败输入。
+
 ## 2026-12-28　[从绕行线到试探空间的必要条件](../research/free-exploration/2026-12-28-periodic/shear/CEILING.md)
 
 新路径若沿用短盒输入，立方盒压力下界 $`b'`$ 必须满足 $`3B_A/2-b'\lt0.002814`$。45 段共 672 个端点顺序主子式均为正。时间排除分别以凸函数切线和一万段区间算术复核。只排除指定试探空间和判据的组合。

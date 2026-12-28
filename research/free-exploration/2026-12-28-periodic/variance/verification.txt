@@ -1,0 +1,43 @@
+2026-12-28. Single-threaded commands on macOS arm64.
+Local Python 3.13.8. Design uses NumPy and SciPy, secondary calculation python-flint 0.9.0.
+
+python3 -BOS replay.py
+PASS supporting
+PASS damping
+PASS certify_gap
+PASS controls
+
+python3 -BO replay.py --graph <graph36> --design
+PASS expanded
+PASS fresh integral rows, identical weights True
+PASS rebuilt time and energy table
+
+uv run --isolated --offline --with python-flint==0.9.0 python3 -BO replay.py --alternate --upstream
+PASS alternative
+PASS independent early and late margins 13
+The complete shear, lever and separate checks requested by these flags returned success.
+The previous source census and the now-complete coordinate integration of all
+25373 A words are recorded separately in ../shear and ../tiers.
+The raw check read the earlier full graph36 output. To regenerate that graph,
+use ../filters/rebuild.py. The graph, representation conventions, physical
+comparison lemmas, original word data and the path list are shared inputs.
+
+Diagnostics and unsuccessful attempts
+  The beta=0.045 pilot with the previous two-slope support gave an estimated
+  energy allowance of 0.00125397 at 0.70. An early search that put a common
+  tiny diagonal on every contacted high layer exhibited oscillatory iterates.
+  None of these floats were used as inequalities. New supports are tested
+  with the original row graph. A preliminary search also divided by zero
+  on unused q below 12. These are absent in the neutral nonconstant space.
+  The formal certificate sums over the actual nonzero layers only.
+  The degree-14 envelope with shape 10-9 r^2/R^2 failed near the origin.
+  A negative value at the origin after division by r^14 is reproduced
+  in controls.txt. The new shape is 16-15 r^2/R^2, with the same endpoint.
+  A first version of the clipped interpolation used a minimum outside a cell,
+  giving 1.622345 instead of the 1.74 and 1.86 endpoints. The left-to-right
+  and independent quadratic checks now both restrict to the actual cell.
+  A module name collision in the first import test was removed by renaming
+  the new entry point to certify_gap.py. Existing certificates are unchanged.
+  The fixed-parameter ablation in controls.txt retains the three failed
+  combinations, and the output lists the rejected artificial perturbations.
+  No order-eight trial or extrapolation enters any reported gap.

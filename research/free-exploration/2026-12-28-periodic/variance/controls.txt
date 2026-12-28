@@ -1,0 +1,15 @@
+two by two diagonal counterexample, strict separator 1/120
+sharp scalar coefficient 3/53
+equal masses at 0 and 4, mean 2, heat at time one exceeds 1/2
+rejected half remainder allowance ArithmeticError
+rejected half energy difference ArithmeticError
+rejected doubled gap ArithmeticError
+rejected early time ArithmeticError
+rejected missing comparison row ArithmeticError
+original envelope at zero after division, floor x1e12 -235776616657
+fixed R,T,u,budget 7/10 6049/500 287/25 59/4000
+input  energy_difference early_slack late_slack floors_x1e12
+old 1410121/1000000000 -10943534618 -4619290217
+heat 1410121/1000000000 -2382652691 -4619290212
+energy 601069/500000000 -8555889778 413066451
+both 601069/500000000 4992149 413066456
