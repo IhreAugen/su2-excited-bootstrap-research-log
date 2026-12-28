@@ -10,6 +10,8 @@
 
 **论文分支的结论**　$`L\ge6`$ 时，[第一篇](paper/01-uniform-physical-gap/)给出 $`0\le r\le1/5`$ 上 $`m_L\ge13/40`$ 的手算证明。计算辅助下，$`0\le r\le2/9`$ 上 $`m_L\ge0.360`$，$`0\le r\le0.22309`$ 上 $`m_L\ge0.159`$。下界传给周期真空局域极限的物理 GNS 表示。均匀 $`r=1`$ 的体积一致正隙与连续极限仍待证明。
 
+[第三篇的周期热迹分稿](paper/03-imaginary-time/PERIODIC.md)处理更宽的耦合区间。对 $`L\ge3`$，$`0\le r\le0.576`$ 时 $`m_L\ge3/2480`$，到 0.575 有 $`1/123`$，到 0.5 有 $`5/27`$。附[手算传播](paper/03-imaginary-time/four_axes.txt)和[锁定版本的有限计算](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/87229fda9a9c73dece35bd9843233c0d6b6c81e2/research/free-exploration/2026-12-28-periodic/sixth/README.md)。
+
 ## 研究思路
 
 测出一种激发给出上界。要给出下界，还要排除与探针正交的更低能态。仓库里有三种做法。

@@ -2,6 +2,8 @@
 
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
+[第三篇的周期热迹证明](../paper/03-imaginary-time/PERIODIC.md)给 $`L\ge3,\ 0\le r\le0.576`$ 时 $`m_L\ge3/2480`$。单用手核的传播部分已能与 $`r\le0.55`$ 的小盒证书合用。
+
 [论文分支的第一篇](../paper/01-uniform-physical-gap/)对 $`L\ge6`$、$`0\le r\le2/9`$ 给出 $`m_L\ge0.360`$，对 $`0\le r\le0.22309`$ 给出 $`m_L\ge0.159`$。见[精确证书](../paper/01-uniform-physical-gap/certificate.json)。以下列出既往结果便于比较。
 
 [六阶逐块复算](../research/free-exploration/2026-12-27-independent/CERTIFICATE.md)对初稿第二个下界重新求小根。单用简表可取 $`0.056379080943`$，使用全部有理上界可取 $`0.056678325232`$。两者均覆盖 $`0\le r\le2/9,\ L\ge6`$ 和周期真空局域极限。
