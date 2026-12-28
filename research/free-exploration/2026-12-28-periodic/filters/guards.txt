@@ -1,0 +1,6 @@
+rejected missing component witness
+rejected negative witness
+rejected flat vector Schur
+rejected large slope outside
+rejected domain domain
+rejected time tail ratio

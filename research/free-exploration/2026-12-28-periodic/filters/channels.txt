@@ -1,0 +1,3 @@
+PASS exact elimination by energy
+orbits 22303 1180981 physical labels 5276200 dimension 9254587
+bonds 1883638 local cases 174 highest weights 42 charge-free census 1741932

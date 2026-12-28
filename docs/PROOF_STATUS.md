@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-28　[九以下电能与能量分段下界](../research/free-exploration/2026-12-28-periodic/filters/SCHUR.md)
+
+已证。用两个算法核对 5276200 个自旋标号的重数表和 1883638 条轨道耦合，分别在原图及 Schur 补检验 32 组整数权重。[14 组体积一致下界](../research/free-exploration/2026-12-28-periodic/filters/uniform6.txt)与[独立区间结果](../research/free-exploration/2026-12-28-periodic/filters/secondary.txt)的费用上界一致，末行 $`0.008787200282\lt0.00879`$。其余三组费用未通过。
+
 ## 2026-12-28　[同点调和括号的归约](../research/free-exploration/2026-12-28-periodic/straight/README.md)
 
 二分量行列式关系保持逐边电表示。已证每条归约分支终止。两种配对完整复算了 3013 行，局部仿射展开检查 3876 种乘积。
