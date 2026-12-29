@@ -138,11 +138,11 @@ def envelope(col, y, q):
     return d, h, rounds
 
 
-def path(sides, exact, stop):
+def path(sides, exact, stop, start=START):
     print("sides", *sides, "fixed" if exact else "or longer last side", flush=True)
     vols = [27]
-    inc = [START]
-    columns = [[START] * len(TIME)]
+    inc = [start]
+    columns = [[start] * len(TIME)]
     sources = [(2, 0)]
     y = Q(1)
     for a, b in zip(sides, sides[1:]):

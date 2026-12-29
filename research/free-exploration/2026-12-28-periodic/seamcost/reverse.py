@@ -12,6 +12,7 @@ from twist.independent import Q, exact, build, large_box, verify  # noqa: E402
 ctx.prec = 512
 LIMITS = {
     7: ("0.768", "0.831", "0.834", "0.846", "0.825", "0.918", "0.026888"),
+    8: ("0.839", "0.9115", "0.9145", "0.9285", "0.8995", "0.999", "0.0107275"),
 }
 
 
@@ -47,9 +48,20 @@ def thermal():
 
 def test(degree):
     starts = LIMITS[degree]
-    verify(degree == 7, "degree")
-    short = [v[0] for v in build()]
-    cube = large_box()
+    if degree == 8:
+        sys.path.insert(0, str(HERE.parent / "eighth"))
+        from rebuild_wave import recover
+
+        cap = Q(63, 2000)
+        verify(arb(-110 * cap).exp().log1p() < cap, "refined rate")
+        verify((arb(27).log() + 110 * cap) * Q(21, 2000) > Q(9, 4) * cap, "time")
+        verify(cap / 9 == Q(7, 2000), "late")
+        short = [recover("A", j)[0] for j in range(3)]
+        cube = recover("B")[0]
+    else:
+        verify(degree == 7, "degree")
+        short = [v[0] for v in build()]
+        cube = large_box()
     dim = degree + 1
 
     def mat(M):
@@ -65,8 +77,8 @@ def test(degree):
         Q(1, 250),
         Q(83, 20000),
         Q(971, 200000),
-        Q(3, 800),
-        Q(57, 5000),
+        Q(7, 2000) if degree == 8 else Q(3, 800),
+        Q(21, 2000) if degree == 8 else Q(57, 5000),
         exact(starts[-1]),
     ]
 

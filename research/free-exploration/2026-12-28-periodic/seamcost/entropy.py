@@ -124,10 +124,10 @@ def next_rate(y, q, costs):
     return upper, d
 
 
-def axis(sides, fixed):
+def axis(sides, fixed, start=START):
     boxes = [(3, 3, 3)]
-    lower_energy = [START]
-    cols = [[START] * len(TIMES)]
+    lower_energy = [start]
+    cols = [[start] * len(TIMES)]
     y = Q(1)
     for size in sides[1:]:
         for _ in range(3):

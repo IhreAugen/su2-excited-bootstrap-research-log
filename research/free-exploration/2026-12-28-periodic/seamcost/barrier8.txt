@@ -1,0 +1,12 @@
+direct multiplier floor x1e12 1000801141432
+case slope C pivot early_floor pivot_floor derivative_lo derivative_hi tangent_floor (x1e12)
+common 103/100 45 917/250 1043419742425 1002117056009 310473468 310473469 1001806168576
+separate 8549/8000 36 3553/1000 1156621820539 1024531963841 769799883 769799884 1023849664544
+s/x s T>=9 arbitrary-T 1/110 63/2000 7/2000 21/2000
+8 time9 start 839/1000 d 2/1125 pieces 12
+8 common start 1823/2000 d 1/250 pieces 7
+8 separate start 1829/2000 d 83/20000 pieces 7
+8 ideal start 1857/2000 d 971/200000 pieces 6
+8 rate9 start 1799/2000 d 7/2000 pieces 8
+8 free start 999/1000 d 21/2000 pieces 1
+8 point start 1 d 4291/400000 pieces 1

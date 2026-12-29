@@ -9,6 +9,10 @@
 ```sh
 D=research/free-exploration
 # The next two commands include the all-path rate test and its separate entropy check.
+# 只查新增的速率及八阶试探空间
+python3 -BOS $D/2026-12-28-periodic/seamcost/eleven.py
+python3 -BOS $D/2026-12-28-periodic/seamcost/barrier.py 8
+# 七阶及八阶合并核验，已包含前两项
 python3 -BOS $D/2026-12-28-periodic/seamcost/replay.py
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/seamcost/replay.py --alternate
 python3 -BOS $D/2026-12-28-periodic/trace60/replay.py --case 774

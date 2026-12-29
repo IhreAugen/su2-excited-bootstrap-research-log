@@ -1,0 +1,9 @@
+thermal 45 cells 7200 log margin floor x1e12 1469045162
+thermal 36 cells 7200 log margin floor x1e12 23568829075
+8 time9 positive reversed minors 216
+8 common positive reversed minors 252
+8 separate positive reversed minors 252
+8 ideal positive reversed minors 108
+8 rate9 positive reversed minors 144
+8 free positive reversed minors 18
+8 point positive reversed minors 9

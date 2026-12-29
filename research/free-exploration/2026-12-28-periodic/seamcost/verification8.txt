@@ -1,0 +1,53 @@
+2026-12-29 UTC, macOS arm64. Python 3.13.8 and python-flint 0.9.0.
+Single worker. Times are wall, user, sys seconds and peak RSS in bytes.
+Input matrices from ../eighth/sixteen and ../eighth/seventeen. No external
+estimates of either vacuum energy enter the proof.
+
+Range of paths
+  eleven.py                        102.60 101.16 0.40 258457600
+  eleven_alt.py                     10.59  10.38 0.09  29982720
+  The first program uses rational lower bounds on a formal sequence of
+  axis extensions, the second uses explicit boxes, direct inversion and
+  512-bit balls. Both force a zero upper bound on the available heat rate
+  by steps 11, 9, 8, 6 for the prefixes listed in EIGHT.md.
+
+  Negative attempts (diagnostic Arb run, same time subdivision)
+  With s/x >= 1/110 the previous prefix 3,4,5,6 did not rule out the
+  ninth step. Its upper bound was still 0.2114507. The terminal doubling
+  condition forces another stretch, which closes the argument.
+  With s/x >= 1/112, tracking the extra stretch still left the two
+  prefixes beginning 3,4,5,b>=7 and 3,4,b>=7 undecided.
+  With s/x >= 1/120, none of the four old prefixes sufficed. None of
+  these inconclusive tests provides a valid path.
+
+Pressure comparison
+  barrier.py 8 --design vectors8.csv 29.62  28.06 0.27 111607808
+  reverse.py 8                       5.29   5.13 0.10  39632896
+  SciPy and NumPy proposed the vectors. Fraction matrices and integer
+  elimination checked all 41 subintervals and one additional singleton.
+  The alternate program reconstructs the four wave data sets separately,
+  uses 999 reversed principal minors for the pressure inequalities,
+  plus 9 for positive definiteness of the norm. It also rechecks the
+  scalar exponential and entropy-independent time conditions.
+
+Combined regression including the previous degree
+  replay.py --alternate
+  PASS rates
+  PASS eleven
+  PASS entropy
+  PASS eleven_alt
+  PASS barrier 7
+  PASS reverse 7
+  PASS barrier 8
+  PASS reverse 8
+      250.61 real       246.87 user         1.43 sys
+           258523136  maximum resident set size
+  replay.py --design
+  PASS rates
+  PASS eleven
+  PASS barrier 7
+  PASS regenerated vectors 7
+  PASS barrier 8
+  PASS regenerated vectors 8
+      236.04 real       231.79 user         1.45 sys
+           258473984  maximum resident set size

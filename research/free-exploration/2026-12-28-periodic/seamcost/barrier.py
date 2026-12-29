@@ -4,7 +4,7 @@ The vector coordinates refer to the wave basis *of that sign*. The leading
 minors of the upper bound for the optimized B Ritz space must all be positive.
 """
 
-from costs import HERE, Q, BUDGET, AVERAGE, COST, check, need
+from costs import HERE, Q, AVERAGE, COST, check, need
 import sys
 from functools import cache
 from math import lcm
@@ -17,19 +17,32 @@ from pressure import signed  # noqa: E402
 
 SPECS = {
     7: ("0.768", "0.831", "0.834", "0.846", "0.825", "0.918", "0.026888"),
+    8: ("0.839", "0.9115", "0.9145", "0.9285", "0.8995", "0.999", "0.0107275"),
 }
 P = Q(3, 2)
 
 
 def windows(n):
     *limits, point = SPECS[n]
-    for cut, start in zip(COST, limits, strict=True):
-        yield cut, Q(start), COST[cut]
+    if n == 8:
+        from eleven import COST8
+
+        budget = COST8
+    else:
+        budget = COST
+    for cut, start in zip(budget, limits, strict=True):
+        yield cut, Q(start), budget[cut]
     yield "point", Q(1), Q(point)
 
 
 @cache
 def boxes(n):
+    if n == 8:
+        sys.path.insert(0, str(HERE.parent / "eighth"))
+        from moments8 import inputs
+
+        trial = [inputs(n, j) for j in range(3)]
+        return [v[0] for v in trial], trial[0][2]
     need(n == 7, "degree")
     group = [signed(j) for j in range(3)]
     return [row[0] for row in group], group[0][2]
@@ -136,6 +149,10 @@ if __name__ == "__main__":
     ap.add_argument("--design", type=Path)
     opt = ap.parse_args()
     check()
+    if opt.degree == 8:
+        from eleven import scalar
+
+        scalar()
     if opt.design:
         select(opt.degree, opt.design)
     replay(opt.degree, opt.design or HERE / f"vectors{opt.degree}.csv")

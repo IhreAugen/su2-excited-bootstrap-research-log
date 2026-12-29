@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[八阶压力误差的必要精度](../research/free-exploration/2026-12-28-periodic/seamcost/EIGHT.md)
+
+[割线下界](../research/free-exploration/2026-12-28-periodic/seamcost/eleven.txt)与[二元熵检验](../research/free-exploration/2026-12-28-periodic/seamcost/eleven_alt.txt)分别在第 11、9、8、6 步排除四类空间前缀。$`r=1`$ 时，八阶立方盒试探给出的整盒压力误差大于 $`0.0107275`$，任意虚时间下的要求小于 $`0.0105`$。[有理矩阵](../research/free-exploration/2026-12-28-periodic/seamcost/barrier8.txt)及[反序主子式](../research/free-exploration/2026-12-28-periodic/seamcost/reverse8.txt)覆盖 41 段和一个单点。
+
 ## 2026-12-29　[八阶压力与完整热迹](../research/free-exploration/2026-12-28-periodic/trace60/EIGHTH.md)
 
 $`R=387/500,\ T=321/25,\ u=64/5`$，整盒压力差上界 $`10^{-9}(1185158,812322,441494)`$。[有理计算](../research/free-exploration/2026-12-28-periodic/trace60/proof774.txt)和[独立程序](../research/free-exploration/2026-12-28-periodic/trace60/cross774.txt)给出相同的早、晚、双缝余量，乘 $`10^{12}`$ 向下取整为 $`105658595,65056045,2387347565`$。[17 组原图核验](../research/free-exploration/2026-12-28-periodic/trace60/raw774.txt)均通过。[固定参数对照](../research/free-exploration/2026-12-28-periodic/trace60/controls774.txt)另列。

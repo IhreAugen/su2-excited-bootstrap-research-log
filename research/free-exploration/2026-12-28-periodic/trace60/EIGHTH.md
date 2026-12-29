@@ -2,6 +2,8 @@
 
 [模型与分层热迹](README.md) · [末列引理](COLUMN.md) · [两盒积分](../eighth/SIXTEEN.md) · [参数](774.json) · [向量](trials774.json) · [算子检验](caps774.txt) · [原图核验](raw774.txt) · [空间路径](path774.json) · [有理检验](proof774.txt) · [交叉检验](cross774.txt) · [运行记录](verification774.txt)
 
+[立方盒试探的限制](../seamcost/EIGHT.md)在 $`r=1`$ 检查同一九列空间内的全部线性组合。
+
 **定理。** 取固定格距、连续时间、三维周期立方格上的均匀 SU(2) Hamiltonian
 ```math
  G_L=\frac{H_L}{\kappa}=h-rW,\qquad
@@ -41,8 +43,7 @@
 ```math
  \begin{aligned}
  F_j(r)&\succeq S_R+\frac{R-r}{R-b}
- (S_b-c(r-b)(R-b)I-S_R)\\
- &\succeq S_R+\frac{R-r}{R-b}
+ (S_b-c(r-b)(R-b)I-S_R)\\ &\succeq S_R+\frac{R-r}{R-b}
  (S_b-c(R-b)^2I-S_R).
  \end{aligned}
 ```

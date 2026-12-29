@@ -407,3 +407,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[八阶试探的正隙区间](research/free-exploration/2026-12-28-periodic/trace60/EIGHTH.md)
 
 从 $`r=0`$ 和 $`0.7`$ 的算子弦作同一权重组合。用第八列控制跨边界压力差，把双缝预算占比降至 $`0.45`$。结合 63 次伸长和四向加倍，对全体周期和周期极限得到 $`0\le r\le0.774`$ 的 $`3/800`$ 下界。保留[原图](research/free-exploration/2026-12-28-periodic/trace60/raw774.txt)、[分层平方对照](research/free-exploration/2026-12-28-periodic/trace60/residual774.txt)与[热迹对照](research/free-exploration/2026-12-28-periodic/trace60/controls774.txt)。
+
+### 2026-12-29　[十一条单轴伸长内的必要条件](research/free-exploration/2026-12-28-periodic/seamcost/EIGHT.md)
+
+利用最后翻倍的几何约束，在 $`3,4,5,6`$ 之后再验两步，得到 $`s/x\lt1/110`$。保留原七阶记录和[未能判定的尝试](research/free-exploration/2026-12-28-periodic/seamcost/verification8.txt)。八阶矩阵给出对全部立方盒系数和全部虚时间的排除区间，$`r=1`$ 的物理能隙仍开放。
