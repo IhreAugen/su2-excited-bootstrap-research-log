@@ -1,0 +1,56 @@
+2026-12-29 UTC. Python 3.13.8, python-flint 0.9.0, Apple clang 21.0.0, GMP.
+All coefficients are for whole boxes.
+
+Rechecked against the previous electric layers, terminal derivative and B table.
+The two archived extra heat outputs (bracket and coordinates) agree byte for byte.
+PASS previous signed layers and terminal 356
+PASS previous A layers and B log/pressure 473 43
+n words (10, 1) (12, 22) (13, 1) (14, 421) (15, 15)
+total columns terms 460 929 31075
+SHA256 feed direct heat
+18de1c6b0f353e40904d1bc56ec688dd584bf10c7091480d7d4b97258020fee7
+55c3c6a96b157e79884af344faa83de53d730ca2c56ea58e2ac7daeb5880fbf6
+22619596e8ed13aea05c0035e2dcd0231cbea8cb1f56279d7c673765eb619389
+words A B common extra 25534 9877 9417 460
+words A B common extra 205562 79051 70381 8670
+
+Compressed the new column only. The packer compared the restored streams
+against each original A output; the SHA-256 digests identify uncompressed rows.
+A 13 52488 27817ec004cb15813daeb8261ba1d275a9503be615b8bfdad1a31e1590ebfd6d
+A 14 787770 9748d2093e824560a48808354152286f7e8c70f5db10b20abfab56d382395319
+A 15 4694 99c7f2d250f85b0a8428c5b8a371239640b7fa84076c8b2817199305b01ecf60
+
+Independently compiled the bracket solver for the 460 extra B inputs.
+Recomputed their pressure and heat, compared both bytewise and checked
+all their derivatives with extra_low.py. Then unpacked the A heat data,
+reassembled A and B, and compared all four totals files bytewise, plus
+the two signed corrections. "direct False" below refers to assemble8.py
+alone; the separate direct comparison above gave the same pressure digest.
+PASS cubic extra pressure
+PASS cubic extra 8
+A 13 52488 27817ec004cb15813daeb8261ba1d275a9503be615b8bfdad1a31e1590ebfd6d
+A 14 787770 9748d2093e824560a48808354152286f7e8c70f5db10b20abfab56d382395319
+A 15 4694 99c7f2d250f85b0a8428c5b8a371239640b7fa84076c8b2817199305b01ecf60
+rows A 15 25534 direct True 5c2e7972346af3d856382223834dccb68bf4f92595c74195b5d7039a5c523632 6c4ab6b8b61658023b1e47375eb28da2d6227783f3fcb1d1718b3c55c1c29b8f
+rows B 15 460 direct False 22619596e8ed13aea05c0035e2dcd0231cbea8cb1f56279d7c673765eb619389 55c3c6a96b157e79884af344faa83de53d730ca2c56ea58e2ac7daeb5880fbf6
+entries A 15 675 pressure_x1e14 -9243995
+entries B 15 587 pressure_x1e14 -57735229
+changes 15 25534 535
+changes 17 1636 38
+PASS unsigned and signed extensions
+      316.53 real       309.57 user         2.22 sys
+           262389760  maximum resident set size
+
+Winding multiplicities using the stored geometric representatives.
+C++ relocated stacks and Python translated cuts with separate canonical
+encoding on charged orbits agree in both degrees.
+degree words charged mixed instances_zero one both
+16 205562 17554 114 250702308 8084880 72270
+17 1636 16 7 599958 2340 0
+      289.20 real       283.38 user         1.48 sys
+           207667200  maximum resident set size
+
+The full geometry, full A integral and lower-order coordinates options
+are reproducibility paths. In this pass those raw data were reused from
+the checked archive. One quick screen preview ended with a closed pipe
+from head. The complete check ran normally with output saved to a file.

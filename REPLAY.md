@@ -17,6 +17,8 @@ uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12
 python3 -BOS $D/2026-12-28-periodic/twist/replay.py
 python3 -BO $D/2026-12-28-periodic/twist/replay.py --design --groups
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/twist/replay.py --alternate --upstream
+python3 -BS $D/2026-12-28-periodic/eighth/replay_prefix.py
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -B $D/2026-12-28-periodic/eighth/replay_prefix.py --prefix
 python3 -BOS $D/2026-12-28-periodic/eighth/replay17.py
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/eighth/replay17.py --flint --groups --sanitize
 python3 -BOS $D/2026-12-28-periodic/tangent/replay.py

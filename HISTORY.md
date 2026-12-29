@@ -379,3 +379,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[提高单个短盒在单位耦合的能隙下界](research/free-exploration/2026-12-28-periodic/window52/README.md)
 
 将二周期中性图的分界由 44 移到 52，保留逐顶点角点投影并按能层配置余项。耦合 1.06 的每面压力上界为 0.09459。短盒在 $`0\le r\le1`$ 上的下界从 0.015 提高到 0.0634。计入真空移位损失后，正隙延至 1.023。[核验记录](research/free-exploration/2026-12-28-periodic/window52/verification.txt)包括独立几何、原始高能轨道、两种多项式符号检验和失败试探。体积一致端点仍为 0.71。
+
+### 2026-12-29　[第八列、共用积分和磁扭转权重](research/free-exploration/2026-12-28-periodic/eighth/PREFIX.md)
+
+用七阶逐词表加增量的方式恢复右次数至 8、总次数至 15 的积分，重算 B 新增的 460 个词，按两盒各自重数合并。逐列磁奇偶与平移接缝给出的十六、十七阶绕行记录一致。[复算记录](research/free-exploration/2026-12-28-periodic/eighth/verification_prefix.txt)区分重算的积分与由原始输出还原的部分。
