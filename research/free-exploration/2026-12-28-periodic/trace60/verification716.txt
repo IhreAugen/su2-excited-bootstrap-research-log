@@ -1,0 +1,58 @@
+2026-12-29 UTC. Uniform SU(2), n=7, total degree <=15.
+macOS arm64. Single worker. Python 3.13.8, NumPy 2.4.6, SciPy 1.17.1
+for proposals. python-flint 0.9.0 for the independent reconstruction
+and sign checks. Wall seconds while the degree-16 processes were active.
+
+Exact data
+* The last layer uses the (7,8) column of the connected overlap.
+  The time marker is q=4h. There are 94 nonzero projected directions
+  per short-box sign. The new wave7.txt also counts the other layers.
+* The main computation uses the left Euler derivative. In the other
+  computation we took powers of the bivariate log and differentiated
+  the polynomial in the layer marker. W[7,7] agrees layer by layer.
+  The norm, kinetic energy and magnetic matrices, coefficients and all
+  overlap layers agree. The 96,96,96,88 Gram matrices by layer also
+  pass the characteristic-polynomial and rank checks.
+* The two routes share the input moments. cross.py with last_layer
+  uses the connected tables recovered in eighth/PREFIX.md. Its
+  shorter time than cross.py on the original 715 case reflects this
+  different starting point. It does not regenerate the word integrals.
+
+Wall seconds from the individual runs
+  40.23 caps8.py 716.json --design 716.gz
+   5.32 vectors.py 716.json 7 175 trials716.json
+  14.15 forms8.py 716.json
+  30.90 raw8.py <uncondensed_A_graph> 716.json
+  21.34 proof.py 716.json
+   3.42 ablate.py 716.json
+  16.41 residual.py 716.json
+   5.20 ../eighth/rebuild_wave.py 7
+   5.43 cross.py 716.json
+
+Controls and rejected attempts
+* An early floating projection test at 0.71 changed the underlying
+  quadratic form and appeared to lose about 50e-6. Expanding the old
+  test at u+w gives the nonnegative square of COLUMN.md. At the same
+  diagnostic supports the corrected proposal instead gained about
+  9.25e-6 in 1.5 times the short pressure bound. Neither floating
+  experiment supplies certificate values.
+* A preliminary implementation stopped with a local-name collision
+  between a polynomial and the gain function. The latter is now
+  layer_gain. The new functions were first tested on the 715 data.
+* With the final 716 trial, (T,u)=(10.30,10.10) fails the early test
+  (floor x1e12 = -53890912). (10.325,10.09) fails the late test
+  (-8668868). The selected pair has the same T as for the 715 case.
+  All three margins are positive. The exact negative residuals in
+  residual716.txt are for the frozen trial with the new term removed.
+
+Combined checks
+  replay.py --case 716 --alternate
+  PASS caps8, proof, ablate, residual, rebuild_wave, cross, and comparison of
+  both rounding conventions, all three margins and the normalized gap.
+  69.51 wall, 68.28 user, 0.71 sys, 314572800 bytes maximum RSS.
+  replay.py --case 716 --design --graph <uncondensed_A_graph>
+  PASS exact elimination, raw graph and byte-identical weights after
+  decompression. The proposed trial vectors also reproduce exactly.
+  159.41 wall, 155.89 user, 1.97 sys, 711557120 bytes maximum RSS.
+  replay.py --case 715 --alternate
+  PASS regression to the archived integer and alternate outputs.

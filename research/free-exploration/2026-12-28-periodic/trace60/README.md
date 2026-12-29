@@ -2,6 +2,8 @@
 
 [第四矩与切线](MOMENT.md) · [压缩检验](caps715.txt) · [原图](raw715.txt) · [压力与热迹](proof715.txt) · [独立复算](cross715.txt) · [对照](controls715.txt) · [核验记录](verification.txt)
 
+[末列分层](COLUMN.md)在同一热迹估计的基础上把区间延伸至 $`r=0.716`$。本页保留 $`r=0.715`$ 的初版参数和对照。
+
 **定理。** 固定格距、连续时间的三维周期立方格上，令
 ```math
 G_L=H_L/\kappa=h-rW,\qquad

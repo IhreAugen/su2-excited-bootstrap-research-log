@@ -395,3 +395,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[不预先限定初始预算和衰减率](research/free-exploration/2026-12-28-periodic/seamcost/BUDGET.md)
 
 将割线给出的增量反馈到下一次热迹比较。用有理计算及独立的熵函数极值检查覆盖所有时间和四类几何。直绕行线的 Gram 特征值按是否达到 4 分情形，证明九条线在指数参数 $`13/4`$ 起就给出完整的迹下界。此前向量逐行保留，新增七阶 `rate9` 与 `free` 的证书。
+
+### 2026-12-29　[用末列分层改进短盒压力](research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)
+
+保留第七、八列按电能的交叉内积，在原辅助向量上加入逐层修正。投影范数和磁能作用可从原始积分恢复。以七阶立方盒试探获得 $`0\le r\le179/250`$ 的体积一致下界 $`2/625`$。保留原参数、[固定向量对照](research/free-exploration/2026-12-28-periodic/trace60/residual716.txt)和[分层重建](research/free-exploration/2026-12-28-periodic/eighth/wave7.txt)。

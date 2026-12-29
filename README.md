@@ -8,9 +8,9 @@
 
 这里研究固定格距、连续时间的三维周期立方格。每条边保留完整 SU(2) 电表示，顶点满足无外荷 Gauss 约束。取 $`G_L=H_L/\kappa=\sum_e C_e-r\sum_p \tfrac12\operatorname{Tr}U_p`$，用 $`m_L`$ 表示 $`G_L`$ 的第一物理激发能与真空能之差。目标是让下界在 $`L\to\infty`$ 时仍严格为正。
 
-**当前结论**　[短向电通量、第四矩和联合接缝给出的体积一致正隙](research/free-exploration/2026-12-28-periodic/trace60/README.md)，其中最宽区间是
+**当前结论**　[短盒末列分层与完整热迹给出的体积一致正隙](research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)，其中最宽区间是
 ```math
-0\le r\le 0.715,\qquad L\ge3
+0\le r\le 0.716,\qquad L\ge3
 \quad\Longrightarrow\quad m_L\ge2/625.
 ```
 [周期真空的局部迹范数收敛](research/free-exploration/2026-12-28-periodic/limit/README.md)给出同一区间的无限格点纯态，物理 GNS 谱隙保留上述下界。另有[两块增长区域之间的关联界](research/free-exploration/2026-12-28-periodic/limit/CLUSTER.md)。
@@ -30,7 +30,7 @@
 | 有限窗口怎样排除真空并恢复高自旋？ | 二维小环面完成 63 维物理矩阵，三维保留受限对偶及失败点 | [两能级证书](docs/CERTIFICATE_INTERFACE.md) · [准确账本](results/finite_certificates.md) |
 | 在强耦合区能否确定最低态？ | $`L\ge8`$ 时三支低带构造到 0.15，最低点在零动量立方标量的证明到 0.1017 | [局域奇矩](research/2026-12-25-local-gap.md) · [三支谱](research/free-exploration/2026-12-26-boundary/pole/README.md) |
 | 无需预先数出低能态，怎样排除过低的能量？ | 对数真空漂移直接约束任意激发，[分稿](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)覆盖至 $`0.22309`$。同一小漂移条件无法达到 1 | [六阶下界及方法限制](research/free-exploration/2026-12-26-gap/DRIFT.md) |
-| 怎样把两个小盒的有限计算推广到所有周期？ | [小盒控制完整热迹](research/free-exploration/2026-12-28-periodic/trace60/README.md)，大盒只取试探态，已在 $`0\le r\le0.715`$ 验证 | [重叠积分](research/free-exploration/2026-12-28-periodic/overlap/GRAM.md) · [全谱传播](research/free-exploration/2026-12-28-periodic/separate/PROOF.md) · [半周期平移](research/free-exploration/2026-12-28-periodic/shear/SHIFT.md) · [磁扭转](research/free-exploration/2026-12-28-periodic/twist/FIRST.md) |
+| 怎样把两个小盒的有限计算推广到所有周期？ | [小盒控制完整热迹](research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)，大盒只取试探态，已在 $`0\le r\le0.716`$ 验证 | [重叠积分](research/free-exploration/2026-12-28-periodic/overlap/GRAM.md) · [全谱传播](research/free-exploration/2026-12-28-periodic/separate/PROOF.md) · [半周期平移](research/free-exploration/2026-12-28-periodic/shear/SHIFT.md) · [磁扭转](research/free-exploration/2026-12-28-periodic/twist/FIRST.md) |
 
 ## 为什么现在研究虚时间
 

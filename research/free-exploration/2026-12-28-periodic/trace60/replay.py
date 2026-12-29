@@ -1,4 +1,4 @@
-"""Recheck the seventh-order proof and, on request, rebuild its inputs."""
+"""Recheck a selected pressure and heat proof and, on request, rebuild its inputs."""
 
 import argparse
 import gzip
@@ -9,7 +9,8 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
-SPEC = ROOT / "715.json"
+# (degree of trials, rounding safety increment for the vector proposal)
+CASES = {"715": (7, 950), "716": (7, 175)}
 
 
 def run(name, *args):
@@ -25,12 +26,20 @@ def compare(name, target, *args):
 
 
 def replay(opts):
-    compare("caps8", "caps715", SPEC)
-    proof = compare("proof", "proof715", SPEC)
-    compare("ablate", "controls715", SPEC)
+    name = opts.case
+    degree, safety = CASES[name]
+    spec = ROOT / f"{name}.json"
+    compare("caps8", "caps" + name, spec)
+    proof = compare("proof", "proof" + name, spec)
+    compare("ablate", "controls" + name, spec)
+    if name != "715":
+        compare("residual", "residual" + name, spec)
     if opts.alternate:
-        result = compare("cross", "cross715", SPEC)[-1].split()
-        primary = next(s.split() for s in proof if s.startswith("143/200 165/16 "))
+        if name != "715":
+            compare("../eighth/rebuild_wave", "../eighth/wave" + str(degree), str(degree))
+        result = compare("cross", "cross" + name, spec)[-1].split()
+        line = next(i for i, s in enumerate(proof) if s.startswith("R T u full plus "))
+        primary = proof[line + 1].split()
         if (
             any(
                 int(x) - int(y) not in [0, 1]
@@ -56,22 +65,33 @@ def replay(opts):
             else:
                 path = rebuild(temp, False)
                 channels(temp, path)
-            compare("raw8", "raw715", path, SPEC)
+            compare("raw8", "raw" + name, path, spec)
         if opts.design:
-            run("caps8", SPEC, "--design", temp / "new.gz")
+            run("caps8", spec, "--design", temp / "new.gz")
             if gzip.decompress((temp / "new.gz").read_bytes()) != gzip.decompress(
-                SPEC.with_suffix(".gz").read_bytes()
+                spec.with_suffix(".gz").read_bytes()
             ):
                 print("Rebuilt weights passed the inequalities but differ from the archived ones.")
             else:
                 print("PASS regenerated integer weights", flush=True)
-            trial = temp / "trials715.json"
-            run("vectors", SPEC, "7", "950", trial)
+            trial = temp / f"trials{name}.json"
+            run("vectors", spec, str(degree), str(safety), trial)
             if json.loads(trial.read_bytes()) != json.loads((ROOT / trial.name).read_bytes()):
                 print("Trial proposal changed. The proof above used the archived rational vector.")
             else:
                 print("PASS regenerated trial vectors", flush=True)
     if opts.upstream:
+        if name != "715":
+            subprocess.run(
+                [
+                    sys.executable,
+                    "-BO",
+                    ROOT.parent / "eighth/replay_prefix.py",
+                    "--prefix",
+                    "--signs",
+                ],
+                check=True,
+            )
         for key in ["window52", "balance"]:
             subprocess.run(
                 [
@@ -90,6 +110,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     for name in ["geometry", "alternate", "design", "upstream"]:
         p.add_argument("--" + name, action="store_true")
+    p.add_argument("--case", choices=tuple(CASES), default="715")
     group = p.add_mutually_exclusive_group()
     group.add_argument("--raw", action="store_true")
     group.add_argument("--graph", type=Path)

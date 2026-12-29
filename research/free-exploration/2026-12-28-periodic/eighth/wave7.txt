@@ -1,0 +1,5 @@
+A 0 levels 96 rank sum 265 fields 675 nonzero N H W 38 37 48 W77 floor x1e18 10066362924369
+A 1 levels 96 rank sum 269 fields 675 nonzero N H W 38 37 48 W77 floor x1e18 10015078237931
+A 2 levels 96 rank sum 265 fields 675 nonzero N H W 38 37 48 W77 floor x1e18 9963793551493
+B 0 levels 88 rank sum 227 fields 586 nonzero N H W 38 37 48 W77 floor x1e18 155792020168997
+PASS all layers, p, N, h and W

@@ -11,12 +11,9 @@ from caps8 import D, Q, need, LOWER, spec, tail, magnetic, interpolation
 
 sys.path.insert(0, str(D / "twist"))
 from pressure import r, Poly, mon, bilinear, trial as witness, SHAPE
-from pressure import signed  # noqa: E402
 
-
-def inputs(n, sign):
-    need(n == 7, "degree")
-    return signed(sign)
+sys.path.insert(0, str(D / "eighth"))
+from moments8 import inputs, terminal  # noqa: E402
 
 
 def diagonal(path, q):
@@ -77,6 +74,34 @@ def trial_columns(path, sign):
     )
 
 
+def layer_gain(path, sign, b, v, u, layers):
+    """Optimize one auxiliary coefficient per projection P_q psi_n.
+
+    The projection norm is mu.  The scalar monomial coefficient is rounded
+    down after isolating a square nonnegative throughout the interval.
+    """
+    n = len(u) - 1
+    beta = spec(path)[2]
+    alpha = beta / (1 + beta)
+    result = Poly(0)
+    for q, w in terminal(n, sign).items():
+        m = [layers.get((n, j, q), Q()) for j in range(n + 1)]
+        mu = m[-1]
+        s, d, l = diagonal(path, q)
+
+        def dot(x, y):
+            return sum(a * t for a, t in zip(x, y, strict=True) if a)
+
+        uq = dot(m, u)
+        zq = (b + Q(q, 4)) * dot(m, v) - r * dot(w, v)
+        jq = (b + Q(q, 4) - s) * uq - r * dot(w, u)
+        num = alpha * l * jq - beta * d * (zq + s * uq)
+        need(mu > 0, "norm")
+        weight = Q(10**8 // (beta * d * s * l * mu), 10**8)
+        result += weight * num * num
+    return result
+
+
 def polynomials(path, sign):
     R, L, beta, lift, cap, *_ = spec(path)
     data = trial(path)
@@ -113,6 +138,8 @@ def polynomials(path, sign):
             (1 + (jcol != k)) * bilinear(M, cols[jcol], cols[k]) for (jcol, k), M in blocks.items()
         )
     )
+    if json.loads(path.read_bytes()).get("last_layer", False):
+        residue += layer_gain(path, sign, b, v, u, layers)
     m = bilinear(Nb, a, a)
     gain = r * bilinear(Wb, a, a) - bilinear(Hb, a, a) - (Q(3, 2) * b - eps) * m
     return b - LOWER * r * r - lift, cap * r * r - b, residue, m, gain

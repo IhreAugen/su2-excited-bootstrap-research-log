@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[七阶末列分层](../research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)
+
+$`r=179/250`$ 处撤去新平方项，三个接缝的[原余量](../research/free-exploration/2026-12-28-periodic/trace60/residual716.txt)均为负。加回后可证整个闭区间，$`T=165/16`$、$`u=252/25`$。[热迹三项余量](../research/free-exploration/2026-12-28-periodic/trace60/proof716.txt)乘 $`10^{12}`$ 向下取整为 $`49722077,28143081,30708706`$。[独立程序](../research/free-exploration/2026-12-28-periodic/trace60/cross716.txt)得到同一组值。
+
 ## 2026-12-29　[七阶立方盒压力的限制](../research/free-exploration/2026-12-28-periodic/seamcost/README.md)
 
 $`r=1`$ 时，短盒总负真空能的 $`3/2`$ 倍超过七阶立方盒最优负 Rayleigh 商至少 $`0.026888`$。[区间证书](../research/free-exploration/2026-12-28-periodic/seamcost/barrier7.txt)在预先限制参数的四个区间及端点核验 35 个区间或点。[反序计算](../research/free-exploration/2026-12-28-periodic/seamcost/reverse7.txt)检查相应的 792 个主子式，并对两套热迹条件各做 7200 段区间计算。[去掉参数范围限制](../research/free-exploration/2026-12-28-periodic/seamcost/BUDGET.md)后，另核验 17 个区间和 272 个主子式。

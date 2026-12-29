@@ -1,0 +1,2 @@
+R signs_cells periods heatfull plus early late double (floor x1e12) gap
+.716 36 3003 5523063083 2585448740 49722077 28143081 30708706 2/625

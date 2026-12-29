@@ -11,6 +11,8 @@ D=research/free-exploration
 # The next two commands include the all-path rate test and its separate entropy check.
 python3 -BOS $D/2026-12-28-periodic/seamcost/replay.py
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/seamcost/replay.py --alternate
+python3 -BOS $D/2026-12-28-periodic/trace60/replay.py --case 716
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --case 716 --alternate
 python3 -BOS $D/2026-12-28-periodic/trace60/replay.py
 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --geometry --raw --design
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --alternate

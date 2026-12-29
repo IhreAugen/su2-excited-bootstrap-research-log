@@ -6,7 +6,7 @@ import json
 import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import brentq
-from forms8 import spec, diagonal, inputs
+from forms8 import spec, diagonal, inputs, terminal
 
 
 def arrays(values):
@@ -45,6 +45,15 @@ def short(path, degree, sign):
     k = np.arange(n + 1)
     action = np.triu(p[1 + k[None, :] - k[:, None]], 1)
 
+    if json.loads(path.read_bytes()).get("last_layer", False):
+        data = terminal(n, sign)
+        ids = np.array([index[j] for j in data], int)
+        Wq = np.array(list(data.values()), float)
+        weights = 1 / (beta * support[ids] * D[ids] * L[ids] * M[ids, -1, -1])
+        last = M[ids, -1, :]
+    else:
+        ids = None
+
     def best(b):
         F = h + b * N - R * w
         E = np.zeros((2 * n, 2 * n))
@@ -53,6 +62,14 @@ def short(path, degree, sign):
         Z = energy[:, None, None] * (I - R * np.eye(n + 1, k=-1)) + b * I - R * action
         Y = np.concatenate((Z[:, 1:, :-1], (beta * D)[:, None, None] * np.eye(n)), axis=2)
         E -= np.einsum("kij,kil->jl", Y, (M @ Y) / L[:, None, None])
+        if ids is not None:
+            J = (energy[ids] + b - support[ids])[:, None] * last - R * Wq[:, 1:]
+            Zp = np.einsum("ki,kij->kj", last, Z[ids, 1:, :-1])
+            c = (beta * D[ids])[:, None]
+            num = np.column_stack(
+                (-c * Zp, (alpha * L[ids])[:, None] * J - c * support[ids, None] * last)
+            )
+            E += num.T @ (weights[:, None] * num)
         v = np.r_[1.0, np.linalg.solve(E[1:, 1:], -E[1:, 0])]
         return E[0] @ v, v
 

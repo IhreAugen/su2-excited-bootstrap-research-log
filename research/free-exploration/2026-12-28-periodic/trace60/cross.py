@@ -25,11 +25,14 @@ from balance.alternate import mixed  # noqa: E402
 
 def power_signs(meta, trials, small, big, index):
     R, a, bt, lift, cap = map(exact, (meta[k] for k in ("R", "left", "beta", "lift", "cap")))
-    ((p, N, h, w), layers) = small
+    (p, N, h, w), layers, *end = small
     n = trials["degree"]
     offset = Q(trials["offset_1e9"][index], 10**9)
     bound = Q(trials["delta_1e9"][index], 10**9)
     b = P(p) + offset
+    mix = exact(meta.get("mix", "1"))
+    verify(Q(707, 1000) <= a < R <= Q(4, 5) and a >= Q(7, 10), "interval")
+    verify(1 - R / lam <= mix <= 1, "neutral slope")
 
     def column(c, i, d, base):
         power = (d + i + 1) // 2 * 2 - i
@@ -64,7 +67,8 @@ def power_signs(meta, trials, small, big, index):
         verify(
             q % 2 == 0
             and den > 0
-            and s - lift <= e - C * R**2,
+            and s - lift
+            <= mix * (e - C * R**2) + (1 - mix) * (Q(11, 10) - C * (R - Q(7, 10)) ** 2),
             "support",
         )
         # Directly project the wave-equation column onto this electric layer.
@@ -78,6 +82,25 @@ def power_signs(meta, trials, small, big, index):
         balance -= sum(
             z * (lin[i] * lin[j] / den + term * u[i] * u[j]) for (i, j), z in data.items()
         )
+        if end:
+            # Work directly with the two projected residuals. Use the exact
+            # optimum here rather than rounding the coefficient of the square.
+            mu = data.get((n, n), 0)
+            if mu:
+                verify(mu > 0, "layer")
+
+                def inner(vec):
+                    return sum(t * data.get((n, j), 0) for j, t in enumerate(vec))
+
+                row = inner(lin)
+                xu = (b + e - s) * inner(u) - x * u[n] * end[0][q]
+                for j in range(1, n):
+                    wm = e * data.get((n, j + 1), 0)
+                    wm += sum(p[j + 1 - i] * data.get((n, i), 0) for i in range(j))
+                    xu -= x * u[j] * wm
+                # Linear coefficient after completing the original square.
+                z = al * xu - bt * (upper - s) * (inner(u) + row / den)
+                balance += z * z * den / (mu * s * bt * (upper - s))
     _, N, h, w = big
     size = form(N, trial)
     long = x * form(w, trial) - form(h, trial) + (bound - 3 * b / 2) * size
@@ -171,9 +194,18 @@ def run(path):
         else path.with_name(meta["route"])
     )
     row = json.loads(route.read_bytes())
-    verify(trials["degree"] == 7, "order")
-    short = build()
-    big = large_box()
+    n = trials["degree"]
+    verify(n in (7, 8), "degree")
+    last = meta.get("last_layer", False)
+    if n == 7 and not last:
+        short = build()
+        big = large_box()
+    else:
+        sys.path.insert(0, str(D / "eighth"))
+        from rebuild_wave import recover
+
+        short = [recover("A", j, n, ends=last) for j in range(3)]
+        big = recover("B", order=n)[0]
     cells = sum(power_signs(meta, trials, pair, big, j) for j, pair in enumerate(short))
     T, t = map(exact, meta["times"])
     s, alpha, g, gamma, last = map(
