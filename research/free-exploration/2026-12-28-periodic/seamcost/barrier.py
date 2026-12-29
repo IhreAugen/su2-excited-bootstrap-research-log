@@ -16,7 +16,7 @@ sys.path.insert(0, str(HERE.parent / "twist"))
 from pressure import signed  # noqa: E402
 
 SPECS = {
-    7: ("0.768", "0.831", "0.834", "0.846", "0.026888"),
+    7: ("0.768", "0.831", "0.834", "0.846", "0.825", "0.918", "0.026888"),
 }
 P = Q(3, 2)
 

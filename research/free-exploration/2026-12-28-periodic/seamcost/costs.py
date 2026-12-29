@@ -18,6 +18,8 @@ COST = {
     "common": Q(".004"),
     "separate": Q(".00415"),
     "ideal": Q(".004855"),
+    "rate9": Q(3, 800),
+    "free": Q(57, 5000),
 }
 
 
@@ -42,6 +44,13 @@ def check():
     for n in (6, 9):
         need(lo(Q(4 * (n - 1), n)) > 1 + 4 * (n - 1), "lines")
     need(COST["time9"] * 9 == BUDGET, "minimum time")
+    # The rate-only conditions of BUDGET.md use neither X nor BUDGET.
+    cap = Q(27, 800)
+    need(hi(-100 * cap) < lo(cap) - 1, "absolute budget")
+    need(COST["rate9"] * 9 == cap, "late")
+    w = Q(13, 4)
+    need(lo(w * 3 / 4) > 1 + 3 * w and hi(w) < 27, "Gram split")
+    need(hi(SHIFT * cap / COST["free"] - 100 * cap) < 27, "arbitrary times")
     upper = BUDGET / COST["ideal"]
     direct = 27 * lo(X - SHIFT * max(upper, Q(16, 9)))
     need(direct > 1, "direct")

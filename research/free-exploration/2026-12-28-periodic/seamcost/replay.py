@@ -14,6 +14,11 @@ def run(name, *args):
 
 
 def replay(opt):
+    for key in ["rates", "entropy"] if opt.alternate else ["rates"]:
+        out = run(key)
+        if out != (HERE / f"{key}.txt").read_bytes():
+            raise ArithmeticError((key, out.decode()))
+        print("PASS", key, flush=True)
     for n in ("7",):
         for key in ["barrier", "reverse"] if opt.alternate else ["barrier"]:
             out = run(key, n)

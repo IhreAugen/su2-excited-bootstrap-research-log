@@ -31,3 +31,29 @@ at 4 avoids that plateau. The old threshold remains valid.
 The small-time bound and the split-sign bound for the long directions
 are both needed in the written argument. The last row of barrier7.txt
 is at r=1 only. None of the exclusion ranges is claimed optimal.
+
+2026-12-29 UTC, additional all-path calculation (BUDGET.md).
+A first absolute test with s >= .048 and the smallest possible
+one-step ratio even when the final side was >=6 left a source of
+length 3 open at step 6. Using the actual lower bound on that side
+and splitting the length-5 case proved s < .048. This weaker test
+is superseded by rates.py. No curvature exclusion is made from a
+lower bound on the ratio alone. The convexity argument in BUDGET.md
+uses the actual ratio before reducing it.
+
+python3 -BOS rates.py
+   72.60 real, 71.67 user, 0.30 sys, peak RSS 182730752 bytes.
+   The derivative brackets and all lower prices pass.
+python-flint 0.9.0, python3 -BO entropy.py
+   9.08 real, 8.92 user, 0.10 sys.
+   Independent geometry, ordinary price inversion and entropy maxima.
+   Same obstruction indices (6, 7, 9, 9 in its order).
+python3 -BO barrier.py 7 --design <new file>
+   12.78 real, 12.41 user, 0.20 sys, peak RSS 110313472 bytes.
+   Removing rate9 and free leaves the original 35 rows byte-identical.
+python-flint 0.9.0, python3 -BO reverse.py 7
+   28.71 real, 28.19 user, 0.25 sys, peak RSS 100614144 bytes.
+   1064 reversed pressure minors, including 176 and 96 new ones.
+python-flint 0.9.0, python3 -BO replay.py --alternate
+   116.06 real, 114.32 user, 0.76 sys, peak RSS 182943744 bytes.
+   PASS rates, entropy, barrier 7, reverse 7.

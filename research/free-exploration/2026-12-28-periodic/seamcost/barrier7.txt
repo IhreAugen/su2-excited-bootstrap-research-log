@@ -6,4 +6,6 @@ separate 8549/8000 36 3553/1000 1156621820539 1024531963841 769799883 769799884 
 7 common start 831/1000 d 1/250 pieces 8
 7 separate start 417/500 d 83/20000 pieces 7
 7 ideal start 423/500 d 971/200000 pieces 8
+7 rate9 start 33/40 d 3/800 pieces 11
+7 free start 459/500 d 57/5000 pieces 6
 7 point start 1 d 3361/125000 pieces 1

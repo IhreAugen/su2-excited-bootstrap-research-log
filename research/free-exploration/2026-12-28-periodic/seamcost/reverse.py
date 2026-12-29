@@ -11,7 +11,7 @@ from twist.independent import Q, exact, build, large_box, verify  # noqa: E402
 
 ctx.prec = 512
 LIMITS = {
-    7: ("0.768", "0.831", "0.834", "0.846", "0.026888"),
+    7: ("0.768", "0.831", "0.834", "0.846", "0.825", "0.918", "0.026888"),
 }
 
 
@@ -22,6 +22,11 @@ def thermal():
         verify(arb(4 - 4 / Q(n)).exp() > 1 + 4 * (n - 1), "winding")
     direct = arb(27).log() + x - g * s / Q(971, 200000)
     verify(direct > 0 and g * s / Q(971, 200000) > 4, "ideal")
+    cap = Q(27, 800)
+    verify((-arb(100 * cap)).exp().log1p() < cap, "rate")
+    verify(cap / 9 == Q(3, 800), "late")
+    verify(arb(39) / 16 > (arb(43) / 4).log() and arb(27).log() > arb(13) / 4, "split")
+    verify((arb(27).log() + 100 * cap) * Q(57, 5000) > g * cap, "unconstrained")
     # At small times apply B winding directly. At large times check the
     # exponential inequality on cells; no supporting line or search.
     for value, weight in [(Q(1, 250), 45), (Q(83, 20000), 36)]:
@@ -55,7 +60,15 @@ def test(degree):
 
     samples = list(map(forms, short))
     N, h, W = forms(cube)
-    costs = [Q(2, 1125), Q(1, 250), Q(83, 20000), Q(971, 200000), exact(starts[-1])]
+    costs = [
+        Q(2, 1125),
+        Q(1, 250),
+        Q(83, 20000),
+        Q(971, 200000),
+        Q(3, 800),
+        Q(57, 5000),
+        exact(starts[-1]),
+    ]
 
     def minors(M):
         verify(M == M.transpose(), "symmetric")
@@ -67,14 +80,14 @@ def test(degree):
     minors(N)
     with (HERE / f"vectors{degree}.csv").open() as f:
         rows = csv.reader(f)
-        for i, key in enumerate(["time9", "common", "separate", "ideal", "point"]):
-            current = exact(starts[i]) if i < 4 else Q(1)
+        for i, key in enumerate(["time9", "common", "separate", "ideal", "rate9", "free", "point"]):
+            current = exact(starts[i]) if key != "point" else Q(1)
             count = 0
             while True:
                 name, a, b, *w = next(rows)
                 left, right = exact(a), exact(b)
                 verify(name == key and left == current and len(w) == dim and int(w[0]) > 0, "start")
-                verify(left < right <= 1 if i < 4 else left == right == 1, "range")
+                verify(left < right <= 1 if key != "point" else left == right == 1, "range")
                 v = fmpq_mat([[int(t)] for t in w])
 
                 def avg(M):

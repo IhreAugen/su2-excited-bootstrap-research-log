@@ -391,3 +391,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[绕行热迹和磁接缝比较的限制](research/free-exploration/2026-12-28-periodic/seamcost/README.md)
 
 将立方盒能量上限与早时刻热权重下限放在一起检验。单缝保留横向六线估计，延伸原来的未扭转绕行论证。比较四种输入，给出[七阶有理排除证书](research/free-exploration/2026-12-28-periodic/seamcost/vectors7.csv)及独立的行列式和区间计算。
+
+### 2026-12-29　[不预先限定初始预算和衰减率](research/free-exploration/2026-12-28-periodic/seamcost/BUDGET.md)
+
+将割线给出的增量反馈到下一次热迹比较。用有理计算及独立的熵函数极值检查覆盖所有时间和四类几何。直绕行线的 Gram 特征值按是否达到 4 分情形，证明九条线在指数参数 $`13/4`$ 起就给出完整的迹下界。此前向量逐行保留，新增七阶 `rate9` 与 `free` 的证书。

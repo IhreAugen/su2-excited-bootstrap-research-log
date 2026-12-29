@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 49035,
-      "sha256": "fcb6a13c3be4df62682ba70f969e16bc5551482ff1b92e04142b636d61e7da58"
+      "bytes": 49508,
+      "sha256": "b8648d3aacf60d4502783a8a0072c87c1cebbb80426aac252170601563988ae0"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 9533,
-      "sha256": "606f4610e0680586643c4c1951793bc75fe6ebbb0c5f8068adc84d0a7f375bba"
+      "bytes": 9692,
+      "sha256": "de32f0d617203f1fcf6fda25cb1fe7836d4e83623299f9192b4095ae9f586dc2"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 34306,
-      "sha256": "bc51ea46d137c0fb6083e1acf407ac84510c0a9767c78ab92d16f290c9337d61"
+      "bytes": 34393,
+      "sha256": "5ea0754de1343a0a9b9c5995106c0ee6d0a65db274d531cc14d3799870f3e62f"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 36210,
-      "sha256": "8ac587d0d8e0f2670663deeb203f83282eb3ef2e78239434a2751d1990c7ef1f"
+      "bytes": 36423,
+      "sha256": "7b0ff54bc98b81983f95b390cb2bb76f4d8a418e84a1691042be510941f1b282"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 55436,
-      "sha256": "178a0a6267cb078c1b15b78f542a6548ff990d9e2df84a69a21fdd56a5b855f9"
+      "bytes": 55826,
+      "sha256": "8a0fce4805a06d9b54d99a11434d3104e5bc53c609aded2acdd2312e3b6011f9"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 45227,
-      "sha256": "810bee02b6d55a201207b6b34b068c8996cb6f0ac2a3f7a44e3039b1e9b81fcb"
+      "bytes": 45427,
+      "sha256": "dbe89d10398cad3dc198e65bdc33fd5d8a9910dbc4e4d748b0baf7b41c699a30"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 23612,
-      "sha256": "f1c885736e6b6cd53e1c70b41927f1435f2b2b1576d96fcd0cc3b70c61658299"
+      "bytes": 23878,
+      "sha256": "0faeb1816d7a1d7bc84b1935ca61e7b66f216ce15674d3cbc34573452949af14"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -12075,48 +12075,73 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/README.md",
-      "bytes": 8485,
-      "sha256": "58cdeca83ac2de1767ae0f6095a6ae76106133ebff646483f52037034f61cf9c"
+      "bytes": 8800,
+      "sha256": "06bdbdd82c059db6be2c0cd8e90f371dfca48fda4a8b4113b293a7cdc70d8372"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/barrier.py",
-      "bytes": 4467,
-      "sha256": "ad2d70d03fb865e2401bb8d8ddce64f75e3c5ada65beda1b49c0f2d2ddb84b99"
+      "bytes": 4485,
+      "sha256": "75b6cd92fe84a92715e44a63b8da414919b3f5382a4361e4415b9997e9905ee8"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/barrier7.txt",
-      "bytes": 528,
-      "sha256": "fff33e1f1a4779b4d2b9a3659097289303714b05770602c493204bd0d728f836"
+      "bytes": 606,
+      "sha256": "6f3f23ffa134377d11759a923e41cf42a15c63fd5e8e411425b538b97fd0062d"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/costs.py",
-      "bytes": 2504,
-      "sha256": "1289a51f9f738bb5c3c08d965fd7b9d38a3c90824caf0a708a5f94702d355928"
+      "bytes": 2904,
+      "sha256": "05cff8eda32dc3b0ec13982450624cb948220adf21f473b04be14c4895867783"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/replay.py",
-      "bytes": 1301,
-      "sha256": "1cee7f55932c97a93b3f599839770e090e4398c58e102782a943bfc57a9179e3"
+      "bytes": 1541,
+      "sha256": "2cd95bed332d4dcd58d23e85d5af42156016724ed0d11b9d3bcf0ab11738a698"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/reverse.py",
-      "bytes": 3823,
-      "sha256": "ab036441158e5e703389f65dd6c20015bf9cee9b4a4867645c238ae3de11bd88"
+      "bytes": 4252,
+      "sha256": "3a8ce7c56c127616276f4b32c425d14f67ba5e1432806ffe8bdbec90a965ac3d"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/reverse7.txt",
-      "bytes": 300,
-      "sha256": "597a52a952557ee6320decdb74133f26ff7b241b7c22cda661559619752edb5a"
+      "bytes": 372,
+      "sha256": "da718ca3dde2a12f97e0485be1ae74563a960167938aff86d5c66f3274603f28"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/vectors7.csv",
-      "bytes": 3992,
-      "sha256": "994d29a2ff3a670f91aab6a3e34b997d9535f72ee47a5bc802d3922b35fa06a5"
+      "bytes": 5889,
+      "sha256": "7c05d86c5da3a9e6e5a2ca3f41fed956c140b45283e1a40c6be5d5f283a99987"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/seamcost/verification.txt",
-      "bytes": 1712,
-      "sha256": "8925450eec398f3b1c2e44a320babea025eebe51527a6c6d343c259d46b0cfa6"
+      "bytes": 3070,
+      "sha256": "98775763bf447af95f60269c3afa0a544b3cb36a871ee747e7b40e433e5d65d4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/BUDGET.md",
+      "bytes": 13251,
+      "sha256": "9893530fa3c3c5305f2f812cb84beb5724b3da1cbf73acb0c0bf25204276fcfe"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/entropy.py",
+      "bytes": 5061,
+      "sha256": "6d9846987328fc20a25aa36b66439702bfa91afb1c91f2848570fad3c78bfc94"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/entropy.txt",
+      "bytes": 1293,
+      "sha256": "c870e04d2f8d2b68bdf739ecf2a1afd9ce9878cca6b5c1bd7bfeb559e5949429"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/rates.py",
+      "bytes": 5775,
+      "sha256": "fda0e78c0e9e6d6ac1d7a30d5c8ee8f1b461483ad3fce4e0bd92c3bf6ce099e7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/rates.txt",
+      "bytes": 843,
+      "sha256": "eb3347b43b02aae774a46e6da336227b6a252f39d05e7a06c49f67b653a7a6a0"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
