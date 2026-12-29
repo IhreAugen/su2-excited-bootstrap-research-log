@@ -1,0 +1,3 @@
+early corner margins x1e12 -1211230578 -431065174 7258737
+rejected ordinary half ('secant', 1)
+rejected uncoupled magnetic ('secant', 1)

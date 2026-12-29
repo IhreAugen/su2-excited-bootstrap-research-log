@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 46487,
-      "sha256": "9724f9883fd1270eabe3ac91c82433db9e803e5d3836eab0027079e9bfab85a5"
+      "bytes": 46986,
+      "sha256": "cb42d9115bd3418c58564df384d7b62f97936a9e6089f5ed7b09129d8a00280c"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 9047,
-      "sha256": "fceb529d8d525daecaea5d1cd658ee53e9ff7f674a283e65b0c829a1d19dd464"
+      "bytes": 9201,
+      "sha256": "2882cab04d1c5a6a7f36205f62debf4b7c160afe1508061636b8cf68ef020f0f"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 33193,
-      "sha256": "9c907dc455cdf8249221e1059837c9a4edfefe2f66c6e796a21490cec90c13b2"
+      "bytes": 33438,
+      "sha256": "abc0cb3cba4c3e1954f72952330433061206dd4c9c5a6a6106586a97446ff84e"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 35333,
-      "sha256": "732ca836458a905db42c932a2fe942466c6298f9c4b615fe0116f61a06789cd6"
+      "bytes": 35598,
+      "sha256": "03907cce2669cf60aa574de5f002025de7f44a80fdb7da5a3dfd0d008709d0b4"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 52746,
-      "sha256": "cc0646b0936b21bfa406112d3c06a32ef47d3118a0a86c50610a35027669ce3b"
+      "bytes": 53410,
+      "sha256": "7763325a5673cbb1f8818de8300b76d64d499c9552e451fbf39ee16d6eccd1c4"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 42518,
-      "sha256": "9fac83611e6a901dc7eac9224febb87915007c064d886c716fb749433819f890"
+      "bytes": 43203,
+      "sha256": "db62fd7507fa9a3b4b01d4514e1db315f43838a275ff82027a83594a79a3b0dd"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 22222,
-      "sha256": "f50b73554b39f2ca21ec334509999961978e3d1bc59f155c3971046f186476eb"
+      "bytes": 22461,
+      "sha256": "7f394e1ec2394ec1646ecd8607dd83bf49dfe0cd24e3ddef8d3eabf2b0cb256f"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -11542,8 +11542,123 @@
       "path": "research/free-exploration/2026-12-28-periodic/twist/verification.txt",
       "bytes": 2809,
       "sha256": "332e8d10481da61200f093b9cbe25ba6729307e348122ad688f106c5d3478081"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/710.gz",
+      "bytes": 782095,
+      "sha256": "49cf2b263df7e5e64358a995ce717a61d99219e899c1cfbef9114ea3fca026b7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/710.json",
+      "bytes": 662,
+      "sha256": "6092b708ea521dca632f1cbf81c1e2d058774c34b8256d8f4ae1af4bf4216089"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/CAPS.md",
+      "bytes": 7641,
+      "sha256": "1622731bff1b224ea93620c4ca73c0c98485ae874f71f1caa121d5abeb89b4b3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/JOINT.md",
+      "bytes": 7128,
+      "sha256": "c60c9f32852a5d2556b95645d24da8af7e77f314010a1fb2222771552d00cef7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/README.md",
+      "bytes": 5539,
+      "sha256": "e23d1df509b6a7e46568064057f750ae636faf82c96a2391f701725e389d5fa7"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/alternate.py",
+      "bytes": 8135,
+      "sha256": "ec003189834d82bdf793c072b3ffbb9ead88f5262d6528632fb506b638b76066"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/alternate710.txt",
+      "bytes": 142,
+      "sha256": "c7291abe1676ae9ee7d04efddb96c77d0cd7c22a2d8f7020a3217681e4b990a2"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/caps.py",
+      "bytes": 5507,
+      "sha256": "543da173c5416efe43d12b7693f868fd0e45965064910d5c8e2912b637b86921"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/caps710.txt",
+      "bytes": 734,
+      "sha256": "73ec1bf6a1193746ec5855534dfa17f4d1ee86efc139c0e298e830435d1fa862"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/controls.py",
+      "bytes": 1720,
+      "sha256": "bfc75870baca875f601e0b7ca28affadf4d2c6d91d865a3be3c06507bd41f6ef"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/controls710.txt",
+      "bytes": 137,
+      "sha256": "aee30d4f5f3a7ddad8135ee4f80e63ded603b42d998914163498582fb968bf48"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/forms_check.py",
+      "bytes": 4248,
+      "sha256": "df8b1eba550c2254bf04fe8bee3fc8d6d2811bcff2b4f7025c7c4d0e16a0877c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/join.py",
+      "bytes": 1017,
+      "sha256": "a9c6a92938e59f76aab8ce9ac17a0d18f9c8cc8fe7b6624f7d8428ce4b55dd6d"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/join710.txt",
+      "bytes": 572,
+      "sha256": "74d4bdacfbc1165cb541871467adeab6ce1834f531b7c287141096a9d7ee0a96"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/original.py",
+      "bytes": 3413,
+      "sha256": "a9678c4aa4ab2c26a5c6392f49fefd5f894738f03bcc7bdd30c51edf504b619e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/original710.txt",
+      "bytes": 585,
+      "sha256": "31168ba3558f107ca4c3d7e9a13ccb106f62b6d6c44d293b675d4c9b49476aee"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/parity_heat.py",
+      "bytes": 4184,
+      "sha256": "a77eec532053da9cb1ddb0be9fbd1dcce34ad7c531de3a37edd15c5f125b3852"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/path710.json",
+      "bytes": 18576,
+      "sha256": "0157e8bff061596fb22ae21b753342962866d07107d17745b71d5140d0534225"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/propose.py",
+      "bytes": 2699,
+      "sha256": "636042bb2b04dc69153b139c9cc00edeb6941c617677ce46a012844a3a385d76"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/replay.py",
+      "bytes": 3093,
+      "sha256": "f6c2ae2486c6f26386ce0d24991dddb00ee67b2603a867dcdb90460fe5d6b8c9"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/route.py",
+      "bytes": 3190,
+      "sha256": "71ea113aa197fbcb2ae5b7ceee6d5c5e03b11ad6eda9b1956c8c8245f02b9625"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/trials710.json",
+      "bytes": 583,
+      "sha256": "999dd02827e7caab53575275784e7a431cbc7297459538a43da3423df1a4e6dd"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/balance/verification.txt",
+      "bytes": 3657,
+      "sha256": "c23bd08d693db581713568cbb9dd76d7d6a8a3ae7b5e2b628850ee39d04d566e"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
-  "updated_date": "2026-12-28"
+  "updated_date": "2026-12-29"
 }

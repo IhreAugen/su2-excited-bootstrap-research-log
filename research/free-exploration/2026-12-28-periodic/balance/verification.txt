@@ -1,0 +1,62 @@
+2026-12-29 UTC. Fixed-spacing SU(2). Reproduction on macOS arm64,
+Python 3.13.8. Single-thread BLAS and OpenMP. Other cores were processing a
+separate archive. All times are for the stated commands only.
+
+python3 -BO replay.py --design --raw
+PASS caps join controls
+PASS independent census and exact elimination by energy
+orbits 22303 1180981 physical labels 5276200 dimension 9254587
+bonds 1883638 local cases 174 highest weights 42 charge-free census 1741932
+PASS original graph, regenerated integer weights, regenerated path
+NumPy 2.4.6 and SciPy 1.17.1 used for proposals only. Rebuilt with C++17.
+839.51 real, 822.71 user, 5.50 sys. Peak resident set 711262208 bytes.
+The final version adds an explicit m<1 guard to the rational path and
+renames a local variable. The next command reran the resulting verifier.
+
+uv run --isolated --no-project --offline --with python-flint==0.9.0 python3 -BO replay.py --alternate
+PASS caps
+PASS join
+PASS controls
+PASS alternate
+PASS matched heat, margins and gap
+61.07 real, 60.02 user, 0.61 sys. Peak resident set 314490880 bytes.
+The independent procedure uses 512-bit Arb enclosures. It rebuilds the
+matrices from the original integrals and checks the polynomial tests by
+subintervals, then checks normalized products for each of the 3003 periods
+before doubling. Geometry, Haar inputs, trial parameters and route are
+shared. All five printed thermal numbers agree at scale 10^12.
+The prior certificates have a separate --upstream switch and their own
+verification records in the neighboring directories.
+
+During cleanup a variable for the occupied-link count q//3 shadowed the
+multiplicity in the alternate routine. The byte comparison failed and
+rejected that version. Its full/positive thermal numbers were 1518535925
+and 679723425 instead of 3578303109 and 2739490609 at scale 10^12.
+Separated the names and added a check across the two output files.
+The frozen coefficients, primary calculation and expected outputs were
+unchanged. The successful replay quoted above uses the corrected routine.
+
+Candidate design, failures, and controls
+- In an early floating pilot, a two-step arc was divided by the one-step
+  scale instead of its square. This was detected from misplaced support
+  levels. Discarded that pilot, restored the two-step scale and compared
+  to previously checked graph bounds. No float proposal enters a verifier
+  without integer row tests.
+- A beta=0.065 support proposal did not produce an admissible certificate.
+  This does not exclude other proposals. The frozen choice is 0.059.
+- At T=10.98, u=10.70 and s=0.0152 the provisional 0.71 test with the
+  left endpoint 0.7072 had early margin -29546881 at scale 10^12.
+  The certified row uses the larger interval [0.707,0.71] with new times
+  and independently certified pressure bounds.
+- The first spatial prototype treated the two magnetic-odd group totals
+  as single entries without dividing by the extra multiplicity. It failed
+  the first time secant. Both final programs check mass conservation on
+  the polygon, using per-coordinate weights with multiplicities 1,2,2,4.
+- A prototype module named heat collided with recouple/heat during a
+  combined interactive import. The local module is called parity_heat.
+- At the frozen parameters the early test fails without charge information
+  and with just the first nine negative-flux indices removed. At scale
+  10^12 the margins are -1211230578, -431065174, and 7258737 with the
+  full low interval. The ordinary shear and the separate magnetic and
+  shear constraints both fail the first time secant on this route.
+  These comparisons test the specified sufficient conditions only.

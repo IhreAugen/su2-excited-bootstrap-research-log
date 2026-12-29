@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-29　[联合时间与磁接缝](../research/free-exploration/2026-12-28-periodic/balance/README.md)
+
+已证 $`0\le r\le0.71`$ 时全部 $`L\ge3`$ 的物理谱隙及周期真空的物理 GNS 谱隙至少为 $`33/10984`$。[分通量压缩](../research/free-exploration/2026-12-28-periodic/balance/CAPS.md)按 $`4h`$ 奇偶选择高区起点。两个带平移的迹来自[同一个未扭转长盒](../research/free-exploration/2026-12-28-periodic/balance/JOINT.md)，给出两个偏差绝对值之和的界。第一次伸长使用这个界，后续三轴用原半移。七阶波函数和十五阶压力足以封闭证明。十六阶计算独立进行。
+
 ## 2026-12-28　[三种接缝与第一次伸长](../research/free-exploration/2026-12-28-periodic/twist/README.md)
 
 [短盒](../research/free-exploration/2026-12-28-periodic/twist/SIGNED.md)逐词核对绕行数。25534 词中有 11 词混合不同绕行类。正电通量热迹从压缩余维减少九项。[最大分组](../research/free-exploration/2026-12-28-periodic/twist/EARLY.md)控制初始周期热迹。[四类重数](../research/free-exploration/2026-12-28-periodic/twist/FIRST.md)只在横截面为 $`3\times3`$ 的第一步使用。两种程序核对十组时间比较和十一条路径，最宽区间到 0.7072。没有使用十六阶断点或十七阶数据。$`r=1`$ 的体积一致结论仍待证明。

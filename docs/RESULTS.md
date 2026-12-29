@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[联合接缝与电能奇偶](../research/free-exploration/2026-12-28-periodic/balance/README.md)
+
+$`0\le r\le0.71`$，$`L\ge3`$ 以及周期极限物理 GNS 下界为 $`33/10984`$。取 $`T=10.984`$，$`u=10.74`$，[三个时间余量](../research/free-exploration/2026-12-28-periodic/balance/join710.txt)乘 $`10^{12}`$ 向下取整分别为 $`7258737,7239098,189003898`$。[独立复核](../research/free-exploration/2026-12-28-periodic/balance/alternate710.txt)检查 3003 个边长，随后无限加倍。[对照](../research/free-exploration/2026-12-28-periodic/balance/controls710.txt)说明仅扣九项或沿用旧接缝信息均无法通过同一组参数。
+
 ## 2026-12-28　[磁扭转和电通量分组](../research/free-exploration/2026-12-28-periodic/twist/README.md)
 
 对所有 $`L\ge3`$ 及周期真空的物理 GNS 表示，$`0\le r\le0.7072`$ 时的谱隙至少为 $`15/11192`$。到 0.707 有 $`21/5591`$，到 0.7055 有 $`140/11099`$。七组通过，另三组在晚时刻周期比较失败。辅助盒用双扭转来限制第一次伸长，最后对原周期模型保留全部物理通量。

@@ -371,3 +371,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-28　[扭转探针的体积一致谱隙](research/free-exploration/2026-12-28-periodic/twist/README.md)
 
 将耦合上端从 0.7055 推至 0.7072，给出 $`m_L\ge15/11192`$ 以及周期真空物理 GNS 下界。保留未通过的三组参数、去掉分组的对照与混合绕行反例。十六阶独立计算按已完成批次封存。
+
+### 2026-12-29　[同时测量磁偶和磁奇的时间偏差](research/free-exploration/2026-12-28-periodic/balance/README.md)
+
+保留原十六阶断点，从单独副本恢复。七阶资料结合分通量压缩及两个带半时移的观测，得到 $`0\le r\le0.71`$ 时的体积一致物理谱隙 $`33/10984`$。记录错误归一化、首条割线失败、重数守恒检验及[重跑入口](research/free-exploration/2026-12-28-periodic/balance/replay.py)。论文分支沿用此前版本。
