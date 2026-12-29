@@ -31,7 +31,7 @@ def power_signs(meta, trials, small, big, index):
     bound = Q(trials["delta_1e9"][index], 10**9)
     b = P(p) + offset
     mix = exact(meta.get("mix", "1"))
-    verify(Q(707, 1000) <= a < R <= Q(4, 5) and a >= Q(7, 10), "interval")
+    verify(Q(1411, 2000) <= a < R <= Q(4, 5) and a >= Q(7, 10), "interval")
     verify(1 - R / lam <= mix <= 1, "neutral slope")
 
     def column(c, i, d, base):
@@ -233,6 +233,14 @@ def run(path):
     ]
     verify(min(margin) > 0, "heat inputs")
     n = traverse(row, refine=refine, first=partial(mixed, gamma=gamma))
+    a = exact(meta["left"])
+    prior = {
+        Q(707, 1000): Q(21, 5591),
+        Q(1411, 2000): Q(140, 11099),
+        Q(77, 100): Q(1, 80),
+        Q(387, 500): Q(1, 150),
+    }
+    verify(a in prior and 0 < g / T <= prior[a], "overlap with the preceding interval")
     print("R signs_cells periods heatfull plus early late double (floor x1e12) gap")
     print(
         meta["R"],

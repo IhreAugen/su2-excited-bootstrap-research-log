@@ -2,6 +2,8 @@
 
 [模型与分层热迹](README.md) · [末列引理](COLUMN.md) · [两盒积分](../eighth/SIXTEEN.md) · [参数](774.json) · [向量](trials774.json) · [算子检验](caps774.txt) · [原图核验](raw774.txt) · [空间路径](path774.json) · [有理检验](proof774.txt) · [交叉检验](cross774.txt) · [运行记录](verification774.txt)
 
+[后续分段证书](WINDOW.md)给出三个下界。$`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$，$`0\le r\le0.775`$ 时为 $`1/875`$。本页保留一次接到 $`0.774`$ 的原证书。
+
 [立方盒试探的限制](../seamcost/EIGHT.md)在 $`r=1`$ 检查同一九列空间内的全部线性组合。
 
 **定理。** 取固定格距、连续时间、三维周期立方格上的均匀 SU(2) Hamiltonian

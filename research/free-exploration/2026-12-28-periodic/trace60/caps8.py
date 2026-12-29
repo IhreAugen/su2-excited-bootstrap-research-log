@@ -48,7 +48,7 @@ def spec(path):
         "constants",
     )
     need(
-        Q(".707") <= left < R <= Q(".8")
+        Q(".7055") <= left < R <= Q(".8")
         and R >= Q(".71")
         and beta > 0
         and lift >= 0

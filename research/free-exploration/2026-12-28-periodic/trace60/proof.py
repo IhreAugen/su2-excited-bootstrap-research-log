@@ -41,8 +41,15 @@ def prove(path):
     )
     need(min(a) > 0, "thermal conditions")
     check_route(route_file(path))
-    need(left == Q(".707") and g > 0, "start from .707")
-    print("local gap", g / T, "range", 0, R, "gap", min(g / T, Q(21, 5591)))
+    # Inputs below the tested interval. The last two use the preceding case.
+    prior = {
+        Q(".707"): Q(21, 5591),
+        Q(".7055"): Q(140, 11099),
+        Q(".77"): Q(1, 80),
+        Q(".774"): Q(1, 150),
+    }
+    need(left in prior and g > 0, "start")
+    print("local gap", g / T, "range", 0, R, "gap", min(g / T, prior[left]))
 
 
 if __name__ == "__main__":

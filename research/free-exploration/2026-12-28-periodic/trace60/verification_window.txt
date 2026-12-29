@@ -1,0 +1,179 @@
+Segmented bounds, fixed lattice spacing and continuous time. UTC.
+Trial degree 8. Coefficients, pressure, heat, positivity, spatial checks
+are all for G=H/kappa. Total box pressure, not pressure per plaquette.
+Python 3.13.8 on macOS arm64, one worker. NumPy 2.4.6, SciPy 1.17.1
+for proposals, python-flint 0.9.0 for the alternate verification.
+Same signed words, overlaps, and route as inputs for both verifications.
+
+Timing columns are wall, user, sys seconds then peak RSS in bytes.
+The 770 trial proposal was first measured with the earlier left endpoint.
+The 774s interval reuses the 774 comparison and trials unchanged.
+The full comparisons use the final left endpoints in the JSON files.
+
+770
+  17 operator tests, min floors x1e12, condensed 397932633, original 397932630
+  caps8 --design        42.16 41.26 0.50   530563072
+  raw8                  30.47 29.84 0.36   407896064
+  proof                 35.29 34.76 0.17   72007680
+  ablate                3.55 3.46 0.05   28639232
+  cross                 15.32 14.93 0.19   47923200
+  residual              37.41 36.97 0.16   70483968
+  R T u full plus early late double (ceil x1e12 traces, floor x1e12 margins)
+  77/100 64/5 127/10 4989657599 2458447484 1328377917 469803680 3085077280
+  local gap 1/80 range 0 77/100 gap 1/80
+  cross: .77 51 3003 4989657598 2458447483 1328377917 469803680 3085077280 1/80
+  fixed-parameter comparison: controls770.txt
+  fixed-parameter comparison: residual770.txt
+
+774s
+  17 operator tests, min floors x1e12, condensed 337820877, original 337820754
+  proof                 38.11 37.69 0.18   71991296
+  ablate                3.46 3.38 0.05   28934144
+  cross                 8.10 7.88 0.12   48906240
+  residual              38.90 38.45 0.16   70615040
+  R T u full plus early late double (ceil x1e12 traces, floor x1e12 margins)
+  387/500 639/50 639/50 5681405641 2812945378 76189306 7266746 835318586
+  local gap 1/150 range 0 387/500 gap 1/150
+  cross: .774 27 3003 5681405640 2812945377 76189306 7266746 835318586 1/150
+  fixed-parameter comparison: controls774s.txt
+  fixed-parameter comparison: residual774s.txt
+
+775
+  17 operator tests, min floors x1e12, condensed 98850393, original 98850324
+  caps8 --design        40.29 39.26 0.49   523206656
+  raw8                  30.76 30.10 0.34   409878528
+  proof                 36.53 35.89 0.17   72040448
+  ablate                3.48 3.38 0.05   29065216
+  cross                 6.08 5.87 0.12   46989312
+  residual              37.72 37.30 0.16   70516736
+  R T u full plus early late double (ceil x1e12 traces, floor x1e12 margins)
+  31/40 32011/2500 32011/2500 5806407044 2883839492 5061895 718914 35964601
+  local gap 1/875 range 0 31/40 gap 1/875
+  cross: .775 21 3003 5806407043 2883839491 5061895 718914 35964601 1/875
+  fixed-parameter comparison: controls775.txt
+  fixed-parameter comparison: residual775.txt
+
+Times with one or more failed inequalities
+  T u full plus early late double (ceil x1e12 traces, floor x1e12 margins)
+  774s parameters with only T,u varied
+  64/5 127/10 6296150738 3123477303 143763532 -40136735 817661665
+  51/4 51/4 5904226128 2925466534 -82088438 78371802 861803802
+  641/50 51/4 5904226128 2925466534 270514883 -87540301 800004659
+  R=0.775, same 17 operator tests as 775, but a=0.77, shift=0.00655.
+  Same pressure trials and path budget s=0.01536, gamma=0.376 as 775.
+  The three inequalities do not all pass at these times.
+  These diagnostics are not an exclusion over all choices of time.
+  639/50 639/50 6026591714 2994956415 -155562143 59253642 57903282
+  64/5 64/5 5873562553 2917573499 -46337005 11274250 39920650
+  3201/250 3201/250 5843447274 2902346965 -24906297 1678362 36324114
+  2561/200 2561/200 5835943710 2898553205 -19569943 -720611 35424979
+  1281/100 1281/100 5798576717 2879661278 6984503 -12715478 30929302
+  641/50 641/50 5724591333 2842258968 59461599 -36705227 21937933
+  321/25 321/25 5579566970 2768955947 161930367 -84684788 3955132
+  Final 775 settings: changing T=u only. The early test fails
+  at 12.803 and the late test at 12.805.
+  12803/1000 12803/1000 5816855000 2889122332 -2361714 4077475 37223389
+  2561/200 2561/200 5801935357 2881578481 8238370 -720470 35425120
+
+Clean replay from the checked-out repository. The earlier graph supplied to --graph
+was also generated afresh in the 774 audit. This run checks
+the condensation against the stored file before comparing all raw orbits.
+The full geometry switches here concern the bounds on covering subsets
+and counts at fixed short-direction flux, not Haar contraction.
+  replay.py --case 774s --alternate --geometry
+  342.51 332.70 3.30   399835136
+  PASS covers
+  PASS flux
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS ../eighth/rebuild_wave
+  PASS cross
+  PASS matched traces (ceil vs floor), margins and gap
+  PASS overlap at 77/100
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS ../eighth/rebuild_wave
+  PASS cross
+  PASS matched traces (ceil vs floor), margins and gap
+  replay.py --case 774s --design --graph <original_graph>
+  381.47 374.79 3.68   711294976
+  PASS exact elimination by energy
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS raw8
+  PASS regenerated integer weights
+  PASS regenerated trial vectors
+  PASS regenerated route
+  PASS overlap at 77/100
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS raw8
+  PASS regenerated integer weights
+  PASS regenerated trial vectors
+  PASS regenerated route
+
+Full 775 replay including the preceding 770 and 774s intervals
+  replay.py --case 775 --alternate
+  348.53 real       343.16 user         2.41 sys
+  314621952  maximum resident set size
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS ../eighth/rebuild_wave
+  PASS cross
+  PASS matched traces (ceil vs floor), margins and gap
+  PASS overlap at 77/100
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS ../eighth/rebuild_wave
+  PASS cross
+  PASS matched traces (ceil vs floor), margins and gap
+  PASS overlap at 387/500
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS ../eighth/rebuild_wave
+  PASS cross
+  PASS matched traces (ceil vs floor), margins and gap
+  replay.py --case 775 --design --graph <original_graph>
+  560.93 real       549.04 user         5.52 sys
+  711409664  maximum resident set size
+  PASS exact elimination by energy
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS raw8
+  PASS regenerated integer weights
+  PASS regenerated trial vectors
+  PASS regenerated route
+  PASS overlap at 77/100
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS raw8
+  PASS regenerated integer weights
+  PASS regenerated trial vectors
+  PASS regenerated route
+  PASS overlap at 387/500
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS raw8
+  PASS regenerated integer weights
+  PASS regenerated trial vectors
+  PASS regenerated route

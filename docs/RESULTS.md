@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[同一组积分的分段常数](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)
+
+$`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$，$`0\le r\le0.775`$ 时为 $`1/875`$。将接点退至 $`0.7055`$ 时，高能尾的最低分母参数仍大于 13。[第一段证书](../research/free-exploration/2026-12-28-periodic/trace60/proof770.txt)和[第二段证书](../research/free-exploration/2026-12-28-periodic/trace60/proof774s.txt)给出 $`0.16/12.8=1/80`$ 和 $`0.0852/12.78=1/150`$。[第三段](../research/free-exploration/2026-12-28-periodic/trace60/proof775.txt)使用 $`T=u=12.8044`$。原 $`3/800`$ 的证书和固定参数对照都保留。
+
 ## 2026-12-29　[八阶压力误差的必要精度](../research/free-exploration/2026-12-28-periodic/seamcost/EIGHT.md)
 
 [割线下界](../research/free-exploration/2026-12-28-periodic/seamcost/eleven.txt)与[二元熵检验](../research/free-exploration/2026-12-28-periodic/seamcost/eleven_alt.txt)分别在第 11、9、8、6 步排除四类空间前缀。$`r=1`$ 时，八阶立方盒试探给出的整盒压力误差大于 $`0.0107275`$，任意虚时间下的要求小于 $`0.0105`$。[有理矩阵](../research/free-exploration/2026-12-28-periodic/seamcost/barrier8.txt)及[反序主子式](../research/free-exploration/2026-12-28-periodic/seamcost/reverse8.txt)覆盖 41 段和一个单点。

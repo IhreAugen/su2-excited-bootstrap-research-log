@@ -411,3 +411,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[十一条单轴伸长内的必要条件](research/free-exploration/2026-12-28-periodic/seamcost/EIGHT.md)
 
 利用最后翻倍的几何约束，在 $`3,4,5,6`$ 之后再验两步，得到 $`s/x\lt1/110`$。保留原七阶记录和[未能判定的尝试](research/free-exploration/2026-12-28-periodic/seamcost/verification8.txt)。八阶矩阵给出对全部立方盒系数和全部虚时间的排除区间，$`r=1`$ 的物理能隙仍开放。
+
+### 2026-12-29　[按区间重分配压力预算](research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)
+
+保留原先覆盖到 $`0.774`$ 的证明。改变重叠点、两时刻和空间路径后，$`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$，$`0\le r\le0.775`$ 时为 $`1/875`$。在新的起点 $`0.7055`$ 重算全部有限层，并验证无限尾的同一第四矩系数。记录[未通过的时间选择和固定参数对照](research/free-exploration/2026-12-28-periodic/trace60/verification_window.txt)。

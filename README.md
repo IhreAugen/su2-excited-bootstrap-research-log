@@ -8,10 +8,10 @@
 
 这里研究固定格距、连续时间的三维周期立方格。每条边保留完整 SU(2) 电表示，顶点满足无外荷 Gauss 约束。取 $`G_L=H_L/\kappa=\sum_e C_e-r\sum_p \tfrac12\operatorname{Tr}U_p`$，用 $`m_L`$ 表示 $`G_L`$ 的第一物理激发能与真空能之差。目标是让下界在 $`L\to\infty`$ 时仍严格为正。
 
-**当前结论**　[八阶试探与联合接缝给出的体积一致正隙](research/free-exploration/2026-12-28-periodic/trace60/EIGHTH.md)，其中最宽区间是
+**当前结论**　[分段使用八阶证书](research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)得到体积一致正隙。$`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$。最宽区间满足
 ```math
-0\le r\le 0.774,\qquad L\ge3
-\quad\Longrightarrow\quad m_L\ge3/800.
+0\le r\le 0.775,\qquad L\ge3
+\quad\Longrightarrow\quad m_L\ge 1/875.
 ```
 [周期真空的局部迹范数收敛](research/free-exploration/2026-12-28-periodic/limit/README.md)给出同一区间的无限格点纯态，物理 GNS 谱隙保留上述下界。另有[两块增长区域之间的关联界](research/free-exploration/2026-12-28-periodic/limit/CLUSTER.md)。
 

@@ -8,7 +8,11 @@
 
 ```sh
 D=research/free-exploration
-# The next two commands include the all-path rate test and its separate entropy check.
+# 更强的分段结果。775 自动复核 770 和 774s，原 774 入口仍给出 3/800。
+python3 -BOS $D/2026-12-28-periodic/trace60/replay.py --case 774s
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --case 774s --alternate
+python3 -BOS $D/2026-12-28-periodic/trace60/replay.py --case 775
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --case 775 --alternate
 # 只查新增的速率及八阶试探空间
 python3 -BOS $D/2026-12-28-periodic/seamcost/eleven.py
 python3 -BOS $D/2026-12-28-periodic/seamcost/barrier.py 8

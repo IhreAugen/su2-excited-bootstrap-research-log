@@ -135,7 +135,7 @@ def high_factor():
     slope = Q(".71") / REFERENCE
     need(
         slope / 4 >= Q(1, 6)
-        and slope * (Q(61, 4) + 54 * UPPER) - LOWER * (Q(".8") ** 2 - Q(".707") ** 2) >= 13,
+        and slope * (Q(61, 4) + 54 * UPPER) - LOWER * (Q(".8") ** 2 - Q(".7055") ** 2) >= 13,
         "high denominator",
     )
     h = 13 + x / 6
