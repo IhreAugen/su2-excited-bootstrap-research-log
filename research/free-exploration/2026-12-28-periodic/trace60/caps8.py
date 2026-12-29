@@ -86,11 +86,16 @@ def interpolation(path):
         c = "gap" if kind == "1.0" else "gt6" if (s in (0, 1, 2) and cut != 12) else "gt12"
         a = Q(".55")
         need(a <= left and lower(a, c) - b >= LOWER * (R - a) ** 2, "chord", kind)
-    # A single chord from zero on the entire neutral compression.
+    # One operator chord for the whole neutral subspace. When needed, mix
+    # the zero and .70 chords with one common weight, never layer by layer.
+    mix = Q(json.loads(path.read_bytes()).get("mix", "1"))
+    anchor = Q(".7")
+    floor = lower(anchor, "gt6") - LOWER * (R - anchor) ** 2
+    need(0 <= mix <= 1 and anchor <= left and mix >= 1 - R / REFERENCE, "chord slope")
     for q in list(shape) + [64]:
         h = Q(q, 4)
         sup = shape.get(q, tail(R, q))
-        need(sup <= h - LOWER * R**2 and R < REFERENCE, "neutral chord", q)
+        need(sup <= mix * (h - LOWER * R**2) + (1 - mix) * floor, "neutral chord", q)
         need(
             0 < sup + lift and (1 + beta) * (sup + lift) > beta * (h + cap * R**2 + magnetic(R, q)),
             "inverse",

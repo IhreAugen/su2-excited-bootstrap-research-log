@@ -403,3 +403,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[十六阶电能分布与八阶矩阵](research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 从主组 177/512 个热积分分片续算至全部 512 片，另核对立方盒补充组的 48 片。保留按流、模 16 余数、权重及电能求和的分块证书，带号词逐一给出导数值。重建四组试探矩阵。另行启动的直接压力不计入这次核验。
+
+### 2026-12-29　[八阶试探的正隙区间](research/free-exploration/2026-12-28-periodic/trace60/EIGHTH.md)
+
+从 $`r=0`$ 和 $`0.7`$ 的算子弦作同一权重组合。用第八列控制跨边界压力差，把双缝预算占比降至 $`0.45`$。结合 63 次伸长和四向加倍，对全体周期和周期极限得到 $`0\le r\le0.774`$ 的 $`3/800`$ 下界。保留[原图](research/free-exploration/2026-12-28-periodic/trace60/raw774.txt)、[分层平方对照](research/free-exploration/2026-12-28-periodic/trace60/residual774.txt)与[热迹对照](research/free-exploration/2026-12-28-periodic/trace60/controls774.txt)。

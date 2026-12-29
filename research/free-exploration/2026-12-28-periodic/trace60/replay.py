@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 # (degree of trials, rounding safety increment for the vector proposal)
-CASES = {"715": (7, 950), "716": (7, 175)}
+CASES = {"715": (7, 950), "716": (7, 175), "774": (8, 175)}
 
 
 def run(name, *args):
@@ -80,8 +80,24 @@ def replay(opts):
                 print("Trial proposal changed. The proof above used the archived rational vector.")
             else:
                 print("PASS regenerated trial vectors", flush=True)
+            if degree == 8:
+                sys.path.insert(0, str(ROOT.parent / "balance"))
+                from propose import make
+
+                booked = json.loads(spec.read_bytes())["route"]
+                route = json.loads((ROOT / booked).read_bytes())
+                found = make(*(float(route[key]) for key in ("budget", "ratio", "gap")))
+                if found == route:
+                    print("PASS regenerated route", flush=True)
+                else:
+                    print("New floating route differs. The proof used the archived route.")
     if opts.upstream:
-        if name != "715":
+        if degree == 8:
+            subprocess.run(
+                [sys.executable, "-BO", ROOT.parent / "eighth/replay16.py", "--upstream"],
+                check=True,
+            )
+        elif name != "715":
             subprocess.run(
                 [
                     sys.executable,

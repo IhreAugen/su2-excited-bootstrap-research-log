@@ -1,0 +1,62 @@
+2026-12-29 UTC. Uniform three-dimensional lattice, all physical center fluxes.
+R=387/500. Fixed spacing and continuous time. Energy in units of kappa.
+
+Inputs
+  Degree 8 trials. All four wave matrices checked in ../eighth/wave8.txt.
+  Pressure through total degree 17, overlap (8,8) from the heat stream.
+  caps8.py rechecks the mixed neutral chord at all possible finite layers
+  and verifies the tail by its slope. A pure chord from zero would fail
+  already at q=12. Positive rational pivots are checked without tolerances.
+  Design choices used the reals. All signs use the frozen integers.
+
+Python 3.13.8, macOS arm64, single-thread workers. NumPy 2.4.6, SciPy
+1.17.1 for proposals. python-flint 0.9.0 for the second calculation.
+                                            Wall    user    sys seconds
+  vectors.py 774.json 8 175                   7.95   7.59   0.19
+  forms8.py 774.json                         31.06  30.71   0.13
+  caps8.py 774.json --design 774.gz          41.20  40.49   0.46
+  raw8.py <original_graph> 774.json          30.88  30.35   0.34
+  proof.py 774.json                          38.99  38.57   0.17
+  ablate.py 774.json                          3.57   3.50   0.05
+  cross.py 774.json                          16.15  15.79   0.13
+  residual.py 774.json                       39.19  38.79   0.15
+
+The first two calls fixed the vectors and proved the pressure inequalities
+before selection of T,u and the transport path. proof.py repeated the
+pressure checks after freezing all parameters. 17/17 operator comparisons
+passed on the compact and original graphs, with respective minimum floors
+337820877 and 337820754 at scale 10^12. The two calculations of the three
+thermal margins agreed at the displayed precision, and g/T=3/800. Cross
+checked 3003 individual periods and used the doubling test for the tail.
+
+Negative controls
+  With the same pressure vectors the uncorrected residual at R is negative
+  for every seam choice. All five single changes in controls774.txt failed
+  at the early time. With s=0.01525 and gamma=0.45 the earlier time choice
+  T=u=12.80 gave floor(10^12 margin)=-95538159. T=12.84 and u=12.80 pass.
+  These failures concern the stated parameters.
+
+Clean replays from the repository
+  replay.py --case 774 --alternate
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS ../eighth/rebuild_wave
+  PASS cross
+  PASS matched traces (ceil vs floor), margins and gap
+      124.59 real       122.89 user         0.84 sys
+           314572800  maximum resident set size
+  replay.py --case 774 --raw --design
+  PASS caps8
+  PASS proof
+  PASS ablate
+  PASS residual
+  PASS independent census
+  PASS exact elimination by energy
+  PASS raw8
+  PASS regenerated integer weights
+  PASS regenerated trial vectors
+  PASS regenerated route
+      915.43 real       901.76 user         5.14 sys
+           711557120  maximum resident set size

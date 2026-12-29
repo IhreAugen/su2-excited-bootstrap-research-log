@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[八阶压力与完整热迹](../research/free-exploration/2026-12-28-periodic/trace60/EIGHTH.md)
+
+$`R=387/500,\ T=321/25,\ u=64/5`$，整盒压力差上界 $`10^{-9}(1185158,812322,441494)`$。[有理计算](../research/free-exploration/2026-12-28-periodic/trace60/proof774.txt)和[独立程序](../research/free-exploration/2026-12-28-periodic/trace60/cross774.txt)给出相同的早、晚、双缝余量，乘 $`10^{12}`$ 向下取整为 $`105658595,65056045,2387347565`$。[17 组原图核验](../research/free-exploration/2026-12-28-periodic/trace60/raw774.txt)均通过。[固定参数对照](../research/free-exploration/2026-12-28-periodic/trace60/controls774.txt)另列。
+
 ## 2026-12-29　[十六阶分层求和](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 主组 10055630 个非零项，补充组 384561 个。全部[十六阶系数](../research/free-exploration/2026-12-28-periodic/eighth/check16.txt)按整盒计。$`A`$ 在三种磁接缝下各有 127 个非零 Gram 层，$`B`$ 有 114 个。[两种重建](../research/free-exploration/2026-12-28-periodic/eighth/wave8.txt)的压力、内积、电能和磁能矩阵一致。
