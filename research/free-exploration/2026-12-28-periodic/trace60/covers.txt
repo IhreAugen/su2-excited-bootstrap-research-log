@@ -1,0 +1,4 @@
+subsets (0, 1) (1, 54) (2, 1431) (3, 24804) (4, 316251) (5, 428904) (6, 58782) (7, 2808) (8, 441) (9, 90) (10, 9)
+maximum squares 0 0 0 0 1 1 2 2 2 3 4 4 6 6 7 8 10
+anchored supports 176805
+PASS maximum by union size

@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[热迹的通量计数和无限尾](../research/free-exploration/2026-12-28-periodic/trace60/README.md)
+
+$`0\le r\le0.715`$，全部周期和物理 GNS 隙至少 $`2/625`$。取 $`T=165/16`$，$`u=101/10`$。[三项余量](../research/free-exploration/2026-12-28-periodic/trace60/proof715.txt)乘 $`10^{12}`$ 下取整为 $`382287762,269254547,239933922`$。[第二次计算](../research/free-exploration/2026-12-28-periodic/trace60/cross715.txt)得到相同余量。[固定参数对照](../research/free-exploration/2026-12-28-periodic/trace60/controls715.txt)分离通量、切线、第四矩和真空移位的贡献。
+
 ## 2026-12-29　[第八列与绕行分类](../research/free-exploration/2026-12-28-periodic/eighth/PREFIX.md)
 
 总次数至 15 的 A、B 分别合并出 675、587 个非零分层项。B 的 460 个新增词在 929 个左右次数组合上通过能量导数检验。十六阶两盒需要 214232 个不同积分，短盒有 114 个词含多于一种绕行类别。按几何副本计入符号。

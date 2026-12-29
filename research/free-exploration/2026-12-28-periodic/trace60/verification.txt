@@ -1,0 +1,65 @@
+2026-12-29 UTC. Uniform SU(2) lattice Hamiltonian at fixed spacing.
+macOS arm64. Python 3.13.8, serial BLAS and OpenMP. The proposal stage
+used NumPy 2.4.6 and SciPy 1.17.1. Timings are wall seconds with the
+separate, ongoing degree-16 jobs sharing the machine.
+
+Data collected in the design stage
+  40.67 s caps8.py 715.json --design 715.gz
+   5.22 s vectors.py 715.json 7 950 trials715.json
+  30.90 s raw8.py <uncondensed_A_graph> 715.json
+  90.20 s flux.py --write flux60.txt
+  17.65 s covers.py
+  15.42 s proof.py 715.json
+   3.51 s ablate.py 715.json
+  28.65 s cross.py 715.json (python-flint 0.9.0, 512 bit Arb)
+The gzip file stores integer certificates. The float proposals are not
+an input to the verifier except through the frozen parameter tables.
+The 36-quarter original graph was built for the window52 calculation.
+The replay below verifies the elimination against the packaged weights
+and then checks 17 comparisons on the uncondensed graph. The --raw flag
+invokes the same C++ regeneration and channel checks as in balance.
+
+What changed during verification
+* flux.py --write emits the three counting summaries. flux.py with no
+  argument also checks the archived table, printing a fourth summary.
+  The initial transcript test failed on that extra line. The table,
+  the 34 per-energy rows and the three original summaries matched. We
+  compare the transcript of the archive check below.
+* The support check now requires a single interpolation chord for the
+  entire neutral operator. Every entry had already used the zero anchor.
+  The smallest slack is 0.072275475 at q=12.
+* An exploratory estimate did not reject a power-sum excess K>=1
+  before solving the early-time inequality via -log(K). Another exploratory script applied the positive
+  lift twice. Both were discarded before selecting the final heat data.
+  The proof verifies each inequality from its defining expression.
+* See controls715.txt. With T=10.18 and u=9.93 the first comparison
+  fails. Also see the four failures at fixed final times and the
+  successful control without the extra thermal shift. Each control uses
+  the same spatial path. These are statements about particular tests.
+* Both checks use the same trial coefficients, geometry, upstream
+  integrals and spatial itinerary. cross.py rebuilds the small matrices
+  from individual words, uses power coefficients and ball arithmetic,
+  and works in a different normalization for the transport.
+  It does not provide independent group integrals or a third graph.
+
+python3 -BO replay.py --graph <uncondensed_A_graph> --design --geometry
+PASS caps8
+PASS proof
+PASS ablate
+PASS covers
+PASS flux
+PASS exact elimination by energy
+PASS raw8
+PASS regenerated integer weights
+PASS regenerated trial vectors
+      246.32 real       235.59 user         3.08 sys
+           711573504  maximum resident set size
+
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO replay.py --alternate
+PASS caps8
+PASS proof
+PASS ablate
+PASS cross
+PASS matched traces (ceil vs floor), margins and gap
+       65.01 real        63.91 user         0.64 sys
+           314261504  maximum resident set size

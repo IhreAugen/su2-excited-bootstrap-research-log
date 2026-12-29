@@ -383,3 +383,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[第八列、共用积分和磁扭转权重](research/free-exploration/2026-12-28-periodic/eighth/PREFIX.md)
 
 用七阶逐词表加增量的方式恢复右次数至 8、总次数至 15 的积分，重算 B 新增的 460 个词，按两盒各自重数合并。逐列磁奇偶与平移接缝给出的十六、十七阶绕行记录一致。[复算记录](research/free-exploration/2026-12-28-periodic/eighth/verification_prefix.txt)区分重算的积分与由原始输出还原的部分。
+
+### 2026-12-29　[短向电通量与第四矩](research/free-exploration/2026-12-28-periodic/trace60/README.md)
+
+加入独立的双层计数、两次面乘的回返估计和依本征值选斜率的[证明](research/free-exploration/2026-12-28-periodic/trace60/MOMENT.md)。在原联合接缝路径上得到 $`0\le r\le143/200`$ 的体积一致正隙 $`2/625`$。保留[重建记录和失效对照](research/free-exploration/2026-12-28-periodic/trace60/verification.txt)。未使用十六阶数据。
