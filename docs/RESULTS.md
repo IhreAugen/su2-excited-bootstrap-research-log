@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[十六阶分层求和](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
+
+主组 10055630 个非零项，补充组 384561 个。全部[十六阶系数](../research/free-exploration/2026-12-28-periodic/eighth/check16.txt)按整盒计。$`A`$ 在三种磁接缝下各有 127 个非零 Gram 层，$`B`$ 有 114 个。[两种重建](../research/free-exploration/2026-12-28-periodic/eighth/wave8.txt)的压力、内积、电能和磁能矩阵一致。
+
 ## 2026-12-29　[七阶末列分层](../research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)
 
 $`r=179/250`$ 处撤去新平方项，三个接缝的[原余量](../research/free-exploration/2026-12-28-periodic/trace60/residual716.txt)均为负。加回后可证整个闭区间，$`T=165/16`$、$`u=252/25`$。[热迹三项余量](../research/free-exploration/2026-12-28-periodic/trace60/proof716.txt)乘 $`10^{12}`$ 向下取整为 $`49722077,28143081,30708706`$。[独立程序](../research/free-exploration/2026-12-28-periodic/trace60/cross716.txt)得到同一组值。

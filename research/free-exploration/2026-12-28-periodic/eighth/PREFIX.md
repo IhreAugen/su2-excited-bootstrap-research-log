@@ -2,6 +2,8 @@
 
 [逐词收缩](PACKED.md) · [总次数 17](SEVENTEEN.md) · [带符号几何](../twist/SIGNED.md) · [数据](sixteen/) · [复算](replay_prefix.py) · [核验记录](verification_prefix.txt)
 
+[十六阶结果](SIXTEEN.md)给出 $`C_{8,8,q}`$、逐词压力及完整的八阶试探矩阵。
+
 在 $`A=(2,3,3)`$ 和 $`B=(3,3,3)`$ 上取 $`G=h-rW`$，能量按整盒计。按[十七阶的约定](SEVENTEEN.md)，令
 ```math
 C_{i,j,q}=[x^iy^jz^q]\log\langle\psi(x),z^{4h}\psi(y)\rangle,\qquad

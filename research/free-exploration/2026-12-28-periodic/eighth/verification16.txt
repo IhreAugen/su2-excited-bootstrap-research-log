@@ -1,0 +1,50 @@
+Degree 16, 2026-12-29 UTC. Exact rational arithmetic.
+The degree is the total degree in plaquette couplings. h is measured in
+Casimir units. The spectral label of the stored overlap is q = 4 h.
+
+Restart
+  Previous sealed input: 3168 files, manifest SHA-256
+  e57073e34093a6fdd4c05a938272a031f6727d58d625702d64283861f10a2d12
+  Heat: 177/512 short shards (71154 words), 48/48 extra (8670).
+  Direct: 5/512 short shards (2010 words), 4/48 extra (724).
+  Used a separate copy, the archived binary, the checked feed and batch
+  signatures. Rebuilt the first two extra heat shards in a fresh directory.
+  Two --limit 1 calls advanced from 0000 to 0001. Both files matched.
+  Alterations of the source and the saved result were both rejected.
+
+Completion of the heat pass
+  Two batch.py workers, +167 and +168 shards after restart.
+  Wall/user/sys seconds and peak RSS in bytes (Apple arm64, time -l).
+  15343.28 15316.98 11.58 335675392
+  15324.20 15298.29 11.47 285802496
+  No estimated time for the previous workers is included.
+
+Independent reductions of the same heat stream
+  assemble8.py --skip-direct16          230.02 225.35 1.38 230064128
+  extra8.py                              18.71  17.66 0.68 187056128
+  pack16.py --mode heat --create        220.93 175.67 2.39 342900736
+  check16.py                             19.03  18.66 0.19 343670784
+  rebuild_wave.py 8                       9.92   9.67 0.14  83001344
+  PASS 205562 + 8670 words, 10055630 + 384561 fields. 80 weighted blocks.
+  FLINT re-used match.csv. The GMP reduction matched signed strings anew.
+  Python fractions verified weights, compact tables and layer derivatives.
+  Shard heat streams in shard-major order, SHA-256
+  short e9afdf19a51fd6d325be7bf7ad32d84147a570e65552e7f808150a6dd03ce50e
+  extra 8a43a0ec2a4dffd5c11f91c6f1d91f9ea6ba565941a29c3230cec1f57d157d44
+  Derived pressures in word order, uncompressed SHA-256
+  short 72d2e7cefb980aad2e3378c53ca175236839ec50344218d2f722f63096f9b567
+  extra 90080d28439f7b3f27769630f456140bf01e33849fdeb296045d06ec504a244b
+
+An independent Python fractions pass on the extra group checked all 8670
+direct pressure rows against the derivative on the raw layers. The direct
+pressure pass for the main group was still running at the heat checkpoint.
+
+From the repository (python-flint 0.9.0, Python 3.13.8)
+  replay16.py --geometry --samples --upstream
+  619.42 real 607.24 user 4.79 sys 354598912 bytes max RSS
+  PASS compact replay, independent stream join, projected multiplicities,
+  connectivity, 18 direct samples at both depths, two Haar representations,
+  six malformed inputs rejected, signs from translated cuts, the degree-15
+  data and previous wave columns, and the degree-17 compact replay.
+  Geometry here means rechecking the stored representatives and weights.
+  The expensive fresh enumeration is a separate replay_prefix.py --full run.

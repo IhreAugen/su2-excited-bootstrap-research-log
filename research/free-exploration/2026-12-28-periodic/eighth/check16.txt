@@ -1,0 +1,11 @@
+streams 205562 8670 shared 70381
+short shards 512 rows 205562 zero 0 heat terms 10055630
+extra shards 48 rows 8670 zero 0 heat terms 384561
+weight A nonzero 126 pressure floor x1e24 -4059434577033119009
+weight B nonzero 112 pressure floor x1e24 -5817938282400277818
+weight 1 nonzero 88 pressure floor x1e24 -2198592924180428493
+weight 2 nonzero 56 pressure floor x1e24 400369335804310502
+seams 0 A and (3A/2-B) floor x1e24 -4059434577033119009 -271213583149400696
+seams 1 A and (3A/2-B) floor x1e24 -2661580324461311522 1825567795708310535
+seams 2 A and (3A/2-B) floor x1e24 337751271327737976 6324565189391884782
+PASS weighted derivatives 80 blocks

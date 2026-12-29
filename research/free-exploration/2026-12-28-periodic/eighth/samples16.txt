@@ -1,0 +1,4 @@
+PASS synthetic derivative and six malformed records
+short 11 fields 888 heat9 0579f0fd92ce85f0345a80fcb9a768357d14c304cd9196055ec62106574782fe pressure 7e7e2942c2024ca44f5d34d89219e24b7b73f0e80c96f830e7aeace225116151
+extra 7 fields 591 heat9 9d134a227d8a00471a131f177a10e04fc88c14e1ad9951701893d75e6f3ca59d pressure 54b74ddc5e530ffc48f53dd4301a19bd8f529947a3ab72c3d922b0dc5416ead6
+PASS two depths, two Haar products and direct wave pressure

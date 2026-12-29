@@ -399,3 +399,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[用末列分层改进短盒压力](research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)
 
 保留第七、八列按电能的交叉内积，在原辅助向量上加入逐层修正。投影范数和磁能作用可从原始积分恢复。以七阶立方盒试探获得 $`0\le r\le179/250`$ 的体积一致下界 $`2/625`$。保留原参数、[固定向量对照](research/free-exploration/2026-12-28-periodic/trace60/residual716.txt)和[分层重建](research/free-exploration/2026-12-28-periodic/eighth/wave7.txt)。
+
+### 2026-12-29　[十六阶电能分布与八阶矩阵](research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
+
+从主组 177/512 个热积分分片续算至全部 512 片，另核对立方盒补充组的 48 片。保留按流、模 16 余数、权重及电能求和的分块证书，带号词逐一给出导数值。重建四组试探矩阵。另行启动的直接压力不计入这次核验。
