@@ -1,0 +1,4 @@
+lambda upper active high rejected_without_polar min_slack_x1e12
+53/50 9459/100000 8530 122502 4028 133070566
+levels projection before loss final (floor x1e12)
+95 2005056230768 31391695542 31177714828 213980713

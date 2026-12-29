@@ -375,3 +375,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[同时测量磁偶和磁奇的时间偏差](research/free-exploration/2026-12-28-periodic/balance/README.md)
 
 保留原十六阶断点，从单独副本恢复。七阶资料结合分通量压缩及两个带半时移的观测，得到 $`0\le r\le0.71`$ 时的体积一致物理谱隙 $`33/10984`$。记录错误归一化、首条割线失败、重数守恒检验及[重跑入口](research/free-exploration/2026-12-28-periodic/balance/replay.py)。论文分支沿用此前版本。
+
+### 2026-12-29　[提高单个短盒在单位耦合的能隙下界](research/free-exploration/2026-12-28-periodic/window52/README.md)
+
+将二周期中性图的分界由 44 移到 52，保留逐顶点角点投影并按能层配置余项。耦合 1.06 的每面压力上界为 0.09459。短盒在 $`0\le r\le1`$ 上的下界从 0.015 提高到 0.0634。计入真空移位损失后，正隙延至 1.023。[核验记录](research/free-exploration/2026-12-28-periodic/window52/verification.txt)包括独立几何、原始高能轨道、两种多项式符号检验和失败试探。体积一致端点仍为 0.71。

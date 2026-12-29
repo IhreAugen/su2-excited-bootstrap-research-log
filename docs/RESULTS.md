@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-29　[短盒的全通量下界](../research/free-exploration/2026-12-28-periodic/window52/README.md)
+
+各段从零起。$`(2,3,3)`$ 到 1 的能隙至少为 0.0634，到 1.01 为 0.035，到 1.022 至少为 0.004373309，到 1.023 至少为 0.001819756。两个算法各自重建真空能试探值。[失败对照](../research/free-exploration/2026-12-28-periodic/window52/controls.txt)保留 1.01 处的 0.037 候选，以及压力初值 0.09454 的负余量。
+
 ## 2026-12-29　[联合接缝与电能奇偶](../research/free-exploration/2026-12-28-periodic/balance/README.md)
 
 $`0\le r\le0.71`$，$`L\ge3`$ 以及周期极限物理 GNS 下界为 $`33/10984`$。取 $`T=10.984`$，$`u=10.74`$，[三个时间余量](../research/free-exploration/2026-12-28-periodic/balance/join710.txt)乘 $`10^{12}`$ 向下取整分别为 $`7258737,7239098,189003898`$。[独立复核](../research/free-exploration/2026-12-28-periodic/balance/alternate710.txt)检查 3003 个边长，随后无限加倍。[对照](../research/free-exploration/2026-12-28-periodic/balance/controls710.txt)说明仅扣九项或沿用旧接缝信息均无法通过同一组参数。

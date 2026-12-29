@@ -1,0 +1,2 @@
+C seed final_trial slack_floor_x1e12 4727/50000 -2380744288
+A R compression row sector q slack_floor_x1e12 101/100 37/1000 2 0 16 -210365075

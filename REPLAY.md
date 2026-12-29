@@ -8,6 +8,9 @@
 
 ```sh
 D=research/free-exploration
+python3 -BS $D/2026-12-28-periodic/window52/replay.py
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -B $D/2026-12-28-periodic/window52/replay.py --alternate
+python3 -BS $D/2026-12-28-periodic/window52/replay.py --full --channels
 python3 -BOS $D/2026-12-28-periodic/balance/replay.py
 python3 -BO $D/2026-12-28-periodic/balance/replay.py --raw --design
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/balance/replay.py --alternate

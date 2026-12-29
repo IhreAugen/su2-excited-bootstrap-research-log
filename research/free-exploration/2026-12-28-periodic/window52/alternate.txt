@@ -1,0 +1,2 @@
+lambda rejected_without_polar min_slack projection room price slack (floor x1e12)
+53/50 4028 133071088 2005056230768 31391695542 31177714828 213980713

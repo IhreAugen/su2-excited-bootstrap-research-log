@@ -1,0 +1,6 @@
+match graph.txt.gz 20902248
+match corners.gz 7232345
+match census.txt 690
+orbits 8532 141030 physical labels 2310321 dimension 29124538
+polar transitions 227087 corners 334761
+bonds 595424 local cases 588 highest weights 100 charge-free census 29124538

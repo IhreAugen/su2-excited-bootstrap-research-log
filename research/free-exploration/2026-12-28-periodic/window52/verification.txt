@@ -1,0 +1,61 @@
+Window 52. 2026-12-29 UTC. macOS arm64, Python 3.13.8, Apple clang 21.0.0.
+C++17, Python integers and Fraction. python-flint 0.9.0 for the alternate.
+Discovery only uses NumPy 2.4.6 and SciPy 1.17.1. BLAS limited to one thread.
+Times are wall, user, system seconds for the named run with other jobs present.
+RSS is the maximum observed by /usr/bin/time -l.
+
+C = (2,2,2). From existing cube2/graph.cpp and count.cpp at cutoff 52.
+geometry.py --only rebuild       117.01 112.51 0.77   160415744 bytes
+geometry.py --only independent   259.13 256.05 0.93   182419456 bytes
+All three streams identical after decompression. Independent multiplicities
+and highest-weight reconstructions matched on 595424 directed orbit bonds,
+227087 polar transitions, 334761 corner records. Includes the two directions
+removed in the pressure argument. 8532 low orbits and 141030 orbits in total.
+The proposal generator uses only corners whose target stays in the comparison.
+The checkers include the omitted orbit with weight zero.
+
+At lambda 53/50 the search seed b=0.09454 failed the residual test.
+Estimated zero about 0.094585853. Moved b up to 0.09459 and all tabulated
+levels by 24 times the same increment before rounding and refitting the trial.
+Rebuilt the candidate from scratch. The JSON and 8530 pairs agree exactly.
+The two checking paths share cube2/moments.txt and the graphs. One rounds
+high weights and diagonal entries adversely. The other eliminates high rows
+exactly, changes the polar rounding and local eigenvalue calculation, forms
+the exponential and subtracts the projection after squaring. The last four
+integer columns of the pressure test agree. Without polar credit 4028 low
+rows of this particular certificate would not be strictly positive.
+controls.txt uses the final rounded trial with the support and b shifted
+back. Its seed failure is distinct from optimizing a new trial there.
+
+A = (2,3,3). Reused the 36 cut and the original graph definitions.
+Four proposals plus their exact compressed tests took 47.85 46.95 0.54
+with peak 528826368 bytes. Fresh independent census, C++ graph generation,
+exact condensation/comparison and verification of the four uncondensed
+certificates took 165.35 160.25 2.01 with peak 711344128 bytes. The same
+36 graph was checked via highest weights for the previous balance release.
+Integer verification is unconditional on convergence of the floating search.
+The locator reached its iteration cap of 1600 for each final proposal.
+The discarded 0.037 candidate at R=1.01 also reached 1600 iterations and
+failed at orbit 2. Rebuilt it and preserved the failed weights in failed.gz.
+This failure does not exclude different weights or a larger physical gap.
+
+The previous vacuum coefficient 4.469 fails with this trial at 1.022 and
+1.023. Both signs at both ends and the positive margins after the stated
+loss are recorded by interval.txt and interval_alt.txt. A trial module
+initially called short.py collided with sixth/short.py. Two imports aborted
+before the interval and control checks. Renamed it box_a.py and reran.
+No change to the older modules, scheme, geometric cut or Hamiltonian.
+
+Final combined replay with --alternate and --raw (new A graph above)
+PASS rows52
+PASS box_a
+PASS interval
+PASS controls
+PASS alternate
+PASS interval_alt
+PASS independent arithmetic agrees
+PASS exact elimination by energy
+PASS raw
+PASS uncondensed A
+       97.16 real        95.06 user         1.44 sys
+           711557120  maximum resident set size
