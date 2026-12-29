@@ -11555,18 +11555,18 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/balance/CAPS.md",
-      "bytes": 7641,
-      "sha256": "1622731bff1b224ea93620c4ca73c0c98485ae874f71f1caa121d5abeb89b4b3"
+      "bytes": 7662,
+      "sha256": "f0bb12229418c91c4ae0a39afdec4e8390e196afca41f440de826761071d4b9d"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/balance/JOINT.md",
-      "bytes": 7128,
-      "sha256": "c60c9f32852a5d2556b95645d24da8af7e77f314010a1fb2222771552d00cef7"
+      "bytes": 7167,
+      "sha256": "ddd5b6f76cd453ff053c3d8919152c5a2d30fa18cdfa031dc33491381f547b3a"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/balance/README.md",
-      "bytes": 5539,
-      "sha256": "e23d1df509b6a7e46568064057f750ae636faf82c96a2391f701725e389d5fa7"
+      "bytes": 5572,
+      "sha256": "10169fb77a03c93fc0a066606c418ceb9ea56d8db642c544eca6b21a13ffc58a"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/balance/alternate.py",
