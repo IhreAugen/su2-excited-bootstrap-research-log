@@ -1,0 +1,33 @@
+2026-12-29 UTC, macOS arm64, Python 3.13.8. Single-thread CPU runs.
+The anchor exponent and budget are bounds over a continuum of paths.
+The cuts on excitation heat and on the allowed B trial space are explicit
+in README.md. These are tests of the proof inputs.
+
+python3 -BO replay.py --design
+PASS barrier 7
+PASS regenerated vectors 7
+16.99 real, 16.45 user, 0.31 sys, peak RSS 111017984 bytes.
+Proposal only: NumPy 2.4.6, SciPy 1.17.1. The verifier uses fractions.
+
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO replay.py --alternate
+PASS barrier 7
+PASS reverse 7
+34.72 real, 34.15 user, 0.34 sys, peak RSS 100499456 bytes.
+
+Two stages of the necessary-condition check:
+1. costs.py uses rational exponential enclosures, with a supporting
+   line on [8/3,4]. reverse.py uses 7200 cells in [0,4] per case,
+   rounding the two sides in opposite directions. The latter uses
+   the same analytic lower bounds on the winding contributions.
+2. barrier.py uses connected moments and fraction-free elimination.
+   reverse.py reconstructs the signed data from the lower-degree word
+   integrals, takes the two targets separately, and checks all minors
+   in reverse order. Both use the same geometry and raw integral sources.
+   The separate positive Gram test is not part of the count of 792.
+
+A search using the winding lemma only at exponent 9/2 left a weak
+early-time constraint near u=1.20. Checking the lemma's own hypothesis
+at 4 avoids that plateau. The old threshold remains valid.
+The small-time bound and the split-sign bound for the long directions
+are both needed in the written argument. The last row of barrier7.txt
+is at r=1 only. None of the exclusion ranges is claimed optimal.

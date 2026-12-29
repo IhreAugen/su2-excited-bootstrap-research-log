@@ -387,3 +387,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[短向电通量与第四矩](research/free-exploration/2026-12-28-periodic/trace60/README.md)
 
 加入独立的双层计数、两次面乘的回返估计和依本征值选斜率的[证明](research/free-exploration/2026-12-28-periodic/trace60/MOMENT.md)。在原联合接缝路径上得到 $`0\le r\le143/200`$ 的体积一致正隙 $`2/625`$。保留[重建记录和失效对照](research/free-exploration/2026-12-28-periodic/trace60/verification.txt)。未使用十六阶数据。
+
+### 2026-12-29　[绕行热迹和磁接缝比较的限制](research/free-exploration/2026-12-28-periodic/seamcost/README.md)
+
+将立方盒能量上限与早时刻热权重下限放在一起检验。单缝保留横向六线估计，延伸原来的未扭转绕行论证。比较四种输入，给出[七阶有理排除证书](research/free-exploration/2026-12-28-periodic/seamcost/vectors7.csv)及独立的行列式和区间计算。

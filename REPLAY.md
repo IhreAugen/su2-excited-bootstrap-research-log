@@ -8,6 +8,8 @@
 
 ```sh
 D=research/free-exploration
+python3 -BOS $D/2026-12-28-periodic/seamcost/replay.py
+uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/seamcost/replay.py --alternate
 python3 -BOS $D/2026-12-28-periodic/trace60/replay.py
 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --geometry --raw --design
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/trace60/replay.py --alternate

@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 48602,
-      "sha256": "d5d62408d89bee534015d50a8019cdb013ad3d326fe4bce8cc24e8f5c1d70ff8"
+      "bytes": 49035,
+      "sha256": "fcb6a13c3be4df62682ba70f969e16bc5551482ff1b92e04142b636d61e7da58"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 9367,
-      "sha256": "aeec6a2169b1c2b371402a5a77f98914ebcc72d298a3381ebdf6c788b169e13d"
+      "bytes": 9533,
+      "sha256": "606f4610e0680586643c4c1951793bc75fe6ebbb0c5f8068adc84d0a7f375bba"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 34127,
-      "sha256": "92723b4d2cf11d8989fac67f969550261a1f4b2702299fd4cf3c0f07e3320f06"
+      "bytes": 34306,
+      "sha256": "bc51ea46d137c0fb6083e1acf407ac84510c0a9767c78ab92d16f290c9337d61"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 36043,
-      "sha256": "3c999096cac07ca8c2e62f06562d79dfa016d7b577848fc2382f5859733818f3"
+      "bytes": 36210,
+      "sha256": "8ac587d0d8e0f2670663deeb203f83282eb3ef2e78239434a2751d1990c7ef1f"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 54928,
-      "sha256": "33f03806a218e5906757171be9d67cb32110ceee546166c98dd1d50c8fc09628"
+      "bytes": 55436,
+      "sha256": "178a0a6267cb078c1b15b78f542a6548ff990d9e2df84a69a21fdd56a5b855f9"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 44711,
-      "sha256": "43321a55307a1b176a793795398ee7898e0f025c8227f7a7ceaa190195cdaa93"
+      "bytes": 45227,
+      "sha256": "810bee02b6d55a201207b6b34b068c8996cb6f0ac2a3f7a44e3039b1e9b81fcb"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -7755,8 +7755,8 @@
     },
     {
       "path": "research/2026-12-28-periodic.md",
-      "bytes": 23335,
-      "sha256": "e828f570445ccdda62d680858c6f7c0fa96900e94ab66a131869bc4011b647dc"
+      "bytes": 23612,
+      "sha256": "f1c885736e6b6cd53e1c70b41927f1435f2b2b1576d96fcd0cc3b70c61658299"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/BELT.md",
@@ -12072,6 +12072,51 @@
       "path": "research/free-exploration/2026-12-28-periodic/trace60/verification.txt",
       "bytes": 3140,
       "sha256": "26a5d389a7609314affe98688e0c1a1bc679f41964576b87fdc3ae3bf39469b4"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/README.md",
+      "bytes": 8485,
+      "sha256": "58cdeca83ac2de1767ae0f6095a6ae76106133ebff646483f52037034f61cf9c"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/barrier.py",
+      "bytes": 4467,
+      "sha256": "ad2d70d03fb865e2401bb8d8ddce64f75e3c5ada65beda1b49c0f2d2ddb84b99"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/barrier7.txt",
+      "bytes": 528,
+      "sha256": "fff33e1f1a4779b4d2b9a3659097289303714b05770602c493204bd0d728f836"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/costs.py",
+      "bytes": 2504,
+      "sha256": "1289a51f9f738bb5c3c08d965fd7b9d38a3c90824caf0a708a5f94702d355928"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/replay.py",
+      "bytes": 1301,
+      "sha256": "1cee7f55932c97a93b3f599839770e090e4398c58e102782a943bfc57a9179e3"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/reverse.py",
+      "bytes": 3823,
+      "sha256": "ab036441158e5e703389f65dd6c20015bf9cee9b4a4867645c238ae3de11bd88"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/reverse7.txt",
+      "bytes": 300,
+      "sha256": "597a52a952557ee6320decdb74133f26ff7b241b7c22cda661559619752edb5a"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/vectors7.csv",
+      "bytes": 3992,
+      "sha256": "994d29a2ff3a670f91aab6a3e34b997d9535f72ee47a5bc802d3922b35fa06a5"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/seamcost/verification.txt",
+      "bytes": 1712,
+      "sha256": "8925450eec398f3b1c2e44a320babea025eebe51527a6c6d343c259d46b0cfa6"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
