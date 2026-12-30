@@ -44,7 +44,7 @@ pn\exp(-0.993u)\lt \exp(-xu/T).
 所以删去 $`\phi`$ 后的压缩恰好分裂为
 ```math
  A_j\big|_{\phi^\perp}^{\rm comp}
- =4.47\big|_{\mathbb C e}\ \oplus\
+ =4.47\big|_{\mathbb C e}\ \oplus
  A_j\big|_{\{e,\phi\}^\perp}^{\rm comp}.
 \tag{1}
 ```
