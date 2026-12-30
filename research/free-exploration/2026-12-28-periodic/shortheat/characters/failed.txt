@@ -1,0 +1,17 @@
+Development and comparisons
+
+A floating trial treated the successive subgroup caps as already
+nondecreasing. The example [0, 1.7366634289387797, 1.7630935196251336,
+1.7924476066211363, 1.7835441208851708] invalidated that assumption.
+Each earlier partial sum is now bounded also by every later cap. The
+concave hull is computed afterwards. Two implementations check the result.
+
+The first rational trial missed the diagnostic argument of demand.
+The first independent run tried reading a character of the ranks file
+instead of the split column. These exited before producing certificates.
+The Python environment needs python-flint, including the rational entry
+point via its upstream imports. A plain system Python import without it
+failed during exploration. The isolated command in CHARACTERS.md works.
+
+The anchors are choices from floating exploration. They are not certified
+optima. Full and projected at u=6 both fail the requested tolerances.

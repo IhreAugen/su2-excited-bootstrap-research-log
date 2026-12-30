@@ -468,3 +468,8 @@ PASS rational, Arb, 3 twists, full/positive grids 15853 17340
 uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO magnetic/replay.py
 PASS 11349 shapes, 2776934 embeddings, 9698 signed words, 4 classes
 PASS all three Schur tests by layers and by differentiated polynomials
+
+2026-12-31  Two spatial stretches, three centre generators per transfer
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO characters/replay.py
+PASS 512 inputs, all direct A caps, three vacuum upper endpoints
+PASS rational pooling and independent subgroup chords plus Arb dual prices

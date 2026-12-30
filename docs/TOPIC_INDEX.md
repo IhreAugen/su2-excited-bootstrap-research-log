@@ -9,6 +9,7 @@
 - [原来的虚时间判据和空间传播](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md) · [短盒问题和每轮进展](../research/2026-12-30-shortheat.md) · [短盒复算](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)
 - [两盒压力差](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md) · [辅助算符的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md) · [单一热迹估计的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)
 - [相干性](../research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md) · [高区带内界](../research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md) · [多顶点角动量](../research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md) · [激发谱分层](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)
+- [两次空间伸长的联合中心投影](../research/free-exploration/2026-12-28-periodic/shortheat/CHARACTERS.md)
 - [二周期盒八种磁扭转的真空能](../research/free-exploration/2026-12-28-periodic/shortheat/MAGNETIC.md)
 - [从二周期盒估计原短盒的有限时间热迹](../research/free-exploration/2026-12-28-periodic/shortheat/LIFT.md)
 - [二周期盒的全部电通量和九个谱下界](../research/free-exploration/2026-12-28-periodic/shortheat/SMALLBOX.md)

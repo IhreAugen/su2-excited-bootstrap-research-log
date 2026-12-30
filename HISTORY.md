@@ -527,3 +527,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[二周期盒八种磁扭转的真空能](research/free-exploration/2026-12-28-periodic/shortheat/MAGNETIC.md)
 
 重建 11,349 个联通形状和 2,776,934 个嵌入的磁号。在七阶分层重叠上分别以逐层收缩、动能生成函数的两次导数验证真空余项。
+
+### 2026-12-31　[两次空间伸长的联合中心投影](research/free-exploration/2026-12-28-periodic/shortheat/CHARACTERS.md)
+
+保留两次伸长中的三种中心作用。由子群平均和凹上包络控制正号块，再按能量下界分配有限质量。两套程序核对 512 个输入、三个真空上界及两组相邻时间点。时间 6 的完整迹和正通量迹上界为 0.706111 和 0.672840。

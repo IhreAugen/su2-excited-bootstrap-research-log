@@ -6,7 +6,7 @@
 
 [辅助耦合的限制](research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)已排除仅靠调参把逐面 Hölder 用到整份激发迹。[分通量的低能证书](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)接上[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)后，充分时间降至 91 和 95。[辅助耦合不超过 0.83](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)时，两种用一个常数比较整份谱的办法都过不了时间 6。[立方体全偶面](research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)给出任意辅助耦合下的限制，当前估计即使优化也过不了 $`T\le6.72`$。[两个窗口](research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)将两项充分时间降到 66。[六层带内比较](research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md)已把共同充分时间降到 65。[多顶点角动量](research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md)给出时间 6 的 129，低能下界不变时共同时间降至 64。[新的低能谱](research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)使完整迹目标在 34 通过，正通量迹目标在 36 通过。维持原 63 步空间递推。[中性投影](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)将共同时间降到 35，排除了原去常数投影给四项共同下界的方案。
 
-[二周期盒八种磁扭转的真空能](research/free-exploration/2026-12-28-periodic/shortheat/MAGNETIC.md)已验证四个互不相交的区间。下一步在两个长向的空间传递中直接分解三个中心对合，分别控制时间和磁通量，减小缩短周期时的真空误差。
+[两次空间伸长的联合中心投影](research/free-exploration/2026-12-28-periodic/shortheat/CHARACTERS.md)已把两个热迹目标的充分时间降至 13.270 和 15.455。下一步检验使用精确辅助盒信息时的误差，并改进原盒的短时估计。保持现有跨边界递推。
 
 **当前优先。** [短盒激发热迹](research/2026-12-30-shortheat.md)以 $`5\le T\le6`$ 为目标。先在三种磁接缝下分开估计完整迹和短方向正电通量迹，再与真空压力差合并。沿用已核验的 63 步空间路径。[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)已把时间 5 的问题缩到 $`0\lt \Delta\lt 6.03`$。
 
