@@ -43,3 +43,21 @@ equalities in integers. No failure was treated as a numeric pass.
 At log bound 21.16 the thresholds 8.43 and 6.70 miss the budget at
 times 5 and 6 respectively. No inference about the true trace at those
 thresholds follows from either control.
+
+2026-12-30   Continuous-time ring bound, all seams at r=1
+python3 -BOS replay.py --ring
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO replay.py --alternate --ring
+
+PASS ring_exact 671 bytes
+PASS regenerated charge112.txt 29868 bytes
+PASS ring 1287 bytes
+
+Both passes also repeated all earlier jobs. One local run, including
+the preceding checks: exact 8.28 wall seconds, 124747776 maximum RSS
+bytes; alternate 33.34 wall seconds, 202899456 maximum RSS bytes.
+First run tested directed C++17 and rational polynomial interpolation;
+second used new linkage from the electric labels and 192-bit Arb.
+The 2324 enclosures match. The exact job computes its own upper inputs
+for the final quadrature. Controls at 7.19 and 5.59 fail the 1e-5 test.
+Dropping off-block coupling is not a valid upper bound. The diagonal
+feedback and the infinite remainder are both included in this run.

@@ -1,0 +1,12 @@
+PASS all fixed-point enclosures 2324 maximum width / 2^55 168604
+ring 0 ceil x1e12 6164284405519 49984375208955
+ring 1 ceil x1e12 105714232877 147176383067
+tail ceil x1e14 187272084
+relative ceiling 878413 log < 6843/500
+T 5 energy 7.2 ceil x1e12 9989261 rank 18000000000 first q 56 58
+T 5.25 energy 6.72 ceil x1e12 9989261 rank 9070000000 first q 55 57
+T 5.5 energy 6.3 ceil x1e12 9989261 rank 4990000000 first q 53 55
+T 5.75 energy 5.93 ceil x1e12 9964319 rank 2950000000 first q 52 54
+T 5.85 energy 5.80 ceil x1e12 9694034 rank 2430000000 first q 51 53
+T 6 energy 5.60 ceil x1e12 9989261 rank 1850000000 first q 51 52
+PASS; controls 7.19 and 5.59 fail this log budget

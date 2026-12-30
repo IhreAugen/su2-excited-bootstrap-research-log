@@ -6,7 +6,7 @@
 
 ## 2026-12-30　[短盒激发热迹](../research/2026-12-30-shortheat.md)
 
-[按序号的高能尾](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)已给出算子证明和精确有理核验。[加阶极限及两项限制](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md)区分了实际压力差与变分误差。[按实际激发能的尾界](../research/free-exploration/2026-12-28-periodic/shortheat/ENERGY.md)另有两条立方体积分检验。[闭合面和单点插入](../research/free-exploration/2026-12-28-periodic/shortheat/SURFACE.md)进一步给出 21.16 的对数上界，按对偶格计数和第二组区间独立复核。时间 5 的两条热迹总量和压力条件尚未全部证明。
+[按序号的高能尾](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)已给出算子证明和精确有理核验。[加阶极限及两项限制](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md)区分了实际压力差与变分误差。[按实际激发能的尾界](../research/free-exploration/2026-12-28-periodic/shortheat/ENERGY.md)另有两条立方体积分检验。[闭合面和单点插入](../research/free-exploration/2026-12-28-periodic/shortheat/SURFACE.md)进一步给出 21.16 的对数上界，按对偶格计数和第二组区间独立复核。[连续时间单方格积分](../research/free-exploration/2026-12-28-periodic/shortheat/RING.md)把物理相对迹在时间 1.5 的对数上界压到 13.686，2324 个系数区间逐一核对。时间 5 的两条热迹总量和压力条件尚未全部证明。
 
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 

@@ -2,7 +2,7 @@
 
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
-[短盒热迹](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)在 $`r=1`$、$`T=5,6`$ 时分别从自由电能 $`4h\ge197,180`$ 对应的序号起，尾和小于 $`10^{-5}`$。完整物理空间和短向正通量空间分别计数。[实际激发能](../research/free-exploration/2026-12-28-periodic/shortheat/SURFACE.md)分界可分别取 8.44 和 6.71。
+[短盒热迹](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)在 $`r=1`$、$`T=5,6`$ 时分别从自由电能 $`4h\ge197,180`$ 对应的序号起，尾和小于 $`10^{-5}`$。完整物理空间和短向正通量空间分别计数。[实际激发能](../research/free-exploration/2026-12-28-periodic/shortheat/RING.md)分界可分别取 7.20 和 5.60，相应完整空间的自由谱分界降至 $`q=56,51`$。
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)改进了漂移预算。$`L\ge6`$ 时，$`r\le2/9`$ 的下界为 $`0.360`$，$`r\le0.22309`$ 时为 $`0.159`$，均从 $`r=0`$ 起算。[四向热迹](../research/2026-12-28-periodic.md)给出 116 行上取整证书。空间压力差在 $`L=6`$ 的十二阶系数约为 $`6.894514429746\times10^{-15}`$，不含高阶余量。
 
