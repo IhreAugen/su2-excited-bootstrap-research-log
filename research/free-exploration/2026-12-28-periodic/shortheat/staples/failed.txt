@@ -1,0 +1,4 @@
+Old-cap negative control, initial test handler. Only the exception lines are extracted.
+ArithmeticError: ('scalar residuals', [Fraction(-1122688078996851, 1487500000000000), Fraction(-135114013868277, 175000000000000), Fraction(-7135764022667221, 8925000000000000), Fraction(-25902752704499, 31875000000000), Fraction(-351331448323837, 425000000000000), Fraction(-1251934380629943, 1487500000000000)])
+ArithmeticError: ('unexpected failure',)
+The diagnostic tested err.args[0] against the text instead of the nested tuple. Fixed the diagnostic and reran both levels without changing the matrix inputs.

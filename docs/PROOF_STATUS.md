@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[六步回路与磁势梯度](../research/free-exploration/2026-12-28-periodic/shortheat/STAPLES.md)给出原短盒每一组磁缝上的双对易子二次型界。奇、偶高区压缩下界为 0.93085 和 0.97015，未将其当作物理谱隙。
+
 [十六点覆盖与中心符号的抵消](../research/free-exploration/2026-12-28-periodic/shortheat/PATCH16.md)在固定顶点表示内由 BMV 定理得到四次矩特征标系数的正性。两路有限求积及无穷尾控制给出短盒 $`U_j(19)\le0.017990`$、$`U_j^+(21)\le0.002819`$。
 
 [逐闭合面分配与短轴中心投影](../research/free-exploration/2026-12-28-periodic/shortheat/COLOURS.md)有两路角度和热积分证书。对短盒的三个磁缝类，共同有 $`U_j(20)\le0.016035`$、$`U_j^+(22)\le0.002823`$。只涉及短盒。

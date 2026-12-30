@@ -1,0 +1,16 @@
+pairs 324 {'plane': 72, 'bent': 216, 'repeated': 36}
+812/225 -4/3 -64/75 -64/75 -64/75 -64/75
+-4/3 812/225 -64/75 -64/75 -64/75 -64/75
+-64/75 -64/75 976/225 -16/27 -16/27 -16/27
+-64/75 -64/75 -16/27 976/225 -16/27 -16/27
+-64/75 -64/75 -16/27 -16/27 976/225 -16/27
+-64/75 -64/75 -16/27 -16/27 -16/27 976/225
+kappa 1112/225 quadratic certificate 3786113/455625 792955938829376/1868347265625
+start 45 pivots 300 min floor x1e12 3660183 slack floor x1e9 7754096
+45 minimum floor x1e9 old and new at fixed weights 910190423 930855858
+start 46 pivots 300 min floor x1e12 3666307 slack floor x1e9 5352227
+46 minimum floor x1e9 old and new at fixed weights 949424034 970156236
+PASS high only with independent charpoly
+rational signed field Gamma floor x1e9 17781624571 exact identity PASS
+start 45 old cost fails at fixed weights, min floor x1e9 -841636559
+start 46 old cost fails at fixed weights, min floor x1e9 -820653408

@@ -507,3 +507,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[十六点覆盖与中心符号的抵消](research/free-exploration/2026-12-28-periodic/shortheat/PATCH16.md)
 
 更换顶点积分的覆盖，保留原八森林角度分配。固定四个顶点表示时用 Stahl 的 BMV 定理，得到两种路径四次矩的非负特征标系数。正通量插入项保留部分符号抵消。全激发迹和正通量迹共同充分时间由 20、22 降到 19、21。
+
+### 2026-12-31　[六步回路与磁势梯度](research/free-exploration/2026-12-28-periodic/shortheat/STAPLES.md)
+
+独立构造 324 个六步回路，其中 36 个含重复边。只在唯一经过的边端上分部积分，以六阶顶点矩阵控制磁势梯度。保留旧常数的固定乘子失败对照和有理四元数检查。
