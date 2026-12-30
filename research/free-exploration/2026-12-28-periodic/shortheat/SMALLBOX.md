@@ -123,7 +123,7 @@ uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO smallbox/r
 [搜索](smallbox/seek.py)使用 NumPy 和 SciPy，不属于验证依赖。要重做浮点搜索，以 `--keep` 保留的目录为 `RAW`，另给新的目录 `WORK`。调用
 
 ```sh
-python3 -BOS smallbox/flux_buckets.py "$`RAW" "`$WORK"
+python3 -BOS smallbox/flux_buckets.py "$RAW" "$WORK"
 python3 -B smallbox/seek.py "$WORK" 1:0:6:12 2:0:12 3:0 0:0:12:16
 ```
 
