@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[二周期盒的全部电通量和九个谱下界](research/free-exploration/2026-12-28-periodic/shortheat/SMALLBOX.md)在 shortheat 中用 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO smallbox/replay.py`。加 `--mini` 只看小算例和五种故障注入。
+
 [总电通量奇偶与早期热迹](research/free-exploration/2026-12-28-periodic/shortheat/CENTRE.md)在该文所在目录运行 `uv run --with python-flint==0.9.0 python3 -BO centre/replay.py`。
 
 [六步回路与磁势梯度](research/free-exploration/2026-12-28-periodic/shortheat/STAPLES.md)进入该文所在目录，运行 `uv run --with python-flint==0.9.0 python3 -BO staples/replay.py`。

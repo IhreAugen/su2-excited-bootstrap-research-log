@@ -1,0 +1,9 @@
+weight 0 excitation index from 1 level x100000 104723
+weight 0 excitation index from 43 level x100000 147031
+weight 0 excitation index from 55 level x100000 147427
+weight 1 excitation index from 1 level x100000 90494
+weight 1 excitation index from 13 level x100000 135558
+weight 1 excitation index from 61 level x100000 146944
+weight 2 excitation index from 1 level x100000 136973
+weight 2 excitation index from 97 level x100000 155569
+weight 3 excitation index from 1 level x100000 156375

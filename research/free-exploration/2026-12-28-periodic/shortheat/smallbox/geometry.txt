@@ -1,0 +1,8 @@
+independent local norms 3078
+flux weight 0 labels 11771277 dimension 241356932
+flux weight 1 labels 33976392 dimension 695931372
+flux weight 2 labels 33481248 dimension 689399640
+flux weight 3 labels 10744208 dimension 220577920
+orbits 272268 total 4558652 bonds 23899985
+directed plaquette steps 26861979 polar 16823319 corners 7224033
+PASS complete labelled graph and angular tapes

@@ -1,0 +1,19 @@
+checked all split edges and polar terms
+independent rows 1 0 45247/50000 102844 1406447 91758
+strict pivots 974705 groups 108536 unused 0 min (27896710, 903)
+independent rows 1 6 67779/50000 102843 1552288 91864
+strict pivots 975018 groups 108642 unused 0 min (35623181, 228003)
+independent rows 1 12 4592/3125 102842 1573369 91871
+strict pivots 975036 groups 108649 unused 0 min (13927660, 103941)
+independent rows 2 0 136973/100000 99574 1525363 90604
+strict pivots 965020 groups 106498 unused 0 min (33232669, 186725)
+independent rows 2 12 155569/100000 99571 1554522 90620
+strict pivots 965055 groups 106514 unused 0 min (14188605, 96182)
+independent rows 3 0 1251/800 31607 501161 29193
+strict pivots 310589 groups 33938 unused 0 min (37604298, 271951)
+independent rows 0 0 104723/100000 38242 510539 33157
+strict pivots 356699 groups 39805 unused 1 min (35691439, 150903)
+independent rows 0 12 147031/100000 38239 552961 33192
+strict pivots 356802 groups 39840 unused 1 min (34075521, 150962)
+independent rows 0 16 147427/100000 38238 552787 33192
+strict pivots 356802 groups 39840 unused 1 min (40211179, 257651)

@@ -515,3 +515,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[总电通量奇偶与早期热迹](research/free-exploration/2026-12-28-periodic/shortheat/CENTRE.md)
 
 用三个中心对合的乘积限制奇组预算，保留真空扣除。重算四边外荷表和两种十六点收缩，按两组速率和单组速率分别核验 3.8、4.2 两个起算时间。
+
+### 2026-12-31　[二周期盒的全部电通量和九个谱下界](research/free-exploration/2026-12-28-periodic/shortheat/SMALLBOX.md)
+
+解除二周期图的零通量筛选，保留顶点约束。双路检查 654,000 行和 6,235,726 个严格正主元，保存无角度试算、五种故障注入及 9 份整数见证。全格递推和论文分支不变。

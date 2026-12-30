@@ -1,0 +1,13 @@
+independent local norms 3078
+flux weight 0 labels 4362 dimension 6492
+flux weight 1 labels 11532 dimension 17748
+flux weight 2 labels 10920 dimension 19536
+flux weight 3 labels 3120 dimension 5648
+orbits 244 total 3399 bonds 5768
+directed plaquette steps 13245 polar 2664 corners 2025
+PASS complete labelled graph and angular tapes
+rejected graph.txt 1 1 orbit coverage
+rejected graph.txt 245 2 sector
+rejected graph.txt 3400 2 bond mismatch
+rejected pc.txt 0 3 corner mismatch
+rejected census.txt 0 4 census equality

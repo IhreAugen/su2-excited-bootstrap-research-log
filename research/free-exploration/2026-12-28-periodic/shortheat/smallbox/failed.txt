@@ -1,0 +1,31 @@
+C=(2,2,2) with q<=60. Failure and comparison records
+
+1. Starting point
+   python3 -B no_angles.py /path/to/C68/graph.txt.gz 60 0:0 0:12 0:16 0:18
+   Input is the earlier neutral C68 graph, not the all-sector C60 file.
+   The low rows of that graph have been restricted to q<=60. We kept
+   the edges from those rows to q>60. See no_angles.txt.
+   Without the vertex gains the neutral compression removing the constant
+   had an average -0.2130329 and minimum -0.2260028 in step 219.
+   The value -0.2 in that log is the search floor, not a lower bound.
+   The 12,16,18 removals ended at -0.0229702, -0.0205263 and 0.1181974
+   respectively. These are failures of this search, not impossibility
+   results and not numerical predictions for the physical energy.
+   In the new weights, proposal.txt also records the number of rows with
+   nonpositive scalar part before polar terms, at each advertised level.
+
+2. First compile of the independent geometry checker
+   C++ rejected the unqualified array name "ends" as ambiguous with
+   std::ends at four uses. Renamed it to endpoints, without changing the
+   incidence. Recompiled and ran the complete q<=28 and q<=60 tests.
+   The mini case and the rejection of five corrupted copies are in
+   faults.txt. These tests do not replace the q<=60 geometry check.
+
+3. The floating candidates and directed integer weights
+   candidates.txt contains 192 iterations per case (the periodic log and
+   final extrema). The case s=2, cutoff=12 had minimum 0.5652077 at
+   step 48 even though its weighted average was already 1.5556923.
+   We did not accept the average as a pointwise margin. All accepted
+   comparisons use the integer rows in primary1/2.txt and alternate.txt.
+   The q<=16 cut of s=0 improves its preceding level by only 0.00396.
+   No monotonic extrapolation in the cutoff is used.
