@@ -431,3 +431,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[按真实激发能控制短盒尾和](research/free-exploration/2026-12-28-periodic/shortheat/ENERGY.md)
 
 在规范投影下对 34 张可依次消去的面作均衡覆盖。用立方体二部图和对角点对传递两次核验，得到 $`\log Z_{\rm rel}(9/8)\lt25.28`$。时间 5 与 6 的尾和分别从激发能 9.50 与 7.55 起小于 $`10^{-5}`$。
+
+### 2026-12-30　[消去奇边并在两种翻转子空间估计热迹](research/free-exploration/2026-12-28-periodic/shortheat/SURFACE.md)
+
+按面积核对 $`2^{20}`$ 个闭合面集。在固定顶点半迹绝对值后估计符号相关性，将面积权重化为一个点的插入。短盒 $`\log Z_{\rm rel}(9/8)`$ 上界由 25.28 降到 21.16，时间 5 和 6 的能量分界分别降到 8.44、6.71。

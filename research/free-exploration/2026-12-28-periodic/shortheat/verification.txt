@@ -27,3 +27,19 @@ raised an error at coincident nodes when the interval for a difference
 containing zero was raised via **2. Replaced that operation by multiplication
 of the two identical intervals. No invalid interval was accepted.
 Control: a threshold 9.49 does not follow from log budget 25.28 at T=5.
+
+2026-12-30   Parity and one-site insertion, same two commands, adding
+PASS surface 1414 bytes
+PASS cross_surface 1330 bytes
+
+Binary elimination and dual spins agree in every surface-area bin.
+The two proofs use different polynomials, grids, node sets and cube sweeps.
+During development a root enclosure was stopped by its own integer test.
+The iteration computes a floor on (num-1)//den; adding one gives the
+required ceiling. For the second check, interval ordering was indeterminate
+when both angular arguments coincided or when s=0. In those exact cases
+the two ratios agree algebraically. The final comparisons check these
+equalities in integers. No failure was treated as a numeric pass.
+At log bound 21.16 the thresholds 8.43 and 6.70 miss the budget at
+times 5 and 6 respectively. No inference about the true trace at those
+thresholds follows from either control.

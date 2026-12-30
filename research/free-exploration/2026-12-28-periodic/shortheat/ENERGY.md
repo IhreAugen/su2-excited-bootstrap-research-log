@@ -32,13 +32,16 @@ Z_j(\tau)\le\operatorname{Tr}_{\rm phys}\left(e^{-\tau h}e^{\tau W_j}\right).
 
 这里是 Golden–Thompson 不等式。简要证明如下。在物理空间用有限电能投影压缩 $`h,W_j`$。对有限矩阵 $`M`$ 作酉三角化，按三角基 $`e_i`$ 有 $`\sum_i|\lambda_i(M)|^{2m}\le\sum_i\|Me_i\|^{2m}\le\operatorname{Tr}(M^*M)^m`$。用于两个正定矩阵的乘积 $`XY`$，由迹的循环性得 $`\operatorname{Tr}(XY)^{2m}\le\operatorname{Tr}(X^2Y^2)^m`$。对二进时间切分重复应用，取乘积公式极限即得有限矩阵结论。移除压缩时，左边由极小极大原理和型核收敛，右边由有界磁项的强收敛及热核迹类性收敛。
 
-在完整链路空间上插入各顶点的规范平均。给定顶点群元 $`g_v`$，链路变量为 $`U_e`$，记 $`k_\tau`$ 为归一 Haar 下的单边热核，用半迹作为自变量。右端等于
+在完整链路空间上插入各顶点的规范平均。给定顶点群元 $`g_v`$，链路变量为 $`U_e`$，记 $`k_\tau`$ 为归一 Haar 下的单边热核，用半迹作为自变量。置 $`z_e=\tfrac12\operatorname{Tr}(g_v U_e g_w^{-1} U_e^{-1})`$。右端等于
 
 ```math
 \int dg\int dU\,
-\prod_{e=vw} k_\tau\left(\tfrac12\operatorname{Tr}(g_v U_e g_w^{-1} U_e^{-1})\right)
-\exp\!\left(\tau\sum_p\sigma_pW_p\right),
-\qquad
+\prod_e k_\tau(z_e)\exp\!\left(\tau\sum_p\sigma_pW_p\right).
+```
+
+单边热核的展开是
+
+```math
 k_\tau(z)=\sum_{n\ge0}(n+1)e^{-\tau n(n+2)/4}U_n(z).
 ```
 
