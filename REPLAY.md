@@ -36,6 +36,13 @@ python3 -BOS $D/2026-12-28-periodic/twist/replay.py
 python3 -BO $D/2026-12-28-periodic/twist/replay.py --design --groups
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/twist/replay.py --alternate --upstream
 python3 -BOS $D/2026-12-28-periodic/eighth/replay16.py
+# 从空目录重建几何，与已存输入、带号词和磁权重比较
+python3 -BOS $D/2026-12-28-periodic/eighth/replay_prefix.py --full
+# 若有四组原始分片，把 RAW16 指向工作目录
+if [ -n "${RAW16:-}" ]; then
+  python3 -BOS $D/2026-12-28-periodic/eighth/fraction16.py "$RAW16"
+  uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/eighth/replay16.py --raw "$RAW16"
+fi
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO $D/2026-12-28-periodic/eighth/rebuild_wave.py 8
 python3 -BS $D/2026-12-28-periodic/eighth/replay_prefix.py
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -B $D/2026-12-28-periodic/eighth/replay_prefix.py --prefix

@@ -10,6 +10,10 @@
 
 所有能量以 $`G=H/\kappa`$ 为单位。二维环面、三维受限对偶和三维解析生成规则分别列出。
 
+## 2026-12-30　[十六阶逐词压力](../research/free-exploration/2026-12-28-periodic/eighth/full16.txt)
+
+热核和直接压力各完成 $`512+48`$ 片。短盒 205562 个词，立方盒另增 8670 个。对每个词求电能导数，与直接压力逐一相等，再按词序与封存的压力表比较。[逐词摘要](../research/free-exploration/2026-12-28-periodic/eighth/fraction16.txt)与[第一次合并](../research/free-exploration/2026-12-28-periodic/eighth/verification16.txt)一致。
+
 ## 2026-12-29　[同一组积分的分段常数](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)
 
 $`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$，$`0\le r\le0.775`$ 时为 $`1/875`$。将接点退至 $`0.7055`$ 时，高能尾的最低分母参数仍大于 13。[第一段证书](../research/free-exploration/2026-12-28-periodic/trace60/proof770.txt)和[第二段证书](../research/free-exploration/2026-12-28-periodic/trace60/proof774s.txt)给出 $`0.16/12.8=1/80`$ 和 $`0.0852/12.78=1/150`$。[第三段](../research/free-exploration/2026-12-28-periodic/trace60/proof775.txt)使用 $`T=u=12.8044`$。原 $`3/800`$ 的证书和固定参数对照都保留。

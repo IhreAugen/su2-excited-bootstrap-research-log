@@ -419,3 +419,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[补齐两盒十七阶几何的逐文件比较](research/free-exploration/2026-12-28-periodic/eighth/PREFIX.md)
 
 组合复算入口原先只在十六阶比较新生成的文件，十七阶几何比较有单独入口。现在 `--full` 一次核对两个次数的共 16 个文件，并重做磁符号比较。四种单字节改动都被拒绝。较早的 [0.715、0.716、0.774 三份证书及其上游检查](research/free-exploration/2026-12-28-periodic/trace60/verification_window.txt)也已复跑。
+
+### 2026-12-30　[完成十六阶直接压力与分层求导的全量比较](research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
+
+从原断点补齐 335 片分层积分、507 片短盒直接压力和 44 片立方盒新增词直接压力。重建两盒几何和磁权重，核对全部 214232 个词、两盒汇总及三种磁接缝。保留[热核先完成时的记录](research/free-exploration/2026-12-28-periodic/eighth/verification16.txt)与[本次全量记录](research/free-exploration/2026-12-28-periodic/eighth/full16.txt)。已证区间止于 $`0.775`$，$`r=1`$ 的体积一致正隙仍开放。

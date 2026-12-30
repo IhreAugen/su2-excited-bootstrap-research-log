@@ -1,0 +1,77 @@
+Completion of the degree 16 direct pressure check. 2026-12-30 UTC.
+Python 3.13.8 on macOS arm64, Apple clang 21, GMP and python-flint 0.9.0.
+The archived source files and new raw pressure streams were kept apart.
+No direct pressure was obtained by filling missing rows from a derivative.
+
+Worker receipts versus the previous sealed checkpoint
+  SHA-256 of the executable and counts of disjoint new shards. For each
+  old shard the output and JSON receipt were compared byte for byte by
+  their SHA-256 digests. For each new shard the process receipt, row count
+  and SHA-256 were matched to the stored output. The raw check below also
+  compares the two mathematical evaluations. Worker times are wall,
+  user, sys seconds, then max RSS in bytes. Some background jobs lent
+  their slot to the separate verifications and were suspended meanwhile.
+  Concurrent wall times cannot be added as elapsed time.
+order9 7144f98ec82ce6b8bdde4d00f53372d46c4dea48fbb8727e16ab393ee6e72e61
+job shards rows wall user sys rss
+heat_b prior 177 71154
+  hP1 167 67003 15343.28 15316.98 11.58 335675392
+  hP2 168 67405 15324.20 15298.29 11.47 285802496
+PASS heat_b 512 205562 added 335 134408
+heat3 prior 48 8670
+PASS heat3 48 8670 added 0 0
+press_b prior 5 2010
+  pP1 188 75474 28569.08 28518.42 27.53 546668544
+  pP2 188 75475 28518.56 28468.10 27.37 588546048
+  pE1 59 23696 44598.74 44004.96 156.70 305119232
+  pE2a 2 804 3959.79 1669.18 5.70 277987328
+  pE2b 23 9231 36771.49 16728.84 62.54 342294528
+  pE3 47 18872 35318.28 34860.13 123.53 390856704
+PASS press_b 512 205562 added 507 203552
+press3 prior 4 724
+  cE 44 7946 8809.24 8678.81 31.18 82722816
+PASS press3 48 8670 added 44 7946
+
+Fresh geometry
+  See verification_prefix.txt. The comparisons cover both degree 16
+  and degree 17, short and cubic. No new degree 17 Haar run is claimed.
+
+Arithmetic in the Python standard library
+  python3 -BOS fraction16.py <work>
+  One row at a time, sum q*c/4 and compare to the pressure solver.
+  Read the compressed pressure reference only after this comparison.
+  Digests are for uncompressed pressure rows in original word order.
+PASS short words 205562 terms 10055630 pressure SHA-256 72d2e7cefb980aad2e3378c53ca175236839ec50344218d2f722f63096f9b567
+PASS extra words 8670 terms 384561 pressure SHA-256 90080d28439f7b3f27769630f456140bf01e33849fdeb296045d06ec504a244b
+       46.41 real        45.45 user         0.50 sys
+            90013696  maximum resident set size
+  Separate small local checks on the layer parser
+PASS Fraction derivative: two terms, empty row and 7 rejections
+
+Comparison with the compact archive, derivatives, two reductions, and samples
+  replay16.py --geometry --samples --raw <work>
+  The two Haar products in --samples cover only 18 words. The two
+  assemblies share the full input stream and test different grouping
+  and arithmetic paths. The direct and differentiated runs share parts
+  of the wave recursion and the Haar implementation.
+PASS check16
+PASS check16 --geometry --layout-only
+PASS samples16 --raw <work>
+PASS degree-16 input streams, weights, representatives and map
+streams 205562 8670 shared 70381
+short rows 205562 terms 10055630 layers 5192
+short-pressure16.xz 52951534 72d2e7cefb980aad2e3378c53ca175236839ec50344218d2f722f63096f9b567
+extra rows 8670 terms 384561 layers 1079
+extra-pressure16.xz 2019513 90080d28439f7b3f27769630f456140bf01e33849fdeb296045d06ec504a244b
+blocks16.xz 1685082 03af87badab8ffc14ba73e27509b81c82f68f542ec1637998f5c3d98130c2a33
+parts16.txt 120184 7b9efcaec920359d61f0fefd29316cc7384f6d0d605817bc7e07c23b08527c06
+PASS direct equals derivative short 205562 shards 512
+PASS direct equals derivative extra 8670 shards 48
+rows A 16 205562 direct True e9afdf19a51fd6d325be7bf7ad32d84147a570e65552e7f808150a6dd03ce50e 371fe6dc3b5d7b88844d114dd462261abfafc39e5e98eaddb1bdf59d89ccb896
+rows B 16 8670 direct True 8a43a0ec2a4dffd5c11f91c6f1d91f9ea6ba565941a29c3230cec1f57d157d44 6207a4b6665fa5dea527f007690eb04ab355b89d29b955777ae7e34a50d5fa67
+entries A 16 126 pressure_x1e14 -405943458
+entries B 16 112 pressure_x1e14 -581793829
+changes 16 205562 144
+PASS two assemblies and magnetic corrections, direct pressure True
+      142.16 real       134.23 user         1.74 sys
+           422576128  maximum resident set size
