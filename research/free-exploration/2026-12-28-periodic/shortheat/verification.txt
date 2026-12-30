@@ -83,3 +83,38 @@ an in-memory copy of tilted/5.txt was rejected by the bracket check.
 Method failure: the whole-trace estimate misses both time targets;
 even true auxiliary constants cannot fix this scalar formula at T<=6.
 At time 50 its certified ceiling 103 loses to gap continuation from 18.
+
+2026-12-30   Coherent common outputs, all eight flux sectors
+python3 -BOS replay.py --sectors --tilt
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO replay.py --alternate --sectors --full
+
+PASS sector_rows 824 bytes
+PASS sector_heat 830 bytes
+
+The standard run included all five tilted thermal enclosures (31.48 wall s,
+279199744 B maximum RSS). An independent raw graph run from an empty
+directory, with angular channels and census, took 129.30 wall s and
+711491584 B maximum RSS. Its SHA-256 was
+52a07481e323ae91c5792719c3d6b60854887b6aa0a1aac199073f8dad9d8e13
+before elimination. All 1883638 directed bonds were checked. The same
+raw graph generated the 370-label prefix needed for the paired transitions.
+For the weight proposal only, NumPy 2.4.6 / SciPy 1.17.1, one thread.
+Changing the first pair to (1,0) in memory failed row 2 as expected.
+The 0.71 control at fixed weights failed at leading minor 19, even
+rounding every graph conductance up. Exact det(xI+M) independently
+gives 13 nonpositive coefficients. The 0.72 certificate passes both tests.
+First integration of the highest-weight check passed extra diagnostic
+arguments to a two-argument check function and aborted. The local guard
+now takes those arguments. No calculated matrix element was changed.
+
+Full alternate run, including a further rebuild from scratch:
+PASS independent census
+PASS exact elimination by energy
+orbits 22303 1180981 physical labels 5276200 dimension 9254587
+bonds 1883638 local cases 174 highest weights 42 charge-free census 1741932
+PASS sector_direct 790 bytes
+PASS cross_pairs 385 bytes
+PASS cross_sector_heat 664 bytes
+319.36 wall s, 711344128 B maximum RSS.
+Both algorithms gave first sufficient integer times (96,97,98) and
+(105,106,107). These times only test the stated upper bounds.

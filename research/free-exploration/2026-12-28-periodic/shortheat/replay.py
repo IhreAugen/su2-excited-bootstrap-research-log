@@ -22,7 +22,19 @@ def main():
         action="store_true",
         help="Include --tilt and regenerate tilted tables on the Arb pass",
     )
+    parser.add_argument(
+        "--sectors",
+        action="store_true",
+        help="Add sector floors and heat bounds. Alternate rebuilds the original graph",
+    )
+    parser.add_argument(
+        "--raw",
+        type=Path,
+        help="With --alternate --sectors, reuse a full raw graph (validated)",
+    )
     args = parser.parse_args()
+    if args.raw and not (args.alternate and args.sectors):
+        parser.error("--raw requires --alternate --sectors")
     if args.full:
         args.tilt = True
     if args.tilt:
@@ -42,11 +54,27 @@ def main():
         names.append("ring" if args.alternate else "ring_exact")
     if args.tilt:
         names += [("cross_" if args.alternate else "") + x for x in ("limit", "tilt")]
+    if args.sectors:
+        names += (
+            ["sector_direct", "cross_pairs", "cross_sector_heat"]
+            if args.alternate
+            else ["sector_rows", "sector_heat"]
+        )
     for job in names:
         run = [sys.executable, "-BO" if args.alternate else "-BOS", job + ".py"]
         if job == "cross_tilt" and args.full:
             run.append("--regenerate")
+        if job == "sector_direct":
+            if args.raw:
+                run.extend(["--raw", str(args.raw.resolve())])
+            if args.full:
+                run.append("--channels")
         result = check_output(run, cwd=HERE)
+        if job == "sector_direct":
+            # A separate prefix logs the requested upstream rebuild and channel checks.
+            start = result.index(b"PASS raw graph ")
+            print(result[:start].decode(), end="")
+            result = result[start:]
         if result != (HERE / (job + ".txt")).read_bytes():
             raise ArithmeticError(f"Transcript mismatch in {job}")
         print("PASS", job, len(result), "bytes")

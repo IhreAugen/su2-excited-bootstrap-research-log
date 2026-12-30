@@ -10,6 +10,8 @@
 
 [五个时间的上界](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)有整数包围和球运算复核。[不能只调参数的证明](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)以两张支撑平面覆盖无界参数域，两路分别用迹导数和割线核验。它不排除真实热迹满足所需条件。
 
+[两条跃迁的相对符号](../research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md)由最高权法和 54 阶有理矩阵复核。[18 组分谱下界](../research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)通过两条整数途径核验，分别用完整有向图和按高区消元的系数。低能重数是按扇区作极小极大比较得到的序号范围。
+
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 分层和、独立运行的直接压力递推、标准库逐词求导、GMP 与 FLINT 的汇总均相符。全量范围是两个流的 214232 个词。两种顶点表示的核对仅覆盖 18 个样本。几何从空目录重建到十七阶，两套接缝计数和全部平移一致。下方[分段结论](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)的常数不变。

@@ -443,3 +443,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[辅助时间与耦合能否解决整个问题](research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)
 
 [五个辅助参数点](research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)共核对 11620 个系数。保留时间 50 的较差对照。以诱导树和八阶压缩向量证得逐方格 Hölder 配一个常数的估计式严格大于 $`0.4 e^{0.99(6-u)}`$，原路径在 $`T\le6`$ 因此失败。未改变空间递推。
+
+### 2026-12-30　[保留共同输出的相对符号](research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md)
+
+核对 1773 个共同输出块和四种磁号配置，重建完整的 36 窗口。零通量使用压力的常数列，短向奇通量使用带扭转的九条直线。得到[18 组谱下界](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)和两路热迹核验，三种磁缝的共同充分时间降至 98 和 107。

@@ -1,0 +1,8 @@
+paired highest-weight sectors 1773 distinct occupied words 1773
+rho x1e5 72000 nonpositive coefficients in det(xI+M) 0
+rho x1e5 71000 nonpositive coefficients in det(xI+M) 13
+seams 0 0 spectrum 0 3 3 3 3 6 6 6 6
+seams 0 1 spectrum 1 1 4 4 4 4 4 7 7
+seams 1 0 spectrum 1 1 4 4 4 4 4 7 7
+seams 1 1 spectrum 2 2 2 2 5 5 5 5 8
+PASS common channels, two polarities and signed cycle spectra
