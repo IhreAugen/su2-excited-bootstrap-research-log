@@ -499,3 +499,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[双对易子改进下的六扇区谱界](research/free-exploration/2026-12-28-periodic/shortheat/COUPLED.md)
 
 核对低区 20 组证书。固定其余参数，把六层改进关掉时，十组的标量余额加权平均为负。热迹共同充分时间由 25 降到 23。保留中性对照失败记录和明确的余项分解。
+
+### 2026-12-31　[逐闭合面分配与短轴中心投影](research/free-exploration/2026-12-28-periodic/shortheat/COLOURS.md)
+
+用八片森林为每个闭合面集分配角度。两条短轴平行边的中心投影在空集项上给出额外改进。13 点与 14 点求积逐一复查五组参数。完整、正通量的共同充分时间由 21、23 分别下降到 20、22。

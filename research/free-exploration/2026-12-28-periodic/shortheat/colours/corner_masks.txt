@@ -1,0 +1,4 @@
+4/3 4/9 order 3 7/432 lower x1e10 162037037
+8/3 2/9 order 3 1/54 lower x1e10 185185185
+forests 813 profiles 1682 orbits 6876 closed 1048576
+PASS incidence and first corners

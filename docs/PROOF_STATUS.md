@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[逐闭合面分配与短轴中心投影](../research/free-exploration/2026-12-28-periodic/shortheat/COLOURS.md)有两路角度和热积分证书。对短盒的三个磁缝类，共同有 $`U_j(20)\le0.016035`$、$`U_j^+(22)\le0.002823`$。只涉及短盒。
+
 [双对易子改进下的六扇区谱界](../research/free-exploration/2026-12-28-periodic/shortheat/COUPLED.md)覆盖短盒全部表示。在同一磁缝真空归一化下，全隙至少 0.370218、正通量隙至少 0.509202。两种激发热迹共同充分时间为 23，时间 6 的估计仍超过预算。
 
 [小立方体新压力与六层双对易子](../research/free-exploration/2026-12-28-periodic/shortheat/CURVATURE.md)均有两路精确证书。新比较严格超过同一条标量压力线加原带内信息的上限。与[全部精确压力线的限制](../research/free-exploration/2026-12-28-periodic/shortheat/TWO_LEVELS.md)适用条件不同。

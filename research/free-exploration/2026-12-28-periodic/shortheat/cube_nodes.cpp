@@ -7,6 +7,7 @@
 #include <cstdint>
 #include <iostream>
 #include <stdexcept>
+#include <string>
 #include <vector>
 
 using U = std::uint64_t;
@@ -16,6 +17,7 @@ using Totals = std::array<W, 10>;
 constexpr int grid = 22, mass = 31, leg = 23;
 constexpr int max_nodes = 16;
 int n;
+bool along_c;
 U wt[max_nodes];
 std::vector<Entry> rows;
 std::array<int, 10> front, back;
@@ -31,7 +33,10 @@ static const Entry *line(int a, int c, int b) {
 // A star from x to a,b,c meets their three common neighbours C,A,B.
 // Weights are rounded up to 2^-23 only after summing over x.
 static std::array<U, 8> star(int a, int b, int c, int A, int B, int C) {
-  auto u = line(b, A, c), v = line(c, B, a), w = line(a, C, b);
+  // With --along-c, both faces through the xc edge have the other
+  // (unflipped) transverse neighbour in the first slot, x in the last.
+  auto u = line(b, A, c), v = along_c ? line(a, B, c) : line(c, B, a);
+  auto w = line(a, C, b);
   std::array<W, 8> s{};
   for (int x = 0; x < n; x++) {
     // Each 2^-22 input is below 2^30 in grid units. With total
@@ -79,7 +84,9 @@ static void print(W t) {
     print(t / 10);
   std::cout << char('0' + int(t % 10));
 }
-int main() {
+int main(int argc, char **argv) {
+  along_c = argc == 2 && std::string(argv[1]) == "--along-c";
+  require(argc == 1 || along_c);
   require(bool(std::cin >> n) && n > 0 && n <= max_nodes);
   U wsum = 0;
   for (int i = 0; i < n; i++) {

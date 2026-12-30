@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[逐闭合面分配与短轴中心投影](research/free-exploration/2026-12-28-periodic/shortheat/COLOURS.md)在短盒目录运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO colours/replay.py --discover`。去掉 `--discover` 使用已存的顶点次序与森林，仍逐项验证全部几何约束和两组积分。压力和谱证书另见后两项。
+
 [双对易子改进下的六扇区谱界](research/free-exploration/2026-12-28-periodic/shortheat/COUPLED.md)在短盒目录运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO coupled/replay.py`。可复用上一版 A 盒原图。压力和积分证明另见下面的复现项。
 
 [双对易子与二周期压力](research/free-exploration/2026-12-28-periodic/shortheat/CURVATURE.md)在同一目录运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO response/replay.py`。重建动能至 68 的中性立方体图和多顶点清单会耗时。只复查两份六层证书和五个起算时刻，可加 `--only summary`，采用已证压力、积分与低谱作为输入。

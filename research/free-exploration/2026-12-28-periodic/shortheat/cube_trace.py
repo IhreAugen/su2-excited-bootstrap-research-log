@@ -92,7 +92,7 @@ def transform(coeff, vectors):
     return values
 
 
-def inputs(data, tail):
+def inputs(data, tail, *, paired=False):
     vectors, weights = nodes()
     err = []
     cube = []
@@ -109,7 +109,10 @@ def inputs(data, tail):
             else:
                 mass += total
                 for key in orbit:
-                    poly[key] = v[kind]
+                    # The paired mode averages the two central signs on
+                    # vertices 0 and 3. Retain the full error allowance.
+                    if not paired or not kind or (key[0] + key[3]) % 2 == 0:
+                        poly[key] = v[kind]
         # |chi'_k| <= k(k+1)(k+2)/6 on [-2,2]. Four factors with
         # grid error (2*120+1)/GRID enlarge the product by <=1000/GRID.
         demand((GRID + 241) ** 4 - GRID**4 <= 1000 * GRID**3, "point error")

@@ -418,3 +418,18 @@ also lost that script at the rename after its row checks. Rerun under the
 new name via coupled/replay.py --reuse ... --rows-only --sector 3 passed in
 45.69 s. Old bands/replay.py --reuse ... --rows-only --sector 0 passed in
 195.09 s. Times are single runs, not total reconstruction costs.
+
+2026-12-31   colours/ eight forests and centre projection at five times.
+First DFS splitting attempt interrupted after 216 words when it grew to
+4081205248 bytes peak RSS in 19.65 s, at word 242428262222. The augmenting
+exchange method produced all 813 words, checked by both connectivity and
+binary rank. Earlier fractional-order search in scratch had an empty argv
+crash and a floating tie; the released DP has no arguments and uses integer
+scores. Diagnostic square roots on a signed polynomial gave invalid values
+for the odd samples. The proof works only with the original nonnegative
+path factors before AM, then projects characters and bounds node moduli.
+An initial import selected overlap/geometry.py. Renamed the mask module.
+replay.py --discover --primary passed incl. reconstruction in 32.60 s.
+incidence.py passed (2.89 s). alternate.py passed (210.62 s). The old
+response/temperature.py primary still matches thermal.txt after adding
+optional oriented sampling (12.92 s). These are single-run observations.
