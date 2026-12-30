@@ -485,3 +485,5 @@ PASS 9504 translated signs, 30 direct bounds and three vacuum endpoints
 PASS all subsets versus binary ranks, chord and dual checks
 
 S30: C60 neutral shared plaquette outputs, constant reinsertion, restricted determinant and positive extension. Compare hinge/{primary,alternate,thermal}.txt and hinge/replay.py. No change to the recursion.
+
+S31: lower support on the joint magnetic-pair majorant even for exact C inputs. Replay threshold/replay.py. The lower bound is on this estimate, with fixed normalization and rates.

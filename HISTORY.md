@@ -543,3 +543,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[二周期盒的方格配对与中性激发](research/free-exploration/2026-12-28-periodic/shortheat/HINGE.md)
 
 按真实标号复算 888 个有向乘积。把常数放回压缩空间，两个中性谱界各提前一位。保留未缩放和删去极因子收益的失败试算，按正确比例缩放后用两路证书核验。原短盒的完整迹和正通量迹分别在 12.595 和 14.728 达标。
+
+### 2026-12-31　[精确辅助迹在联合求和中的限制](research/free-exploration/2026-12-28-periodic/shortheat/THRESHOLD.md)
+
+对磁平移重数和多个电插入共同计算的前缀，取确定的子群下界，显式检查总质量截顶。用有理切线和 Arb 枚举核对所有起算时间的限制。

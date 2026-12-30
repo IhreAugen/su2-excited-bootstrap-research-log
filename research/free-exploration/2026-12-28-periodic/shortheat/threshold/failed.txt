@@ -1,0 +1,17 @@
+Scope and development record
+
+Using vacuum terms separately for raw temporal insertions does not work.
+The proof first sums over complete temporal character averages. Averaging
+the insertion coefficients without accounting for magnetic multiplicities
+would not control the actual prefix cost. Selecting the same prefix in every summand gives real-valued
+mean widths (4.5 and 3.25 in the inner layer, 1.5 in the outer layer).
+
+The outer terminal clip is part of the formula. The computation
+of the sign weights alone would not justify dropping that clip. The proof
+compares it with the lower witness at i=j=0 and t fixed to zero.
+
+First scratch runs of minor.py without python-flint, without required
+diagnostic labels for demand(), and with one Python integer instead of
+Fraction(-4) in the old directed exponential function aborted in turn.
+The corrected run and an independent Arb enumeration are both replayed.
+No changes to the older thermal or propagation routines.
