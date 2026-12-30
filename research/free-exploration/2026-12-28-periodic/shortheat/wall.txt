@@ -1,0 +1,16 @@
+q h_x1e6_ceil W_x1e6_floor a_x1e6_ceil
+42 10499951 13827852 1189507
+45 11249950 14320782 1446577
+48 11999950 14797194 1720165
+49 12249950 14952512 1814847
+51 12749950 15258110 2009249
+52 12999951 15408445 2108915
+early 6 42 90 ratio_floor_x1e6 6934675
+early 6 45 90 ratio_floor_x1e6 1483071
+early 5 49 102 ratio_floor_x1e6 1132584
+plus 6 48 102 floor_x1e9 3359327
+plus 5 51 102 floor_x1e9 4421523
+plus with old shift 5 52 102 floor_x1e9 3361419
+published lines positive gate T first_q 5 147
+published lines positive gate T first_q 6 126
+PASS exact agreement on H, W quotients via independent Gram reconstruction

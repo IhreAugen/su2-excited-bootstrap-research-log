@@ -463,3 +463,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[全偶立方体的两张支撑平面](research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)
 
 用正系数诱导树给出下界，保留三表示单态和无限参数域。两条算法核验全偶面一项造成的限制，适用于已发布的顶点转角改进。单独控制高能尾仍然有效。
+
+### 2026-12-31　[把短盒两项充分时间降至 66](research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)
+
+在二周期立方盒以 $`q\le60`$ 验证两套辅助压力。在短盒用窗口 36 做单独对照，再扩大到 41。分别核验高行消元、原图严格舍入、共同输出矩阵和两种热迹计算。保留旧配对参数失效记录。[任意压力参数下的首层限制](research/free-exploration/2026-12-28-periodic/shortheat/WALL.md)给出当前低秩求和所需的电能起点。

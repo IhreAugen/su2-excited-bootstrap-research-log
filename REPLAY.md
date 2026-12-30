@@ -1,5 +1,7 @@
 # 复跑说明
 
+[扩大短盒电能窗口](research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)的独立入口为 `cd research/free-exploration/2026-12-28-periodic/shortheat` 后运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO replay_lift.py`。默认重建原图、最高权、精确行和热迹。可用 `--keep FRESH_DIR` 存图，以后用 `--cache DIR` 校验摘要后复用。
+
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
 
 [短盒热迹](research/2026-12-30-shortheat.md)可进入 [shortheat](research/free-exploration/2026-12-28-periodic/shortheat/README.md) 执行 `python3 -BOS replay.py`。[分通量复算](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)用 `--sectors --tilt`。带最高权重建和有理特征多项式验证的命令用 `--sectors --alternate --full`。重算[两张切平面及五组参数](research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)用 `--tilt`，全量交叉重算用 `--alternate --full`。只求[整段时间路径](research/free-exploration/2026-12-28-periodic/shortheat/RING.md)时加 `--ring`，会调用 C++17 固定点核验。另有带 FLINT 与 Arb 的对照入口。

@@ -186,3 +186,50 @@ The lower barrier uses two time/field pairs and retains 41 external labels.
 The exact charge summation and the four-node Haar computation both give
 the required positive slopes and intercepts. Upper transcripts are not
 inputs. A linter warning on the integral name was removed before replay.
+
+2026-12-31 local   C60 and A41, original spatial recursion.
+Environment: macOS arm64, Python 3.13.8, python-flint 0.9.0. Discovery only:
+NumPy 2.4.6, SciPy 1.17.1. Apple C++17, -O3, one BLAS thread per job.
+Each time below is for one actual process alongside other work. RSS in bytes,
+as reported by /usr/bin/time -l. No hard core affinity was requested.
+
+Test                                       wall(s)   user(s)   RSS
+cube60/check.py --angles --alternate        387.28    379.96   924139520
+cube60/check.py --raw C60 --alternate        16.45     16.08   928759808
+cube60/search.py C60 NEW --probes            76.43     75.64  1369800704
+window_a.py A41 (incl. elimination)         155.21    151.75  3972333568
+41 highest weights + census separately      504.29    502.60  2095153152
+lift_rows.py 36 --design                      2.20      2.08   495714304
+lift_rows.py 41 --design                     11.84     11.53  3236462592
+lift_rows.py 36                               2.64      2.60   281411584
+lift_rows.py 41                              12.49     12.33  1702903808
+lift_direct.py 36                             3.77      3.63   396951552
+lift_direct.py 41                            14.35     14.01  1975500800
+replay_lift.py --cache DIR                   49.77     49.04  1974960128
+A separate run of graph condensation took 24.54 s and 3994042368 bytes.
+Both unpacked graphs and both eliminations agree.
+
+Both new C seeds reproduced both archived JSON and compressed integer
+pairs byte for byte locally. The optional search log omits absolute paths.
+For A41, 26,987,683 nonvacuum low labels, physical dimension 49,271,854.
+A36 and A41 low and high row checks agree on positivity. High elimination
+and explicit inflow rounding need not give the same row-wise slack.
+Rational and Arb tests agree on both sides of all 12 time thresholds.
+The kinetic wall uses independent Gram reconstruction with shared upstream
+moments. No assumption about analytic continuation at unit coupling.
+
+Failures retained. Scratch highest weights initially lacked the recouple
+import directory. Fixed its temporary module path and repeated the pass.
+On the original weight update, exploratory C60 trials at (lambda,seed)
+(1.09,.09994), (1.11,.10385), (1.13,.1076) had iteration-230 row minima
+-.07623013, -.32457910, -.62842964. The alternate update and its unsuccessful
+trials at 1.095 and 1.10 are in cube60/search.txt. At A41 rho=.72 fails
+the new common-output polynomial check (eight nonpositive coefficients).
+Retained .727 after both positivity checks. A first combined C run looked
+for the old 106.gz name in the temporary checker. Bound the name to each
+new case and reran both raw and full checks. Initial cache replay differed
+only by the display name graph36 vs graph.txt. Stored the canonical input
+transcript and required exact comparisons again. An initial one-command
+fresh run reached the comparison before cube60/full.txt was installed.
+Full C data and both A graph procedures have separately passed, as has
+the one-command replay from authenticated cached graphs.
