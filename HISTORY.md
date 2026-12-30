@@ -467,3 +467,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[把短盒两项充分时间降至 66](research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)
 
 在二周期立方盒以 $`q\le60`$ 验证两套辅助压力。在短盒用窗口 36 做单独对照，再扩大到 41。分别核验高行消元、原图严格舍入、共同输出矩阵和两种热迹计算。保留旧配对参数失效记录。[任意压力参数下的首层限制](research/free-exploration/2026-12-28-periodic/shortheat/WALL.md)给出当前低秩求和所需的电能起点。
+
+### 2026-12-31　[保留短盒高区内部跃迁](research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md)
+
+分离区间 $`q=42,44,\ldots,52`$ 和对应的奇电量区间。以局部角点收缩和压力算子的平方控制无限余区，并明确计入接回低区的成本。两组热迹目标的共同充分时间从 66 降至 65。记录两维反例和第二种高行检验。

@@ -1,0 +1,2 @@
+highest weights 465 1568 {'nonempty': 2563, 'coupled': 1629, 'max_size': 10, 'singular0': 12, 'nullity0': 12}
+spectator tuples 465 label tuples 1568 {'nonempty': 2563, 'coupled': 1629, 'max_size': 10, 'singular0': 12, 'nullity0': 12}

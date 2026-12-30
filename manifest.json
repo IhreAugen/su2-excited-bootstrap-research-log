@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 57671,
-      "sha256": "a1f79072cf84ed0e7a5908122bd13a56d840cfb45871914961bfb8c33a3281e1"
+      "bytes": 58063,
+      "sha256": "90270558907d54a6aad237fcbb0ebace8288223dd149d78579e10817e30e3941"
     },
     {
       "path": "LICENSE",
@@ -25,18 +25,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 10942,
-      "sha256": "ba71cdcd6b1bf02185d1e4c4b01f8a4d8d62cdfe80a5d903400855a2b1a19c12"
+      "bytes": 10880,
+      "sha256": "2d05e8142fe6c7730f1d87307f6076f6a7ede1f838d5f6f4ddd16c77299955fe"
     },
     {
       "path": "REPLAY.md",
-      "bytes": 37758,
-      "sha256": "ad79a077836052eb4870150ffee8bbdb2018c72d939deee43a0ba49ccb3bd3be"
+      "bytes": 38080,
+      "sha256": "4d397e1bd771e3b95c8997b92273da4c0d378d8b014e764815d2a126dd98c8fc"
     },
     {
       "path": "RESEARCH_PLAN.md",
-      "bytes": 39020,
-      "sha256": "8ca0427c6d523a4facad3dc8773a8850ad876a754aa8181a86414aa14306f9fb"
+      "bytes": 39042,
+      "sha256": "be731e59884fa6e1b02c12de0ae4cf53a1f9d560272c61c3b628c876d4c9c9a1"
     },
     {
       "path": "archive/note-and-audit-2026-11-19.zip",
@@ -60,8 +60,8 @@
     },
     {
       "path": "docs/PROOF_STATUS.md",
-      "bytes": 61866,
-      "sha256": "dec8445c9592a9e88b6d219e3eb6a9ffdd8d28fa4b9df59299a5411fc35eae8e"
+      "bytes": 62176,
+      "sha256": "5ee0d47fbcd06b5ab0697d0fd31884a297fc8a1db815eb491a7bf3e5a8c34dbd"
     },
     {
       "path": "docs/RENDERED_REPORTS.md",
@@ -70,8 +70,8 @@
     },
     {
       "path": "docs/RESULTS.md",
-      "bytes": 51840,
-      "sha256": "b6811ab6dbfa14fca51a80c6ed47d729ef7da96dfd09439316b9fc5e73f51c53"
+      "bytes": 52150,
+      "sha256": "13e7b1ac4504882eb9f79909736972b1e4c6409312c748117691833aadd4998d"
     },
     {
       "path": "docs/rendered/legacy/flow_supplement/spectral_flow.md",
@@ -12595,8 +12595,8 @@
     },
     {
       "path": "research/2026-12-30-shortheat.md",
-      "bytes": 5381,
-      "sha256": "811b91b60c4fca4caddacb6185aa1249c9a51f07ead1bab3ed246755faa1d5f3"
+      "bytes": 5656,
+      "sha256": "a38e638aac665dba86fcd387b4cea0e093de0813329b1c3469690dca109df475"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md",
@@ -12605,8 +12605,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/README.md",
-      "bytes": 11111,
-      "sha256": "c04906bf71e8e8e5b9f85d3785e3f220ec3b5d22aefa855ba2c9b024c94c9e1b"
+      "bytes": 11388,
+      "sha256": "5fdb6b003e6e56257d5b6b0c5581121dc01466baad3a4e739e9cebaed58c181f"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/cross_orders.py",
@@ -12655,8 +12655,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/verification.txt",
-      "bytes": 13351,
-      "sha256": "317d83931256034382e6d076fe11c1089b00e81ae0ddb2805ea09b54ab015a0c"
+      "bytes": 14321,
+      "sha256": "2b0b61009196f31a1918c76e0d889beefafd1b20f884c40275493beb9910caa3"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/ENERGY.md",
@@ -13197,6 +13197,71 @@
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/window_a.py",
       "bytes": 4339,
       "sha256": "d6f74ed1f58cfd398a310bfae3947ea40dba73faba48b3169269bb8087e90886"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md",
+      "bytes": 9792,
+      "sha256": "e8aaace4c0c0321bd702d2e7b94d2e7b4356d7ec1707fea4688c6616a6af6dc1"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/cross_strip.py",
+      "bytes": 4012,
+      "sha256": "0b55c9905e545a94cee6e7995b4189f89107902b84927c14de3d5442876e4ef0"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/cross_strip.txt",
+      "bytes": 234,
+      "sha256": "37b54afcae6ec76d227ad0deb8d688a3d86f6779e704e4d707ab584de7400b22"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/replay_strip.py",
+      "bytes": 1032,
+      "sha256": "37fed3194ccf33296cb00c37b5463816d0384bbe73aa6f2d6ecbec60a520fafe"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip.py",
+      "bytes": 5596,
+      "sha256": "ed18bd954774f278e9596589f3a08434b8f878d59120779ea88ea5f927de7d76"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip.txt",
+      "bytes": 388,
+      "sha256": "4c5e3f96ff07dce9cc7099ba6e690004b0206c704824ba61117f4942c3b52270"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_direct.py",
+      "bytes": 3430,
+      "sha256": "0dcc3361c8bcc883d7c247c7c211aee0946138a7fcb4a7ba53aae7b6a48a2162"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_direct.txt",
+      "bytes": 1019,
+      "sha256": "1c18a4fb44dabafebeda77be25d1fa1951e36438a0ef9c1c4f042547d5931a40"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_fit.cpp",
+      "bytes": 2511,
+      "sha256": "0d8f76c23ab2a123ab621ff0df0702c74a5e4f836057f56660f1aeb219a22224"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_heat.py",
+      "bytes": 3049,
+      "sha256": "5e0bdc68295f2a564d0a054025ec12e4c975263b4d7897e61f95cd3fa68cb717"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_heat.txt",
+      "bytes": 699,
+      "sha256": "e8163fb6e0b3ab5f04a2ac3a057a2a4fbf3224ff23386ec87fc02b74fad1d75e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_rows.py",
+      "bytes": 6082,
+      "sha256": "14c6d8296801789c02844dedba16411ec5416c609610a0ccc04f9e088bb3fd2e"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/shortheat/strip_rows.txt",
+      "bytes": 1826,
+      "sha256": "11c593ca057b8ff83f739904772b32b283a83d84ad614a06277591b332a0b42d"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",

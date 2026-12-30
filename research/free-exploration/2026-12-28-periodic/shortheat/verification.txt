@@ -233,3 +233,17 @@ transcript and required exact comparisons again. An initial one-command
 fresh run reached the comparison before cube60/full.txt was installed.
 Full C data and both A graph procedures have separately passed, as has
 the one-command replay from authenticated cached graphs.
+
+2026-12-31  Kinetic strip, q=42..52 on even sectors.
+Previous full replay from a new directory passed (9 subprocess comparisons,
+1190.76 s real, maximum resident size 3993387008 bytes as reported by time -l).
+Rebuilt 13 weight pairs of vectors from lift41.gz, fully integer candidate
+map in strip_fit.cpp. The second pass replay_strip.py --cache DIR regenerated
+the same proposal hashes, all margins and the rejected rho=.72 control.
+55.92 s real, maximum resident size 1921531904 bytes, one numerical thread.
+Tested with Python 3.13 and python-flint 0.9.0. No changes to the spatial path.
+Both rational angular audits passed. The first interval check at 256 bits was
+too coarse to prove inclusion in a 10^-86 rational enclosure. With 448 bits,
+the same enclosure and the same input passed all twelve interval tests.
+Integer public thresholds use the exact rational enclosure. Auxiliary strip
+choices were explored numerically. No floating optimization status is used.

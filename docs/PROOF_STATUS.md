@@ -22,6 +22,8 @@
 
 [扩大两个窗口](../research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)给出短盒隙下界 0.094118 和正通量隙下界 0.170202。已验证新压力的两套行算法与真空 Schur 补。窗口 41 的最高权重建核对 9735769 条有向记录。显式低列和公共指数斜率均复核。$`T=66`$ 的热迹输入通过，$`r=1`$ 全体积结论仍未得到。[首层障碍](../research/free-exploration/2026-12-28-periodic/shortheat/WALL.md)限于所列高能对角及显式低列条件。
 
+[带内跃迁](../research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md)以两种有理算法核对 1629 个局部块。全隙和正通量隙分别升到 0.094668 和 0.170772。三种磁缝的热迹输入在 $`T=65`$ 同时通过。两维反例只约束一条压力和宽度 10 的带内比较。
+
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 分层和、独立运行的直接压力递推、标准库逐词求导、GMP 与 FLINT 的汇总均相符。全量范围是两个流的 214232 个词。两种顶点表示的核对仅覆盖 18 个样本。几何从空目录重建到十七阶，两套接缝计数和全部平移一致。下方[分段结论](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)的常数不变。

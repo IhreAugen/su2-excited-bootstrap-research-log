@@ -16,6 +16,8 @@
 
 [短盒窗口 41](../research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)在三种缝下给出全隙 0.094118、0.094603、0.095202 和正通量隙 0.172418、0.171303、0.170202。全迹目标在 65、66、66 保证，正通量迹目标在 65、65、66 保证。[高能首层](../research/free-exploration/2026-12-28-periodic/shortheat/WALL.md)对所用方法另有上限。
 
+[六层带内比较](../research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md)提高短盒压缩高区的下界至 0.32929。三种缝下全隙至少 0.094668、0.095103、0.095702，正通量隙至少 0.172988、0.171873、0.170772。完整迹和正通量迹分别在 64、65、65 同时保证。
+
 此前的[整份激发迹](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)在时间 5 和 6 直接得到 32000 和 17000 的上界。时间 18 得 639，借短盒已证能隙可在时间 182、212 分别保证低于 0.020、0.003。[全参数排除](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)只适用于指定的估计公式。
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)改进了漂移预算。$`L\ge6`$ 时，$`r\le2/9`$ 的下界为 $`0.360`$，$`r\le0.22309`$ 时为 $`0.159`$，均从 $`r=0`$ 起算。[四向热迹](../research/2026-12-28-periodic.md)给出 116 行上取整证书。空间压力差在 $`L=6`$ 的十二阶系数约为 $`6.894514429746\times10^{-15}`$，不含高阶余量。
