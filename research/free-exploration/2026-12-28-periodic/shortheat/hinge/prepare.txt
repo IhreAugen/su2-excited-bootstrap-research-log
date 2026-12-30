@@ -1,0 +1,1 @@
+faces, geometric pairs, grouped targets, rescaled polar rows 24 276 10 6

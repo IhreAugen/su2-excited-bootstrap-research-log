@@ -1,0 +1,4 @@
+oriented products, distinct targets, rank-one pivots 888 426 24
+modified scalar and angular entries 20 6
+independent rows 0 0 63431/50000 38242 538769 33180
+strict pivots 356776 groups 39828 unused 1 min (32787798, 247225)

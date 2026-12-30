@@ -483,3 +483,5 @@ PASS all start times through 6 with fixed normalization and decay rates
 uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO rotors/replay.py
 PASS 9504 translated signs, 30 direct bounds and three vacuum endpoints
 PASS all subsets versus binary ranks, chord and dual checks
+
+S30: C60 neutral shared plaquette outputs, constant reinsertion, restricted determinant and positive extension. Compare hinge/{primary,alternate,thermal}.txt and hinge/replay.py. No change to the recursion.

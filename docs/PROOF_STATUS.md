@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[二周期盒的方格配对与中性激发](../research/free-exploration/2026-12-28-periodic/shortheat/HINGE.md)　24 个单方格在带号零和空间作配对，正极因子收益同步缩放。把常数放回后，中性第一激发在 $`G+2`$ 下至少为 1.26862。
+
 [磁平移的成对谱与电中心联合求和](../research/free-exploration/2026-12-28-periodic/shortheat/ROTORS.md)　层内磁平移在选定特征块中给出实偶重数。对不同插入作联合前缀和比较，给原短盒的相对激发迹上界。
 
 [精确辅助迹仍留下的误差](../research/free-exploration/2026-12-28-periodic/shortheat/FLOOR.md)　固定两次中心投影、原短盒真空移位及正通量速率，即使给出精确的 64 个辅助带号迹，任意起算点传播到 $`T\le6`$ 的上界仍大于 0.003185。排除对象是充分公式。

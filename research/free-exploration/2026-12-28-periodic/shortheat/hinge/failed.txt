@@ -1,0 +1,27 @@
+Exploratory calculations. None of the following candidates is used as a proof.
+
+The first scalar-only edit kept the old positive polar savings on six
+rescaled reverse transitions. This overcredits those savings. Discarded.
+rho 0.720   candidate 1.2734602020520218
+rho 0.770   candidate 1.2467745858951802
+
+Dropping the six savings altogether at rho=0.725 gave candidate
+1.233130094670635, but the pair matrix needed roughly 0.7263091327884201.
+A floating row-sum equality test in the diagnostic was unreliable.
+The diagnostic now uses rounded integer pairs. The proof checks exact
+row sums with the certificate weights.
+
+Rescale the six polar entries down (floor), both directed scalar sums
+up (ceil). See search.txt for rho=0.724. The same weights fail the
+strict restricted test for 0.722 (two nonpositive coefficients).
+
+The initial independent import passed the flux and q arrays in the
+wrong order to the sweep. It stopped at the end-of-weights check
+(ArithmeticError, unread rows). The corrected explicit unpacking is
+in reconstruct.py. See alternate.txt for the completed rerun.
+
+Floating anchor search with the new counts 0,41,53:
+u=7.547   full seam zero crossing around 12.594971496611834
+u=7.281   plus seam zero crossing around 14.727468534256332
+thermal.txt checks both adjacent times for all
+three seams. No optimality over continuous choices of u is assumed.
