@@ -1,0 +1,9 @@
+rank 14, cycles 1024 forests 1384 profiles 22
+by planes 0 25701478996
+by planes 1 9688396059
+by planes 2 9688396059
+by planes 3 4729243441
+by planes 4 9688396059
+by planes 5 4729243441
+by planes 6 4729243441
+by planes 7 2605530649

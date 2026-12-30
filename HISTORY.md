@@ -547,3 +547,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[精确辅助迹在联合求和中的限制](research/free-exploration/2026-12-28-periodic/shortheat/THRESHOLD.md)
 
 对磁平移重数和多个电插入共同计算的前缀，取确定的子群下界，显式检查总质量截顶。用有理切线和 Arb 枚举核对所有起算时间的限制。
+
+### 2026-12-31　[按闭合面同调类合并磁缝](research/free-exploration/2026-12-28-periodic/shortheat/HOMOLOGY.md)
+
+把 1024 个面集按切口交数及完整绕行平面分别分类。在伸长后统一对八个顶点取最大，用两种前缀算法核对。

@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[按闭合面同调类合并磁缝](../research/free-exploration/2026-12-28-periodic/shortheat/HOMOLOGY.md)由早时刻八种磁迹的共同 Fourier 系数和单调凸的前缀函数得到三种磁缝的统一上界。未证明原盒在时间 6 达标。
+
 [精确辅助迹在联合求和中的限制](../research/free-exploration/2026-12-28-periodic/shortheat/THRESHOLD.md)　任意起点传播到不晚于 6，正通量上界公式仍大于 0.003094。仅将速率提高到 0.52 时仍大于 0.003015。
 
 [二周期盒的方格配对与中性激发](../research/free-exploration/2026-12-28-periodic/shortheat/HINGE.md)　24 个单方格在带号零和空间作配对，正极因子收益同步缩放。把常数放回后，中性第一激发在 $`G+2`$ 下至少为 1.26862。

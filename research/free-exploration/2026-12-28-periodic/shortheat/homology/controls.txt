@@ -1,0 +1,16 @@
+Exploratory checks. No rejected input enters corners.py.
+
+1. A prototype changed spectral tables in-place and reused the cached
+   heads of the previous table. It returned identical T=6 values for two
+   distinct test tables. Those comparison rows are discarded. The isolated
+   replays load exactly one table before either input cache is populated.
+2. In a first Arb reconstruction, rounding the fourth root of r^4 on the
+   original 1e-12 lattice failed to isolate an integer ceiling. In the
+   column with coefficient zero use the identity (r^4)^(1/4)=r for r>0.
+   No widening of the rounding test is needed for the other columns.
+3. The first class-count run omitted the diagnostic argument of need.
+   The corrected call now rejects wrong area, class sizes and total mass.
+4. The physical magnetic traces are nonnegative. Some formal box
+   corners do give negative components. Clipping an earlier prefix
+   to the last coordinate is not justified inside the convexity argument.
+   Use the running maximum including zero and extend it horizontally.

@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[按闭合面同调类合并磁缝](research/free-exploration/2026-12-28-periodic/shortheat/HOMOLOGY.md)用 `homology/replay.py` 重算面集的两种分类及两套热迹。上游积分见 `lift/replay.py`。
+
 [精确辅助迹在联合求和中的限制](research/free-exploration/2026-12-28-periodic/shortheat/THRESHOLD.md)的 `threshold/replay.py` 核对两路选线计算、相邻质量分配和全部起算点的限制。
 
 [二周期盒的方格配对与中性激发](research/free-exploration/2026-12-28-periodic/shortheat/HINGE.md)可用 `hinge/replay.py --thermal` 单独复核热迹，完整入口再核验六份原始文件、两路角矩阵和配对。
