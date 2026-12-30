@@ -1,0 +1,5 @@
+45 pivots 300 min pivot floor x1e12 3616611 min slack floor x1e9 3167329
+46 pivots 300 min pivot floor x1e12 3623991 min slack floor x1e9 13465931
+45 old ceiling 89451/100000 new floor 22947/25000 minimum floor x1e8 91788909 transition cap ceil x1e6 138241769
+46 old ceiling 23343/25000 new floor 23929/25000 minimum floor x1e8 95716240 transition cap ceil x1e6 140951110
+PASS rational high bounds with independent characteristic polynomials

@@ -380,3 +380,28 @@ last ray, and rational vs Arb time comparisons passed. See bands/ for the
 individual transcripts. These are component timings, not a single full
 cold invocation. The graph and temporary proposal files are regenerable.
 No change to the spatial induction or to the proven r<=0.775 interval.
+
+2026-12-31 local. Pressure at 1.19, curvature and five time anchors.
+C68 graph, old corner file and new angular file in one traversal:
+335.42 s, 1,036,648,448 bytes peak RSS. The released generator emitted
+exactly the two C++ sources used. A separate census at 68, or filtering
+the one at 72, gave the same low counts. Highest-weight reconstruction
+and old corner comparisons passed (1144.28 s, 1,619,197,952 bytes).
+Independent new angular histogram passed (760.03 s, 316,637,184 bytes).
+Main C68 rows passed (180.37 s, 3,496,345,600 bytes), independent rows
+passed (232.34 s, 2,389,606,400 bytes). A separate proposal with the
+released sparse generator reproduced case.json and case.gz byte for byte.
+The search at 1.23 and 1.25 did not produce a certificate. The first
+local pilot for temperatures lacked the shortheat path, caught before
+the charge integrations. Rational 13-node integration and the Arb
+14-node route passed at all five times. At time 6 the old direct cap wins.
+The Clarabel search reported optimal_inaccurate. Integer perturbations
+in dual_fit.py allow strict exact verification. Both high-sector proofs
+passed, 300 pivots per parity, equal slacks on all six levels. The first
+anchor diagnostic tested equality of Arb intervals. It now verifies
+the unique integer in 1e6 times each shift and checks final containment.
+response/replay.py --only summary passed. Timings refer to components.
+
+Regression after parameterizing the cube cutoff passed. The unchanged
+star/replay.py --only pressure with stored C60 geometry replayed the
+star and C60 pressure logs in 262.88 s.

@@ -123,7 +123,7 @@ def certify(H, weight, vector, items):
     )
 
 
-def materials(z, raw, case, *, gradient=False):
+def materials(z, raw, case, *, gradient=False, cut=60, checks=None):
     sys.path.insert(0, str(z / "cube60"))
     from check import setup, verify_raw
     from tempfile import TemporaryDirectory
@@ -133,8 +133,8 @@ def materials(z, raw, case, *, gradient=False):
 
     with TemporaryDirectory() as tmp:
         p = Path(tmp)
-        verify_raw(p, raw, None)
-        setup(p, gradient=gradient)
+        verify_raw(p, raw, None, checks=checks)
+        setup(p, gradient=gradient, cut=cut)
         sys.path.insert(0, str(p))
         from alternate import audit, gram
 
@@ -146,7 +146,7 @@ def materials(z, raw, case, *, gradient=False):
         Q = []
         for i in range(t):
             j, m, s, q, *rest = map(int, next(f).split())
-            need(j == i and (q <= 60) == (j < n) and m > 0 and not s and q % 2 == 0)
+            need(j == i and (q <= cut) == (j < n) and m > 0 and not s and q % 2 == 0)
             M.append(m)
             Q.append(q)
         rows = [[] for _ in range(n)]
@@ -173,7 +173,7 @@ def materials(z, raw, case, *, gradient=False):
         L = {q: (F(q, 4) + 24 * F("0.50792")) / F("1.9") for q in supp}
     else:
         L = {q: F(2, 3) * (F(q, 4) + 24 * F("0.30931")) for q in supp}
-    need(min(P[q] - L[q] for q in supp if q >= 62) > 0 and 62 in supp)
+    need(min(P[q] - L[q] for q in supp if q > cut) > 0 and cut + 2 in supp)
     # Same integer weights, now tested directly with unreduced denominators.
     for i in low:
         for j, w in rows[i]:
@@ -200,8 +200,8 @@ def materials(z, raw, case, *, gradient=False):
     return X, Y, rawscore
 
 
-def run(z, raw, case, cap, tape, *, gradient=False):
-    X, Y, score = materials(z, raw, case, gradient=gradient)
+def run(z, raw, case, cap, tape, *, gradient=False, cut=60, checks=None):
+    X, Y, score = materials(z, raw, case, gradient=gradient, cut=cut, checks=checks)
 
     def keep(i):
         return i in score and score[i] <= 10000 * X[i] ** 2

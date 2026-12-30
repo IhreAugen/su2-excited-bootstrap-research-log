@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[小立方体新压力与六层双对易子](../research/free-exploration/2026-12-28-periodic/shortheat/CURVATURE.md)均有两路精确证书。新比较严格超过同一条标量压力线加原带内信息的上限。与[全部精确压力线的限制](../research/free-exploration/2026-12-28-periodic/shortheat/TWO_LEVELS.md)适用条件不同。
+
 [六个电通量扇区与逐层真空界](../research/free-exploration/2026-12-28-periodic/shortheat/BANDS.md)有两份有理计算。三种磁缝的短盒全隙至少 0.342418、正通量隙至少 0.467302。热迹的充分时间分别为 22 和 25。[高区两层限制](../research/free-exploration/2026-12-28-periodic/shortheat/TWO_LEVELS.md)只适用于指定压力、带内界与秩计费。$`r=1`$ 的体积一致正隙仍待证明。
 
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)

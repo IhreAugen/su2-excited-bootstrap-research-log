@@ -1,0 +1,3 @@
+orbits 150984 2259993 physical labels 50075604 dimension 1682243411
+polar transitions 3680147 corners 4719217
+bonds 14537145 local cases 1449 highest weights 161 charge-free census 1682243411

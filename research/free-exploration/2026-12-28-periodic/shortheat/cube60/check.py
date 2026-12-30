@@ -67,8 +67,9 @@ def make(root):
         print("generated", name, len(data), flush=True)
 
 
-def verify_raw(root, raw, keep):
-    checks = json.loads((HERE / "geometry.json").read_text())
+def verify_raw(root, raw, keep, *, checks=None):
+    if checks is None:
+        checks = json.loads((HERE / "geometry.json").read_text())
     if set(checks) != {"graph.txt.gz", "corners.gz", "census.txt"}:
         raise ValueError("inventory")
     if raw:
@@ -98,10 +99,10 @@ def angles(root):
     )
 
 
-def setup(root, *, gradient=False):
+def setup(root, *, gradient=False, cut=60):
     code = (WINDOW / "form.py").read_text()
     code = once(code, "D = HERE.parent", f"D = Path({str(D)!r})")
-    code = once(code, "CUT = 52", "CUT = 60")
+    code = once(code, "CUT = 52", f"CUT = {cut}")
     if gradient:
         code = once(code, "STAR = Q(3, 2)", "STAR = Q(19, 10)")
         code = once(code, "24 * Q(30931, 100000)", "24 * Q(50792, 100000)")
@@ -110,7 +111,9 @@ def setup(root, *, gradient=False):
     other = (WINDOW / "alternate.py").read_text()
     other = once(other, 'BASE.parent / "cube2"', f"Path({str(OLD)!r})")
     for pattern in ["h <= 52", "s > 52", "e > 52", "F(54, 4)", "L[54]"]:
-        other = once(other, pattern, pattern.replace("52", "60").replace("54", "62"))
+        other = once(
+            other, pattern, pattern.replace("52", str(cut)).replace("54", str(cut + 2))
+        )
     other = once(other, "def rows(case, meta):", "def rows(case, meta, name):")
     other = once(other, 'BASE / "106.gz"', 'BASE / (name + ".gz")')
     if gradient:
