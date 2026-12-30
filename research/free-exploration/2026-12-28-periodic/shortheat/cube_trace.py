@@ -174,7 +174,7 @@ def build(tmp, filename):
     return str(exe)
 
 
-def value(bounds, count, u, t, z, cap):
+def value(bounds, count, u, t, z, cap, base=Q("1.5")):
     C, S = upper_root(bounds[0], 24), upper_root(bounds[-1], 24)
     ratios = []
     for (p, h), v in zip(patterns(), bounds, strict=True):
@@ -195,7 +195,7 @@ def value(bounds, count, u, t, z, cap):
             cost = Q("4.469") * lam**2 - Q(1, 400)
         price = cost * (u - t) - Q("4.47") * u
     else:
-        demand(t == z == Q("1.5"), "base")
+        demand(t == z == base, "base")
         price = -Q("4.47") * t
     ans = F * exp_up(price)
     demand(ans < cap, "trace bound")
@@ -203,8 +203,7 @@ def value(bounds, count, u, t, z, cap):
     return ans
 
 
-def thermal(limit, rows):
-    t = Q(3, 2)
+def thermal(limit, rows, t=Q(3, 2)):
     table = [
         list(map(int, r.split()))
         for r in (HERE.parent / "trace60/flux60.txt").read_text().splitlines()

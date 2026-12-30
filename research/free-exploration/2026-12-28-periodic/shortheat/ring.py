@@ -85,7 +85,7 @@ def local_block(charge, ns):
     return A
 
 
-def thermal(charge, ns, time=T, magnetic=T):
+def thermal(charge, ns, time=T, magnetic=T, include_two=False):
     A = local_block(charge, ns)
     energy = [arb(sum(map(cas, n))) / 4 for n in ns]
     boundary = [sum(cas(i + 1) for i in n) > CUT for n in ns]
@@ -99,10 +99,14 @@ def thermal(charge, ns, time=T, magnetic=T):
 
     free = sum((-time * h).exp() for h in energy)
     core = z(2, 0)
-    pos = (3 * free + 4 * z(2, DAMP / 4) + z(4, DAMP)) / 8
+    double = z(2, DAMP / 4)
+    pos = (3 * free + 4 * double + z(4, DAMP)) / 8
     neg = pos - core
     check(pos > 0 and neg.upper() >= 0, "thermal", charge)
-    return ceiling(pos * GRID), ceiling(neg * GRID)
+    values = ceiling(pos * GRID), ceiling(neg * GRID)
+    if include_two:
+        return (*values, ceiling(double * GRID))
+    return values
 
 
 def generate(time=T, magnetic=T):

@@ -27,6 +27,7 @@ constexpr int degree = 18;
 constexpr U unit = 100000;
 static U time_units = 150000;
 static U magnetic_units = 150000;
+static bool report_two = false;
 
 static void require(bool ok) {
   if (!ok)
@@ -215,17 +216,21 @@ static void record(const Quad &l) {
   for (bool up : {false, true}) {
     auto &T = up ? high : low;
     U free = thermal(ns, T, 0, 0, up);
-    U pos = 3 * free + 4 * thermal(ns, T, 2, 3, up) + thermal(ns, T, 4, 12, up);
+    U two = thermal(ns, T, 2, 3, up);
+    U pos = 3 * free + 4 * two + thermal(ns, T, 4, 12, up);
     U cost = 8 * thermal(ns, up ? low : high, 2, 0, !up);
     if (up)
       require(pos >= cost);
     std::cout << ' ' << pos << ' ' << (pos > cost ? pos - cost : 0);
+    if (report_two)
+      std::cout << ' ' << 8 * two;
   }
   std::cout << '\n';
 }
 int main(int argc, char **argv) {
-  require(argc == 1 || argc == 3);
-  if (argc == 3) {
+  report_two = argc == 4 && std::string(argv[3]) == "--two";
+  require(argc == 1 || argc == 3 || report_two);
+  if (argc >= 3) {
     time_units = std::stoull(argv[1]);
     magnetic_units = std::stoull(argv[2]);
     require(magnetic_units > 0 && magnetic_units <= time_units &&

@@ -143,3 +143,18 @@ and was discarded). A search for smaller pressure costs above 1.06 did
 not produce positive rows at its proposed points. Coarse q<=46 parameter
 searches guided the four new points but underestimated the full bound.
 All released estimates use q<=112 with feedback and an infinite tail.
+
+2026-12-31   Endpoint rotations
+python3 -BOS replay.py --phase --cube --sectors --full
+PASS sector_rows, sector_heat, cube_trace, forests (1188 B), phase (4453 B).
+65.18 wall s, 279232512 B maximum RSS, including the earlier estimates.
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO cross_phase.py --regenerate
+PASS 17430 charge coefficients, rank and incidence, moments and thresholds.
+199.52 wall s, 83460096 B maximum RSS. Output matches cross_phase.txt,
+also matched without --regenerate in 49.01 s, 59146240 B maximum RSS.
+The first scratch generation tried to certify t=z=1.615 by comparing two
+overlapping Arb balls and stopped on the time guard. The table was rerun
+with the exact comparison of the time integers before conversion to Arb.
+An ambiguous index found by the linter was renamed. Controls at energies
+6.02 and 4.65 fail the 7170 test. All earlier C++ default transcripts
+are preserved. No claim about convergence of the auxiliary choices.

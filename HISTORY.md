@@ -451,3 +451,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[在八个顶点上同时积分六个面](research/free-exploration/2026-12-28-periodic/shortheat/CUBE.md)
 
 对边中线和对角线反射控制精确的混色排列。用 13 和 14 节点、两种整数张量收缩检查一百个立方体积分上界。保留五组同参数对照，新增四组辅助时间。高能尾分界降到 6.68 与 5.20。
+
+### 2026-12-31　[边端转角与森林计数](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)
+
+将角度差按森林分组，保留逐顶点掩码。两路重算五张有反馈的三列特征标表，完整迹上界降到 619、410，能量尾分界变为 6.03 和 4.66。无穷余项和原空间递推保留。
