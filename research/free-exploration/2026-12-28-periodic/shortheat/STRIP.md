@@ -61,8 +61,7 @@ X_{BR}X_{RB}\preceq I_B-X_{BB}^2
 目标是 $`P-W_\sigma`$，其中 $`P=q/4+4.47-m`$。从中减掉 $`F(N-W_\sigma)F\succeq0`$。先只看高高部分，取 $`F_B=\eta=1-\epsilon`$、$`F_R=1`$。用 $`D=P-N`$，余下矩阵为
 ```math
 \begin{pmatrix}
-D_B+(1-\eta^2)(N_B-W_{BB})&-\epsilon W_{BR}\\
--\epsilon W_{RB}&D_R
+D_B+(1-\eta^2)(N_B-W_{BB})&-\epsilon W_{BR}\\ -\epsilon W_{RB}&D_R
 \end{pmatrix}.
 ```
 从右下角拨出 $`bN_R`$，$`b\gt 0`$。配方消去交叉块，左上角所付的算符为
