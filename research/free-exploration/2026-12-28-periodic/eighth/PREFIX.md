@@ -47,7 +47,7 @@ m_0+m_1+m_2-jm_1-2(j\bmod2)m_2.
 
 ## 3　复算顺序
 
-在本目录运行。第一行只需 Python 3.11 以上。第二行重建两盒总次数至 15 的连通系数及磁修正。其余行需要 C++17，积分需要 GMP 的 C++ 接口。`--full` 从格子重新生成两盒几何并核对各个文件，`--solve-a` 重做 A 的低阶积分，二者耗时较长。
+在本目录运行。第一行只需 Python 3.11 以上。第二行重建两盒总次数至 15 的连通系数及磁修正。涉及重新生成的行需要 C++17，积分需要 GMP 的 C++ 接口。`--full` 从格子重新生成两盒几何并核对各个文件，`--solve-a` 重做 A 的低阶积分，二者耗时较长。
 
 ```sh
 python3 -BS replay_prefix.py
@@ -55,5 +55,8 @@ uv run --isolated --no-project --with python-flint==0.9.0 python3 -B replay_pref
 python3 -BS replay_prefix.py --solve-low --coordinates
 python3 -BS replay_prefix.py --signs
 python3 -BS replay_prefix.py --full
+python3 -BOS test_geometry.py
 uv run --isolated --no-project --with python-flint==0.9.0 python3 -B replay_prefix.py --solve-a
 ```
+
+**全量核验范围。** `--full` 在空目录生成两盒的十六、十七阶几何。每个次数分别比较两盒的轨道代表、带号词和重数表，以及立方盒的复用位置及新增词。十七阶磁权重读取存档，新增的逐字节比较把这份输入与新生成的几何联系起来。位置和磁符号的两种计算均已通过。[文件比较的反例测试](test_geometry.py)用临时副本替代生成器，单独改动一个字节，检查四种错误都被拒绝。它只需 Python 标准库。

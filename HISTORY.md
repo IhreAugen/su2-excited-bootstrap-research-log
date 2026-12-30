@@ -415,3 +415,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-29　[按区间重分配压力预算](research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)
 
 保留原先覆盖到 $`0.774`$ 的证明。改变重叠点、两时刻和空间路径后，$`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$，$`0\le r\le0.775`$ 时为 $`1/875`$。在新的起点 $`0.7055`$ 重算全部有限层，并验证无限尾的同一第四矩系数。记录[未通过的时间选择和固定参数对照](research/free-exploration/2026-12-28-periodic/trace60/verification_window.txt)。
+
+### 2026-12-30　[补齐两盒十七阶几何的逐文件比较](research/free-exploration/2026-12-28-periodic/eighth/PREFIX.md)
+
+组合复算入口原先只在十六阶比较新生成的文件，十七阶几何比较有单独入口。现在 `--full` 一次核对两个次数的共 16 个文件，并重做磁符号比较。四种单字节改动都被拒绝。较早的 [0.715、0.716、0.774 三份证书及其上游检查](research/free-exploration/2026-12-28-periodic/trace60/verification_window.txt)也已复跑。

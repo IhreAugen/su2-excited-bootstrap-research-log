@@ -46,6 +46,19 @@ def layout(folder, full=False):
             else:
                 with (p / f).open("xb") as out:
                     out.write(raw)
+        if full:
+            # The generators also emit degree 17. Winding multiplicities for
+            # that degree use the archive, so bind it to the fresh enumeration.
+            from check17 import source
+
+            for f in files:
+                need(
+                    (path / "17" / f).read_bytes() == source(label + "-" + f),
+                    "degree 17 geometry",
+                    label,
+                    f,
+                )
+            print("PASS fresh geometry 16 and 17", label, len(files), "files each", flush=True)
 
 
 def lower_degree():

@@ -10,8 +10,8 @@
     },
     {
       "path": "HISTORY.md",
-      "bytes": 52114,
-      "sha256": "04776c6f4aa4250f1a43d24a4139ddde2d4ca341568a12cfeb7904e439bf18bb"
+      "bytes": 52634,
+      "sha256": "9b4c029407c2aa7b4077cb012c807a34f1009002f8f0f95b9c1e1ce7708fb9ce"
     },
     {
       "path": "LICENSE",
@@ -11800,8 +11800,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/eighth/PREFIX.md",
-      "bytes": 5027,
-      "sha256": "b7bc0727ff36f74651f947bb11364f9677645ef60e7076f936685583cd4fbbb6"
+      "bytes": 5605,
+      "sha256": "b46bbe818463b3dd8562e4d10f841d822d8bbdf772f82fdd360d43aa118cb2ce"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/eighth/extra8.py",
@@ -11820,8 +11820,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/eighth/replay_prefix.py",
-      "bytes": 6135,
-      "sha256": "bdff412f09f8f58a7df20a81b577cacae878d8b87f2d16646e5e75dfe8a64ef0"
+      "bytes": 6684,
+      "sha256": "50e597f43ae57c1277b69bdae1454d98efdd29e1562b7c559afaae0e01fbaa2b"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/eighth/sixteen/A15.energy",
@@ -11940,8 +11940,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/eighth/verification_prefix.txt",
-      "bytes": 3130,
-      "sha256": "c769fda2474ac3d0750f2ec75964ec54488a53e3d4dada51e95ea851ab74eb50"
+      "bytes": 5154,
+      "sha256": "b63b63b1881b3d433d3bce348b6895db80f30b3d075579b21ee878a47ee88f5c"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/eighth/winding8.py",
@@ -12570,10 +12570,15 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/trace60/verification_window.txt",
-      "bytes": 6868,
-      "sha256": "a04c43b0cb3720830de56d2d302c3397b1db6cd86003a58107e683fb0c808aaf"
+      "bytes": 7697,
+      "sha256": "0adf6977b4359c13e70a5ebb6faac20440d0df3d54a0813bf9745320aa461cae"
+    },
+    {
+      "path": "research/free-exploration/2026-12-28-periodic/eighth/test_geometry.py",
+      "bytes": 2361,
+      "sha256": "865ed7888b7367b5942004aae49e1c456074072a5f40e07f9fc089da3e2a36e2"
     }
   ],
   "scope": "README-led research publication snapshot; exact finite verification and analytic proof manuscripts distinguished",
-  "updated_date": "2026-12-29"
+  "updated_date": "2026-12-30"
 }

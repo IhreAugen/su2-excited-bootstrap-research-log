@@ -54,3 +54,43 @@ The full geometry, full A integral and lower-order coordinates options
 are reproducibility paths. In this pass those raw data were reused from
 the checked archive. One quick screen preview ended with a closed pipe
 from head. The complete check ran normally with output saved to a file.
+
+2026-12-30 UTC. Fresh enumeration. Python 3.13.8, C++17, macOS arm64.
+  replay_prefix.py --full
+  The previous combined entry point generated both degrees but compared
+  only degree 16 bytewise here. The degree 17 winding calculation read the
+  archived word lists. The separate replay17.py --geometry entry point
+  already compared the degree 17 geometry.
+  Initial combined replay (before the additional byte comparisons)
+     4948.17 real      4867.89 user        19.29 sys
+           263372800  maximum resident set size
+  Rerun in a fresh temporary directory including all 16 byte comparisons
+  for both degrees and both boxes. The first three files are reps,
+  weights.csv and feed.in, plus match.csv and extra.in on the cube.
+     4692.25 real      4609.74 user        20.15 sys
+           263471104  maximum resident set size
+16 orbits 962078 direct count 258859458
+17 orbits 2613 direct count 602298
+16 odd supports 1701 connected orbits 716842 embeddings 913231584
+17 odd supports 2592 connected orbits 3352 embeddings 3477006
+16 205562 79051 common 70381 additional 8670
+17 1636 1665 common 1388 additional 277
+PASS fresh geometry 16 and 17 short 3 files each
+PASS fresh geometry 16 and 17 cube 5 files each
+16 205562 17554 114 250702308 8084880 72270
+17 1636 16 7 599958 2340 0
+PASS both charge counts, all translations
+  The archived degree 17 data used in the magnetic test thus coincide
+  with the generated degree 17 data. No degree 17 integrals were rerun.
+
+  First attempt to test rejection with old local generator output stopped
+  before the comparison. It lacked cube3/encode. The portable replacement
+  test_geometry.py substitutes stored fixtures for the generators in
+  a temporary directory. One byte changes per trial, preserving the length.
+        1.53 real         1.10 user         0.33 sys
+           300269568  maximum resident set size
+PASS unmodified fixtures
+PASS rejected short 17 feed.in
+PASS rejected cube 17 match.csv
+PASS rejected short 16 weights.csv
+PASS rejected cube 16 extra.in

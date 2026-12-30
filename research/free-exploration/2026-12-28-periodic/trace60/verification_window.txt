@@ -177,3 +177,21 @@ Full 775 replay including the preceding 770 and 774s intervals
   PASS regenerated integer weights
   PASS regenerated trial vectors
   PASS regenerated route
+
+2026-12-30 UTC. Regression with the extended interval verifier.
+This run predates the additional file comparisons in the optional full
+geometry command. See ../eighth/verification_prefix.txt for that run.
+  replay.py --case 715 --alternate
+PASS matched traces (ceil vs floor), margins and gap
+       63.76 real        62.14 user         0.74 sys
+           314523648  maximum resident set size
+  replay.py --case 716 --alternate
+PASS matched traces (ceil vs floor), margins and gap
+       68.80 real        67.22 user         0.73 sys
+           314556416  maximum resident set size
+  replay.py --case 774 --alternate --upstream
+PASS matched traces (ceil vs floor), margins and gap
+PASS upstream window52
+PASS upstream balance
+     1695.87 real      1665.69 user        13.05 sys
+           343867392  maximum resident set size
