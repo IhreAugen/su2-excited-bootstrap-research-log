@@ -6,7 +6,7 @@
 
 ## 2026-12-30　[短盒激发热迹](../research/2026-12-30-shortheat.md)
 
-[按序号的高能尾](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)已给出算子证明和精确有理核验。[加阶极限及两项限制](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md)区分了实际压力差与变分误差。时间 5 的两条热迹总量和压力条件尚未全部证明。
+[按序号的高能尾](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)已给出算子证明和精确有理核验。[加阶极限及两项限制](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md)区分了实际压力差与变分误差。[按实际激发能的尾界](../research/free-exploration/2026-12-28-periodic/shortheat/ENERGY.md)另有两条立方体积分检验。时间 5 的两条热迹总量和压力条件尚未全部证明。
 
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 

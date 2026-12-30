@@ -12,7 +12,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--alternate", action="store_true", help="FLINT and Arb")
     args = parser.parse_args()
-    for name in ("orders", "tail"):
+    for name in ("orders", "tail", "peel"):
         job = ("cross_" if args.alternate else "") + name
         run = [sys.executable, "-BO" if args.alternate else "-BOS", job + ".py"]
         result = check_output(run, cwd=HERE)

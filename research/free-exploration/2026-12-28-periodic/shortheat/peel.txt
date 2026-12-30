@@ -1,0 +1,16 @@
+peel 0 1 2 0 x faces 26 x links 8
+peel 0 1 2 1 x faces 20 x links 8
+peel 2 0 1 0 x faces 26 x links 14
+peel 2 0 1 1 x faces 20 x links 14
+face and edge coverage 17/27
+shifted heat coefficients x 1000000000000000 20169075494699 155228594070408 277062672266052 179195343527040 50592529392560 6908701153344 469564906048 20660680704
+magnetic mass ceiling x 1000000000000000 1455826002215716
+upper cube integral ceil 2419
+log relative trace below 632/25 at 9/8
+T 5 energy 9.50 ceil x1e12 9806159 rank 2100000000000000
+T 5.25 energy 8.92 ceil x1e12 9979277 rank 1130000000000000
+T 5.5 energy 8.41 ceil x1e12 9991759 rank 650000000000000
+T 5.75 energy 7.96 ceil x1e12 9781674 rank 400000000000000
+T 5.85 energy 7.79 ceil x1e12 9852849 rank 332000000000000
+T 6 energy 7.55 ceil x1e12 9867639 rank 257000000000000
+control: at T=5 and 9.49 the stated log bound does not suffice

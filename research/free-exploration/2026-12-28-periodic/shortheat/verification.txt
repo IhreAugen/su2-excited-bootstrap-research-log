@@ -16,3 +16,14 @@ Counterchecks: fixing the rest of the sufficient targets and increasing
 U+(5) to 0.004 fails the early test. Lowering q=197 to q=196 does not
 meet 1e-5 with the displayed rational prism majorant. Neither test
 excludes the physical trace target or the physical gap.
+
+2026-12-30   Physical-energy cutoffs. Same replay commands, adding
+PASS peel 868 bytes
+PASS cross_peel 576 bytes
+
+Main: 31-point Haar rule and bipartite cube contraction. Cross: 32 nodes,
+Arb and integer transfer on unordered diagonals. The first cross run
+raised an error at coincident nodes when the interval for a difference
+containing zero was raised via **2. Replaced that operation by multiplication
+of the two identical intervals. No invalid interval was accepted.
+Control: a threshold 9.49 does not follow from log budget 25.28 at T=5.
