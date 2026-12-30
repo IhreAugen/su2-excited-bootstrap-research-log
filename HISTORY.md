@@ -455,3 +455,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[边端转角与森林计数](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)
 
 将角度差按森林分组，保留逐顶点掩码。两路重算五张有反馈的三列特征标表，完整迹上界降到 619、410，能量尾分界变为 6.03 和 4.66。无穷余项和原空间递推保留。
+
+### 2026-12-31　[利用绕行线和自由谱排除两个整体比较](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)
+
+更新绕行线的 Gram 本征值估计。利用能量 4 处的凸函数分解，证明两部分热迹下界可以相加。三路重建自由谱计数，并以有理切线和直接区间细分排除辅助耦合不高于 0.83 的两种比较。

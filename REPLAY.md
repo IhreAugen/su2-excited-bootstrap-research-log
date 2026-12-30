@@ -4,7 +4,7 @@
 
 [短盒热迹](research/2026-12-30-shortheat.md)可进入 [shortheat](research/free-exploration/2026-12-28-periodic/shortheat/README.md) 执行 `python3 -BOS replay.py`。[分通量复算](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)用 `--sectors --tilt`。带最高权重建和有理特征多项式验证的命令用 `--sectors --alternate --full`。重算[两张切平面及五组参数](research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)用 `--tilt`，全量交叉重算用 `--alternate --full`。只求[整段时间路径](research/free-exploration/2026-12-28-periodic/shortheat/RING.md)时加 `--ring`，会调用 C++17 固定点核验。另有带 FLINT 与 Arb 的对照入口。
 
-[六面联合积分](research/free-exploration/2026-12-28-periodic/shortheat/CUBE.md)使用 `--cube --full`，另一条用 `--alternate --cube --full`。不加 `--full` 时交叉复核直接读存档。 [边端转角](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)加 `--phase`，可单独使用，或与 `--cube` 和 `--sectors` 合用。
+[六面联合积分](research/free-exploration/2026-12-28-periodic/shortheat/CUBE.md)使用 `--cube --full`，另一条用 `--alternate --cube --full`。不加 `--full` 时交叉复核直接读存档。 [边端转角](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)加 `--phase`，可单独使用，或与 `--cube` 和 `--sectors` 合用。 [单常数比较的两条限制](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)用 `--bridge`，可加 `--alternate`。
 
 ## 按结论选择复跑范围
 

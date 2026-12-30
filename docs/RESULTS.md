@@ -10,6 +10,8 @@
 
 [边端转角](../research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)给时间 1.615 的相对迹上界 7170，时间 5、6 的完整激发迹上界为 619、410，能量分界为 6.03、4.66。对时间 10 的上界 142 作低能分层后，两个目标各自在 91、95 保证。
 
+[精确辅助热迹的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)给真实无缝热迹的下界，除真空和三组绕行线外还可加上从 $`q=16`$ 开始的自由尾。两种整体比较在 $`r_{\rm aux}\le0.83`$ 时给出的完整激发迹上界都严格大于 $`e^{-0.46314u}`$，因此原路径在 $`T\le6`$ 失败。
+
 此前的[整份激发迹](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)在时间 5 和 6 直接得到 32000 和 17000 的上界。时间 18 得 639，借短盒已证能隙可在时间 182、212 分别保证低于 0.020、0.003。[全参数排除](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)只适用于指定的估计公式。
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)改进了漂移预算。$`L\ge6`$ 时，$`r\le2/9`$ 的下界为 $`0.360`$，$`r\le0.22309`$ 时为 $`0.159`$，均从 $`r=0`$ 起算。[四向热迹](../research/2026-12-28-periodic.md)给出 116 行上取整证书。空间压力差在 $`L=6`$ 的十二阶系数约为 $`6.894514429746\times10^{-15}`$，不含高阶余量。

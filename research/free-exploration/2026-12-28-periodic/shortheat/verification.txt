@@ -158,3 +158,21 @@ with the exact comparison of the time integers before conversion to Arb.
 An ambiguous index found by the linter was renamed. Controls at energies
 6.02 and 4.65 fail the 7170 test. All earlier C++ default transcripts
 are preserved. No claim about convergence of the auxiliary choices.
+
+2026-12-31   Restrictions from the exact auxiliary trace
+python3 -BOS replay.py --bridge
+PASS bridge_floor 591 B, 5.12 wall s, 74268672 B max RSS.
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO replay.py --alternate --bridge
+PASS cross_bridge_floor 521 B, 3.71 wall s, 204046336 B max RSS.
+No heat upper coefficient tables are inputs. The independent check uses
+adaptive interval splitting (27 time intervals and 663 Gram leaves).
+python3 -BOS ../trace60/flux.py --write <new file>
+The three enumerations agreed and reproduced flux60.txt byte for byte.
+23.89 wall s. Initially comparing --write stdout with flux.txt failed
+because that mode does not print the fourth counting summary for archive
+validation. No count differed. The default run then matched flux.txt
+exactly, 22.30 wall s, 400703488 B max RSS.
+An exploratory scalar root search was out of bracket for a compressed
+trial at weaker coupling. Fixed rational witnesses are checked directly.
+The first run combining --phase with --bridge under uv used the primary
+code. Only invocations passing --alternate count as alternate checks.
