@@ -6,7 +6,7 @@
 
 [辅助耦合的限制](research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)已排除仅靠调参把逐面 Hölder 用到整份激发迹。[分通量的低能证书](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)接上[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)后，充分时间降至 91 和 95。[辅助耦合不超过 0.83](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)时，两种用一个常数比较整份谱的办法都过不了时间 6。[立方体全偶面](research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)给出任意辅助耦合下的限制，当前估计即使优化也过不了 $`T\le6.72`$。[两个窗口](research/free-exploration/2026-12-28-periodic/shortheat/EXTEND.md)将两项充分时间降到 66。[六层带内比较](research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md)已把共同充分时间降到 65。[多顶点角动量](research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md)给出时间 6 的 129，低能下界不变时共同时间降至 64。[新的低能谱](research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)使完整迹目标在 34 通过，正通量迹目标在 36 通过。维持原 63 步空间递推。[中性投影](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)将共同时间降到 35，排除了原去常数投影给四项共同下界的方案。
 
-[双对易子与新压力线](research/free-exploration/2026-12-28-periodic/shortheat/CURVATURE.md)已排除先前的两层例子。有必要把跨层改进接回[低电能的六个扇区](research/free-exploration/2026-12-28-periodic/shortheat/BANDS.md)，分开量化高区压缩和低高耦合的贡献。再检查低能重数与余谱总量的影响。跨边界递推暂时保留。
+[双对易子改进下的六扇区谱界](research/free-exploration/2026-12-28-periodic/shortheat/COUPLED.md)已在原图和消元图上通过。时间 6 的双缝正通量上界中，低谱显式项约 3.51，余项约 58.39。下一步先分开估计正通量和全空间的短时总量，再收紧显式项。跨边界递推保持不变。
 
 **当前优先。** [短盒激发热迹](research/2026-12-30-shortheat.md)以 $`5\le T\le6`$ 为目标。先在三种磁接缝下分开估计完整迹和短方向正电通量迹，再与真空压力差合并。沿用已核验的 63 步空间路径。[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)已把时间 5 的问题缩到 $`0\lt \Delta\lt 6.03`$。
 

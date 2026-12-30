@@ -1,0 +1,29 @@
+First neutral run. Incorrect expected sign of the control at rho=0.710.
+authenticated 44 low.gz c0042c7b7e50993322f0c5f6976a00c62639ad320a408471b0803d439ac141c4
+authenticated 44 graph.txt 549f5d8e8bb1435d42071ba834a23e048bdac8c7db6b5f2b030a0f133a848e6a
+angular high neighbours 496145
+claim 1 35848 112519 0 12 -1 62530 100000 47 199 69070 160363629 -1653458278116 35545
+claim 18 35848 112519 0 0 -1 60620 100000 47 199 69072 164614048 -1860974209846 34991
+claim 19 35848 112519 0 0 -1 62170 100000 47 199 69071 186091916 -1673724778722 35354
+claim 20 35445 111657 shared targets 1773 by overlap 1125 288 18
+old correction / charge on ones, floor x1e9 471398013
+positive leading minors 54 last bits 7845
+old correction / charge on ones, floor x1e9 469386116
+ArithmeticError: ('positive control',)
+Follow-up grid. Negative indices mark the first failing leading minor.
+old correction / charge on ones, floor x1e9 459524549
+70500 [-22, -22]
+old correction / charge on ones, floor x1e9 465402315
+70800 [-37, -37]
+old correction / charge on ones, floor x1e9 467387596
+70900 [-39, -39]
+old correction / charge on ones, floor x1e9 468385193
+70950 [-45, -45]
+old correction / charge on ones, floor x1e9 468885238
+70975 [-46, -46]
+old correction / charge on ones, floor x1e9 469386116
+71000 [-49, -49]
+old correction / charge on ones, floor x1e9 471398013
+71100 [54, 54]
+old correction / charge on ones, floor x1e9 481663124
+71600 [54, 54]

@@ -53,7 +53,7 @@ def setup(i, levels):
     return supports(job(i), COUPLING, HEIGHT, i, levels)
 
 
-def supports(item, lam, height, i, levels, *, width=41):
+def supports(item, lam, height, i, levels, *, width=41, improvements=()):
     (s, c, k, m, rho), e, b = item
     B = 54 * height
 
@@ -64,6 +64,12 @@ def supports(item, lam, height, i, levels, *, width=41):
         return Q(q, 4) + ORIGIN - Q(m, DEN)
 
     a, h = gain(Q(e, 10000), Q(b, 10000), Q(1, 2))
+    theta = Q(e * e, 10000 * b)
+    if improvements:
+        need(
+            len(improvements) == 6 and 2 * theta <= 1 - (1 - Q(e, 10000)) ** 2,
+            "curvature coefficient",
+        )
     Q0 = width + 1
     Q0 += (Q0 - int(s in (2, 3))) % 2
 
@@ -72,7 +78,9 @@ def supports(item, lam, height, i, levels, *, width=41):
             P(q)
             - N(q)
             + (
-                a * N(q) - h * q * COEF[(q - Q0) // 2]
+                (a + (theta * improvements[(q - Q0) // 2] if improvements else 0))
+                * N(q)
+                - h * q * COEF[(q - Q0) // 2]
                 if q < Q0 + 12
                 else -Q(b, 10000) * N(q)
             )

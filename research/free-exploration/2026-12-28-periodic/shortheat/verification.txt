@@ -405,3 +405,16 @@ response/replay.py --only summary passed. Timings refer to components.
 Regression after parameterizing the cube cutoff passed. The unchanged
 star/replay.py --only pressure with stored C60 geometry replayed the
 star and C60 pressure logs in 262.88 s.
+
+2026-12-31   C68 pressure + A44 low rows, coupled/.
+Reused the hash-checked A44 data from bands/. Fresh search, reconstruction,
+condensed and direct checks, then fixed-allocation comparisons in sectors
+0,1,2,3,6,7. In sector 0 the first run stopped at the sign check on the
+comparison, recorded in failed.txt. The accepted rho was unchanged.
+Sector 1 incl. search and both row checks 559.74 s, peak RSS 3930767360 bytes.
+budget.py and split_heat.py passed. An initial split_heat import under the
+name heat collided with an older module. The first sector-3 integration run
+also lost that script at the rename after its row checks. Rerun under the
+new name via coupled/replay.py --reuse ... --rows-only --sector 3 passed in
+45.69 s. Old bands/replay.py --reuse ... --rows-only --sector 0 passed in
+195.09 s. Times are single runs, not total reconstruction costs.

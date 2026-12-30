@@ -38,7 +38,7 @@ def save(path, lines):
         f.write(gzip.compress("".join(lines).encode(), mtime=0))
 
 
-def discover(root, indices, path):
+def discover(root, indices, path, *, improvements=()):
     import numpy as np
     import multiplet.search as search
 
@@ -54,7 +54,14 @@ def discover(root, indices, path):
             graph = search.setup(*spec[:2], 32, omit=deleted(i))
             tag = now
         margin, discount, x, y = search.search(
-            graph, spec, float(COUPLING), float(HEIGHT), spec[3] / 1e5, e / 1e4, b / 1e4
+            graph,
+            spec,
+            float(COUPLING),
+            float(HEIGHT),
+            spec[3] / 1e5,
+            e / 1e4,
+            b / 1e4,
+            improvements=improvements,
         )
         need(discount is not None, "empty band")
         g = np.maximum(0, np.floor(1e6 * (1 - discount))).astype(int)
@@ -163,7 +170,7 @@ def primary(root, indices, pairs, gains, design=False, legacy_control=False):
     need(passed, "scalar inequality")
 
 
-def independent(root, indices, pairs, gains):
+def independent(root, indices, pairs, gains, *, improvements=()):
     from cross_blocks import sectors
     from cross_local import compare
     from direct import load, raw, anchor_ids, interferences, cycles
@@ -188,11 +195,20 @@ def independent(root, indices, pairs, gains):
     with gzip.open(gains, "rt") as f:
         claims = iter(map(int, f.read().split()))
     for i, p in vectors(pairs, indices):
-        raw(data, i, p, outputs, groups, claims, projected=(i == 20))
+        raw(
+            data,
+            i,
+            p,
+            outputs,
+            groups,
+            claims,
+            projected=(i == 20),
+            improvements=improvements,
+        )
     need(next(claims, None) is None, "extra claims")
 
 
-if __name__ == "__main__":
+def main(*, improvements=()):
     root = Path(sys.argv[1])
     mode = sys.argv[2]
     path = Path(sys.argv[3])
@@ -201,7 +217,7 @@ if __name__ == "__main__":
     need(ids and root.name == src.name, "sector")
     check_tape(root / "pa.txt")
     if mode == "discover":
-        discover(root, ids, src / "factors.gz")
+        discover(root, ids, src / "factors.gz", improvements=improvements)
     elif mode in ("weights", "legacy"):
         weights(root, ids, src / "factors.gz", path, legacy=(mode == "legacy"))
     elif mode in ("propose", "legacy-propose", "condensed"):
@@ -211,10 +227,15 @@ if __name__ == "__main__":
             path,
             src / "credits.gz",
             mode != "condensed",
-            legacy_control=mode == "legacy-propose",
+            # For the C68 weights rho=.71 is a negative control again.
+            legacy_control=mode == "legacy-propose" or bool(improvements),
         )
     elif mode == "direct":
-        independent(root, ids, path, src / "credits.gz")
+        independent(root, ids, path, src / "credits.gz", improvements=improvements)
     else:
         raise ValueError(mode)
     print("PASS", root.name, mode)
+
+
+if __name__ == "__main__":
+    main()

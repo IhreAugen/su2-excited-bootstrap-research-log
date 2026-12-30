@@ -13,9 +13,9 @@ from cross_blocks import sectors, certify
 from flint import fmpq, fmpq_mat
 
 
-def shared_neutral(outputs, X, rho, L, *, projected=False):
+def shared_neutral(outputs, X, rho, L, *, projected=False, legacy_control=False):
     core, terms = outputs
-    bracket = WIDTH == 44 and projected
+    bracket = WIDTH == 44 and projected and not legacy_control
     for r in (rho, 71000, 70975) if bracket else (rho, 71000):
         t = fmpq(r, 10**5)
         y = fmpq_mat([[X[i][1]] for i in core])
@@ -64,7 +64,7 @@ def shared_neutral(outputs, X, rho, L, *, projected=False):
         print("rho", r, "nonpositive coefficients", bad, flush=True)
 
 
-def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
+def raw(data, i, pairs, outputs, groups, claims, *, projected=False, improvements=()):
     M, Q, S, scale, K = data
     (s, cut, k, m, rho), eps, b = job(i)
     n = len(K)
@@ -74,7 +74,14 @@ def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
     use = [u for u in range(n) if S[u] == s and Q[u] > cut and u not in deleted(i)]
     X = dict(zip(use, pairs, strict=True))
     if (s, cut) == (0, 0) and rho < 100000:
-        shared_neutral(outputs, X, rho, cost * L, projected=projected)
+        shared_neutral(
+            outputs,
+            X,
+            rho,
+            cost * L,
+            projected=projected,
+            legacy_control=bool(improvements),
+        )
     if k >= 0:
         verify(8 * rho * rho >= (8 - k) * 10**10, "cycles")
     if i == 0 or deleted(i):
@@ -88,6 +95,8 @@ def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
     v = F(b, 10000)
     t = (1 - u) ** 2 / v
     verify(0 < u < 1 and L * (1 + v) < 1 and t <= 1 - u * u, "strip")
+    if improvements:
+        verify(len(improvements) == 6 and 2 * t <= 1 - u * u, "six-layer assumption")
     P = []
     N = []
     D = []
@@ -99,6 +108,8 @@ def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
             cap = F([21, 21, 21, 28, 36, 36][(q - first) // 2] * q, 126)
             # Normalised tangent at 1/2, restored in the physical units.
             d = p - u * u * a - (1 - u * u) * cap - t * (F(5, 4) * a - cap)
+            if improvements:
+                d += t * a * improvements[(q - first) // 2]
             E.append(eps)
         else:
             d = p - a - v * a

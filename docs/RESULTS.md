@@ -24,6 +24,8 @@
 
 [中性分层](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)按序号 1、54、72、90 给出移位谱的 0.31700、0.36020、0.37100、0.37770。最差双缝上 $`U_2(34)\lt 0.017521175`$、$`U_2^+(35)\lt 0.002957302`$。
 
+[双对易子改进下的六扇区谱界](../research/free-exploration/2026-12-28-periodic/shortheat/COUPLED.md)将短盒在 $`r=1`$ 的全隙、正通量隙分别推进到 0.370218 和 0.509202。完整激发迹达到 0.020 的共同充分时间为 21，正通量达到 0.003 的为 23。
+
 [新压力线和梯度平方的六层比较](../research/free-exploration/2026-12-28-periodic/shortheat/CURVATURE.md)给出 $`P_C(1.19)\le0.120682`$。短盒奇偶高区从 $`q=45,46`$ 起，$`G+4.47`$ 的下界分别为 0.91788、0.95716。以时间 4.5 的总量界 155 配合六扇区低谱，时间 6 的完整及正通量激发迹上界分别为 69.391841、68.096142。
 
 [六边星的梯度界与单方格投影](../research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)给出时间 5、5.5、6 的完整激发迹上界 138、115、102。[六扇区证书](../research/free-exploration/2026-12-28-periodic/shortheat/BANDS.md)给出短盒全隙下界 0.342418、正通量隙下界 0.467302。时间 22 的完整激发迹小于 0.01894，时间 25 的正通量激发迹小于 0.002651。真空能绝对值在无缝、单缝、双缝下分别不超过 4.4961、4.4946、4.4932。[方法限制](../research/free-exploration/2026-12-28-periodic/shortheat/TWO_LEVELS.md)适用于固定分区下的两类高能比较。

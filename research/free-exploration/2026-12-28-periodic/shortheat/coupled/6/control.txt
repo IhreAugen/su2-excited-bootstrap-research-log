@@ -1,0 +1,4 @@
+authenticated 44 low.gz a4e37b8b06f8a2b3393df08b8dd9f3707a54ba007e6bbb90e7640a906b1baa80
+id n weighted mean before after increment (floor x1e12)
+16 57476 -14205148356 1988115878 16193264234
+PASS coupled comparison 6

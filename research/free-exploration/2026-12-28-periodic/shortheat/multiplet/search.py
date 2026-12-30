@@ -130,7 +130,7 @@ def threshold(x, y, ids, L):
     return b
 
 
-def search(graph, spec, lam, b, m0, epsilon=0, beta=0, rho=None):
+def search(graph, spec, lam, b, m0, epsilon=0, beta=0, rho=None, *, improvements=()):
     low, high, ids, m, h, k, makek, U, R, saved = graph
     s, c, nu, old, rate = spec
     if rho is None:
@@ -147,6 +147,13 @@ def search(graph, spec, lam, b, m0, epsilon=0, beta=0, rho=None):
         w = epsilon**2 / beta
         h1 = 1 - r * r - w * (1 + z * z)
         h2 = 1 - r * r - 2 * w * z
+        if improvements:
+            h1 += (
+                w
+                * np.array(improvements, dtype=float)[
+                    np.minimum(((q - WIDTH - 1) // 2).astype(int), 5)
+                ]
+            )
         C = np.array([1 / 6, 1 / 6, 1 / 6, 2 / 9, 2 / 7, 2 / 7])
         D += np.where(
             q < WIDTH + 13,
