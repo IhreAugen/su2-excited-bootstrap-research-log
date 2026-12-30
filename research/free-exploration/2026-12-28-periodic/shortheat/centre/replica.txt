@@ -1,0 +1,9 @@
+constant inflations ceil x1e9 1121584 2020365
+time x10 38 N 8 largest label 5 grid 33554432
+AA ceil x1e9 4750353980
+TA ceil x1e9 1652474559
+BB ceil x1e9 13042431459
+BA ceil x1e9 8894221378
+AB ceil x1e9 6252419802
+TB ceil x1e9 1866551424
+PASS exact integer transfer from columns 0,3

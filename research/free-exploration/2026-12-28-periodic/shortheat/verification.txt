@@ -449,3 +449,5 @@ the 288 incidences, binary example and negative control, two integer
 contractions at different orders, two ledgers, both times and controls.
 
 S22. Reconstructed all 324 signed loop occurrences on the periodic 2 x 3 x 3 grid from two incidence lists. Verified the six-leg matrix, the global affine majorant, 600 pivots and characteristic polynomials, and a signed rational field. The fixed dual multipliers fail with the old 216 cost. The optional fit returned optimal_inaccurate and reproduced dual.json exactly. No claim on a coupled low-sector floor follows from this audit alone.
+
+S23. Reconstructed the earlier four-link charge table at (3.8, 2.01, 1.6699), both 16-site contractions and the two parity envelopes. Replayed the rational endpoint brackets for both initial times and both rate choices, with independent Arb sums. Local replay 84.91 s wall, 81.25 s user. An import collision in the new mesh script is documented in centre/failed.txt.

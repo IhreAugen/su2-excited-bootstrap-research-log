@@ -24,6 +24,8 @@
 
 [中性分层](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)按序号 1、54、72、90 给出移位谱的 0.31700、0.36020、0.37100、0.37770。最差双缝上 $`U_2(34)\lt 0.017521175`$、$`U_2^+(35)\lt 0.002957302`$。
 
+[总电通量奇偶与早期热迹](../research/free-exploration/2026-12-28-periodic/shortheat/CENTRE.md)新起算点 3.8 和总电通量分组把两项热迹的共同充分时间分别压到 18.656、20.792。千分之一网格上同时检查前一个点和三类磁缝。
+
 [六步回路与磁势梯度](../research/free-exploration/2026-12-28-periodic/shortheat/STAPLES.md)将高区起点 45 和 46 的压缩下界从 0.91788、0.95716 提到 0.93085、0.97015。两种精确算法复核 600 个主元。
 
 [十六点覆盖与中心符号的抵消](../research/free-exploration/2026-12-28-periodic/shortheat/PATCH16.md)给出可处理非空奇面集的正通量投影估计。在短轴两层各取两张相邻方格，再取八张跨层方格，六个积分控制任意奇偶组合。完整激发迹和正通量激发迹分别在 19 和 21 达标。

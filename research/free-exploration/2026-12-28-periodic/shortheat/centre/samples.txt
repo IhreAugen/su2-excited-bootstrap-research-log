@@ -1,0 +1,15 @@
+time x10 38 t x100 201 N 10 L 6
+coefficients 3486 width / 2^55 219803
+tail ceil x1e14 8522
+constant inflation ceil x1e12 23214439 45218308
+sample peak (ceiling) 16
+sample peak (ceiling) 24
+sample peak (ceiling) 9
+patch orbit_count numerator/2^32 upper_x1e9
+AA 1325 20224946192 4708987240
+TA 1325 7014442492 1633177161
+BB 1325 55393988896 12897418090
+BA 1325 37789595766 8798575906
+AB 1325 26586628570 6190181843
+TB 1325 7904146624 1840327547
+PASS six 16-site contractions

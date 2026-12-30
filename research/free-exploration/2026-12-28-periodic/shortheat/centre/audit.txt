@@ -1,0 +1,3 @@
+samples 38 direct x1e6 78502688 57293608 65112097
+replica 38 direct x1e6 79360623 57972495 65876090
+PASS all profiles and auxiliary shifts

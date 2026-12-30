@@ -511,3 +511,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[六步回路与磁势梯度](research/free-exploration/2026-12-28-periodic/shortheat/STAPLES.md)
 
 独立构造 324 个六步回路，其中 36 个含重复边。只在唯一经过的边端上分部积分，以六阶顶点矩阵控制磁势梯度。保留旧常数的固定乘子失败对照和有理四元数检查。
+
+### 2026-12-31　[总电通量奇偶与早期热迹](research/free-exploration/2026-12-28-periodic/shortheat/CENTRE.md)
+
+用三个中心对合的乘积限制奇组预算，保留真空扣除。重算四边外荷表和两种十六点收缩，按两组速率和单组速率分别核验 3.8、4.2 两个起算时间。

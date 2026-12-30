@@ -1,0 +1,3 @@
+On first import of the mesh calculation the local file called split.py conflicted with the earlier tiers code. The first direct call of the parity calculation as a main script had worked.
+ImportError: cannot import name 'tail' from 'split'
+Renamed the new module paritysum.py. No change to the energy or trace arithmetic.
