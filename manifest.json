@@ -14505,8 +14505,8 @@
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/PATCH16.md",
-      "bytes": 12306,
-      "sha256": "95eedace0ed9b5a5587a68808157c64d3e941d9d3e321d9a0db4e3c7b5fa9165"
+      "bytes": 16677,
+      "sha256": "2d52887aeb6dbf855ffd5bb4a38a9a7b6fddc7d2b6878012f2c10f6c58212902"
     },
     {
       "path": "research/free-exploration/2026-12-28-periodic/shortheat/patch16/after.py",
