@@ -447,3 +447,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[保留共同输出的相对符号](research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md)
 
 核对 1773 个共同输出块和四种磁号配置，重建完整的 36 窗口。零通量使用压力的常数列，短向奇通量使用带扭转的九条直线。得到[18 组谱下界](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)和两路热迹核验，三种磁缝的共同充分时间降至 98 和 107。
+
+### 2026-12-30　[在八个顶点上同时积分六个面](research/free-exploration/2026-12-28-periodic/shortheat/CUBE.md)
+
+对边中线和对角线反射控制精确的混色排列。用 13 和 14 节点、两种整数张量收缩检查一百个立方体积分上界。保留五组同参数对照，新增四组辅助时间。高能尾分界降到 6.68 与 5.20。

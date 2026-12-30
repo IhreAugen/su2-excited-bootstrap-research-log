@@ -32,6 +32,11 @@ def main():
         type=Path,
         help="With --alternate --sectors, reuse a full raw graph (validated)",
     )
+    parser.add_argument(
+        "--cube",
+        action="store_true",
+        help="Add all ten cube contractions and time bounds",
+    )
     args = parser.parse_args()
     if args.raw and not (args.alternate and args.sectors):
         parser.error("--raw requires --alternate --sectors")
@@ -60,9 +65,11 @@ def main():
             if args.alternate
             else ["sector_rows", "sector_heat"]
         )
+    if args.cube:
+        names.append("cross_cube" if args.alternate else "cube_trace")
     for job in names:
         run = [sys.executable, "-BO" if args.alternate else "-BOS", job + ".py"]
-        if job == "cross_tilt" and args.full:
+        if job in ("cross_tilt", "cross_cube") and args.full:
             run.append("--regenerate")
         if job == "sector_direct":
             if args.raw:

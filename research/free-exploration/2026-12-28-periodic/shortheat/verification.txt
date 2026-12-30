@@ -118,3 +118,28 @@ PASS cross_sector_heat 664 bytes
 319.36 wall s, 711344128 B maximum RSS.
 Both algorithms gave first sufficient integer times (96,97,98) and
 (105,106,107). These times only test the stated upper bounds.
+
+2026-12-30   Cube moments and shifted traces
+python3 -BOS replay.py --cube --full
+PASS cube_trace 5993 bytes. 47.17 wall s, 125501440 B max RSS.
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO cross_cube.py --regenerate
+PASS all four added tables, all 100 cube bounds, tails, and first crossings.
+217.04 wall s, 82214912 B max RSS.
+Same uv prefix with replay.py --alternate --cube
+PASS cross_cube 3090 bytes. 100.38 wall s, 203751424 B max RSS.
+cross_sector_heat.py default output remains byte-identical. The tables
+charge112.txt and tilted/*.txt were regenerated in the previous runs.
+The optional --full on the alternate cube replay joins those two passes.
+Upper estimates for the full excited trace at times 5 and 6 are 5767
+and 3148. The new sufficient integer times are 93 and 99.
+These are upper estimates. The neighbouring integer and smaller energy
+tests concern the estimates only.
+
+Exploratory controls, not used for acceptance: trading a uniform part of
+the gauge integration against a free relative factor gave little gain
+(the numerical log envelope at 1.5 changed from about 20.39 to 19.96
+before vacuum normalisation; the first pilot had mixed the tensor axes
+and was discarded). A search for smaller pressure costs above 1.06 did
+not produce positive rows at its proposed points. Coarse q<=46 parameter
+searches guided the four new points but underestimated the full bound.
+All released estimates use q<=112 with feedback and an infinite tail.

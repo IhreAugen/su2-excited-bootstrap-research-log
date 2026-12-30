@@ -35,7 +35,7 @@ def rank():
     require(t == {(6, 1): 9, (9, 0): 12, (12, 1): 36, (12, 0): 90}, "short modes")
 
 
-def evaluate(d, j, plus):
+def evaluate(d, j, plus, auxiliary=18, budget=639):
     floor = {(s, q, l0): v for s, q, l0, v, _ in TESTS}
     vals = [floor[0, 0, -1]] * 90 + [floor[2, 0, -1]] * 12
     tail = min(floor[s, q, -1] for s, q in [(0, 12), (2, 9), (6, 0)])
@@ -49,19 +49,19 @@ def evaluate(d, j, plus):
         tail = min(tail, *(floor[s, q, -1] for s, q in [(1, 12), (3, 0), (7, 0)]))
     require(max(vals) < tail, "ordering")
     summary = Counter(vals)
-    ceiling = (-arb(tail) * 18 / 100000).exp()
-    start = [((arb(-m) * 18 / 100000).exp(), n) for m, n in summary.items()]
+    ceiling = (-arb(tail) * auxiliary / 100000).exp()
+    start = [((arb(-m) * auxiliary / 100000).exp(), n) for m, n in summary.items()]
 
     def obj(t):
-        p = arb(t) / 18
+        p = arb(t) / auxiliary
         slope = ceiling ** (p - 1)
         # For x^p - slope*x, the maximum on [0,y] is attained at y>=ceiling.
-        return (639 * slope + sum(n * (y**p - slope * y) for y, n in start)) * (
+        return (budget * slope + sum(n * (y**p - slope * y) for y, n in start)) * (
             -d * t
         ).exp()
 
     goal = arb("0.003" if plus else "0.02")
-    a, b = 19, 200
+    a, b = auxiliary + 1, 200
     while b - a > 1:
         k = (a + b) // 2
         if obj(k) > goal:
