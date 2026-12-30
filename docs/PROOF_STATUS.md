@@ -4,6 +4,10 @@
 
 本页记录**精确有限核验**、**附解析证明稿的命题**、**仅生成规则/预算**以及**未完成或失败**。另将有限窗采样的均值和误差列为数值诊断。条件命题要分开读已证的推论与尚未核实的前提。
 
+## 2026-12-30　[短盒激发热迹](../research/2026-12-30-shortheat.md)
+
+[按序号的高能尾](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)已给出算子证明和精确有理核验。[加阶极限及两项限制](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md)区分了实际压力差与变分误差。时间 5 的两条热迹总量和压力条件尚未全部证明。
+
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 分层和、独立运行的直接压力递推、标准库逐词求导、GMP 与 FLINT 的汇总均相符。全量范围是两个流的 214232 个词。两种顶点表示的核对仅覆盖 18 个样本。几何从空目录重建到十七阶，两套接缝计数和全部平移一致。下方[分段结论](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)的常数不变。

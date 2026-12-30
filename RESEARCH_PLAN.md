@@ -4,6 +4,8 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
+**当前优先。** [短盒激发热迹](research/2026-12-30-shortheat.md)以 $`5\le T\le6`$ 为目标。先在三种磁接缝下分开估计完整迹和短方向正电通量迹，再与真空压力差合并。沿用已核验的 63 步空间路径。
+
 **已达节点。** [按耦合区间拼接](research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)得到三个下界。$`0\le r\le0.77`$ 时下界为 $`1/80`$，$`0\le r\le0.774`$ 时为 $`1/150`$，$`0\le r\le0.775`$ 时为 $`1/875`$。此前[八阶试探与混合弦](research/free-exploration/2026-12-28-periodic/trace60/EIGHTH.md)在 $`0\le r\le0.774`$ 给出全部 $`L\ge3`$ 及周期真空物理 GNS 下界 $`3/800`$。[七阶末列分层](research/free-exploration/2026-12-28-periodic/trace60/COLUMN.md)此前在 $`0\le r\le0.716`$ 给出 $`2/625`$。[分通量热迹](research/free-exploration/2026-12-28-periodic/trace60/README.md)此前已达 $`0.715`$。[联合接缝](research/free-exploration/2026-12-28-periodic/balance/README.md)在 $`0\le r\le0.71`$ 给出 $`\inf_{L\ge3}m_L\ge33/10984`$。此前[磁扭转和电通量分组](research/free-exploration/2026-12-28-periodic/twist/README.md)给出 $`0\le r\le0.7072`$ 时 $`\inf_{L\ge3}m_L\ge15/11192`$。到 0.7055 有 $`140/11099`$。[谱切线与第四矩](research/free-exploration/2026-12-28-periodic/tangent/README.md)到 0.70 有 $`270/11149`$，到 0.69 有 $`200/3641`$。首次伸长利用横向换轴，后续沿用[半周期接缝](research/free-exploration/2026-12-28-periodic/shear/README.md)的空间传播。在 $`r\le1/2`$ 下界为 $`3680/8799`$。两盒的总负能量差需乘上实际空间体积比再比较。仅在 $`(2,3,3)`$ 上，分段中性支撑至 0.8，物理正隙至 1.023。此前的[按电能层选乘子的限制](research/free-exploration/2026-12-28-periodic/profiles/ROWS.md)适用于指定的星形比较矩阵。
 
 [周期真空极限](research/free-exploration/2026-12-28-periodic/limit/README.md)已从四向窗口导出局域迹范数收敛、纯性和物理 GNS 隙。后续更强参数可以沿用同一传递引理，需分别记录各行空间指数率。
@@ -22,7 +24,7 @@
 
 [论文初稿](paper/no-band-counting-2026-12-27/manuscript.pdf)把已得的全谱下界和虚时间等价判据放在同一真空变换下。第 9 页式 (7.2) 给出分扇区路线仍要证明的两个估计。[研究导读](docs/RESEARCH_GUIDE.md)解释各路线怎样接起来。[主题索引](docs/TOPIC_INDEX.md)按物理问题列出原始推导和反例。
 
-**当前目标是在均匀 $`r=1`$ 模型上证明 $`\inf_{L\ge6}m_L\gt0`$。** 强耦合区的[全谱下界](research/free-exploration/2026-12-26-gap/DRIFT.md)已经绕过低带计数，但现有漂移范数有必要条件限制。下一步集中在虚时间路径中跨边界信息的衰减。
+**当前目标是在均匀 $`r=1`$ 模型上证明 $`\inf_{L\ge6}m_L\gt0`$。** 强耦合区的[全谱下界](research/free-exploration/2026-12-26-gap/DRIFT.md)已经绕过低带计数，但现有漂移范数有必要条件限制。对跨边界信息的控制沿用现有联合接缝递推。
 
 | 选择 | 当前要控制的量 | 对完整目标的作用 |
 | --- | --- | --- |

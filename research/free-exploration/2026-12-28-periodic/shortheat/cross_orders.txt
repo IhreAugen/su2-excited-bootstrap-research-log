@@ -1,0 +1,4 @@
+PASS Ritz brackets and three formal pressure tables
+Conditional U+ 0.003 E F F2 [0.000630340074324406 +/- 1.08e-19] [0.000120000000000000 +/- 1e-23] [0.00995072000000000 +/- 3e-21]
+Conditional U+ 0.004 E F F2 [-0.000658472221407110 +/- 7.44e-20] [0.000120000000000000 +/- 1e-23] [0.00995072000000000 +/- 3e-21]
+PASS elementary comparisons. Untwisted winding lower bounds [0.00513384690318 +/- 6.87e-16] [0.000156087571849 +/- 1.89e-16]

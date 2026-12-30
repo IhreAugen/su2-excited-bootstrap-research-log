@@ -2,6 +2,8 @@
 
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
 
+[短盒热迹](research/2026-12-30-shortheat.md)可进入 [shortheat](research/free-exploration/2026-12-28-periodic/shortheat/README.md) 执行 `python3 -BOS replay.py`。另有带 FLINT 与 Arb 的对照入口。
+
 ## 按结论选择复跑范围
 
 以下命令从仓库根目录运行，彼此独立。历史证书入口不自动执行后来的研究目录。选定的模块重算有限输入并比较存档，不能代替解析证明。

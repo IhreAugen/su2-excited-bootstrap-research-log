@@ -423,3 +423,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[完成十六阶直接压力与分层求导的全量比较](research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 从原断点补齐 335 片分层积分、507 片短盒直接压力和 44 片立方盒新增词直接压力。重建两盒几何和磁权重，核对全部 214232 个词、两盒汇总及三种磁接缝。保留[热核先完成时的记录](research/free-exploration/2026-12-28-periodic/eighth/verification16.txt)与[本次全量记录](research/free-exploration/2026-12-28-periodic/eighth/full16.txt)。已证区间止于 $`0.775`$，$`r=1`$ 的体积一致正隙仍开放。
+
+### 2026-12-30　[三种磁接缝下的短盒高序号热迹](research/2026-12-30-shortheat.md)
+
+复查试探阶数的极限和旧热迹估计的时间限制。保持原空间路径，在 $`r=1`$ 用局部角动量和自由谱三棱柱积分控制高序号部分。保留[未通过的分界和条件对照](research/free-exploration/2026-12-28-periodic/shortheat/verification.txt)。

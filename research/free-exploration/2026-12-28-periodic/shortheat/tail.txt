@@ -1,0 +1,19 @@
+star 0 scaled loss ceil 18904600036
+star 1 scaled loss ceil 18904778665
+star 2 scaled loss ceil 18904850832
+star 3 scaled loss ceil 18904863016
+star 4 scaled loss ceil 18904779419
+star 5 scaled loss ceil 18904909484
+star 6 scaled loss ceil -12654389005
+star 7 scaled loss ceil -117500000000
+short trial 0 negative energy floor 44725184896
+short trial 1 negative energy floor 44714037933
+short trial 2 negative energy floor 44703022181
+free prism upper ceil 1835330732904
+time 5 from q 197 upper ceil x1e12 7576160
+time 21/4 from q 192 upper ceil x1e12 7209820
+time 11/2 from q 188 upper ceil x1e12 4774940
+time 23/4 from q 184 upper ceil x1e12 4601208
+time 117/20 from q 182 upper ceil x1e12 7208378
+time 6 from q 180 upper ceil x1e12 6451137
+control T=5 q=196 prism bound exceeds 1e-5

@@ -1,0 +1,9 @@
+PASS local spin costs and three determinant signs
+Gauss prism [1835330840403.6047 +/- 2.22e-5] log [28.238245875681859 +/- 3.47e-16]
+T 5 q 197 upper [7.5761596868105e-6 +/- 2.60e-20]
+T 21/4 q 192 upper [7.2098196249946e-6 +/- 3.31e-20]
+T 11/2 q 188 upper [4.7749401205071e-6 +/- 2.93e-20]
+T 23/4 q 184 upper [4.6012082573504e-6 +/- 4.74e-20]
+T 117/20 q 182 upper [7.2083778052563e-6 +/- 4.80e-20]
+T 6 q 180 upper [6.4511372535556e-6 +/- 1.33e-20]
+PASS prism and rank tail for each seam
