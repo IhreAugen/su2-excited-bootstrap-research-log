@@ -37,7 +37,7 @@ N(q)=\frac{q/4+54\cdot 0.114095}{1.16},\qquad P(q)=q/4+4.47-m .
 ```math
 D(q)=P(q)-N(q)+
 \begin{cases}
-h_1 N(q)-h_2 q c_i,&q=Q+2i,\quad 0\le i\le 5,\\
+h_1 N(q)-h_2 q c_i,&q=Q+2i,\quad 0\le i\le 5,\\[2pt]
 -bN(q),& q\ge Q+12 ,
 \end{cases}
 ```
