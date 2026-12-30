@@ -24,6 +24,8 @@
 
 [中性分层](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)按序号 1、54、72、90 给出移位谱的 0.31700、0.36020、0.37100、0.37770。最差双缝上 $`U_2(34)\lt 0.017521175`$、$`U_2^+(35)\lt 0.002957302`$。
 
+[六边星的梯度界与单方格投影](../research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)给出时间 5、5.5、6 的完整激发迹上界 138、115、102。三种磁缝下短盒全隙和正通量隙分别至少为 0.242418、0.388202。全部 $`U_j(28)\lt 0.016642146783`$、$`U_j^+(29)\lt 0.002683796834`$。
+
 此前的[整份激发迹](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)在时间 5 和 6 直接得到 32000 和 17000 的上界。时间 18 得 639，借短盒已证能隙可在时间 182、212 分别保证低于 0.020、0.003。[全参数排除](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)只适用于指定的估计公式。
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)改进了漂移预算。$`L\ge6`$ 时，$`r\le2/9`$ 的下界为 $`0.360`$，$`r\le0.22309`$ 时为 $`0.159`$，均从 $`r=0`$ 起算。[四向热迹](../research/2026-12-28-periodic.md)给出 116 行上取整证书。空间压力差在 $`L=6`$ 的十二阶系数约为 $`6.894514429746\times10^{-15}`$，不含高阶余量。

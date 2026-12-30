@@ -1,0 +1,12 @@
+paired highest-weight sectors 1773 distinct occupied words 1773
+authenticated 41 graph.txt 54734f5e86b431639a8fb45ba9f9def9c7007171bee730358c67af21990acb50
+orbits 103935 5487902 transitions 9735769
+0 0 -1 44060 8916 391521 8391 493093598
+0 0 -1 45440 8915 391521 8391 376901522
+unrestricted rank correction, floor x1e9 778441925
+restricted dimension 53
+rho 71600 nonpositive coefficients 0
+restricted dimension 53
+rho 71000 nonpositive coefficients 11
+0 0 -1 38790 8918 390730 8389 395071253
+finished direct

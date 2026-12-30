@@ -98,10 +98,13 @@ def angles(root):
     )
 
 
-def setup(root):
+def setup(root, *, gradient=False):
     code = (WINDOW / "form.py").read_text()
     code = once(code, "D = HERE.parent", f"D = Path({str(D)!r})")
     code = once(code, "CUT = 52", "CUT = 60")
+    if gradient:
+        code = once(code, "STAR = Q(3, 2)", "STAR = Q(19, 10)")
+        code = once(code, "24 * Q(30931, 100000)", "24 * Q(50792, 100000)")
     (root / "form.py").write_text(code)
     shutil.copyfile(WINDOW / "rows52.py", root / "rows52.py")
     other = (WINDOW / "alternate.py").read_text()
@@ -110,6 +113,12 @@ def setup(root):
         other = once(other, pattern, pattern.replace("52", "60").replace("54", "62"))
     other = once(other, "def rows(case, meta):", "def rows(case, meta, name):")
     other = once(other, 'BASE / "106.gz"', 'BASE / (name + ".gz")')
+    if gradient:
+        for arithmetic in ("F", "Q"):
+            old = f"24 * {arithmetic}(30931, 100000))"
+            new = f"24 * {arithmetic}(50792, 100000))"
+            mid = " * den" if arithmetic == "F" else ""
+            other = once(other, old + mid + " * 2 / 3", new + mid + " * 10 / 19")
     (root / "alternate.py").write_text(other)
     for name in NAMES:
         for ext in [".json", ".gz"]:

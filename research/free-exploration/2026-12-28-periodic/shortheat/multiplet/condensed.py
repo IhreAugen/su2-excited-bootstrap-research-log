@@ -11,7 +11,7 @@ import sys
 import gzip
 
 
-def check(data, i, pairs, coefficients):
+def check(data, i, pairs, coefficients, *, projected=False):
     trial, e, b = job(i)
     s, c, nu, m, rho = trial
     need(
@@ -52,7 +52,7 @@ def check(data, i, pairs, coefficients):
         z += coefficients[k] * (den // 10**6) * u * u
         margin.append(z * 10**12 // (den * u * u))
     if (s, c) == (0, 0) and rho < DEN:
-        check_blocks(data, x, rho, DEN, N(0))
+        check_blocks(data, x, rho, DEN, N(0), projected=projected)
     print(
         *trial,
         e,

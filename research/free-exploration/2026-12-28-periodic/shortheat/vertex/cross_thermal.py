@@ -9,13 +9,15 @@ from cross_phase import ctx, arb, charge, charges, orbit, trace, check, audits, 
 from cross_sector_heat import recover
 
 
-def main():
+def main(points=None, slope=127, height=107710, folder=HERE, *, emit=False):
     ctx.prec = 192
     audits()
     counts = spectrum()
     material = [recover("A", j, 8)[0] for j in range(3)]
-    for k, x, cap in [(50, 204, 195), (55, 208, 155), (60, 213, 129), (70, 222, 103)]:
-        y = 1000 * x - 127 * (10 * k - x)
+    if points is None:
+        points = [(50, 204, 195), (55, 208, 155), (60, 213, 129), (70, 222, 103)]
+    for k, x, cap in points:
+        y = 1000 * x - slope * (10 * k - x)
         t, z, u = arb(x) / 100, arb(y) / 100000, arb(k) / 10
         out = {}
         lines = []
@@ -25,10 +27,14 @@ def main():
             for key in orbit(a):
                 check(key not in out, "overlap")
                 out[key] = ((52 * p + 29 * c + 80) // 81, (123 * b + 199) // 200)
-        check(
-            "\n".join(lines) + "\n" == (HERE / f"case{k}.txt").read_text(), "charges", k
-        )
-        cost = 54 * arb(10771) / 100000
+        file = folder / f"case{k}.txt"
+        text = "\n".join(lines) + "\n"
+        if emit:
+            with file.open("x") as f:
+                f.write(text)
+        else:
+            check(text == file.read_text(), "charges", k)
+        cost = 54 * arb(height) / 1000000
         a = trace(out, t, u, cost, counts, cap + 10)
         shift = cost * (u - t) - arb(447) * u / 100
 

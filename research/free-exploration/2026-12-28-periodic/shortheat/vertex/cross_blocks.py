@@ -123,7 +123,7 @@ def certify(H, weight, vector, items):
     )
 
 
-def materials(z, raw, case):
+def materials(z, raw, case, *, gradient=False):
     sys.path.insert(0, str(z / "cube60"))
     from check import setup, verify_raw
     from tempfile import TemporaryDirectory
@@ -134,7 +134,7 @@ def materials(z, raw, case):
     with TemporaryDirectory() as tmp:
         p = Path(tmp)
         verify_raw(p, raw, None)
-        setup(p)
+        setup(p, gradient=gradient)
         sys.path.insert(0, str(p))
         from alternate import audit, gram
 
@@ -169,7 +169,10 @@ def materials(z, raw, case):
     supp = {int(k): F(v, 10**7) for k, v in spec["support_1e7"].items()}
     need(0 < lam < F(3, 2) and set(Q) == set(supp) | {0} and min(supp.values()) > 0)
     P = {q: (F(q, 4) + b - v) / lam for q, v in supp.items()}
-    L = {q: F(2, 3) * (F(q, 4) + 24 * F("0.30931")) for q in supp}
+    if gradient:
+        L = {q: (F(q, 4) + 24 * F("0.50792")) / F("1.9") for q in supp}
+    else:
+        L = {q: F(2, 3) * (F(q, 4) + 24 * F("0.30931")) for q in supp}
     need(min(P[q] - L[q] for q in supp if q >= 62) > 0 and 62 in supp)
     # Same integer weights, now tested directly with unreduced denominators.
     for i in low:
@@ -197,8 +200,8 @@ def materials(z, raw, case):
     return X, Y, rawscore
 
 
-def run(z, raw, case, cap, tape):
-    X, Y, score = materials(z, raw, case)
+def run(z, raw, case, cap, tape, *, gradient=False):
+    X, Y, score = materials(z, raw, case, gradient=gradient)
 
     def keep(i):
         return i in score and score[i] <= 10000 * X[i] ** 2

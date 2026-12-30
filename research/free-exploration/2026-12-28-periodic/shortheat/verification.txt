@@ -323,3 +323,40 @@ At trial m=.3714185 deleting only the 54 plaquettes, epsilon=.002, b=.014,
 the exploratory row iteration had negative minimum margin below -.053.
 The certified m=.36020 instead uses epsilon=.005, b=.020. Deleting the
 additional 18 labels allows .37100 with the latter parameters.
+
+2026-12-31. STAR. Executed on the authenticated A41 and C60 inputs
+produced in the preceding clean builds. Fixed 1-thread arithmetic per
+worker. No convergence assumption on the support search.
+Discovery commands from shortheat/, with fresh destination paths
+    python3 -B vertex/search_cluster.py C/C60 C/pc.txt NEW --gradient
+    python3 -B star/cluster.py C propose NEW/1160
+    python3 -B star/box.py A discover factors.gz
+    python3 -B star/column.py A discount
+The last command populates the star/ folder in a scratch copy with no
+existing discount.gz, as do box.py propose and column.py credits with
+fresh credits.gz and column.gz. temperature.py emit regenerates the
+three tables when absent. Actual search replay with slope 1.16, seed
+0.11378 returned b=0.114095 and matched case.json and case.gz bytewise.
+Requires NumPy and SciPy only for the discovery steps. Exact checks
+read integer proposals, verify them, and never call the optimizer.
+The 18 old comparisons still pass with the default pressure table
+(multiplet cache replay 161.09 s), as do the two old neutral cuts
+(32.76 s). The star/ entrypoints import their own table.py first.
+All 21 new spectrum comparisons passed in one replay in 186.96 s,
+2719907840 bytes peak RSS. Thermal replay took 143.37 s. The pressure
+replay passed in 250.62 s with 1038811136 bytes peak RSS.
+
+Failures and controls. On the new neutral weights for rho=.716 the
+older rank-one correction on the all-ones vector covers <.778441926
+of the required diagonal. Changing the restricted test to .71 gives
+a negative leading minor and fails the direct characteristic test too.
+A scan with eps=.0065 and b=.026 after deleting all single plaquettes
+gave a minimum row near -.01266 at m=.445. With the extra 18 labels
+deleted m=.455 gave about -.000512. Neither negative search margin
+is used as an exclusion. The first local weights driver lacked the
+levels argument after extracting supports(). It stopped with NameError
+before producing any weights. A thermal driver imported vertex/thermal
+as thermal and collided with a different module. The corrected driver
+imports vertex.thermal. Both failures preceded the above replays.
+A pilot optimization needed the shortheat path argument. Its iteration
+is bypassed by both published thermal proofs.

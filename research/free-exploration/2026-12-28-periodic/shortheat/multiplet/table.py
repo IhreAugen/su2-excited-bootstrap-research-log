@@ -45,10 +45,16 @@ def job(idx):
     return (s, c, k, floor, 71600 if idx == 0 else r), e, b
 
 
+COUPLING, HEIGHT = Q("1.127"), Q(".10771")
+
+
 def setup(i, levels):
-    (s, c, k, m, rho), e, b = job(i)
-    lam = Q("1.127")
-    B = 54 * Q(".10771")
+    return supports(job(i), COUPLING, HEIGHT, i, levels)
+
+
+def supports(item, lam, height, i, levels):
+    (s, c, k, m, rho), e, b = item
+    B = 54 * height
 
     def N(q):
         return (Q(q, 4) + B) / lam

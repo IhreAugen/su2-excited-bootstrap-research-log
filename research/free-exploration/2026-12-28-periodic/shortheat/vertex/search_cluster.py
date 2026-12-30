@@ -1,4 +1,4 @@
-"""Candidate search only. Arguments C60 pc.txt out [slope:seed ...]."""
+"""Candidate search only. Arguments C60 pc.txt out [--gradient] [slope:seed ...]."""
 
 import sys
 from pathlib import Path
@@ -18,7 +18,8 @@ if __name__ == "__main__":
         tape = Path(sys.argv[2])
         verify("C", tape)
         verify_raw(root, Path(sys.argv[1]), None)
-        setup(root)
+        gradient = sys.argv[4:5] == ["--gradient"]
+        setup(root, gradient=gradient)
         source = (WINDOW / "generate.py").read_text()
         source = once(
             source,
@@ -39,6 +40,8 @@ if __name__ == "__main__":
         source = once(source, "if change and i % 5 == 0:", "if change and i % 10 == 0:")
         source = once(source, "S[lo] += 0.085", "S[lo] += 0.16")
         source = once(source, "S[hi] += 0.085", "S[hi] += 0.16")
+        if gradient:
+            source = once(source, "float(BETA)) / float(STAR)", "24*0.50792) / 1.90")
         (root / "generate.py").write_text(source)
         sys.path.insert(0, str(root))
         import generate as g
@@ -54,6 +57,7 @@ if __name__ == "__main__":
         items = layout(ids, cap, tape)
         g.reduction = build(items)
         log("layout", [(a[0], a[1]) for a in items])
-        for name in sys.argv[4:] or ["1.127:0.10698"]:
+        default = "1.16:0.11378" if gradient else "1.127:0.10698"
+        for name in sys.argv[4 + int(gradient) :] or [default]:
             a, b = map(float, name.split(":"))
             trial(a, b, out / str(round(a * 1000)))

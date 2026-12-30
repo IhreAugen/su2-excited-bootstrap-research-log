@@ -28,7 +28,9 @@
 
 [短盒 18 组下界](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)在高行消元和未消元原图上均通过。共享输出的边单独检查相干性，组矩阵只用其它边。完整迹和正通量迹在时间 36 同时达标，仍缺时间 5 至 6 的控制。
 
-[中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当前正通量门槛的共同时间为 35。
+[中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
+
+[高电能梯度与单方格投影](../research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)给出新的六边星与二周期盒压力上界。配对图在旧的全空间比较下恰有一个负方向，限制到新的正交条件后正定。原空间递推未变，短盒热迹的充分时间已降到 29。尚无时间 5 至 6 的达标证书和配套压力差。
 
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 

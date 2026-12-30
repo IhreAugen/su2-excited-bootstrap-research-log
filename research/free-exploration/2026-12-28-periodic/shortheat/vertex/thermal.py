@@ -70,8 +70,8 @@ def test(bds, counts, u, t, z, cap, cost):
     print("relative ceil x1e6", *(ceil(exp_up(-d * u) * result * 10**6) for d in SHIFT))
 
 
-def main():
-    case = json.loads((HERE / "1127" / "case.json").read_text())
+def main(points=NODES, location=HERE, reference=HERE / "1127"):
+    case = json.loads((reference / "case.json").read_text())
     cost = Q(case["upper"])
     shifts()
     counts = dual()
@@ -79,11 +79,11 @@ def main():
     with TemporaryDirectory() as tmp:
         ring = build(tmp, "ring_fixed")
         cube = build(tmp, "cube_nodes")
-        for k, x, y, cap in NODES:
+        for k, x, y, cap in points:
             u, t, z = Q(k, 10), Q(x, 100000), Q(y, 100000)
             demand(0 < z < t < u and (u - z) / (u - t) == Q(case["lambda"]), "slope")
             raw = subprocess.check_output([ring, str(x), str(y), "--two"], text=True)
-            table = (HERE / f"case{k}.txt").read_text()
+            table = (location / f"case{k}.txt").read_text()
             data = enclose(raw, table, beta, gamma)
             test(integrate(cube, data, t), counts, u, t, z, cap, cost)
     print("PASS all signed excitation sums")

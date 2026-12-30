@@ -5,7 +5,7 @@ from time import monotonic
 from functools import cache
 from array import array
 import sys
-from table import job
+from table import job, COUPLING, HEIGHT
 from aggr import build, layout
 import numpy as np
 from scipy.sparse import csr_matrix
@@ -250,7 +250,13 @@ def factors(path):
                 work = setup(s, c, 32)
                 last = s, c
             score, ratio, x, y = search(
-                work, spec, 1.127, 0.10771, m / 100000, e / 10000, b / 10000
+                work,
+                spec,
+                float(COUPLING),
+                float(HEIGHT),
+                m / 100000,
+                e / 10000,
+                b / 10000,
             )
             gain = np.maximum(0, np.floor(10**6 * (1 - ratio))).astype(int)
             log("penalty", i, int(gain.max()), int((gain > 0).sum()), len(gain))

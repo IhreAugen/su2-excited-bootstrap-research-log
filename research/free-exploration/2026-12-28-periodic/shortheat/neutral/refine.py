@@ -1,6 +1,7 @@
-"""Two intermediate cuts at q=12 on A. The aggregate check substitutes
+"""Two intermediate cuts at q=12 on A and an optional single-column projection. The aggregate check substitutes
 balanced high weights. The second proof retains individual high vertices.
-Both omit all single plaquettes. No shared-amplitude saving is used.
+The two orbit cuts omit all single plaquettes. The column projection keeps
+the orbit and uses the shared-amplitude estimate on a hyperplane.
 """
 
 import gzip
@@ -14,7 +15,7 @@ import argparse
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "multiplet"))
-from table import deleted, job, NEUTRAL, need, Z
+from table import deleted, job, NEUTRAL, need, Z, COUPLING, HEIGHT
 from tape import verify
 from angular_fit import candidate
 from lift_rows import read, included, weights
@@ -26,14 +27,17 @@ def select(labels, i):
     spec, *_ = job(i)
     orig = included(labels, spec)
     cut = set(deleted(i))
-    need({3, 7} <= cut <= set(orig) and spec[-1] == 10**5)
+    if i == 20:
+        need(not cut and 0 < spec[-1] < 10**5, "projected")
+    else:
+        need({3, 7} <= cut <= set(orig) and spec[-1] == 10**5)
     q12 = {k: labels[k][0] for k in orig if labels[k][2] == 12}
     need(
         q12 == {3: 36, 5: 18, 6: 18, 7: 18} and all(labels[k][2] >= 12 for k in orig),
         "anchors",
     )
     rank = sum(q12[k] for k in deleted(i))
-    need(rank == {18: 54, 19: 72}[i])
+    need(rank == {18: 54, 19: 72, 20: 0}[i])
     return orig, [k for k in orig if k not in cut]
 
 
@@ -50,7 +54,7 @@ def discover(root, output):
         spec, e, b = job(i)
         task = search.setup(0, 0, 32, omit=deleted(i))
         score, r, x, y = search.search(
-            task, spec, 1.127, 0.10771, spec[3] / 1e5, e / 1e4, b / 1e4
+            task, spec, float(COUPLING), float(HEIGHT), spec[3] / 1e5, e / 1e4, b / 1e4
         )
         g = np.maximum(0, np.floor(10**6 * (1 - r))).astype(int)
         content.append(" ".join(map(str, g)) + "\n")
@@ -126,7 +130,7 @@ def primary(root, pairs, gains, design):
                 count += 1
                 dim += d
         print("cut", i, "positive groups", count, "pivots", dim, flush=True)
-        need(check(data, i, p, credit), "row", i)
+        need(check(data, i, p, credit, projected=(i == 20)), "row", i)
     if design:
         with gains.open("xb") as f:
             f.write(
@@ -140,7 +144,8 @@ def second(root, pairs, gains):
     from cross_blocks import sectors
     from direct import load, raw, anchor_ids, interferences
 
-    sites, _ = interferences(anchor_ids())
+    outputs = interferences(anchor_ids())
+    sites, _ = outputs
     need(Counter(sites) == {3: 36, 7: 18}, "plaquette ids")
     data = load(root / "A41" / "graph.txt", 41)
     m, q, s, scale, K = data
@@ -153,10 +158,10 @@ def second(root, pairs, gains):
         claims = iter(map(int, f.read().split()))
     for i, p in vectors(pairs):
         need(
-            sum(m[u] for u in deleted(i)) == {18: 54, 19: 72}[i]
-            and {3, 7} <= set(deleted(i))
+            sum(m[u] for u in deleted(i)) == {18: 54, 19: 72, 20: 0}[i]
+            and (not deleted(i) if i == 20 else {3, 7} <= set(deleted(i)))
         )
-        raw(data, i, p, None, gs, claims)
+        raw(data, i, p, outputs, gs, claims, projected=(i == 20))
     need(next(claims, None) is None, "end")
 
 

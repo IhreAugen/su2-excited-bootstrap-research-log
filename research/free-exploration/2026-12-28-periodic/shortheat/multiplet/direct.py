@@ -1,7 +1,7 @@
 """Direct rows, with the six-layer band at either parity, rounded high
 weights and angular lower bounds obtained from Gram forms."""
 
-from table import deleted, job
+from table import deleted, job, COUPLING, HEIGHT
 from angular_fit import records
 from fractions import Fraction as F
 from math import ceil, floor
@@ -13,12 +13,16 @@ from cross_blocks import sectors, certify
 from flint import fmpq, fmpq_mat
 
 
-def shared_neutral(outputs, X, rho, L):
+def shared_neutral(outputs, X, rho, L, *, projected=False):
     core, terms = outputs
     for r in (rho, 71000):
         t = fmpq(r, 10**5)
         y = fmpq_mat([[X[i][1]] for i in core])
-        T = y * y.transpose() * (t * fmpq(L.denominator, 4 * L.numerator))
+        T = (
+            fmpq_mat(len(core), len(core))
+            if projected
+            else y * y.transpose() * (t * fmpq(L.denominator, 4 * L.numerator))
+        )
         for i, j, k, w in terms:
             c, d = X[k]
 
@@ -34,22 +38,42 @@ def shared_neutral(outputs, X, rho, L):
             T[j, i] -= v
             T[i, i] += v - (1 - t * t) * a
             T[j, j] += v - (1 - t * t) * b
+        if projected:
+            if r == rho:
+                row = fmpq_mat([[1] * len(core)])
+                lost = -(row * T * row.transpose())[0, 0]
+                extra = (
+                    (row * y)[0, 0] ** 2 * t / (4 * fmpq(L.numerator, L.denominator))
+                )
+                verify(0 < extra < lost, "unrestricted mode")
+                print(
+                    "unrestricted rank correction, floor x1e9",
+                    int((extra * 10**9 / lost).floor()),
+                )
+            # Columns e_i - (x_i/x_last) e_last span the exact constraint.
+            n = len(core)
+            B = fmpq_mat(n, n - 1)
+            for i in range(n - 1):
+                B[i, i] = 1
+                B[n - 1, i] = -fmpq(X[core[i]][0], X[core[-1]][0])
+            T = B.transpose() * T * B
+            print("restricted dimension", T.nrows())
         bad = sum(x <= 0 for x in (-T).charpoly().coeffs())
         verify((r == rho) == (bad == 0), "neutral")
         print("rho", r, "nonpositive coefficients", bad, flush=True)
 
 
-def raw(data, i, pairs, outputs, groups, claims):
+def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
     M, Q, S, scale, K = data
     (s, cut, k, m, rho), eps, b = job(i)
     n = len(K)
-    L = F(1000, 1127)
-    cost = 54 * F(10771, 100000)
+    L = 1 / COUPLING
+    cost = 54 * HEIGHT
     first = 42 + int(s in (2, 3))
     use = [u for u in range(n) if S[u] == s and Q[u] > cut and u not in deleted(i)]
     X = dict(zip(use, pairs, strict=True))
     if (s, cut) == (0, 0) and rho < 100000:
-        shared_neutral(outputs, X, rho, cost * L)
+        shared_neutral(outputs, X, rho, cost * L, projected=projected)
     if k >= 0:
         verify(8 * rho * rho >= (8 - k) * 10**10, "cycles")
     if i == 0 or deleted(i):

@@ -7,14 +7,14 @@ from fractions import Fraction as Q
 from tempfile import TemporaryDirectory
 
 
-def inputs(z, raw, case):
+def inputs(z, raw, case, *, gradient=False):
     sys.path.insert(0, str(z / "cube60"))
     from check import verify_raw, setup
 
     with TemporaryDirectory() as tmp:
         root = Path(tmp)
         verify_raw(root, raw, None)
-        setup(root)
+        setup(root, gradient=gradient)
         for suffix in ["json", "gz"]:
             shutil.copyfile(case / ("case." + suffix), root / ("cluster." + suffix))
         sys.path.insert(0, str(root))

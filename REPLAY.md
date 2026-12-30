@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[梯度约束与去单方格方向](research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)在同一目录运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO star/replay.py`。可指定 `--cube DIR_C --box DIR_A` 复用 vertex 和 multiplet 的原始数据。
+
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
 
 [短盒热迹](research/2026-12-30-shortheat.md)可进入 [shortheat](research/free-exploration/2026-12-28-periodic/shortheat/README.md) 执行 `python3 -BOS replay.py`。[分通量复算](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)用 `--sectors --tilt`。带最高权重建和有理特征多项式验证的命令用 `--sectors --alternate --full`。重算[两张切平面及五组参数](research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)用 `--tilt`，全量交叉重算用 `--alternate --full`。只求[整段时间路径](research/free-exploration/2026-12-28-periodic/shortheat/RING.md)时加 `--ring`，会调用 C++17 固定点核验。另有带 FLINT 与 Arb 的对照入口。

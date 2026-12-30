@@ -112,7 +112,7 @@ def minors(B):
     return n, prev
 
 
-def certify(pairs, ids, vals, scale, rho, L0, upper):
+def certify(pairs, ids, vals, scale, rho, L0, upper, *, projected=False):
     n = len(ids)
     Lap = [[0] * n for _ in range(n)]
     deg = [0] * n
@@ -137,12 +137,18 @@ def certify(pairs, ids, vals, scale, rho, L0, upper):
             Lap[r][p] -= c
             deg[p] += a
             deg[r] += b
-    rank = rho * scale / (4 * L0)
+    # On phi^perp the extra square |sum x_i b_i|^2 is identically zero.
+    if projected and not upper:
+        extra = rho * scale * sum(vals[i][1] for i in ids) ** 2 / (4 * L0)
+        old = (1 - rho**2) * sum(deg)
+        check(0 < extra < old, "unconstrained constant direction")
+        print("old correction / charge on ones, floor x1e9", extra * 10**9 // old)
+    rank = Q(scale) if projected else rho * scale / (4 * L0)
     cost = 1 - rho**2
     unit = lcm(rank.denominator, cost.denominator)
     gain = int(unit * rank)
     charge = int(unit * cost)
-    y = [vals[i][1] for i in ids]
+    y = [vals[i][0 if projected else 1] for i in ids]
     for p in range(n):
         check(sum(Lap[p]) == 0, "zero sum")
         Lap[p] = [u * unit + gain * y[p] * y[j] for j, u in enumerate(Lap[p])]
@@ -151,7 +157,7 @@ def certify(pairs, ids, vals, scale, rho, L0, upper):
     return minors(Lap)
 
 
-def check_blocks(data, vals, rate, den, L0):
+def check_blocks(data, vals, rate, den, L0, *, projected=False):
     scale, labels, rows, _ = data
     ids, pairs = enumerate_pairs()
     check(Counter(ids) == {3: 36, 7: 18}, "plaquette ids")
@@ -185,9 +191,13 @@ def check_blocks(data, vals, rate, den, L0):
         count[2],
         count[4],
     )
-    n, pivot = certify(pairs, ids, vals, scale, Q(rate, den), L0, False)
+    n, pivot = certify(
+        pairs, ids, vals, scale, Q(rate, den), L0, False, projected=projected
+    )
     check(n == 54 and pivot > 0, "positive matrix")
     print("positive leading minors", n, "last bits", pivot.bit_length())
-    n, pivot = certify(pairs, ids, vals, scale, Q(71, 100), L0, True)
+    n, pivot = certify(
+        pairs, ids, vals, scale, Q(71, 100), L0, True, projected=projected
+    )
     check(pivot < 0, "failed control")
     print("control rho=.71 at same weights: negative leading minor", n)

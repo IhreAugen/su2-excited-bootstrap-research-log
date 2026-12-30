@@ -4,6 +4,13 @@
 
 这里把 [跨界研究总览](../research/2026-12-26-boundary.md)和前期工作按物理问题重排。展开标题即可查看原稿。标题保留各阶段用语，适用范围以正文为准。
 
+## 均匀模型的短盒热迹与体积一致下界
+
+- [原来的虚时间判据和空间传播](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md) · [短盒问题和每轮进展](../research/2026-12-30-shortheat.md) · [短盒复算](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)
+- [两盒压力差](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md) · [辅助算符的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md) · [单一热迹估计的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)
+- [相干性](../research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md) · [高区带内界](../research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md) · [多顶点角动量](../research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md) · [激发谱分层](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)
+- [去常数的限制](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md) · [高区梯度与单方格投影](../research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)
+
 ## 1　怎样检查一份能隙证书
 
 先核对能量单位和体积，再找电窗口、补空间误差和原始参数。单方格扩基与四静态源使用不同的物理空间。

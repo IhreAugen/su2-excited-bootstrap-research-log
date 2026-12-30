@@ -1,0 +1,14 @@
+authenticated 41 low.gz e7297528bd561869aac4c8c06b653daa80b5d3c7787488a4e5bd1531672048d3
+authenticated 41 graph.txt 54734f5e86b431639a8fb45ba9f9def9c7007171bee730358c67af21990acb50
+angular high neighbours 65763
+cut 18 positive groups 2987 pivots 8391
+0 0 -1 44060 100000 65 260 8916 493094226 -1349637462399 2757
+cut 19 positive groups 2987 pivots 8391
+0 0 -1 45440 100000 65 260 8915 376902149 -1228455700813 2800
+cut 20 positive groups 2986 pivots 8389
+shared targets 1773 by overlap 1125 288 18
+old correction / charge on ones, floor x1e9 778441925
+positive leading minors 54 last bits 6477
+control rho=.71 at same weights: negative leading minor 28
+0 0 -1 38790 71600 25 190 8918 395071464 -1620812703880 2709
+finished exact

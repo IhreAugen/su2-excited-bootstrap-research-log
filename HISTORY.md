@@ -483,3 +483,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[中性扇区的投影与双绕行](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)
 
 给出不依赖高区窗口的去常数压缩反例。改删单方格的带符号和，并在余维 54、72 引入新压缩。完整迹目标的共同时间保持 34，正通量部分降至 35。
+
+### 2026-12-31　[高区梯度和单方格配对](research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)
+
+将虚时间 5、5.5、6 的短盒激发迹上界降至 138、115、102。用真实正交条件消去配对矩阵的一个负方向。时间 28 通过完整迹门槛，29 通过正通量门槛。保留原 63 步空间递推。
