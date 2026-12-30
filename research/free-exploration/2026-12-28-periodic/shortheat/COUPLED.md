@@ -25,8 +25,8 @@ N(q)=(q/4+54\cdot0.120682)/1.19.
 
 ```math
 \begin{aligned}
-D(q_i)&=P(q_i)-N(q_i)+[a-(5/4-g_i)\theta]N(q_i)\\
-&\qquad -(a-\theta)c_iq_i,\\
+D(q_i)&=P(q_i)-N(q_i)+[a-(5/4-g_i)\theta]N(q_i)\\[2pt]
+&\qquad -(a-\theta)c_iq_i,\\[2pt]
 D(q)&=P(q)-(1+b)N(q),\qquad q\ge Q+12 .
 \end{aligned}
 ```
