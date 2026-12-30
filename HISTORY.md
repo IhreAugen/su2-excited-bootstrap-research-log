@@ -523,3 +523,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[从二周期盒估计原短盒的有限时间热迹](research/free-exploration/2026-12-28-periodic/shortheat/LIFT.md)
 
 复核全部 1,024 个闭合面集，给出 22 类积分费用、两套求积和带中心插入的传递不等式。完整、正通量共同充分整数时间从 21 降至 18。记录整盒幂次比较在时间 6 单由真空界引入的误差。
+
+### 2026-12-31　[二周期盒八种磁扭转的真空能](research/free-exploration/2026-12-28-periodic/shortheat/MAGNETIC.md)
+
+重建 11,349 个联通形状和 2,776,934 个嵌入的磁号。在七阶分层重叠上分别以逐层收缩、动能生成函数的两次导数验证真空余项。

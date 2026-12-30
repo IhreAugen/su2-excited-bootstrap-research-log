@@ -1,0 +1,5 @@
+words 9698 signed sums 2776934 2068518 1513030 1084870
+matched connected coefficients 0 404
+matched connected coefficients 1 404
+matched connected coefficients 2 404
+matched connected coefficients 3 398

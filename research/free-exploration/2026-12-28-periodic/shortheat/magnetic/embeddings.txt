@@ -1,0 +1,2 @@
+shapes embeddings words 11349 2776934 9698
+PASS independent signs for all 8 twists and all charge layers

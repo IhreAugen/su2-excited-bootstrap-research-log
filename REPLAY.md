@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[二周期盒八种磁扭转的真空能](research/free-exploration/2026-12-28-periodic/shortheat/MAGNETIC.md)执行 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO magnetic/replay.py`，工作目录为 shortheat。该入口重用 cube2 的字积分，独立重算有号嵌入和余项。
+
 [从二周期盒估计原短盒的有限时间热迹](research/free-exploration/2026-12-28-periodic/shortheat/LIFT.md)在 shortheat 中执行 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO lift/replay.py`。谱比较单独执行 smallbox/replay.py 与 coupled/replay.py。
 
 [二周期盒的全部电通量和九个谱下界](research/free-exploration/2026-12-28-periodic/shortheat/SMALLBOX.md)在 shortheat 中用 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO smallbox/replay.py`。加 `--mini` 只看小算例和五种故障注入。

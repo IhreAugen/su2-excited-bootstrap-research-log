@@ -463,3 +463,8 @@ PASS smallbox/replay.py --mini, all five bad inputs rejected
 uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO lift/replay.py
 PASS 1024 surface masks, 22 profiles, 13-node integer and 14-node Arb cubature
 PASS rational, Arb, 3 twists, full/positive grids 15853 17340
+
+2026-12-31  C magnetic pressure intervals, all 8 magnetic arrays
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO magnetic/replay.py
+PASS 11349 shapes, 2776934 embeddings, 9698 signed words, 4 classes
+PASS all three Schur tests by layers and by differentiated polynomials

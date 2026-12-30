@@ -1,0 +1,16 @@
+Comparison runs and development notes
+
+At zero twist, a trial/Schur test on the entire constant-orthogonal
+space suggested an upper endpoint about 2.007906. This would lose
+against the existing 2.0077152. The latter was retained for j=0.
+The signed cases do not require any assumption that the ground state
+is invariant under the full spatial group.
+
+An early diagnostic on trial levels 1.25 and 1.5 for the nonconstant
+compression assumed stronger bounds than proved. No such values are
+used by the certificates, which take 1.04723 for G+2.
+
+An initial attempt to print a verified rational margin used // on
+FLINT fmpq and failed with a TypeError. Integer floors are now taken
+by dividing the numerator by the scaled denominator. The inequality
+tests use rational comparisons before any such display conversion.

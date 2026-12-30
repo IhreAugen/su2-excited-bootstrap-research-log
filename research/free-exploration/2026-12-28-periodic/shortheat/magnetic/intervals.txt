@@ -1,0 +1,6 @@
+class endpoints x1e6 1 1993456 1995638 levels 95 max 252
+trial surplus floor x1e12 3823184 room floor loss ceil x1e12 4928747516 4925580482 net floor 3167035
+class endpoints x1e6 2 1982421 1984160 levels 95 max 252
+trial surplus floor x1e12 3410217 room floor loss ceil x1e12 3790285679 3787635210 net floor 2650469
+class endpoints x1e6 3 1971895 1973415 levels 95 max 252
+trial surplus floor x1e12 2472517 room floor loss ceil x1e12 3259320035 3256881834 net floor 2438201
