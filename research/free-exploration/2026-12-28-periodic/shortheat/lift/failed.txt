@@ -1,0 +1,20 @@
+Notes on estimates and failures, C222 -> A233
+
+Preliminary exploratory truncation with floating charge kernels (not a
+bound) used t=z=1.71 neighbourhood, five nodes, spins through n=5 in
+q<=48. With adaptive corner powers at t=1.70 the shifted full-trace
+estimate was 69.5209. This did not control omitted representations.
+We did not use that value. At t=1.71 the certified 13-node sum with
+the tail is <71.56. Both integral calculations check the latter cap.
+
+Development issues resolved before the final replay
+- Static checking found an unused constant import and a spare dictionary
+  in the second surface check. Removed both.
+- Two initial module imports selected unrelated files of the same name
+  (split, thermal) during the spectral recheck. Renamed the newly added
+  modules to flux_buckets and lift_bound and updated their imports.
+  The charge generator was also given the distinct name ring_columns.
+- Keeping (1) and its two chosen vacuum constants forces a large positive
+  contribution even with zero C excitation budget. See section 4.
+  This is a limitation of that comparison, not an exclusion of T=5 or
+  T=6 for the physical trace or for different estimates.

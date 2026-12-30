@@ -458,3 +458,8 @@ Staged run on regenerated files. Sources of graph and count agree bytewise.
 PASS 4,558,652 graph representatives, 26,861,979 moves, 1,324 local checks
 PASS 654,000 low rows, 692,265 grouped matrices, 6,235,726 positive pivots
 PASS smallbox/replay.py --mini, all five bad inputs rejected
+
+2026-12-31  Lift the C thermal bounds through two transverse periods
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO lift/replay.py
+PASS 1024 surface masks, 22 profiles, 13-node integer and 14-node Arb cubature
+PASS rational, Arb, 3 twists, full/positive grids 15853 17340

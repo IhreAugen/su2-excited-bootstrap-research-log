@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[从二周期盒估计原短盒的有限时间热迹](../research/free-exploration/2026-12-28-periodic/shortheat/LIFT.md)对三个磁缝类都成立。两个长向分别使用三次与二次迹比较，保留短向时间接合翻转。原短盒的充分时间在 0.001 网格上为 15.853 和 17.340，体积一致结论不变。
+
 [二周期盒的全部电通量和九个谱下界](../research/free-exploration/2026-12-28-periodic/shortheat/SMALLBOX.md)在二周期盒上成立。全正磁项的物理隙至少 0.9099744，中性隙至少 1.0522644。九个压缩比较对任意固定磁号成立，不能把二周期盒的隙直接传给大盒。
 
 [总电通量奇偶与早期热迹](../research/free-exploration/2026-12-28-periodic/shortheat/CENTRE.md)利用中心插入迹非负性，只将较低的余谱下界用于最多一半的含真空总量。两项充分时间分别为 18.656 和 20.792。
