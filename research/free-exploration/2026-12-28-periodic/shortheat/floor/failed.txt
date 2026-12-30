@@ -1,0 +1,10 @@
+Exploration
+Replacing every C input by its vacuum exponential gave about 0.0340
+in the no-seam formula at time 6. This replacement is not a universal
+lower bound on signed inputs. It is not used. The proof uses positive
+character sums after the temporal averages and a winding lower bound.
+Keeping only the trivial and two spatial characters failed to establish
+the all-anchor test at u=3. The time-odd sum closes that interval.
+The first propagation check supplied an integer instead of a Fraction
+to the rational exponential routine at -6, causing a type error. All
+rational arguments in the completed test are Fraction values.

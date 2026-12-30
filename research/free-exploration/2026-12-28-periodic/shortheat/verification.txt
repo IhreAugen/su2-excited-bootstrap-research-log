@@ -473,3 +473,8 @@ PASS all three Schur tests by layers and by differentiated polynomials
 uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO characters/replay.py
 PASS 512 inputs, all direct A caps, three vacuum upper endpoints
 PASS rational pooling and independent subgroup chords plus Arb dual prices
+
+2026-12-31  Exact-input floor for the two-stretch upper formula
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO floor/replay.py
+PASS 2048 subgroup comparisons and two independent tangent evaluations
+PASS all start times through 6 with fixed normalization and decay rates

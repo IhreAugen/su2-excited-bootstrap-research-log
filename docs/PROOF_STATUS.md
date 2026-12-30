@@ -30,6 +30,8 @@
 
 [中性扇区的压缩](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)核验两个新增的投影和行比较。八阶列给去常数压缩的严格上限。换投影后有限维 Ritz 值不能作为全空间下界。当时正通量门槛的共同时间为 35。
 
+[精确辅助迹仍留下的误差](../research/free-exploration/2026-12-28-periodic/shortheat/FLOOR.md)　固定两次中心投影、原短盒真空移位及正通量速率，即使给出精确的 64 个辅助带号迹，任意起算点传播到 $`T\le6`$ 的上界仍大于 0.003185。排除对象是充分公式。
+
 [两次空间伸长的联合中心投影](../research/free-exploration/2026-12-28-periodic/shortheat/CHARACTERS.md)　固定格距 $`r=1`$。在两次伸长中分别用三种中心标号控制正号块的降序部分和。只对短盒给出热迹和真空上界。
 
 [二周期盒八种磁扭转的真空能](../research/free-exploration/2026-12-28-periodic/shortheat/MAGNETIC.md)的四个区间两两不交。带缝真空使用全部常数正交补的中性下界，无须完整空间群不变性。该结果给出原短盒热迹比较的输入，不改变体积一致结论。
