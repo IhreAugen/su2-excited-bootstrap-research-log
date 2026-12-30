@@ -1,0 +1,18 @@
+All entries below are upper estimates. No tolerance was attained at T=6.
+
+Exploration with separate magnetic masks, no straight winding subtraction,
+but already grouping the temporal cuts and enforcing the pair constraints,
+gave the following T=6 no-seam estimates, rounded for display.
+first: 0.663547551265 0.609638984788
+
+The four controls at the head of magnet.txt keep the common magnetic
+orbit charges and winding subtraction. The first two numbers after
+"control" are masks of the even axes in the inner and outer transfer.
+Mask 0 means that pairing is not invoked. The actual proof uses 7,5.
+
+An early shell diff compared fields 5 and 6 in both output files,
+although the first has one fewer label on each direct line. It displayed
+a shifted column. Reading the last two entries now compares all 30
+upper endpoints and is part of replay.py.
+The first lint run reported an unused Arb import. It was removed.
+The times are chosen by search. No claim of optimality is used.

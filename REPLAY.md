@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[磁平移的成对谱与电中心联合求和](research/free-exploration/2026-12-28-periodic/shortheat/ROTORS.md)　在 `shortheat` 目录执行 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO rotors/replay.py`。
+
 [精确辅助迹仍留下的误差](research/free-exploration/2026-12-28-periodic/shortheat/FLOOR.md)　在 `shortheat` 目录执行 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO floor/replay.py`。
 
 [两次空间伸长的联合中心投影](research/free-exploration/2026-12-28-periodic/shortheat/CHARACTERS.md)　在 `shortheat` 目录执行 `uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO characters/replay.py`。

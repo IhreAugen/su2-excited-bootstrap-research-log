@@ -535,3 +535,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[精确辅助迹仍留下的误差](research/free-exploration/2026-12-28-periodic/shortheat/FLOOR.md)
 
 从两个空间方向的正 Fourier 系数证明子群平均比较，保留时间奇块并以四条绕行线约束质量，得到五个指数的凸下界。两个实现核对支撑参数与连续时间限制。固定公式下的排除不能用于否定物理短盒达到目标。
+
+### 2026-12-31　[磁平移的成对谱与电中心联合求和](research/free-exploration/2026-12-28-periodic/shortheat/ROTORS.md)
+
+从带号传递层的平移整周关系得到实偶重数。按反对称形式的像、线性包与联合插入计费，对非正系数扣除绕行下界。两路计算核对 30 个直接上界、三个真空端点及相邻时间点。
