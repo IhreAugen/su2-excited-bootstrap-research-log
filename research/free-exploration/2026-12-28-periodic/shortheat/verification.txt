@@ -247,3 +247,44 @@ too coarse to prove inclusion in a 10^-86 rational enclosure. With 448 bits,
 the same enclosure and the same input passed all twelve interval tests.
 Integer public thresholds use the exact rational enclosure. Auxiliary strip
 choices were explored numerically. No floating optimization status is used.
+
+2026-12-31   Joint angular projections. vertex/replay.py and VERTEX.md.
+C=(2,2,2) with q<=60. Same graph and star bound as cube60/check.py.
+Search at group dimension 32. These are floating probes, not enclosures.
+lambda,starting_cost,proposed_cost,D42_approx
+1.119,0.10527,0.105816,0.480219839
+1.115,0.10442,0.104925,0.471390135
+1.123,0.10613,0.106741,0.487351736
+1.111,0.10357,0.104061,0.461184518
+1.127,0.10698,0.10771,0.492324756
+1.131,0.108,0.108733,0.494684350
+1.135,0.10923,0.109827,0.493649339
+1.139,0.11045,0.111011,0.488354697
+1.143,0.1118,0.112302,0.478041995
+1.147,0.11317,0.113719,0.461869224
+1.15,0.114,0.114879,0.445246957
+Probe replay uses vertex/search_cluster.py DIR/C60 DIR/pc.txt OUT
+with one or more lambda:starting_cost pairs as trailing arguments. The chosen
+1.127 candidate improves the middle range and has D42 above .492. It is not
+an optimization claim. D42 alone would favor a slightly larger slope.
+The initial 1.127 proposal with cost .10698 had a negative vacuum residual
+(-.03886 after three update rounds). The search charged the required cost
+and tried .107710. Regeneration of case.json, case.gz and target.gz in a
+fresh directory took 35.33 s, 2.60 GB peak RSS on this host and matched
+all three files byte for byte. No discovery result is read in place of a
+test. 33197 scalar rows fail if all joint polar gains are suppressed.
+See primary.txt and alternate.txt for integer checks.
+An early exploratory time scan failed before computing values when the
+source directory was omitted. Rerunning with that argument supplied gave
+only candidate times. Published thermal.py and cross_thermal.py find their
+input directories relative to the source automatically. Integer transfer
+and 13-node quadrature took 11.22 s. Independent 14-node quadrature including
+the fresh charge tables took 159.11 s. Four caps passed (195,155,129,103).
+vertex/times.py at fixed old strip spectrum, u=6, V=129
+j plus T previous current (ceil x1e12) interval at threshold
+0 0 63 21487262975 19098561781 [0.0190985617808296 +/- 4.83e-17]
+1 0 64 20493107249 18254505377 [0.0182545053762865 +/- 7.32e-19]
+2 0 64 21819288594 19454791605 [0.0194547916044037 +/- 2.82e-18]
+0 1 62 3263574598 2717248503 [0.00271724850225476 +/- 1.30e-18]
+1 1 62 3493269430 2911736936 [0.00291173693576840 +/- 9.50e-19]
+2 1 63 3117438866 2602043516 [0.00260204351562377 +/- 4.79e-18]
