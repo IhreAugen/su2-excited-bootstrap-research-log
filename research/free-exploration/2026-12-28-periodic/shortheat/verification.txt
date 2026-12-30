@@ -61,3 +61,25 @@ The 2324 enclosures match. The exact job computes its own upper inputs
 for the final quadrature. Controls at 7.19 and 5.59 fail the 1e-5 test.
 Dropping off-block coupling is not a valid upper bound. The diagonal
 feedback and the infinite remainder are both included in this run.
+
+2026-12-30   Scalar residual, tilted traces, lower envelope
+python3 -BOS replay.py --tilt
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO replay.py --alternate --full
+
+PASS limit 383 bytes
+PASS tilt 1755 bytes
+PASS cross_limit 540 bytes
+PASS cross_tilt 1695 bytes
+
+Both passes included the prior checks through ring. The first recomputed
+all 11620 tilted coefficient brackets with C++ and integer rounding. The
+second regenerated all five tables byte for byte. Elapsed times and max
+RSS (one local run): 29.04 s / 125419520 B and 187.96 s / 202964992 B.
+The secant and derivative certificates use the same test vector and
+induced forest rule. They build the matrix elements, inner products,
+trace exponentials, and Haar integrations in different ways.
+Negative control: adding 10^12 to the last integer of the first row in
+an in-memory copy of tilted/5.txt was rejected by the bracket check.
+Method failure: the whole-trace estimate misses both time targets;
+even true auxiliary constants cannot fix this scalar formula at T<=6.
+At time 50 its certified ceiling 103 loses to gap continuation from 18.

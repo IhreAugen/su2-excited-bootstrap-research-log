@@ -1,0 +1,38 @@
+time and auxiliary times 5 182000 162920 lambda 53/50
+PASS all fixed-point enclosures 2324 maximum width / 2^55 245442
+ring 0 ceil x1e12 4748234241641 20833076031643
+ring 1 ceil x1e12 85131475292 62618591052
+tail ceil x1e14 345252
+fourth roots ceil x1e12 1287941439095 793825919738
+bound ceil x1e6 31990618969 < 32000000000
+time and auxiliary times 6 185000 160100 lambda 53/50
+PASS all fixed-point enclosures 2324 maximum width / 2^55 208147
+ring 0 ceil x1e12 4351440988393 17560975618720
+ring 1 ceil x1e12 65345979221 40269712089
+tail ceil x1e14 192150
+fourth roots ceil x1e12 1269732940986 765152868966
+bound ceil x1e6 16949198788 < 17000000000
+time and auxiliary times 10 200000 152000 lambda 53/50
+PASS all fixed-point enclosures 2324 maximum width / 2^55 178819
+ring 0 ceil x1e12 3261833219358 9675180588476
+ring 1 ceil x1e12 26016732509 8362485040
+tail ceil x1e14 10349
+fourth roots ceil x1e12 1208198401119 671214422285
+bound ceil x1e6 2463659903 < 2464000000
+time and auxiliary times 18 240000 146400 lambda 53/50
+PASS all fixed-point enclosures 2324 maximum width / 2^55 205080
+ring 0 ceil x1e12 2287791470163 4385799794634
+ring 1 ceil x1e12 7411078631 912519872
+tail ceil x1e14 5
+fourth roots ceil x1e12 1131107981432 558067666401
+bound ceil x1e6 638916780 < 639000000
+time and auxiliary times 50 255000 145865 lambda 1023/1000
+PASS all fixed-point enclosures 2324 maximum width / 2^55 178187
+ring 0 ceil x1e12 2115246080509 3686070300045
+ring 1 ceil x1e12 5386262877 522420238
+tail ceil x1e14 1
+fourth roots ceil x1e12 1114842802800 532723267920
+bound ceil x1e6 102521842 < 103000000
+target 1/50 time 182 bound ceil x1e12 19176004530
+target 3/1000 time 212 bound ceil x1e12 2853823670
+PASS whole excited trace; the gap continuation wins at 50

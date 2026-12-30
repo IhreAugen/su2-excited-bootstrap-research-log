@@ -2,7 +2,7 @@
 
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
 
-[短盒热迹](research/2026-12-30-shortheat.md)可进入 [shortheat](research/free-exploration/2026-12-28-periodic/shortheat/README.md) 执行 `python3 -BOS replay.py`。求最新的[整段时间路径](research/free-exploration/2026-12-28-periodic/shortheat/RING.md)时加 `--ring`，会调用 C++17 固定点核验。另有带 FLINT 与 Arb 的对照入口。
+[短盒热迹](research/2026-12-30-shortheat.md)可进入 [shortheat](research/free-exploration/2026-12-28-periodic/shortheat/README.md) 执行 `python3 -BOS replay.py`。重算[两张切平面及五组参数](research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)用 `--tilt`，全量交叉重算用 `--alternate --full`。只求[整段时间路径](research/free-exploration/2026-12-28-periodic/shortheat/RING.md)时加 `--ring`，会调用 C++17 固定点核验。另有带 FLINT 与 Arb 的对照入口。
 
 ## 按结论选择复跑范围
 

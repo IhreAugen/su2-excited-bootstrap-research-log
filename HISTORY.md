@@ -439,3 +439,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-30　[用四条自由桥控制单方格的连续时间矩](research/free-exploration/2026-12-28-periodic/shortheat/RING.md)
 
 保留高自旋跨截断反馈，重建 1162 组带顶点表示的矩阵，核对 2324 个系数。$`\log Z_{\rm rel}(3/2)\lt13.686`$。时间 5 与 6 在完整空间分别从第 180 亿与第 18.5 亿个序号起，尾和小于 $`10^{-5}`$。
+
+### 2026-12-30　[辅助时间与耦合能否解决整个问题](research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)
+
+[五个辅助参数点](research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)共核对 11620 个系数。保留时间 50 的较差对照。以诱导树和八阶压缩向量证得逐方格 Hölder 配一个常数的估计式严格大于 $`0.4 e^{0.99(6-u)}`$，原路径在 $`T\le6`$ 因此失败。未改变空间递推。

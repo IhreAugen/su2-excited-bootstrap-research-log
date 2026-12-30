@@ -8,6 +8,8 @@
 
 [按序号的高能尾](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)已给出算子证明和精确有理核验。[加阶极限及两项限制](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md)区分了实际压力差与变分误差。[按实际激发能的尾界](../research/free-exploration/2026-12-28-periodic/shortheat/ENERGY.md)另有两条立方体积分检验。[闭合面和单点插入](../research/free-exploration/2026-12-28-periodic/shortheat/SURFACE.md)进一步给出 21.16 的对数上界，按对偶格计数和第二组区间独立复核。[连续时间单方格积分](../research/free-exploration/2026-12-28-periodic/shortheat/RING.md)把物理相对迹在时间 1.5 的对数上界压到 13.686，2324 个系数区间逐一核对。时间 5 的两条热迹总量和压力条件尚未全部证明。
 
+[五个时间的上界](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)有整数包围和球运算复核。[不能只调参数的证明](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)以两张支撑平面覆盖无界参数域，两路分别用迹导数和割线核验。它不排除真实热迹满足所需条件。
+
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 分层和、独立运行的直接压力递推、标准库逐词求导、GMP 与 FLINT 的汇总均相符。全量范围是两个流的 214232 个词。两种顶点表示的核对仅覆盖 18 个样本。几何从空目录重建到十七阶，两套接缝计数和全部平移一致。下方[分段结论](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)的常数不变。

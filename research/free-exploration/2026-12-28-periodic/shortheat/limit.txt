@@ -1,0 +1,5 @@
+trial h w floors x1e10 75919414944 111189139228
+forest sectors, states, edges, triples 63 151 67 705024
+anchor 2262 1860 gradient floors x1e9 761013 2346071 ceilings 761014 2346072 intercept above 151/100
+anchor 2546 1992 gradient floors x1e9 1500344511 1902870 ceilings 1500344512 1902871 intercept above -52/25
+PASS obstruction above 0.4, even with an auxiliary vacuum subtraction

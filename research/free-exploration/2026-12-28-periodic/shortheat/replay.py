@@ -14,7 +14,19 @@ def main():
     parser.add_argument(
         "--ring", action="store_true", help="Also regenerate the ring via C++17 or Arb"
     )
+    parser.add_argument(
+        "--tilt", action="store_true", help="Ring, tilted traces and lower envelope"
+    )
+    parser.add_argument(
+        "--full",
+        action="store_true",
+        help="Include --tilt and regenerate tilted tables on the Arb pass",
+    )
     args = parser.parse_args()
+    if args.full:
+        args.tilt = True
+    if args.tilt:
+        args.ring = True
     names = [
         ("cross_" if args.alternate else "") + s
         for s in ("orders", "tail", "peel", "surface")
@@ -28,8 +40,12 @@ def main():
                 raise ArithmeticError("charge table")
             print("PASS regenerated charge112.txt", len(table), "bytes")
         names.append("ring" if args.alternate else "ring_exact")
+    if args.tilt:
+        names += [("cross_" if args.alternate else "") + x for x in ("limit", "tilt")]
     for job in names:
         run = [sys.executable, "-BO" if args.alternate else "-BOS", job + ".py"]
+        if job == "cross_tilt" and args.full:
+            run.append("--regenerate")
         result = check_output(run, cwd=HERE)
         if result != (HERE / (job + ".txt")).read_bytes():
             raise ArithmeticError(f"Transcript mismatch in {job}")

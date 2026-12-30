@@ -7,6 +7,7 @@
 #include <cstdint>
 #include <iostream>
 #include <stdexcept>
+#include <string>
 #include <utility>
 #include <vector>
 
@@ -21,6 +22,11 @@ constexpr U scale = U(1) << bits;
 constexpr int folds = 8;
 constexpr int dyad = 1 << folds;
 constexpr int degree = 18;
+// Two integer coefficients in units 1/100000. The original run uses
+// time=magnetic=1.5. Change only the evolution times, not the cutoff.
+constexpr U unit = 100000;
+static U time_units = 150000;
+static U magnetic_units = 150000;
 
 static void require(bool ok) {
   if (!ok)
@@ -91,12 +97,12 @@ static U coupling(const Quad &a, const Quad &b, const Quad &l, bool up) {
     ++root;
   return root << (bits - 44);
 }
-// Enclose exp(-42/256) via 18 alternating Taylor terms and the next one.
+// Enclose exp(-28*time/256) via 18 alternating Taylor terms and the next one.
 static U dec(bool up) {
   U lo = scale, hi = scale, ans = scale;
   for (int j = 1; j <= degree + 1; j++) {
-    lo = divide(W(lo) * 42, dyad * j, false);
-    hi = divide(W(hi) * 42, dyad * j, true);
+    lo = divide(W(lo) * 28 * time_units, unit * dyad * j, false);
+    hi = divide(W(hi) * 28 * time_units, unit * dyad * j, true);
     if (j % 2) {
       if (j <= degree || !up)
         ans -= up ? lo : hi;
@@ -137,7 +143,8 @@ static Mat exponential(const Sparse &A, bool up) {
   for (U &z : x)
     z = grid(W(z + int(up)) * f, up);
   for (int step = 0; step < folds; step++) {
-    // Symmetry makes the rows usable as columns. At most 256
+    // The exact matrix is symmetric; even if rounding breaks symmetry,
+    // row products enclose its square by positivity. At most 256
     // summands of size (32 * 2^52)^2 leave at least five spare bits.
     require(*std::max_element(x.begin(), x.end()) <= 32 * scale);
     for (int i = 0; i < n; i++)
@@ -164,10 +171,12 @@ static U thermal(const std::vector<Quad> &ns, const Sparse &T, int v, int shift,
     }
     int d = cut - a + (b > cut ? shift : 0);
     require(d >= 0);
-    A[i].emplace_back(i, divide(W(d) * scale * 3, 8 * dyad, up));
+    A[i].emplace_back(i,
+                      divide(W(d) * scale * time_units, 4 * unit * dyad, up));
     if (v)
       for (auto [j, k] : T[i])
-        A[i].emplace_back(j, divide(W(k) * 3 * v, 2 * dyad, up));
+        A[i].emplace_back(j,
+                          divide(W(k) * magnetic_units * v, unit * dyad, up));
   }
   Mat x = exponential(A, up);
   W z = 0;
@@ -214,7 +223,14 @@ static void record(const Quad &l) {
   }
   std::cout << '\n';
 }
-int main() {
+int main(int argc, char **argv) {
+  require(argc == 1 || argc == 3);
+  if (argc == 3) {
+    time_units = std::stoull(argv[1]);
+    magnetic_units = std::stoull(argv[2]);
+    require(magnetic_units > 0 && magnetic_units <= time_units &&
+            time_units <= 3 * unit);
+  }
   for (int a = 0; a <= 13; a++)
     for (int b = a; b <= 13; b++)
       for (int c = a; c <= 13; c++)

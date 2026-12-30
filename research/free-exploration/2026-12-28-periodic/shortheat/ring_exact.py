@@ -47,9 +47,11 @@ def rule():
     return {x: int(a * scale) for x, a in w.items()}, scale
 
 
-def take(raw):
+def take(raw, reference=None):
     data = {}
-    corr = (HERE / "charge112.txt").read_text().splitlines()
+    corr = (
+        reference if reference is not None else (HERE / "charge112.txt").read_text()
+    ).splitlines()
     width = 0
     for s, ref in zip(raw.splitlines(), corr, strict=True):
         a, b, c, d, n, x, y, X, Y = map(int, s.split())
@@ -152,10 +154,8 @@ def exp_up(t):
     return Q(exponential(-t)[1], SCALE)
 
 
-def errors():
+def errors(t=Q(3, 2)):
     # Split into pairs first, unlike the one-edge iteration in ring.py.
-    t = Q(3, 2)
-
     def q(x):
         return x * (x + 2)
 
@@ -172,7 +172,7 @@ def errors():
     z = sum((a + 1) ** 2 * exp_up(-t * q(a) / 4) for a in range(10))
     v = 121 * exp_up(-t * 30) / (1 - Q(144, 121) * exp_up(-t * 23 / 4))
     rem = e + (z + v) ** 4 - z**4
-    delta = rem * (3 + 4 * exp_up(11) + exp_up(14)) / 8
+    delta = rem * (3 + 4 * exp_up(t * Q(22, 3)) + exp_up(t * Q(28, 3))) / 8
     print("tail ceil x1e14", ceil(delta * 10**14))
     demand(delta < Q("1.873e-6"), "remainder")
     return delta

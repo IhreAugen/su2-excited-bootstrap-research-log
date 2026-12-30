@@ -85,19 +85,19 @@ def local_block(charge, ns):
     return A
 
 
-def thermal(charge, ns):
+def thermal(charge, ns, time=T, magnetic=T):
     A = local_block(charge, ns)
     energy = [arb(sum(map(cas, n))) / 4 for n in ns]
     boundary = [sum(cas(i + 1) for i in n) > CUT for n in ns]
 
     def z(v, d):
-        M = v * A
+        M = (magnetic * v) * A
         for i, h in enumerate(energy):
-            M[i, i] = (d if boundary[i] else 0) - h
-        a = (T * M).exp()
+            M[i, i] = time * ((d if boundary[i] else 0) - h)
+        a = M.exp()
         return sum(a[i, i] for i in range(len(ns)))
 
-    free = sum((-T * h).exp() for h in energy)
+    free = sum((-time * h).exp() for h in energy)
     core = z(2, 0)
     pos = (3 * free + 4 * z(2, DAMP / 4) + z(4, DAMP)) / 8
     neg = pos - core
@@ -105,10 +105,11 @@ def thermal(charge, ns):
     return ceiling(pos * GRID), ceiling(neg * GRID)
 
 
-def generate():
+def generate(time=T, magnetic=T):
+    check(0 < magnetic and magnetic <= time, "time parameters")
     out = []
     for charge, ns in sorted(charges().items()):
-        a, b = thermal(charge, ns)
+        a, b = thermal(charge, ns, time, magnetic)
         out.append((*charge, len(ns), a, b))
     return "".join(" ".join(map(str, v)) + "\n" for v in out)
 
@@ -176,7 +177,7 @@ def data(text):
     return result
 
 
-def tail():
+def tail(T=T):
     # q>CUT, no cancellation on the individual links. Oversized labels use a union bound.
     n = isqrt(CUT + 1)
     d = Counter({0: 1})
