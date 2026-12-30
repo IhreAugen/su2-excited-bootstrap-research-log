@@ -12,6 +12,7 @@ from multiplet.table import supports, specs, need as need, DEN
 
 sys.path.append(str(Z / "multiplet"))
 
+WIDTH = 41
 COUPLING, HEIGHT = Q("1.16"), Q(".114095")
 PLAN = [
     (37340, 25, 190),

@@ -10,6 +10,8 @@
 
 [去常数上限与中性分层](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO neutral/replay.py`。可加 `--cache DIR` 复用上一步用 `--keep DIR` 保存的输入。
 
+[六扇区谱界、真空能和两层矩阵](research/free-exploration/2026-12-28-periodic/shortheat/BANDS.md)在同一目录运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO bands/replay.py`。默认串行重建全图、抽取六份分图并独立恢复原图。`--keep` 可保留原料，`--reuse` 可复用。依赖上一组的压力和总量界。
+
 [梯度约束与去单方格方向](research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)在同一目录运行 `uv run --isolated --no-project --with python-flint==0.9.0 python3 -BO star/replay.py`。可指定 `--cube DIR_C --box DIR_A` 复用 vertex 和 multiplet 的原始数据。
 
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)

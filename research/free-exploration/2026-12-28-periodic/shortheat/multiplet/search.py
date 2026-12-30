@@ -5,7 +5,7 @@ from time import monotonic
 from functools import cache
 from array import array
 import sys
-from table import job, COUPLING, HEIGHT
+from table import job, COUPLING, HEIGHT, WIDTH
 from aggr import build, layout
 import numpy as np
 from scipy.sparse import csr_matrix
@@ -35,7 +35,7 @@ def graph():
         v = array("q")
         for line in f:
             i, j, w = map(int, line.split())
-            if S[i] > 1:
+            if WIDTH == 41 and S[i] > 1:
                 continue
             a.append(i)
             b.append(j)
@@ -149,11 +149,11 @@ def search(graph, spec, lam, b, m0, epsilon=0, beta=0, rho=None):
         h2 = 1 - r * r - 2 * w * z
         C = np.array([1 / 6, 1 / 6, 1 / 6, 2 / 9, 2 / 7, 2 / 7])
         D += np.where(
-            q < 54,
-            h1 * L - h2 * q * C[np.minimum(((q - 42) // 2).astype(int), 5)],
+            q < WIDTH + 13,
+            h1 * L - h2 * q * C[np.minimum(((q - WIDTH - 1) // 2).astype(int), 5)],
             -beta * L,
         )
-        eta = 1 - epsilon * (q < 54)
+        eta = 1 - epsilon * (q < WIDTH + 13)
     else:
         eta = np.ones_like(D)
     if min(D) <= 0:
@@ -162,7 +162,7 @@ def search(graph, spec, lam, b, m0, epsilon=0, beta=0, rho=None):
     # Use sparse products for repeated solves on the much smaller low space.
     from scipy.sparse import diags
 
-    flag = k < 13.5
+    flag = k < (WIDTH + 13) / 4
     G = (U @ diags(flag / D) @ R).tocsr()
     J = (U @ diags((~flag) / D) @ R).tocsr()
     lam1 = 1 - epsilon

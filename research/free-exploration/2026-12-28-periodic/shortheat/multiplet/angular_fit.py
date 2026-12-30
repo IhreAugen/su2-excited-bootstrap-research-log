@@ -5,11 +5,11 @@ import gzip
 from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from table import deleted, job, setup, need, DEN, Z
+from table import deleted, job, setup, need, DEN, Z, WIDTH
 from lift_rows import read, weights, included, special
 
 
-def candidate(data, i, seed, program, discount, steps=420):
+def candidate(data, i, seed, program, discount, steps=420, *, normalized=False):
     unit, labels, rows, levels = data
     trial, e, b = job(i)
     p, N, d = setup(i, levels)
@@ -27,7 +27,7 @@ def candidate(data, i, seed, program, discount, steps=420):
             if j not in ids:
                 continue
             if h:
-                k = 1 if h < 54 else 2
+                k = 1 if h < WIDTH + 13 else 2
                 t = coeff[h]
                 value = w * t.numerator // t.denominator
             else:
@@ -39,7 +39,8 @@ def candidate(data, i, seed, program, discount, steps=420):
                     // (DEN * unit)
                 )
             r.append(f"{ids[j]} {k} {value}")
-        out.append(f"{x} {y} {int(T * p(q))} {int(T * N(q))} {len(r)}")
+        force = f"{T} " if normalized else ""
+        out.append(f"{x} {y} {int(T * p(q))} {int(T * N(q))} {force}{len(r)}")
         out.extend(r)
     v = subprocess.check_output([program], input=("\n".join(out) + "\n").encode())
     return v.decode().strip()

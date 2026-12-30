@@ -24,7 +24,7 @@
 
 [中性分层](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)按序号 1、54、72、90 给出移位谱的 0.31700、0.36020、0.37100、0.37770。最差双缝上 $`U_2(34)\lt 0.017521175`$、$`U_2^+(35)\lt 0.002957302`$。
 
-[六边星的梯度界与单方格投影](../research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)给出时间 5、5.5、6 的完整激发迹上界 138、115、102。三种磁缝下短盒全隙和正通量隙分别至少为 0.242418、0.388202。全部 $`U_j(28)\lt 0.016642146783`$、$`U_j^+(29)\lt 0.002683796834`$。
+[六边星的梯度界与单方格投影](../research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)给出时间 5、5.5、6 的完整激发迹上界 138、115、102。[六扇区证书](../research/free-exploration/2026-12-28-periodic/shortheat/BANDS.md)给出短盒全隙下界 0.342418、正通量隙下界 0.467302。时间 22 的完整激发迹小于 0.01894，时间 25 的正通量激发迹小于 0.002651。真空能绝对值在无缝、单缝、双缝下分别不超过 4.4961、4.4946、4.4932。[方法限制](../research/free-exploration/2026-12-28-periodic/shortheat/TWO_LEVELS.md)适用于固定分区下的两类高能比较。
 
 此前的[整份激发迹](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)在时间 5 和 6 直接得到 32000 和 17000 的上界。时间 18 得 639，借短盒已证能隙可在时间 182、212 分别保证低于 0.020、0.003。[全参数排除](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)只适用于指定的估计公式。
 

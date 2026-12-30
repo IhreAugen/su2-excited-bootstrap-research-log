@@ -26,7 +26,14 @@ PACKED = {41: "e7297528bd561869aac4c8c06b653daa80b5d3c7787488a4e5bd1531672048d3"
 
 
 def authenticate(path, width, packed=False):
-    digest = (PACKED if packed else RAW)[width]
+    if width == 44:
+        import json
+
+        inventory = json.loads((HERE / "bands/digests.json").read_text())
+        sector = path.parent.name
+        digest = inventory[sector]["packed" if packed else "raw"]
+    else:
+        digest = (PACKED if packed else RAW)[width]
     with (gzip.open if packed else open)(path, "rb") as stream:
         actual = hashlib.file_digest(stream, "sha256").hexdigest()
     if actual != digest:
@@ -36,10 +43,10 @@ def authenticate(path, width, packed=False):
             header = next(f).split()
             if len(header) != 4 or header[-1] != "1000000000":
                 raise ArithmeticError(header)
-            if (
-                "".join(next(f) for i in range(370))
-                != (HERE / "anchors36.txt").read_text()
-                or int(next(f).split()[4]) != 9
+            if "".join(next(f) for i in range(370)) != (
+                HERE / "anchors36.txt"
+            ).read_text() or int(next(f).split()[4]) != (
+                10 if width == 44 and sector not in ("2", "3") else 9
             ):
                 raise ArithmeticError("anchors")
     print("authenticated", width, path.name, digest, flush=True)

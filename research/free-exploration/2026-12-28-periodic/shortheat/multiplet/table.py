@@ -11,6 +11,7 @@ sys.path.insert(0, str(Z))
 from lift_rows import specs, need, DEN, ORIGIN
 from strip import COEF, gain
 
+WIDTH = 41
 PLAN = [
     (31700, 20, 140),
     (37770, 50, 200),
@@ -52,7 +53,7 @@ def setup(i, levels):
     return supports(job(i), COUPLING, HEIGHT, i, levels)
 
 
-def supports(item, lam, height, i, levels):
+def supports(item, lam, height, i, levels, *, width=41):
     (s, c, k, m, rho), e, b = item
     B = 54 * height
 
@@ -63,7 +64,8 @@ def supports(item, lam, height, i, levels):
         return Q(q, 4) + ORIGIN - Q(m, DEN)
 
     a, h = gain(Q(e, 10000), Q(b, 10000), Q(1, 2))
-    Q0 = 42 + int(s in (2, 3))
+    Q0 = width + 1
+    Q0 += (Q0 - int(s in (2, 3))) % 2
 
     def D(q):
         return (

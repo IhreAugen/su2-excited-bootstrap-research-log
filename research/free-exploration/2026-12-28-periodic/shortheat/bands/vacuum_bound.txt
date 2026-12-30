@@ -1,0 +1,8 @@
+j B min_q12_x1e9 shifted_form residual_cost margin (floor x1e12)
+j 0 Temple pencil: eight positive leading minors and positive coefficients
+0 44961/10000 10056034 4573870194772 4573800936857 69257915
+j 1 Temple pencil: eight positive leading minors and positive coefficients
+1 22473/5000 8556034 4571095310568 4571000122705 95187862
+j 2 Temple pencil: eight positive leading minors and positive coefficients
+2 11233/2500 7156034 4568635318939 4568359629457 275689481
+PASS independent polynomial reconstruction, all eight columns

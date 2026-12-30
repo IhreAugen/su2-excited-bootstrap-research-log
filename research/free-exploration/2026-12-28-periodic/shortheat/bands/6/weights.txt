@@ -1,0 +1,3 @@
+authenticated 44 low.gz a4e37b8b06f8a2b3393df08b8dd9f3707a54ba007e6bbb90e7640a906b1baa80
+pairs 16 57476 01cbdb7d4c2c6a3f8f3ae82681e01208433b7f3f2346bbdab20823ae020d1c70
+PASS 6 weights

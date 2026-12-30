@@ -487,3 +487,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[高区梯度和单方格配对](research/free-exploration/2026-12-28-periodic/shortheat/STAR.md)
 
 将虚时间 5、5.5、6 的短盒激发迹上界降至 138、115、102。用真实正交条件消去配对矩阵的一个负方向。时间 28 通过完整迹门槛，29 通过正通量门槛。保留原 63 步空间递推。
+
+### 2026-12-31　[六扇区谱界与真空能](research/free-exploration/2026-12-28-periodic/shortheat/BANDS.md)
+
+将短盒低区扩大到 $`q\le44`$，逐扇区处理全部 33,995,592 条有向跃迁。旧定标失败，归一化后得到两路有理证书。完整激发迹和正通量激发迹的充分时间从 28、29 降到 22、25。用第八列计算七阶试探的分层残差，得到三种磁缝的真空能上界。[两层检验](research/free-exploration/2026-12-28-periodic/shortheat/TWO_LEVELS.md)排除了保持当前秩计费、只依赖全部标量压力线和六层界在时间 6 通过正通量门槛的办法。

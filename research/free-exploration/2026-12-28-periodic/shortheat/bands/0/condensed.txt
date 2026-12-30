@@ -1,0 +1,14 @@
+authenticated 44 low.gz c0042c7b7e50993322f0c5f6976a00c62639ad320a408471b0803d439ac141c4
+authenticated 44 graph.txt 549f5d8e8bb1435d42071ba834a23e048bdac8c7db6b5f2b030a0f133a848e6a
+angular high neighbours 496145
+claim 1 35848 112519 0 12 -1 56620 100000 65 260 69070 240088140 -1427609686926 35545
+claim 18 35848 112519 0 0 -1 55030 100000 65 260 69072 216473391 -1610082255100 35017
+claim 19 35848 112519 0 0 -1 56330 100000 65 260 69071 218912059 -1446578204659 35361
+claim 20 35505 111785 shared targets 1773 by overlap 1125 288 18
+old correction / charge on ones, floor x1e9 603124625
+positive leading minors 54 last bits 7661
+old correction / charge on ones, floor x1e9 587751711
+control rho=.71 at same weights: positive leading minors 54
+control rho=.70975 at same weights: negative leading minor 48
+0 0 -1 46700 71600 25 190 69074 135565353 -1702736380140 31797
+PASS 0 condensed

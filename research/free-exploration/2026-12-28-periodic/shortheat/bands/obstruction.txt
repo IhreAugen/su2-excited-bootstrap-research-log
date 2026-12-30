@@ -1,0 +1,22 @@
+intervals 23 plus ray t>=1
+45 min pivot floor x1e6 6818714 min det floor x1e9 570906 ceiling 16291/10000 final det -1232011/500000000
+46 min pivot floor x1e6 6813753 min det floor x1e9 137348 ceiling 4301/2500 final det -52979/23437500
+j 0 heads 83 time 5 lower floor x1e9 16319089
+j 0 heads 83 time 6 lower floor x1e9 2972344
+j 0 heads 101 time 5 lower floor x1e9 19584994
+j 0 heads 101 time 6 lower floor x1e9 3555453
+j 1 heads 83 time 5 lower floor x1e9 16410322
+j 1 heads 83 time 6 lower floor x1e9 2992296
+j 1 heads 101 time 5 lower floor x1e9 19694486
+j 1 heads 101 time 6 lower floor x1e9 3579319
+j 2 heads 83 time 5 lower floor x1e9 16500910
+j 2 heads 83 time 6 lower floor x1e9 3012128
+j 2 heads 101 time 5 lower floor x1e9 19803203
+j 2 heads 101 time 6 lower floor x1e9 3603042
+j 0 exact vacuum heads 101 time 5 lower floor x1e9 17406674
+j 0 exact vacuum heads 101 time 6 lower floor x1e9 3086354
+j 1 exact vacuum heads 101 time 5 lower floor x1e9 17537715
+j 1 exact vacuum heads 101 time 6 lower floor x1e9 3114257
+j 2 exact vacuum heads 101 time 5 lower floor x1e9 17660909
+j 2 exact vacuum heads 101 time 6 lower floor x1e9 3140527
+PASS independent cube Gram and simultaneous pressure lines

@@ -1,0 +1,11 @@
+authenticated 44 graph.txt 8aeb92bce970a14c555a28a906bbeb80d22856c89429c3bb7285fd1e3bf31038
+orbits 45298 2351418 transitions 4303175
+seams 0 0 spectrum 0 3 3 3 3 6 6 6 6
+seams 0 1 spectrum 1 1 4 4 4 4 4 7 7
+seams 1 0 spectrum 1 1 4 4 4 4 4 7 7
+seams 1 1 spectrum 2 2 2 2 5 5 5 5 8
+paired highest-weight sectors 1773 distinct occupied words 1773
+direct raising-kernel contractions 286 all key types 304
+2 0 -1 47100 44960 2295171 61748 153194585
+2 9 -1 55170 44959 2306008 61786 160836068
+PASS 2 direct

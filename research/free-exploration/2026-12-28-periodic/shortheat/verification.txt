@@ -360,3 +360,23 @@ as thermal and collided with a different module. The corrected driver
 imports vertex.thermal. Both failures preceded the above replays.
 A pilot optimization needed the shortheat path argument. Its iteration
 is bypassed by both published thermal proofs.
+
+2026-12-31 local. Six electric flux sectors on the original A at q<=44.
+C++ graph one run 398.92 s, max resident 5,307,744,256 bytes.
+The separate integer census took 86.34 s, max resident 2,050,113,536.
+Independent reconstruction from local highest weights and label census
+passed all 33,995,592 arcs in 1891.92 s, max resident 1,613,217,792.
+Raw and split orbit labels and bond rows agreed after inverse mapping.
+All six independent angular checks (5,119,190 terms) passed.
+Weights and two exact row routes were run per sector for 20 claims.
+The direct route totals 1,275,292 scalar rows including repetitions,
+2,073,994 angular pivots, and min margin floor 135495940 at scale 1e12.
+The old unnormalized proposals and failed control are in bands/failed.txt.
+Regenerating the formatted C++ angular source gave a byte-identical
+sector 2 tape. The previous star/replay.py --only spectrum passed after
+parameterizing shared routines (185.83 s). The two vacuum contractions,
+eight leading minors in each Temple test, 23 pressure intervals plus the
+last ray, and rational vs Arb time comparisons passed. See bands/ for the
+individual transcripts. These are component timings, not a single full
+cold invocation. The graph and temporary proposal files are regenerable.
+No change to the spatial induction or to the proven r<=0.775 interval.

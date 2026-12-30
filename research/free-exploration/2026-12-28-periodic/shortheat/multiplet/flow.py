@@ -2,13 +2,13 @@
 Only for evaluating angular gains. Scalar costs use the entire condensed graph.
 """
 
-from table import setup, job, need
+from table import setup, job, need, WIDTH
 from window_a import authenticate
 from collections import defaultdict
 
 
 def high_neighbors(graph, tape):
-    authenticate(graph, 41)
+    authenticate(graph, WIDTH)
     with graph.open("rb") as f:
         n, N, E, scale = map(int, next(f).split())
         with open(tape, "rb") as p:
@@ -20,7 +20,9 @@ def high_neighbors(graph, tape):
             line = next(f)
             if i < n or i in take:
                 j, u, s, h, _ = line.split(maxsplit=4)
-                need(int(j) == i and int(u) > 0 and (int(h) <= 41) == (i < n), "graph")
+                need(
+                    int(j) == i and int(u) > 0 and (int(h) <= WIDTH) == (i < n), "graph"
+                )
                 m[i] = int(u)
                 q[i] = int(h)
         rows = defaultdict(list)
@@ -44,7 +46,7 @@ def floors(index, x, data):
     for j, arcs in rows.items():
         if q[j] not in inv:
             continue
-        k = 10000 - e if q[j] < 54 else 10000
+        k = 10000 - e if q[j] < WIDTH + 13 else 10000
         r = sum(w * (10000 * x[i][0] - k * x[i][1]) for i, w in arcs if i in x)
         if r > 0:
             u = inv[q[j]]

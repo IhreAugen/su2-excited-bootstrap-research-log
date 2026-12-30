@@ -74,7 +74,7 @@ def reconstruct(w, ids, scale):
     return sorted(results)
 
 
-def test(path, tape, cube):
+def test(path, tape, cube, *, charges=(b"0", b"1")):
     global orbit, FACES, LEGS, local
     if cube:
         from validate import orbit, FACES, LEGS, local
@@ -86,7 +86,7 @@ def test(path, tape, cube):
         low, n, bonds, scale = map(int, next(f).split())
         for i in range(n):
             line = next(f)
-            if not cube and line.split(None, 3)[2] not in (b"0", b"1"):
+            if not cube and line.split(None, 3)[2] not in charges:
                 continue
             idx, m, s, q, n, *w = map(int, line.split())
             w = bytes(w)

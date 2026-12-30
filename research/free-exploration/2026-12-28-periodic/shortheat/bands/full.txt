@@ -1,0 +1,3 @@
+orbits 341263 18154719 physical labels 90737752 dimension 188319967
+bonds 33995592 local cases 333 highest weights 65 charge-free census 36678897
+raw 9b3dfa67d89c7279cd8372663641b59f1fe276bd65c1af337ed4d410773a3977

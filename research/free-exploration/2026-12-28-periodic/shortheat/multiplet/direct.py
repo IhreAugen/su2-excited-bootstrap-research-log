@@ -1,7 +1,7 @@
 """Direct rows, with the six-layer band at either parity, rounded high
 weights and angular lower bounds obtained from Gram forms."""
 
-from table import deleted, job, COUPLING, HEIGHT
+from table import deleted, job, COUPLING, HEIGHT, WIDTH
 from angular_fit import records
 from fractions import Fraction as F
 from math import ceil, floor
@@ -15,7 +15,8 @@ from flint import fmpq, fmpq_mat
 
 def shared_neutral(outputs, X, rho, L, *, projected=False):
     core, terms = outputs
-    for r in (rho, 71000):
+    bracket = WIDTH == 44 and projected
+    for r in (rho, 71000, 70975) if bracket else (rho, 71000):
         t = fmpq(r, 10**5)
         y = fmpq_mat([[X[i][1]] for i in core])
         T = (
@@ -59,7 +60,7 @@ def shared_neutral(outputs, X, rho, L, *, projected=False):
             T = B.transpose() * T * B
             print("restricted dimension", T.nrows())
         bad = sum(x <= 0 for x in (-T).charpoly().coeffs())
-        verify((r == rho) == (bad == 0), "neutral")
+        verify((r == rho or (bracket and r == 71000)) == (bad == 0), "neutral")
         print("rho", r, "nonpositive coefficients", bad, flush=True)
 
 
@@ -69,7 +70,7 @@ def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
     n = len(K)
     L = 1 / COUPLING
     cost = 54 * HEIGHT
-    first = 42 + int(s in (2, 3))
+    first = WIDTH + (1 if (WIDTH + int(s in (2, 3))) % 2 else 2)
     use = [u for u in range(n) if S[u] == s and Q[u] > cut and u not in deleted(i)]
     X = dict(zip(use, pairs, strict=True))
     if (s, cut) == (0, 0) and rho < 100000:
@@ -119,7 +120,7 @@ def raw(data, i, pairs, outputs, groups, claims, *, projected=False):
         verify(den * flow[h] > inflow, "high")
     gain = {}
     npiv = 0
-    if s < 2:
+    if s < 2 or WIDTH == 44:
         for j, H, terms in groups:
             if j not in X:
                 continue

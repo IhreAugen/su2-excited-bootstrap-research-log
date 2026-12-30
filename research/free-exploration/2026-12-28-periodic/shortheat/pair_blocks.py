@@ -157,7 +157,7 @@ def certify(pairs, ids, vals, scale, rho, L0, upper, *, projected=False):
     return minors(Lap)
 
 
-def check_blocks(data, vals, rate, den, L0, *, projected=False):
+def check_blocks(data, vals, rate, den, L0, *, projected=False, bracket=False):
     scale, labels, rows, _ = data
     ids, pairs = enumerate_pairs()
     check(Counter(ids) == {3: 36, 7: 18}, "plaquette ids")
@@ -196,8 +196,17 @@ def check_blocks(data, vals, rate, den, L0, *, projected=False):
     )
     check(n == 54 and pivot > 0, "positive matrix")
     print("positive leading minors", n, "last bits", pivot.bit_length())
+    control = ".71"
+    if bracket:
+        check(projected, "bracket on projected column")
+        n, pivot = certify(
+            pairs, ids, vals, scale, Q(71, 100), L0, False, projected=True
+        )
+        check(n == 54 and pivot > 0, "positive control")
+        print("control rho=.71 at same weights: positive leading minors", n)
+        control = ".70975"
     n, pivot = certify(
-        pairs, ids, vals, scale, Q(71, 100), L0, True, projected=projected
+        pairs, ids, vals, scale, Q(control), L0, True, projected=projected
     )
     check(pivot < 0, "failed control")
-    print("control rho=.71 at same weights: negative leading minor", n)
+    print(f"control rho={control} at same weights: negative leading minor", n)

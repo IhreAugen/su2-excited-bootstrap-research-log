@@ -1,0 +1,2 @@
+source orbits 57228 including high 3198362
+terms 1000081 by arity [(1, 895656), (2, 100117), (3, 3764), (4, 544)] raw keys 258 local channel cases 182

@@ -1,6 +1,6 @@
 """Condensed rational scalar costs and exact angular verification."""
 
-from table import deleted, job, setup, need, DEN
+from table import deleted, job, setup, need, DEN, WIDTH
 from flow import high_neighbors, floors, factor
 from lift_rows import included, read, special, check_blocks
 from angular_fit import records
@@ -11,7 +11,7 @@ import sys
 import gzip
 
 
-def check(data, i, pairs, coefficients, *, projected=False):
+def check(data, i, pairs, coefficients, *, projected=False, legacy_control=False):
     trial, e, b = job(i)
     s, c, nu, m, rho = trial
     need(
@@ -26,11 +26,11 @@ def check(data, i, pairs, coefficients, *, projected=False):
         unit * DEN,
         10**6,
         *(v.denominator for v in G.values()),
-        *(f(q).denominator for f in [p, N] for q in range(42)),
+        *(f(q).denominator for f in [p, N] for q in range(WIDTH + 1)),
     )
     V = {q: int(v * den) for q, v in G.items()}
-    P = [int(p(q) * den) for q in range(42)]
-    L = [int(N(q) * den) for q in range(42)]
+    P = [int(p(q) * den) for q in range(WIDTH + 1)]
+    L = [int(N(q) * den) for q in range(WIDTH + 1)]
     K = den // (unit * DEN)
     use = [u for u in included(labels, trial) if u not in deleted(i)]
     x = dict(zip(use, pairs, strict=True))
@@ -44,7 +44,7 @@ def check(data, i, pairs, coefficients, *, projected=False):
                 continue
             a, t = x[j]
             if h:
-                eta = 10000 - e if h < 54 else 10000
+                eta = 10000 - e if h < WIDTH + 13 else 10000
                 z -= V[h] * w * (10000 * u - eta * v) * (10000 * a - eta * t)
             else:
                 z -= K * w * (rho if special(k, j, labels) else DEN) * (u * a - v * t)
@@ -52,7 +52,15 @@ def check(data, i, pairs, coefficients, *, projected=False):
         z += coefficients[k] * (den // 10**6) * u * u
         margin.append(z * 10**12 // (den * u * u))
     if (s, c) == (0, 0) and rho < DEN:
-        check_blocks(data, x, rho, DEN, N(0), projected=projected)
+        check_blocks(
+            data,
+            x,
+            rho,
+            DEN,
+            N(0),
+            projected=projected,
+            bracket=(WIDTH == 44 and projected and not legacy_control),
+        )
     print(
         *trial,
         e,
