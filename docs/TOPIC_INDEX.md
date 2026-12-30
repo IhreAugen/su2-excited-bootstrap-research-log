@@ -9,6 +9,7 @@
 - [原来的虚时间判据和空间传播](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md) · [短盒问题和每轮进展](../research/2026-12-30-shortheat.md) · [短盒复算](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)
 - [两盒压力差](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md) · [辅助算符的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md) · [单一热迹估计的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)
 - [相干性](../research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md) · [高区带内界](../research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md) · [多顶点角动量](../research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md) · [激发谱分层](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)
+- [末列分层对真空归一化的限制](../research/free-exploration/2026-12-28-periodic/shortheat/LASTLAYER.md)
 - [按闭合面同调类合并磁缝](../research/free-exploration/2026-12-28-periodic/shortheat/HOMOLOGY.md)
 - [精确辅助迹在联合求和中的限制](../research/free-exploration/2026-12-28-periodic/shortheat/THRESHOLD.md)
 - [二周期盒的方格配对与中性激发](../research/free-exploration/2026-12-28-periodic/shortheat/HINGE.md)

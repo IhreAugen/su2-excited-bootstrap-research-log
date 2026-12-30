@@ -1,0 +1,7 @@
+A0 Ritz floor x1e12 4472519090804 terminal cap x1e6 4472633 minor bits 554
+A0 levels 126 lower x1e9 4472520401 positive form x1e20 73657464778
+A1 Ritz floor x1e12 4471403809620 terminal cap x1e6 4471504 minor bits 554
+A1 levels 126 lower x1e9 4471404914 positive form x1e20 153708141450
+A2 Ritz floor x1e12 4470302754380 terminal cap x1e6 4470395 minor bits 553
+A2 levels 126 lower x1e9 4470303763 positive form x1e20 122829924937
+B0 levels 112 lower x1e9 6698060876 positive form x1e20 724106775255

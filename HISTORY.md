@@ -551,3 +551,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[按闭合面同调类合并磁缝](research/free-exploration/2026-12-28-periodic/shortheat/HOMOLOGY.md)
 
 把 1024 个面集按切口交数及完整绕行平面分别分类。在伸长后统一对八个顶点取最大，用两种前缀算法核对。
+
+### 2026-12-31　[末列分层对真空归一化的限制](research/free-exploration/2026-12-28-periodic/shortheat/LASTLAYER.md)
+
+从已有连通表重建末列，给出三个短盒及一个立方盒下界，用九阶消元和 134 列投影方差独立检验短盒试探上限。保留大系数的失败提案。

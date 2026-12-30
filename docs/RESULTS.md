@@ -24,6 +24,8 @@
 
 [中性分层](../research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)按序号 1、54、72、90 给出移位谱的 0.31700、0.36020、0.37100、0.37770。最差双缝上 $`U_2(34)\lt 0.017521175`$、$`U_2^+(35)\lt 0.002957302`$。
 
+[末列分层对真空归一化的限制](../research/free-exploration/2026-12-28-periodic/shortheat/LASTLAYER.md)将无缝短盒的负真空能下界提高到 4.472520401。末列空间最优值小于 4.472633，原联合估计在时间至多 6 时仍大于 0.003028。
+
 [按闭合面同调类合并磁缝](../research/free-exploration/2026-12-28-periodic/shortheat/HOMOLOGY.md)保持二周期盒和原盒的已证谱界。时间 6 的两项上界从 0.491577、0.444361 降至 0.287185、0.241611。
 
 [精确辅助迹在联合求和中的限制](../research/free-exploration/2026-12-28-periodic/shortheat/THRESHOLD.md)　时间 6 直接伸长的上界公式大于 0.02940、0.02699。另在固定预算、共同热迹估计和早时刻取终点时，证明时间 5 至 6 的余量不足。

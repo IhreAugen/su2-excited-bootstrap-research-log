@@ -1,0 +1,19 @@
+The exploratory residual script first reused the name H for a vector.
+A second pressure-line trial in the same process failed with IndexError.
+The exploratory script also collided with the overlap inputs.py on import.
+The shared data reader now has a distinct file name trialdata.py.
+
+The naive iteration in all nine coordinates produced near-null directions
+and coefficients of order 1e9 in physical units. The trial part can duplicate
+the projected last column. See unstable.json and unstable.txt for that output.
+Four substitution steps with redundant directions removed did not settle
+the cubic entry. See iteration4.txt. Both proposals are discarded.
+
+fit.py uses bisection with fewer coordinates in the search. The absolute
+test allows arbitrary test coefficients. No rank bound or trial-space
+ceiling uses the deletions in the search. The independent checker computes
+the residual norm only for A. No Temple claim is made for B.
+
+An early bounds.py used an exponent helper importing FLINT indirectly
+and failed under -S. The present rational test evaluates its own Taylor
+bound and uses no nonstandard libraries.
