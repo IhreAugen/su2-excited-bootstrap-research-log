@@ -24,7 +24,22 @@ PLAN = [
 ]
 
 
+# Two extra neutral compressions. The original eighteen comparisons keep
+# their indexing and are checked by the unmodified replay script.
+NEUTRAL = {
+    18: ((3, 7), 36020, 50, 200),
+    19: ((3, 7, 5), 37100, 50, 200),
+}
+
+
+def deleted(idx):
+    return NEUTRAL[idx][0] if idx in NEUTRAL else ()
+
+
 def job(idx):
+    if idx in NEUTRAL:
+        _, floor, e, b = NEUTRAL[idx]
+        return (0, 0, -1, floor, DEN), e, b
     floor, e, b = PLAN[idx]
     s, c, k, _, r = list(specs(41))[idx]
     return (s, c, k, floor, 71600 if idx == 0 else r), e, b

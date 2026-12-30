@@ -5,7 +5,7 @@ import gzip
 from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from table import job, setup, need, DEN, Z
+from table import deleted, job, setup, need, DEN, Z
 from lift_rows import read, weights, included, special
 
 
@@ -13,7 +13,8 @@ def candidate(data, i, seed, program, discount, steps=420):
     unit, labels, rows, levels = data
     trial, e, b = job(i)
     p, N, d = setup(i, levels)
-    ids = {u: k for k, u in enumerate(included(labels, trial))}
+    use = [u for u in included(labels, trial) if u not in deleted(i)]
+    ids = {u: k for k, u in enumerate(use)}
     C = 10**12
     coeff = {h: C / (unit**2 * v) for h, v in d.items()}
     out = [f"{len(ids)} {10000 - e} {steps}"]

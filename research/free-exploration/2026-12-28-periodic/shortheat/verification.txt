@@ -305,3 +305,21 @@ Replay with the A41 graph from the clean window rebuild, regenerating the
 angle tape, the list of integer weights and both proofs took 256.77 s,
 2620669952 bytes peak RSS. See geometry, generate, condensed, direct and
 times under multiplet/. No higher-sector angular gains used.
+
+2026-12-31   Neutral projector. NEUTRAL.md, neutral/replay.py.
+The full multiplet/replay.py run rebuilt A41 from scratch and passed
+in 894.63 s with 3987357696 bytes peak RSS. Optional re-generation of
+weights via --factors matched the earlier output. GitHub 2df5568 matched
+192 blobs and 3065 expressions. A second multiplet run from the authenticated
+cache passed unchanged after adding jobs 18,19 and the small exclusion mask.
+Elapsed 142.40 s. New stages: neutral/replay.py --cache DIR took 32.50 s,
+1803321344 bytes peak RSS, and reproduced all five new transcripts.
+A separate exploratory check of the 54-by-54 graph used np.outer on large
+integers and overflowed, giving a spurious rate near one. Converting the
+input to floating point before the outer product restored the exploratory
+threshold about .715. All published neutral tests use arbitrary precision
+for this step or omit these shared terms once the sources are deleted.
+At trial m=.3714185 deleting only the 54 plaquettes, epsilon=.002, b=.014,
+the exploratory row iteration had negative minimum margin below -.053.
+The certified m=.36020 instead uses epsilon=.005, b=.020. Deleting the
+additional 18 labels allows .37100 with the latter parameters.

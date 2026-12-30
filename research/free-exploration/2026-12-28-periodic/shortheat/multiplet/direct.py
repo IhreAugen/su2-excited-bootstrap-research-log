@@ -1,7 +1,7 @@
 """Direct rows, with the six-layer band at either parity, rounded high
 weights and angular lower bounds obtained from Gram forms."""
 
-from table import job
+from table import deleted, job
 from angular_fit import records
 from fractions import Fraction as F
 from math import ceil, floor
@@ -46,13 +46,13 @@ def raw(data, i, pairs, outputs, groups, claims):
     L = F(1000, 1127)
     cost = 54 * F(10771, 100000)
     first = 42 + int(s in (2, 3))
-    use = [u for u in range(n) if S[u] == s and Q[u] > cut]
+    use = [u for u in range(n) if S[u] == s and Q[u] > cut and u not in deleted(i)]
     X = dict(zip(use, pairs, strict=True))
-    if (s, cut) == (0, 0):
+    if (s, cut) == (0, 0) and rho < 100000:
         shared_neutral(outputs, X, rho, cost * L)
     if k >= 0:
         verify(8 * rho * rho >= (8 - k) * 10**10, "cycles")
-    if i == 0:
+    if i == 0 or deleted(i):
         verify(
             all(
                 t % 2 == (bin(g // 2).count("1") % 2) for t, g in zip(Q, S, strict=True)

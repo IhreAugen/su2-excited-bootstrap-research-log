@@ -1,0 +1,6 @@
+paired highest-weight sectors 1773 distinct occupied words 1773
+authenticated 41 graph.txt 54734f5e86b431639a8fb45ba9f9def9c7007171bee730358c67af21990acb50
+orbits 103935 5487902 transitions 9735769
+0 0 -1 36020 8916 391521 8391 345440257
+0 0 -1 37100 8915 391521 8391 422267958
+finished direct

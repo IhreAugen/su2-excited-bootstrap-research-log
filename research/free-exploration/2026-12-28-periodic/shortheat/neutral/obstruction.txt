@@ -1,0 +1,15 @@
+trial 0 ceil x1e9 938193561 940711561 985552761
+Ritz floor plus 4.47 x1e6 0 0 938109 938110
+Ritz floor plus 4.47 x1e6 0 1 2163540 2163541
+PASS second Gram assembly and characteristic polynomials 0
+trial 1 ceil x1e9 941782634 943185634 989141834
+Ritz floor plus 4.47 x1e6 1 0 941702 941703
+Ritz floor plus 4.47 x1e6 1 1 2174028 2174029
+PASS second Gram assembly and characteristic polynomials 1
+trial 2 ceil x1e9 945317811 945619811 992677011
+Ritz floor plus 4.47 x1e6 2 0 945232 945233
+Ritz floor plus 4.47 x1e6 2 1 2184251 2184252
+PASS second Gram assembly and characteristic polynomials 2
+times 1e9 down, early 4 and 90, plus two, plus one current shift
+1002060309 22546356957 5170153 3427240
+Arb four terms [1.0020603092193 +/- 4.10e-14]

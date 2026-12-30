@@ -479,3 +479,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[把多顶点投影用于短盒激发态](research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)
 
 保留六层带内比较和共享输出的相对符号，在另一批跃迁上加入角动量投影。18 个子空间共 235,089 次低行检验，覆盖完整电谱。三种缝下满足两项热迹门槛的共同充分时间从 64 降至 36。
+
+### 2026-12-31　[中性扇区的投影与双绕行](research/free-exploration/2026-12-28-periodic/shortheat/NEUTRAL.md)
+
+给出不依赖高区窗口的去常数压缩反例。改删单方格的带符号和，并在余维 54、72 引入新压缩。完整迹目标的共同时间保持 34，正通量部分降至 35。

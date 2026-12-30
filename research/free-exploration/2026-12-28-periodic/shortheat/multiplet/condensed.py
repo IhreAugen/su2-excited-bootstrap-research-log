@@ -1,6 +1,6 @@
 """Condensed rational scalar costs and exact angular verification."""
 
-from table import job, setup, need, DEN
+from table import deleted, job, setup, need, DEN
 from flow import high_neighbors, floors, factor
 from lift_rows import included, read, special, check_blocks
 from angular_fit import records
@@ -32,7 +32,8 @@ def check(data, i, pairs, coefficients):
     P = [int(p(q) * den) for q in range(42)]
     L = [int(N(q) * den) for q in range(42)]
     K = den // (unit * DEN)
-    x = dict(zip(included(labels, trial), pairs, strict=True))
+    use = [u for u in included(labels, trial) if u not in deleted(i)]
+    x = dict(zip(use, pairs, strict=True))
     margin = []
     before = []
     for k, (u, v) in x.items():
@@ -50,7 +51,7 @@ def check(data, i, pairs, coefficients):
         before.append(z * 10**12 // (den * u * u))
         z += coefficients[k] * (den // 10**6) * u * u
         margin.append(z * 10**12 // (den * u * u))
-    if (s, c) == (0, 0):
+    if (s, c) == (0, 0) and rho < DEN:
         check_blocks(data, x, rho, DEN, N(0))
     print(
         *trial,

@@ -44,10 +44,13 @@ def graph():
     return n, N, M, H, S, np.asarray(a), np.asarray(b), np.asarray(v) / scale
 
 
-def setup(s, c, cap, angular=True):
+def setup(s, c, cap, angular=True, omit=()):
     n, N, M, H, S, src, J, W = graph()
     low = np.where((H[:n] > c) & (S[:n] == s))[0]
     flag = (S[src] == s) & (H[src] > c) & (H[J] > c)
+    if omit:
+        low = np.setdiff1d(low, omit)
+        flag &= ~np.isin(src, omit) & ~np.isin(J, omit)
     field = flag & (J >= n)
     high = np.unique(J[field])
     ids = np.full(N, -1, np.int32)
@@ -193,7 +196,11 @@ def search(graph, spec, lam, b, m0, epsilon=0, beta=0, rho=None):
     v = delta(x, y)
     margin = P - N * (y / x) ** 2 - (x * p - y * w - v) / x**2
     a = int(np.argmin(margin))
-    test = threshold(x, y, ids, 54 * b / lam) if s == 0 and c == 0 else 0.0
+    test = (
+        threshold(x, y, ids, 54 * b / lam)
+        if s == 0 and c == 0 and ids[3] >= 0 and ids[7] >= 0
+        else 0.0
+    )
     log(
         "spec",
         s,
