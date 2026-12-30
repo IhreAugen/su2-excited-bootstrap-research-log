@@ -433,3 +433,17 @@ replay.py --discover --primary passed incl. reconstruction in 32.60 s.
 incidence.py passed (2.89 s). alternate.py passed (210.62 s). The old
 response/temperature.py primary still matches thermal.txt after adding
 optional oriented sampling (12.92 s). These are single-run observations.
+
+2026-12-31   patch16/ at t=2.05, z=1.64150, u=4.2.
+The complete upstream colours/replay.py also passed (235.83 s).
+A preliminary enumeration of larger panel geometries was stopped after
+the 12-vertex cases and replaced by finite incidence search. No optimality
+of the resulting cover is needed. The 10-node guard at 16 rejected a
+peak in (21,22]. The new guard at 32 has the explicit product checks in
+pairs.cpp. A scratch sum reversed the basis and exponent in the product
+of even powers and gave negative values. See failed.txt. Both issues
+were corrected before acceptance. Exact positivity and an independent
+16th power reconstruction now guard the totals.
+patch16/replay.py passed in 29.26 s, peak RSS 125616128 bytes. It checks
+the 288 incidences, binary example and negative control, two integer
+contractions at different orders, two ledgers, both times and controls.

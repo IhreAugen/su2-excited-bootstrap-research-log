@@ -1,0 +1,8 @@
+samples (42, 205, 161876, 18871)
+empty regular projected x1e6 33748344 12421303
+scaled full projected centre control x1e6 66384633 31573733 42094997
+subtract floor 3079088 excited full plus control x1e6 63305545 45900095 51160727
+replica (42, 205, 161876, 18871)
+empty regular projected x1e6 33996983 12538494
+scaled full projected centre control x1e6 66899996 31873628 42482550
+subtract floor 3079088 excited full plus control x1e6 63820908 46307723 51612185

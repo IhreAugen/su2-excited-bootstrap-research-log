@@ -1,0 +1,3 @@
+samples 42 direct x1e6 63305545 45900095 51160727
+replica 42 direct x1e6 63820908 46307723 51612185
+PASS all profiles and auxiliary shifts

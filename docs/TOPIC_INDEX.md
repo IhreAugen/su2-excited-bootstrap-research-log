@@ -9,6 +9,7 @@
 - [原来的虚时间判据和空间传播](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md) · [短盒问题和每轮进展](../research/2026-12-30-shortheat.md) · [短盒复算](../research/free-exploration/2026-12-28-periodic/shortheat/README.md)
 - [两盒压力差](../research/free-exploration/2026-12-28-periodic/shortheat/INPUT.md) · [辅助算符的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md) · [单一热迹估计的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)
 - [相干性](../research/free-exploration/2026-12-28-periodic/shortheat/COHERENCE.md) · [高区带内界](../research/free-exploration/2026-12-28-periodic/shortheat/STRIP.md) · [多顶点角动量](../research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md) · [激发谱分层](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)
+- [十六点覆盖与中心符号的抵消](../research/free-exploration/2026-12-28-periodic/shortheat/PATCH16.md)
 - [逐闭合面分配与短轴中心投影](../research/free-exploration/2026-12-28-periodic/shortheat/COLOURS.md)
 - [双对易子改进下的六扇区谱界](../research/free-exploration/2026-12-28-periodic/shortheat/COUPLED.md)
 - [小立方体的 动能窗口与短盒双对易子](../research/free-exploration/2026-12-28-periodic/shortheat/CURVATURE.md)
