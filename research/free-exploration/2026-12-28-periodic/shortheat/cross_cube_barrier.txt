@@ -1,0 +1,5 @@
+kinetic and magnetic [7.59194149442204 +/- 4.92e-15] [11.1189139228122 +/- 3.16e-15]
+trees 63 151 67 305
+lower secants and intercept 2154 2064 [0.007062626071 +/- 5.71e-14] [0.0003620480232 +/- 1.29e-15] [-0.7463827179 +/- 1.88e-11]
+lower secants and intercept 2435 2215 [1.500141048 +/- 3.58e-10] [0.001107901215 +/- 4.09e-13] [-4.152651260 +/- 2.76e-10]
+PASS direct cube and all auxiliary times

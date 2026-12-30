@@ -18,6 +18,8 @@
 
 [单常数比较的两条限制](../research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)覆盖辅助耦合 $`[0,0.83]`$ 与所有辅助时间。全空间允许扣掉辅助真空，余维一压缩取未扣真空的全辅助迹。给出可加下界，靠自由谱三路枚举、切线包围及独立区间细分检查。
 
+[立方体方法的限制](../research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)使用独立的有限下界。41 个顶点标号，13 个代表。整数计算按两个体对角顶点收缩，Arb 计算直接求和并以割线核验。两条支撑平面覆盖整个非负辅助参数域。
+
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 分层和、独立运行的直接压力递推、标准库逐词求导、GMP 与 FLINT 的汇总均相符。全量范围是两个流的 214232 个词。两种顶点表示的核对仅覆盖 18 个样本。几何从空目录重建到十七阶，两套接缝计数和全部平移一致。下方[分段结论](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)的常数不变。

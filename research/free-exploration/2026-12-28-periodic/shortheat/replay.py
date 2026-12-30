@@ -45,6 +45,11 @@ def main():
     parser.add_argument(
         "--bridge", action="store_true", help="Exact-input scalar pressure tests"
     )
+    parser.add_argument(
+        "--barrier",
+        action="store_true",
+        help="Continuum barrier for the cube and endpoint moments",
+    )
     args = parser.parse_args()
     if args.raw and not (args.alternate and args.sectors):
         parser.error("--raw requires --alternate --sectors")
@@ -79,6 +84,8 @@ def main():
         names += ["cross_phase"] if args.alternate else ["forests", "phase"]
     if args.bridge:
         names.append("cross_bridge_floor" if args.alternate else "bridge_floor")
+    if args.barrier:
+        names.append("cross_cube_barrier" if args.alternate else "cube_barrier")
     for job in names:
         run = [sys.executable, "-BO" if args.alternate else "-BOS", job + ".py"]
         if job in ("cross_tilt", "cross_cube", "cross_phase") and args.full:

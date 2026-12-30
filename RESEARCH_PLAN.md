@@ -4,7 +4,7 @@
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
-[辅助耦合的限制](research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)已排除仅靠调参把逐面 Hölder 用到整份激发迹。[分通量的低能证书](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)接上[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)后，充分时间降至 91 和 95。[辅助耦合不超过 0.83](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)时，两种用一个常数比较整份谱的办法都过不了时间 6。继续把剩余算符按谱段或通量分开，并检查较大辅助耦合下路径积分损失的大小。
+[辅助耦合的限制](research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)已排除仅靠调参把逐面 Hölder 用到整份激发迹。[分通量的低能证书](research/free-exploration/2026-12-28-periodic/shortheat/SECTORS.md)接上[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)后，充分时间降至 91 和 95。[辅助耦合不超过 0.83](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)时，两种用一个常数比较整份谱的办法都过不了时间 6。[立方体全偶面](research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)给出任意辅助耦合下的限制，当前估计即使优化也过不了 $`T\le6.72`$。低能项必须从这种估计中分开处理。
 
 **当前优先。** [短盒激发热迹](research/2026-12-30-shortheat.md)以 $`5\le T\le6`$ 为目标。先在三种磁接缝下分开估计完整迹和短方向正电通量迹，再与真空压力差合并。沿用已核验的 63 步空间路径。[轴向角度积分](research/free-exploration/2026-12-28-periodic/shortheat/PHASE.md)已把时间 5 的问题缩到 $`0\lt \Delta\lt 6.03`$。
 

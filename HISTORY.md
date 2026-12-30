@@ -459,3 +459,7 @@ GitHub 返回的[镜面对应式](research/free-exploration/2026-12-26-boundary/
 ### 2026-12-31　[利用绕行线和自由谱排除两个整体比较](research/free-exploration/2026-12-28-periodic/shortheat/BRIDGE.md)
 
 更新绕行线的 Gram 本征值估计。利用能量 4 处的凸函数分解，证明两部分热迹下界可以相加。三路重建自由谱计数，并以有理切线和直接区间细分排除辅助耦合不高于 0.83 的两种比较。
+
+### 2026-12-31　[全偶立方体的两张支撑平面](research/free-exploration/2026-12-28-periodic/shortheat/BARRIER.md)
+
+用正系数诱导树给出下界，保留三表示单态和无限参数域。两条算法核验全偶面一项造成的限制，适用于已发布的顶点转角改进。单独控制高能尾仍然有效。

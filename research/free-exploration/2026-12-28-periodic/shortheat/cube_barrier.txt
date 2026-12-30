@@ -1,0 +1,6 @@
+trial h w floors x1e10 75919414944 111189139228
+orbits labels states transitions 13 41 65 40
+anchor 2154 2064 gradient floor x1e9 7063088 362443 ceil 7063089 362444 intercept > -747/1000
+anchor 2435 2215 gradient floor x1e9 1500141357 1108292 ceil 1500141358 1108293 intercept > -4153/1000
+full ratio at 6 floor x1e8 109643562
+PASS log comparison above -2.06 + k(6-u), all T<=6.72

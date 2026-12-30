@@ -176,3 +176,13 @@ An exploratory scalar root search was out of bracket for a compressed
 trial at weaker coupling. Fixed rational witnesses are checked directly.
 The first run combining --phase with --bridge under uv used the primary
 code. Only invocations passing --alternate count as alternate checks.
+
+2026-12-31   Cube obstruction
+python3 -BOS replay.py --bridge --barrier
+PASS bridge_floor and cube_barrier (381 bytes). 6.01 wall s.
+uv run --no-project --isolated --with python-flint==0.9.0 python3 -BO replay.py --alternate --bridge --barrier
+PASS cross_bridge_floor and cross_cube_barrier (397 bytes). 4.16 wall s.
+The lower barrier uses two time/field pairs and retains 41 external labels.
+The exact charge summation and the four-node Haar computation both give
+the required positive slopes and intercepts. Upper transcripts are not
+inputs. A linter warning on the integral name was removed before replay.
