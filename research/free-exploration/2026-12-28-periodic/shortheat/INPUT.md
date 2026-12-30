@@ -91,13 +91,13 @@ z=\exp\left[-\frac34(1-1/\lambda)u\right]=e^{-9u/212},
 
 ```math
 1+e^{-x}-D^p-(A-D)^p \gt 0.00063034,
-$
+```
 
-$
+```math
 2s-10\epsilon_0-p(0.020)^2 =0.00012,
-$
+```
 
-$
+```math
 2\gamma s-10\epsilon_2-p(0.020)^2 =0.00995072 .
 ```
 
