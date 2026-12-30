@@ -20,6 +20,8 @@
 
 [多顶点投影](../research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md)给出 $`V_j(5),V_j(5.5),V_j(6),V_j(7)`$ 的上界 195、155、129、103。把第三个上界接到同一低谱，完整迹目标在 63、64、64 通过，正通量迹目标在 62、62、63 通过。
 
+[短盒分通量下界](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)给出三种磁缝下的全隙 0.197318、0.198753、0.200302 和正通量隙 0.319518、0.318403、0.317302。完整迹和正通量迹的目标分别在时间 34、36 全部通过。
+
 此前的[整份激发迹](../research/free-exploration/2026-12-28-periodic/shortheat/TILT.md)在时间 5 和 6 直接得到 32000 和 17000 的上界。时间 18 得 639，借短盒已证能隙可在时间 182、212 分别保证低于 0.020、0.003。[全参数排除](../research/free-exploration/2026-12-28-periodic/shortheat/LIMIT.md)只适用于指定的估计公式。
 
 [第一篇正文及证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/papers/paper/01-uniform-physical-gap)改进了漂移预算。$`L\ge6`$ 时，$`r\le2/9`$ 的下界为 $`0.360`$，$`r\le0.22309`$ 时为 $`0.159`$，均从 $`r=0`$ 起算。[四向热迹](../research/2026-12-28-periodic.md)给出 116 行上取整证书。空间压力差在 $`L=6`$ 的十二阶系数约为 $`6.894514429746\times10^{-15}`$，不含高阶余量。

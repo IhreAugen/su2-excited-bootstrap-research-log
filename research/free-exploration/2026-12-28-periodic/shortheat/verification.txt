@@ -288,3 +288,20 @@ j plus T previous current (ceil x1e12) interval at threshold
 0 1 62 3263574598 2717248503 [0.00271724850225476 +/- 1.30e-18]
 1 1 62 3493269430 2911736936 [0.00291173693576840 +/- 9.50e-19]
 2 1 63 3117438866 2602043516 [0.00260204351562377 +/- 4.79e-18]
+
+2026-12-31   Short-box application. MULTIPLET.md, multiplet/replay.py.
+The preceding vertex/replay.py run from a new directory passed all five
+transcripts in 857.19 s. The first s13 upload returned HTTP 408. A retry
+pushed be55954 with all 176 touched blobs matching GitHub.
+A41 search at lambda=1.127. The five remaining targets use the strip with
+epsilon=.005 and cost=.018. The initial secondary-sector exploratory script
+had an index name collision. The first angular prototype picked up the older
+filters/design.py and local.py from the module search path and failed before
+testing a row. Distinct module names and explicit path order fixed this.
+Frozen factors and credits matched a fresh floating proposal byte for byte.
+At rho=.71 the independent neutral test has 22 nonpositive coefficients and
+the first test finds a negative minor of order 19. Rho=.716 passed.
+Replay with the A41 graph from the clean window rebuild, regenerating the
+angle tape, the list of integer weights and both proofs took 256.77 s,
+2620669952 bytes peak RSS. See geometry, generate, condensed, direct and
+times under multiplet/. No higher-sector angular gains used.

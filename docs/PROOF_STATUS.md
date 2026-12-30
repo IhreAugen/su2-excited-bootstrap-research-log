@@ -26,6 +26,8 @@
 
 [多顶点投影](../research/free-exploration/2026-12-28-periodic/shortheat/VERTEX.md)核验 1,130 种局部算符、39,846 个组矩阵和 356,820 个正主元。二周期盒 $`\lambda=1.127`$ 的每面压力上界 0.107710 对全部表示成立。三种磁缝的四个时间分别经整数和区间算法核对。
 
+[短盒 18 组下界](../research/free-exploration/2026-12-28-periodic/shortheat/MULTIPLET.md)在高行消元和未消元原图上均通过。共享输出的边单独检查相干性，组矩阵只用其它边。完整迹和正通量迹在时间 36 同时达标，仍缺时间 5 至 6 的控制。
+
 ## 2026-12-30　[十六阶全量复核](../research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)
 
 分层和、独立运行的直接压力递推、标准库逐词求导、GMP 与 FLINT 的汇总均相符。全量范围是两个流的 214232 个词。两种顶点表示的核对仅覆盖 18 个样本。几何从空目录重建到十七阶，两套接缝计数和全部平移一致。下方[分段结论](../research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)的常数不变。

@@ -1,0 +1,66 @@
+"""New rational comparison parameters. Sector ordering inherited from lift_rows."""
+
+import sys
+from pathlib import Path
+from fractions import Fraction as Q
+
+HERE = Path(__file__).resolve().parent
+Z = HERE.parent
+V = Z / "vertex"
+sys.path.insert(0, str(Z))
+from lift_rows import specs, need, DEN, ORIGIN
+from strip import COEF, gain
+
+PLAN = [
+    (31700, 20, 140),
+    (37770, 50, 200),
+    *[
+        (g, 50, 220)
+        for g in [19480, 19735, 20000, 20275, 20565, 20880, 21230, 21650, 22520]
+    ],
+    (31960, 45, 185),
+    (34280, 45, 180),
+    *[(g, 50, 180) for g in [34910, 40500, 40750, 41500, 46630]],
+]
+
+
+def job(idx):
+    floor, e, b = PLAN[idx]
+    s, c, k, _, r = list(specs(41))[idx]
+    return (s, c, k, floor, 71600 if idx == 0 else r), e, b
+
+
+def setup(i, levels):
+    (s, c, k, m, rho), e, b = job(i)
+    lam = Q("1.127")
+    B = 54 * Q(".10771")
+
+    def N(q):
+        return (Q(q, 4) + B) / lam
+
+    def P(q):
+        return Q(q, 4) + ORIGIN - Q(m, DEN)
+
+    a, h = gain(Q(e, 10000), Q(b, 10000), Q(1, 2))
+    Q0 = 42 + int(s in (2, 3))
+
+    def D(q):
+        return (
+            P(q)
+            - N(q)
+            + (
+                a * N(q) - h * q * COEF[(q - Q0) // 2]
+                if q < Q0 + 12
+                else -Q(b, 10000) * N(q)
+            )
+        )
+
+    need(
+        min(D(q) for q in range(Q0, Q0 + 13, 2)) > 0 and 10000 * lam > 10000 + b,
+        "infinite tail",
+        i,
+    )
+    return P, N, {q: D(q) for q in levels if q % 2 == Q0 % 2}
+
+
+sys.path.insert(0, str(Z / "vertex"))
