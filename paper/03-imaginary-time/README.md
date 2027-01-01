@@ -1,4 +1,37 @@
-# 第三篇　有限精度的虚时间观测能否看见所有慢态
+# 第三篇　从周期热迹到体积一致的物理能隙
+
+**[英文论文 PDF · 14 页](article.pdf) · [LaTeX](article.tex) · [离线计算包](supplement.zip) · [输入清单](inputs.json) · [重放记录](verification.txt) · [短盒算例核对](check_seed.txt)**
+
+*From periodic heat traces to a uniform spectral gap for SU(2) lattice gauge theory*
+
+对三维均匀周期立方格，取 $`L\ge3`$、固定格距、连续时间和全部无外荷 Gauss 空间。第一激发能以 $`G=H/\kappa`$ 为单位，下面每行覆盖整个耦合区间及周期真空极限。
+
+| $`r`$ 上限 | 0.68 | 0.7055 | 0.77 | 0.774 | 0.775 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| $`m_L`$ 下界 | $`75/1136`$ | $`140/11099`$ | $`1/80`$ | $`1/150`$ | $`1/875`$ |
+
+第 2 至 4 节证明怎样把有限盒热迹传到所有边长。第 5 至 6 节分别控制两盒负真空能差、全激发迹和短向正电通量迹。第 7 节拼接五个区间。第 8 节把 $`r=1`$、$`T=5`$ 的输入写成条件算例，附[分数区间核对](check_seed.py)。这些输入尚未证明。[单位耦合的短盒研究](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/shortheat/LASTLAYER.md)只给出有限盒的估计。
+
+原有[四向传播](PERIODIC.md)、[两盒输入](ENERGY.md)、[半时移](HALF.md)和下方的两窗方法完整保留。正文采用周期物理迹，所需条件不依赖两窗记录的混合假设。
+
+### 复算与版本
+
+在本目录使用 Python 3.11 或更新版本的标准库。已用 Python 3.13.8 在独立临时目录重放。保留 `article.tex`、`verify.py`、`inputs.json`、`supplement.zip` 和对应的核对程序，执行
+
+```sh
+python3 -BOS verify.py
+python3 -BOS check_seed.py | diff -u check_seed.txt -
+```
+
+`verify.py` 先校验压缩包的成员和 SHA-256，再解包到临时目录，从存档的有限输入重算并与原记录逐字节比较。可在含固定提交的 Git 仓库用 `python3 -BOS verify.py --build-from ../.. --archive /tmp/paper-III-rebuilt.zip` 从 Git 对象重建，目标路径须为新文件。重建不修改工作树。用 `tectonic article.tex` 或 XeLaTeX 编译正文。
+
+证书固定于 [f32ec35](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/f32ec354af54e91781e947c864e6e618869f30cc)。本次重放含 [shear](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/shear)、[variance](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/variance)、[twist](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/twist) 及 [trace60 的三段拼接](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md)。压缩表、连通积分及先前证明的辅助界作为输入。主检验与本次新增的早时刻核对使用不同的标量算法，后者取已上舍入的热迹，余量末位可差一个单位。两者都没有重新生成全部 Haar 积分。
+
+在该固定提交的 `research/free-exploration/2026-12-28-periodic` 下，完整来源见[短周期带号比较](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/cube2/SIGNED.md)、[二周期压力](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/window52/PRESSURE.md)、[插值锚点](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/lever)、[角点收缩](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/recouple)、[十六阶](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/eighth/SIXTEEN.md)、[十七阶](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/eighth/SEVENTEEN.md)及[旧的独立复核记录](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/trace60/verification_window.txt)。要从上游比较继续重放可运行 `python3 -BOS trace60/replay.py --case 775 --upstream`。原图重建与另一套 Arb 算法分别见 [WINDOW](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/f32ec354af54e91781e947c864e6e618869f30cc/research/free-exploration/2026-12-28-periodic/trace60/WINDOW.md) 的 `--raw` 和 `--alternate` 说明。这些高成本步骤不随论文的离线检查自动运行。
+
+---
+
+## 中文分稿存档　其原题为「第三篇　有限精度的虚时间观测能否看见所有慢态」
 
 [三篇的分工](../README.md) · [原稿](../no-band-counting-2026-12-27/manuscript.pdf) · [窗口与反例](../../research/free-exploration/2026-12-26-boundary/reveal/README.md)
 

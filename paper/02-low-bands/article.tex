@@ -1,0 +1,841 @@
+% !TEX TS-program = xelatex
+% The article and its embedded bibliography require no network connection.
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{amssymb,amsthm,booktabs,array,xcolor}
+\usepackage[left=28mm,right=28mm,top=27mm,bottom=27mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fancyhdr,hyperref}
+\definecolor{ink}{HTML}{102D42}
+\definecolor{accent}{HTML}{005864}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+pdftitle={Three low-energy bands of the SU(2) lattice gauge Hamiltonian in three space dimensions},
+pdfsubject={Hamiltonian lattice gauge theory at fixed spacing},pdfauthor={}}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.6pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Three low-energy bands}
+\fancyhead[R]{\small\color{ink}\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.1ex plus -.3ex minus -.2ex}{.95ex}{\large\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.9ex plus -.3ex minus -.15ex}{.6ex}{\normalsize\bfseries\color{ink}}}
+\makeatother
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\inv}{\mathrm{inv}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\A}{\mathcal A}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\vnorm}[1]{\lVert #1\rVert_{\mathrm v}}
+\newcommand{\wnorm}[1]{\lVert #1\rVert_\theta}
+\newcommand{\te}{\widetilde E}
+\newcommand{\Da}{\mathcal D}
+\newcommand{\onehalf}{\tfrac12}
+\newcommand{\arxiv}[1]{\mbox{\href{https://arxiv.org/abs/#1}{arXiv:#1}}}
+% Use a scalable extension font also for script-sized operators.
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink}Three low-energy bands of the SU(2) lattice gauge Hamiltonian in three space dimensions\par}
+\medskip
+{\small Anonymous manuscript}
+\end{center}
+
+\begin{abstract}
+At zero magnetic coupling the first physical excitation on a large
+cubic torus is a fundamental plaquette. We construct the whole
+interacting spectral subspace issuing from that level. For a magnetic
+coefficient $0\le r\le0.15$ multiplying the fundamental half-trace,
+there are exactly three positive-energy states per momentum below
+$3.04$, counting multiplicities. In a periodic vacuum limit the
+subspace has a three-component translation representation. We obtain
+purely absolutely continuous spectrum there for $0<r\le0.1226$
+and locate the minimum at the cubic scalar of zero momentum for
+$0<r\le0.1017$. The proof combines an invariant graph, an independent
+estimate on its complement, and a long-wavelength comparison.
+Explicit endpoints use finite spin-network calculations with
+bounds on all subsequent orders.
+\end{abstract}
+
+\section{The spectral question}
+Take one link in each positive direction at each site of the periodic
+cube $(\mathbb Z/L\mathbb Z)^3$. With product probability Haar measure
+on $\SU^{3L^3}$ restrict to functions invariant under the independent
+vertex transformations $U_{xy}\mapsto g_x U_{xy}g_y^{-1}$. Put
+\[
+ G_L=H_L/\kappa=h-rW,\quad h=\sum_e C_e,\quad C_e=-\Delta_{S^3,e}/4,
+ \qquad W=\sum_p W_p,\quad W_p=\tfrac12\Tr U_p .
+\]
+Here $U_p$ is the ordered holonomy with inverses on reversed links.
+Each square is counted once. The unit sphere convention gives cost
+$c_j=j(j+1)$ on a spin-$j$ link. We keep all electric representations
+and all center-flux sectors. Energies below refer to
+$K_L=G_L-\min G_L$, at fixed lattice spacing.
+
+A pole of a plaquette correlation detects states that overlap the
+plaquette. To identify the physical threshold one must also exclude
+states invisible to that correlation. Even after doing so, a bound on
+the norm of a perturbation loses the splitting between momenta
+$0$ and $2\pi/L$. These two issues lead to separate estimates.
+
+\begin{theorem}\label{main}
+Let $L\ge8$, $R=3/20$, $t=r/R$, $C=1/40$, $\Lambda=76/25$.
+The following bounds are computer-assisted.
+\begin{enumerate}
+\item For $0\le r\le R$ the spectrum in $(0,\Lambda]$ has exactly
+three states in each momentum sector and lies in
+$[3-Ct^2,3+Ct^2]$. In the physical GNS representation of any local
+limit of periodic vacua, this spectral subspace is unitarily equivalent
+to a translation-invariant operator on $\ell^2(\mathbb Z^3;\mathbb C^3)$
+with continuous matrix symbol. The finite gaps tend to its spectral
+minimum.
+\item For $0<r\le0.1226$ this part of the infinite-volume spectrum
+is purely absolutely continuous.
+\item For $0<r\le0.1017$ the finite-volume first excited level is
+simple, of zero momentum and invariant under cubic symmetries.
+Its limit is the value of the scalar branch at zero. At the right
+endpoint the finite and limiting gaps lie in
+\[
+ [\,2.9982171035392855,\ 2.9982454282774032\,].
+\]
+\end{enumerate}
+\end{theorem}
+The scalar value in the direct integral is a threshold. A single
+momentum has measure zero. At $r=0$ the three branches are flat.
+
+\paragraph{Relation to earlier work.}
+We use the Hamiltonian convention of \cite{KS} with the explicit
+normalization above. Cluster and coupled-cluster expansions for
+nonabelian Hamiltonians have a long history \cite{Irving,LSW}.
+The glueball calculation of \cite{Wichmann} treats two spatial
+dimensions. Convergent single-quasiparticle expansions in a spin
+system were obtained in \cite{DK}. Here the unbounded link spectrum
+and the Gauss constraint determine which modes can return to energy
+three. Our contribution is a quantitative treatment of that return,
+the multiplicity in the limiting spectral projection, and the
+uniform comparison of arbitrarily close momenta in this model.
+
+\section{A graph over the plaquette space}
+\subsection{Electric decomposition and vacuum}
+The finite-volume heat kernel is positivity improving by the bounded
+real potential and the strictly positive free kernel. Its ground
+state $\Omega_L$ is simple, smooth, positive and gauge invariant.
+The resolvent is compact. Write $\Pi$ for deletion of the Haar
+constant. The first nonconstant electric shell is spanned by the
+orthonormal $\chi_p=2W_p$. Let $P$ be its projection and $Q=\Pi-P$.
+On $Q$ the only energy below six is $9/2$, a fundamental hexagon.
+Indeed a nonzero spin support has no leaves. Below six it has at most
+seven edges. A component with at most six edges must be a cycle
+(two distinct squares share at most one edge, and a theta graph
+of six edges would require three two-step paths with common ends).
+A cycle carries constant spin. Seven half-spin edges would be an
+even-degree graph and decompose into short even cycles, and replacing
+one by spin one already exceeds the budget. Winding costs at least
+six for $L\ge8$.
+
+Define $\Gamma(f,g)=(f hg+g hf-h(fg))/2$ and
+$F=\Pi\log\Omega_L$. In functions modulo constants the transformed
+operator is $T=h-B$. Direct differentiation gives
+\begin{equation}\label{drift}
+ hF=rW+\Pi\Gamma(F,F),\qquad B=2\Pi\Gamma(F,\cdot).
+\end{equation}
+The class of $u$ corresponds to $(1-|\Omega_L\rangle\langle
+\Omega_L|)u\Omega_L$. In particular every positive-energy
+eigenvector gives a smooth solution of $Tu=\lambda u$ after
+division by the vacuum.
+
+Here are the norms used to solve \eqref{drift}. In spin label
+$\sigma=(j_e)$ expand the coefficient in invariant vertex tensors
+contracted with unscaled representation matrices \cite{Baez}.
+Use the projective tensor norm, i.e.\ the infimum of the sums of
+products of vertex Hilbert norms over pure-tensor decompositions.
+Sum over labels to obtain $\vnorm{\cdot}$. Write
+$d_\sigma=\prod_e(2j_e+1)$, and $m_v$ for the local intertwiner
+dimension. Then
+\begin{equation}\label{vertex}
+ \max(\|f_\sigma\|_\infty,\sqrt{d_\sigma}\|f_\sigma\|_2)
+ \le\vnorm{f_\sigma}\le
+ \sqrt{d_\sigma\prod_v m_v/\max_v m_v}\,\|f_\sigma\|_2 .
+\end{equation}
+For the first inequality contract one index at a time by Cauchy--Schwarz
+and use Haar orthogonality. For the second expand every vertex except
+one of largest dimension in orthonormal bases and use Cauchy--Schwarz
+again. These factors and the number of labels below a given energy
+grow at most polynomially at fixed volume. Smooth eigenfunction
+ratios thus lie in the vertex graph norm of $h$.
+
+Put $w_{1/2}=3/4$, $w_j=2c_j/3$ otherwise, and
+$q_e(f)=\frac23\sum_\sigma w_{j_e}\vnorm{f_\sigma}$. For cubic
+translation-invariant sources write $q(f)$ for their common value.
+In fusing two unit vertex products, a channel $l$ on a common
+link of spins $j,k$ has multiplier $g_l=(c_j+c_k-c_l)/2$ in
+$\Gamma_e$. At each endpoint the squared projection norms have
+marginal $p_l=(2l+1)/[(2j+1)(2k+1)]$ by Schur's lemma.
+Summing the products of projected norms costs at most one by
+successive Cauchy--Schwarz on shared labels. Splitting
+$|g_l|$ equally between the endpoints gives cost at most
+$\sum_l p_l|g_l|\le 2w_jw_k/3$. For a half-spin against $k>0$
+the sum is $c_k/(2k+1)$, and for $j,k\ge1$ use the
+square mean $c_jc_k/3$ of the scalar product of the generators.
+Thus
+\[
+ \vnorm{\Gamma(f,u)}\le q(f)\vnorm{hu},\qquad
+ q(h^{-1}\Pi\Gamma(f,g))\le q(f)q(g)
+\]
+for symmetric $f,g$ and arbitrary $u$. The second estimate follows
+by averaging the output over links and using $\sum_e w_{j_e}\le E_\sigma$
+where $E_\sigma=\sum_e c_{j_e}$.
+
+Throughout, subscript $n$ denotes the coefficient of $t^n$, including
+$R^n$. Iterate \eqref{drift} from $F_1=RW/3$. Use bounds
+$a_n\ge q(F_n)$ with
+\[
+ (a_n/R^n)_{1\le n\le6}=(4/3,161/117,2.609,5.835,14.186,36.46),
+ \qquad a_n=\sum_{i=1}^{n-1}a_i a_{n-i}\quad(n>6).
+\]
+The finite inputs are specified in Section~\ref{data}. If
+$s=\sum_{i\le6}a_i$, the rational test
+$(b-s)(1-b-s)\ge\sum_{i,j\le6,\ i+j>6}a_i a_j$, $s<b<1/2$,
+gives $\sum a_i\le b\le0.244911495600$ by induction.
+At fixed volume $c_j\le3w_j/2$ bounds $\sum\vnorm{hF_n}$.
+Directional derivatives cost at most a constant times $j$ per link.
+The series and first derivatives converge uniformly. Applying the
+product rule to partial exponentials and using closedness of $h$
+shows that $e^F$ is a positive eigenfunction, hence gives the true
+vacuum after normalization.
+
+\subsection{Two choices of coordinates}
+Let $Y_0e_p=W_p$. Seek $Y=Y_0+Z$, $QZ=Z$ with $TY=Y(3I-S)$.
+The coefficient equations
+\begin{equation}\label{graph}
+ Y_0S=PBY,\qquad (h-3)Z=QBY-ZS
+\end{equation}
+determine $S,Z$ recursively from zero constant terms. Once the
+graph norm series converges, multiplication by the vacuum and
+orthogonal projection off it give independent columns $\Psi$ with
+$K_L\Psi=\Psi(3I-S)$. Division and projection by $P$ recover $Y_0$.
+
+Let $X_0e_p=W_p\Omega_L$ and $\omega_L$ denote vacuum expectation.
+Integration by parts gives
+\[
+ G=X_0^*K_L\Psi=(\omega_L(\Gamma(W_p,Y_q)))_{pq}
+       =\tfrac34(I+J).
+\]
+For fixed volume and sufficiently small $r$ let $\mathcal P$ be the
+Riesz projection around three. Define
+$P_j=X_0^*\mathcal P(3-K_L)^{j-1}X_0$ and $D=P_2P_1^{-1}$.
+Since $P_1(0)=I/4$ and $X_0^*\Psi=G(3I-S)^{-1}$, inserting the
+orthogonal projection onto the columns of $\Psi$ gives
+\begin{equation}\label{change}
+ P_{j+1}=DP_j,\qquad D(I+J)=(I+J)S.
+\end{equation}
+We first use these as formal identities. In particular no global
+spectral separation has entered their derivation. Equivariance
+makes absolute row and column sums equal. We use their common norm
+$\|\cdot\|_1$, which bounds the Hilbert operator norm.
+
+At first order $S_1=D_1=0$. For adjacent faces $p,q$ write $z_{pq}$
+for the fundamental half-trace around the exterior hexagon. The
+spin-zero and spin-one parts of $W_pW_q$ on the common link are
+$z_{pq}/4$ and $W_pW_q-z_{pq}/4$. This gives
+\begin{align*}
+ Z_1e_p&=R\left[-\tfrac2{15}(W_p^2-1/4)+
+ \sum_{q\sim p}(2z_{pq}-W_pW_q)/21\right],
+ \\
+ S_2=D_2&=R^2\left[(12/84-7/60)I+\A/84\right].
+\end{align*}
+Here $\A$ is the degree-twelve shared-link adjacency. To check the
+second formula on the energy side use the intermediate resolvent
+$(h-3)^{-1}$ off $P$, including the constant, and add the vacuum
+subtraction $N/12$. The same face gives $1/12-1/20+1/12=7/60$.
+Each adjacent pair contributes $1/12-(1/16)/(3/2)-(3/16)/(7/2)
+=-1/84$ to the diagonal and hopping coefficients. Disjoint pairs
+cancel. This fixes the sign of the displacement $D$.
+
+\section{Absolute estimates}
+\subsection{Returning to a square}
+Write $A$ for the projection on $4h\in\{18,24,26,32\}$.
+In the vertex norm the following are bounds per input column for
+$i\ge2$:
+\begin{equation}\label{return}
+\begin{array}{c|cc}
+ &P&Q\\\hline
+ PB_i h^{-1}& a_i/12&a_i/8\\
+ h(h-3)^{-1}QB_i h^{-1}&5a_i&9a_i/2
+\end{array}
+\qquad
+ PB_1 h^{-1}=PB_1 h^{-1}A,\quad
+ \|PB_1h^{-1}\|\le R/12 .
+\end{equation}
+Inverses act on the indicated ranges.
+
+\begin{proof}
+The nonconstant labels of $\chi_p\chi_q$ for a shared link
+(spins zero and one), a disjoint link set and coincident faces,
+respectively, have dimension products $64,192,256,81$.
+The projected Haar norms are $1/2,\sqrt3/2,1,1$. These follow by
+integrating the common link and using $\chi_p^2=1+\chi_{1,p}$.
+A label fixes the unordered pair by parity, since at most four
+distinct faces cannot close mod two. For identical faces use
+the support instead. Since $PB_1h^{-1}=(R/3)P W$ on $\Pi$,
+the sum over ordered pairs costs at most $(2R/3)\max(2/16,1/9)$
+by \eqref{vertex}. This also gives
+$\sum_p\vnorm{P\Gamma(W_p,u)}\le\vnorm{hu}/8$.
+
+For input and output both in $P$, average the absolute column
+sum over input faces. For a source label $\sigma$ the ratio to its
+link-averaged $q$ contribution is at most
+\[
+ \frac{m E_\sigma}{2\sum_e w_{j_e}}\,
+ \frac{\|(\chi_p\chi_q)_\sigma\|_2}{\sqrt{d_\sigma}},
+\]
+by the multiplier $E_\sigma$ in $2\Gamma$ and the input energy
+three. Here $m=2$ or $1$ for distinct or equal faces. The four
+values are bounded by $1/12$.
+
+For two labels $\sigma,\tau$ the coefficient against an unnormalized
+simple fundamental loop has modulus at most
+$\vnorm{f_\sigma}\vnorm{u_\tau}/\sqrt{d_\sigma d_\tau}$.
+Indeed fix all but one loop link. Character multiplication into
+spin $l$ compresses $M\otimes I_2$ by the Clebsch--Gordan isometry
+$V_l$. The normalized Hilbert--Schmidt norm contracts, by
+$V_lV_l^*\le I$ and $\Tr_{1/2}V_lV_l^*=(2l+1)I/(2j+1)$.
+Translate the link to absorb the other loop factors, then apply
+Cauchy--Schwarz. If two loop links are private to opposite inputs,
+one gains a further factor $1/2$ since the kernel on them is
+$2x^tOy$ for $x,y\in S^3$, $O$ orthogonal, and
+$\int xx^t=I/4$.
+
+Set $M_e=(2/3)w_jw_k\vnorm{f_\sigma}\vnorm{u_\tau}$.
+Since $|g_l|\le(4/3)w_jw_k$ by $|g_l|\le j(k+1)$ for $j\le k$,
+the square and hexagon projections of $\Gamma_e$ cost at most
+$8M_e/\sqrt{d_\sigma d_\tau}$ and $16M_e/\sqrt{d_\sigma d_\tau}$.
+Parity fixes the possible loop in each class. Two high labels
+returning to a square thus cost $M_e/16$ if the denominator is at
+least 128. Otherwise each dimension product is below 256. The only
+high possibilities are a spin-one square, a fundamental hexagon and
+six half-spin links with one extra spin-one link, by the no-leaf
+condition and even half-spin parity. The two odd sets must each
+have six links and differ on the square. At most one extra integer
+link is possible. Two private links remain, giving $M_e/16$ again.
+For a low source $b'W$ the first-order calculation applies with
+$q(b'W)=4|b'|$. This proves the first row.
+
+For the second row charge two for every high output and one extra
+for a hexagon, since $E/(E-3)\le2$ for $E\ge6$. With a high source
+the extra costs at most $M_e/4$ on $Q$ and $M_e/2$ on $P$.
+Include the factor two in $B_i$. For a low source use the first
+column $Z_1$ above (cost $(184/35)R$ after dividing by six)
+and the one-step bound below, divided by $4R/3$.
+\end{proof}
+
+\subsection{Long strings of the linear term}
+Set $T_\lambda=h(h-\lambda)^{-1}Q(2/3)\Gamma(W,\cdot)h^{-1}Q$,
+$\eta_\lambda=(1-\frac23(\lambda-3)_+)^{-1}$ for $\lambda<9/2$.
+We bound $\|T_\lambda^i\|,\|AT_\lambda^i\|$ by
+$\eta_\lambda^i t_i,\eta_\lambda^i l_i$ for $0\le i\le12$.
+Here $t_0=l_0=1$, $t_1=l_1=24/5$. We specify the finite test
+for all entries, including arbitrarily large incoming spins.
+
+At label $u=4E$ let $s_i=2j_i$ on the four cyclic links and
+$S_0=\sum_i s_i(s_i+2)$. In each channel set $k_i=s_i+2$
+for descent and $-s_i$ for ascent. Then $k=\sum_i k_i$ gives
+$u'=u+12-2k$ and multiplier $k/4$ for $\Gamma$. For a terminal
+weight $f$ put $g(v)=vf(v)/(v-12)$ on $v=18$ or $v\ge24$,
+zero elsewhere. At either endpoint of a link the descent
+probability is $p_i=s_i/[2(s_i+1)]$. At a corner on links $i,j$
+the joint descent probability lies in $[0,\min(p_i,p_j)]$ and
+determines the other three probabilities. Color opposite corners
+black. Let $B(f)$ be the maximum expectation of $|k|g(u')$ for
+the product of the two black corner laws, and $D(f)$ the analogous
+white maximum. Separate affinity reduces each to four endpoints.
+
+Weighted Cauchy--Schwarz between colors bounds the contracted
+channel sum by $\sqrt{B(f)D(f)}$. The prefactor per face is
+$4\eta_\lambda/(3u)$ since $\vnorm{W_p}=2$.
+Using $\sum_p S_0(p)=4u$ gives the backward update, with
+$\eta_\lambda$ removed,
+\[
+ f_{\rm new}(u)\ \ge\
+ \max_{0<S_0\le u}\frac{16}{3S_0}\sqrt{B(f)D(f)} .
+\]
+Use terminal weights one and $\id_A$ separately. For $u<96$
+enumerate $s_i\le8$. At higher inputs
+$E'\ge E-2\sqrt{E+1}+1\ge15$ by Cauchy--Schwarz on the four
+spins. Thus the single high row costs at most
+$(8/3)\sup_{v\ge60}g(v)$ by the basic fusion bound. For output
+$v\ge96$ use $v/(v-12)\le96/84$. The maxima of the successive
+tables, checked by squaring rational inequalities, give $t_i,l_i$.
+
+\subsection{Summing the graph series}\label{sum}
+Use positive-index convolution $*$, even when a sequence has an
+entry at zero. Bound $\vnorm{hZ_ne_p}/6,\vnorm{AhZ_ne_p}/6$
+by $u_n,y_n$ and the column sums of $S_n,J_n,D_n$ by $c_n,j_n,d_n$.
+Start with $u_0=1$, $c_1=d_1=0$, $c_2=d_2=71R^2/420$.
+Put $\alpha_1=R/12$, $\alpha_i=a_i/8$ thereafter and
+$\alpha=R/12+(b-a_1)/8$. For $3\le n\le N_0=76$ take
+\[
+ c_n=3\left(\alpha_1y_{n-1}+\sum_{i=2}^{n-1}\alpha_i u_{n-i}
+                    +a_n/12\right).
+\]
+The factor three is $6/\vnorm{W_p}$. For the change of basis use
+\begin{align*}
+ e_n&=a_n/16+2(a*e)_n,\quad
+ f_n=\id_{n\ge2}a_n/64+(\alpha*e)_n+2(a*f)_n,\\
+ j_n&=32(f_n+(u*f)_n)+(u*e)_n .
+\end{align*}
+Indeed $\omega_L(z)=\omega_L(2\Gamma(F,h^{-1}z))$ for $\Pi z=z$.
+The Haar term $2\int F_n z$ costs $a_n/16$ per vertex norm and
+$a_n/64$ on $Q$, vanishing there at order one. To see this, each
+nonempty block of $F_n$ costs at most $2a_n$ by one link,
+or $a_n/2$ on a square by symmetry. Divide twice its cost by
+$d_\sigma$. For the three high types below dimension 256 use
+$9a_n/(2b_\sigma\sum w_{j_e})$ instead, by averaging over an orbit
+of $b_\sigma$ translation classes. Their short connected supports
+lift without winding, so translation acts freely. The spin-one
+square has three orientations, a hexagon at least two (permute
+axes or rotate the missing vertex pair in a cube), and one class
+suffices for the seven-link case. Now use \eqref{return} and
+$\sum_p\vnorm{\Gamma(W_p,z)}\le4\vnorm{hz}$ in $G$.
+The expectation recursion represents the actual functional since
+$2b<1$.
+
+A link sign reversal requires the two marked faces and insertions
+to have even total incidence on every link. A closed mod-two chain
+of odd area must cover a coordinate two-torus under projection:
+the three projected parities sum to its parity. It needs odd $L$
+and at least $81$ faces. Thus through $N_0$ set the odd $c_n,j_n,d_n$
+to zero. Put $z_n=(j*c)_n+(j*d)_n$. At known even orders through
+twelve use the tabulated exact row norm for $d_n$ scaled by $R^n$
+and replace $c_n$ by $\min(c_n,d_n+z_n)$. Else use $d_n=c_n+z_n$.
+Both directions follow from \eqref{change}.
+
+Let $v_n$ be the finite bound for the graph column with $-ZS$
+omitted. Use $u_1=y_1=v_1=(184/35)R$, $\delta_1=0$. For $2\le n\le5$
+subtract the two column equations to get
+\[
+ \delta_n=\tfrac{24}5R\delta_{n-1}+
+ \tfrac92\sum_{i=2}^{n-1}a_i\delta_{n-i}+\tfrac23(c*u)_n,\quad
+ u_n=y_n=v_n+\delta_n .
+\]
+Define $g_n=5a_n+\tfrac92\sum_{i=2}^{n-1}a_i u_{n-i}
++\tfrac23(c*u)_n$ for $n\ge2$. For $k=12j+i$, $0\le i<12$, put
+$p_k=R^k t_{12}^jt_i$, and $q_k=R^k l_k$ for $k<12$,
+$q_k=R^{12}l_{12}p_{k-12}$ otherwise. For $n>5$ take
+\[
+ u_n=p_{n-5}u_5+\sum_{i=6}^n p_{n-i}g_i,\qquad
+ y_n=q_{n-5}u_5+\sum_{i=6}^n q_{n-i}g_i .
+\]
+Indeed expand each run of $RT_3$ back to the first other source
+or order five. The final run alone receives the return projection.
+After $N_0$ use $c_n=3\sum_{i=1}^n\alpha_i u_{n-i}$, with no parity
+deletion.
+
+Set $X=14/5$ and $\Phi(s)=\sum_{i=0}^{11}t_i s^i/(1-t_{12}s^{12})$,
+where the denominator divides the entire numerator.
+The two prefix sums for $u,c$ excluding order zero are below
+$2.681035,0.017083$. The rational checks are
+\begin{align*}
+ \sum_{n=1}^{N_0}c_n+3\alpha(1+X)-
+ 3\!\!\sum_{\substack{i\ge1,\ k\ge0\\ i+k\le N_0}}\alpha_i u_k
+ &<0.023583<C,\\
+ \sum_{i=1}^4u_i+\Phi(R)\left[u_5+(b-a_1)(5+9X/2)+
+ 2CX/3-\sum_{i=2}^5g_i\right]&<2.793544<X.
+\end{align*}
+Both subtractions remove exact prefixes of the scalar majorants.
+Every new convolution uses earlier terms, so induction bounds all
+partial sums by $C,X$, respectively. With
+$e=b/[16(1-2b)]$, $f=((b-a_1)/64+\alpha e)/(1-2b)$ we obtain
+\[
+ \sum j_n\le H=32(1+X)f+Xe<0.380806,\qquad
+ \sum d_n\le M=C(1+H)/(1-H)<0.055751.
+\]
+This proves graph convergence and invertibility of the basis change.
+
+\subsection{Excluding additional states}
+If $Tu=\lambda u$, set $w=u-YY_0^{-1}Pu$. Then $Qw=w$ and
+\[
+ (h-\lambda)w=QBw-ZY_0^{-1}PBw .
+\]
+Move the first-order propagation $rT_\lambda hw$ to the left.
+For $0<\lambda\le\Lambda$, $\eta=\eta_\Lambda$, one has
+$t_{12}(\eta R)^{12}<1$. The inverse costs at most $\Phi(\eta R)$.
+By \eqref{return} and $\|Y_0^{-1}\|=1/2$ on $P$,
+\[
+ \vnorm{hw}\le\eta\Phi(\eta R)
+ \left[\tfrac92(b-a_1)+2X\alpha\right]\vnorm{hw}
+ <0.890\,\vnorm{hw}\quad\text{if }w\ne0 .
+\]
+Thus $w=0$. By strictness this exclusion persists slightly beyond
+$\Lambda$, uniformly in $L$. Since $3+C<\Lambda$, every graph
+column belongs to the window. Translations permute the three face
+families regularly within each orientation. This proves the finite
+multiplicity and width in Theorem~\ref{main}.
+
+\section{Local coefficients and finite inputs}\label{data}
+For a fixed finite lattice give all faces independent sources.
+For real multiplication probes $W_p,W_q$, expand the connected
+response with resolvents $(K_L-\omega)^{-1}+(K_L+\omega)^{-1}$
+on the vacuum complement. At each perturbative order the coefficients
+of $(3-\omega)^{-j}$ are precisely $P_j$. This follows by the
+resolvent expansion on the isolated finite-volume cluster. Only
+the first resolvent contributes. One way to compute the response
+is to add sources $a e^{i\nu s}W_p,b e^{-i\nu s}W_q$ to the potential
+in $\partial_s+G_L$ on time period $2\pi/\nu$. Eliminating harmonics
+$\pm1$ around the simple vacuum gives minus the mixed eigenvalue
+coefficient at $\omega=i\nu$. The intermediate vacuum terms cancel.
+The identities then hold as rational functions order by order.
+Disjoint link components have additive vacuum eigenvalues (tensor
+the periodic solution at the same time). Thus only shared-link
+connected words contribute, including the two marks.
+
+\begin{lemma}\label{distance}
+The coefficient $D_n(p,q)$ vanishes at face graph distance greater
+than $n/2$. If $n+2<2L$, it is the periodization of a common
+infinite-lattice coefficient.
+\end{lemma}
+\begin{proof}
+Decompose the even-incidence multiset of $m=n+2$ faces into
+minimal nonempty closed parts. Each is connected. A repeat in a
+minimal part is a double face. Otherwise every face has at least
+four neighbors. In distance layers from a root, a singleton strictly
+intermediate layer would put the boundary of the preceding layers
+on one square. A closed one-chain there is empty or the whole
+boundary, contradicting minimality with or without that square.
+Thus a part of eccentricity $a\ge2$ contains at least
+$1+4+2(a-2)+1=2a+2$ faces. The smaller cases are immediate.
+Along a simple path of touching parts, add at most one step per
+transition, giving total distance at most $m/2-1$.
+
+For each coordinate, the faces crossing a given slice project to
+a graph of even degrees by incidence on longitudinal links.
+A nonempty slice costs at least two occurrences. If $m<2L$ there
+is an empty slice in each direction. Cut there to lift the connected
+word. Conversely its span uses fewer than $L$ steps per direction,
+so reduction preserves the link incidences. After fixing one marked
+face the lift is unique by connectivity. The statements follow for
+$P_j$, then for $D$ by convolution in \eqref{change}.
+\end{proof}
+
+The finite calculation has three inputs besides the propagation
+table. We give their construction to distinguish finite integration
+from the subsequent infinite-order estimates.
+\begin{enumerate}
+\item Generate connected face multisets by adjoining a touching face,
+allowing repeats. Keep one representative up to translation and
+signed coordinate permutations, restoring multiplicities by orbit
+size. For the first six vacuum orders evaluate \eqref{drift} at each
+multi-index, splitting it into ordered nonempty parts. Project onto
+electric labels, divide nonconstant blocks by $E_\sigma$, and use
+\eqref{vertex} before summing over words and averaging over links.
+For the marked column retain the root $W_p$, omit $-ZS$, discard
+$P$ and the constant and divide by $E_\sigma-3$. Multiply each
+block bound by $E_\sigma/6$. All these connected supports have at
+most six faces. The upward bounds for $v_n/R^n$ at $n=2,3,4,5$
+are $21.097432,77.219154,266.648652,897.783794$.
+\item For the two marks include words through length fourteen.
+At each order the free inverse on a nonresonant block and harmonic
+$m$ divides by $E_\sigma+m\omega$, with the constant zero harmonic
+fixed by vacuum normalization. Equivalently solve the vacuum and
+the two inhomogeneous resolvent equations order by order. Products
+can be integrated by writing a link as a unit quaternion. Odd powers
+of a coordinate integrate to zero and
+$\int\prod_{\ell=1}^4 x_\ell^{2a_\ell}=
+\prod_\ell(1/2)_{a_\ell}/(2)_{\sum a_\ell}$, with rising factorials.
+Extract the principal parts, then solve $DP_1=P_2$ with
+$P_1(0)=I/4$. The two marks consume two orders. For $n=2,4,\ldots,12$
+the row supports have sizes $13,63,173,367,669,1103$.
+The table records both the absolute row sum and the sum weighted by
+squared graph distance. Periodization cannot increase either.
+\item The unweighted and marked recursions use distinct tables.
+The checks on previously integrated words reconstruct the scalar
+sums, the spatial products in \eqref{change} and their norms.
+They include 21 matrix convolution identities. The propagation
+audit checks 1,573,272 finite inequalities and 888 high-row
+conditions, retaining the two terminal weights separately.
+\end{enumerate}
+
+\section{The limiting spectral projection}
+\subsection{Passage to a periodic vacuum limit}\label{limit}
+The local algebra on finitely many links consists of all bounded
+operators on their tensor product. We take the norm closure of the
+union of its gauge-invariant parts as the physical algebra. Write
+$C_e=-\Delta_e/4$ and $N=3L^3$. The constant trial vector gives
+$\langle h\rangle\le rN$, so by symmetry $\langle C_e\rangle\le r$.
+On a fixed set $X$, the local vacuum density outside the finite-rank
+cut $\sum_{e\in X}C_e\le M$ has trace at most $\delta=|X|r/M$.
+The two off-diagonal corners have trace norms at most $\sqrt\delta$
+by factoring the density through its square root. Compression and a
+diagonal subsequence thus give convergence in trace norm on each
+fixed set.
+
+We detail the dynamical step because the electric energy is unbounded.
+With links as sites, only on-site terms are unbounded. The interactions
+have norm at most $r$, finite range and bounded incidence.
+The open-box dynamics converges on fixed local observables in norm,
+uniformly on compact time intervals, by \cite[Sec.~3]{NSY}.
+An admissible decay function is $e^{-\mu d}(1+d)^{-5}$ for line-graph
+distance $d$ and $\mu>0$ (split the convolution at half distance).
+The same commutator bounds hold uniformly on tori. Retain every link
+and delete just the wrapping plaquettes in a centered torus. For
+fixed local $A$, the change in its evolution up to time $t$ is at most
+\[
+ \sum_{p\ {\rm wrapping}}\int_0^{|t|}
+ \|[rW_p,\alpha_{\operatorname{sgn}(t)s}^{\rm open}(A)]\|\dd s
+ \le C_{A,t}L^2e^{-cL}.
+\]
+This follows by the bounded-perturbation Duhamel formula and the
+distance of the seam. The resulting dynamics preserves the physical
+algebra and any such limit state $\omega$. In its GNS representation
+$e^{itK}A\Omega=\alpha_t(A)\Omega$ is strongly continuous by local
+normality, strong continuity in each finite box and uniform approximation
+on compact time intervals.
+
+For local physical $A,B$, the matrix coefficients of $e^{itK_L}$
+between $A\Omega_L,B\Omega_L$ therefore converge to those of
+$e^{itK}$, with $K_L=G_L-\min G_L$. Integration against a Schwartz
+function gives convergence for smooth compactly supported spectral
+tests. Applying this to centered local vectors transfers every common
+open spectral exclusion on the vacuum complement to the limit,
+by density. In particular a uniform positive gap makes the cyclic
+vacuum simple there. This argument does not require uniqueness among
+all infinite-volume states.
+
+\subsection{Completeness of the probes}
+Choose a smooth compactly supported $f$ inside $(0,\Lambda)$,
+equal to one on $[3-C,3+C]$. By the uniform exclusions,
+$\mathcal P=f(K_L)$ and its limit counterpart are the desired
+spectral projections. Let $U=\mathcal P X_0$, $A_0=U^*U$.
+For two equivariant column families with vertex kinetic norms
+$\le6u,6v$, each link receives total weight at most $6v$ from the
+second family, by summing over links and using the equality of
+link and face counts. Fusion gives row and column sums at most
+$24uv$ for their vacuum Dirichlet pairing. Hence
+$\|K_L^{1/2}X_0\|\le\sqrt{24}$ and
+$\|K_L\Psi\|\le\sqrt{24(3+C)}(1+X)$. Since $G=U^*K_L\Psi$
+has least singular value at least $3(1-H)/4$, we have
+\[
+ \frac{9(1-H)^2}{16(3+C)24(1+X)^2}I\le A_0\le\frac{24}{3-C}I,
+ \qquad K_L U=U(3I-D^*),\qquad DA_0=A_0D^* .
+\]
+
+For local physical $B$ put $z_L(B)=U^*B\Omega_L$. Writing
+$f(E)=\int g(s)e^{isE}\dd s$, we get
+\[
+ z_L(B)_p=\int g(s)\omega_L([W_p,\alpha_s(B)])\dd s ,
+\]
+since $f(-K_L)=0$. For times up to a small multiple of the distance
+from $p$ to $B$ the commutator is exponentially small. At larger
+times the Schwartz tail of $g$ suffices. Thus these columns have
+uniform rapidly decreasing tails. Center the boxes and extend by
+zero. Fixed entries converge by Section~\ref{limit}, hence the
+columns converge in $\ell^2$. Taking $B=W_q$ gives strong
+convergence of $A_0$ extended by the identity outside the box,
+and the uniform lower bound gives strong convergence of its inverse.
+
+In finite volume
+$\|\mathcal P B\Omega_L\|^2=\langle z_L(B),A_0^{-1}z_L(B)\rangle$.
+The left side converges by testing $f^2$. The limiting right side
+is the squared norm of the projection onto the closed range of
+$U_\infty$. Equality and local cyclicity show that this range is
+the whole band. Lemma~\ref{distance} and the summable $d_n$ give
+strong convergence of $D,D^*$ on centered boxes. Testing $Ef(E)$
+passes the intertwining identity to the limit. The unitary
+$U_\infty A_{0,\infty}^{-1/2}$ realizes the energy as
+$3I-A_{0,\infty}^{1/2}D_\infty^* A_{0,\infty}^{-1/2}$.
+The Gram symbol is smooth by the commutator bound, and $D_\infty$
+has an absolutely summable kernel. The energies are the roots of the
+characteristic polynomial of $3I-\widehat D_\infty(k)$.
+Convergence on the discrete grids is uniform by periodization at
+each fixed order and the common tail. Continuity of the roots as a
+multiset and density of the grids give convergence of the minima.
+
+\section{Spectral type and the minimum}
+\subsection{Three diagnostic momenta}
+For $t<1$ the distance bound gives an analytic Fourier symbol in a
+complex strip. In face-center phases let $u_i=\cos(k_i/2)$ and label
+faces by their normal. Counting four coplanar and eight folded steps
+gives
+\[
+ \widehat\A_{ii}=4\sum_{j\ne i}u_j^2-4,\qquad
+ \widehat\A_{ij}=4u_i u_j\quad(i\ne j).
+\]
+Base-point phases give a periodic unitarily conjugate symbol.
+At $0$, $(\pi,\pi,\pi)$ and $(0,0,2\pi/3)$ the spectra are respectively
+$\{0,0,12\}$, $\{-4,-4,-4\}$ and
+$\{-3,(9-\sqrt{33})/2,(9+\sqrt{33})/2\}$.
+Write $M'=M-\sum_{n\le76}d_n$. The rational comparison is
+\[
+ \frac{42}{r^2}\left(\sum_{n=4}^{76}d_n t^n+M't^{77}\right)
+ <0.998224\qquad(0<r\le0.1226).
+\]
+Thus after removing the common diagonal and scaling by $84/r^2$
+the perturbation of the normal adjacency matrix has norm below two.
+Its resolvent outside radius-two disks follows by a Neumann series.
+The first two spectra stay disjoint. The third retains three simple
+roots by contour homotopy. Hence there is no constant root and
+the discriminant is not identically zero.
+
+The discriminant vanishes on a null set. Off it take countably many
+analytic root charts. A root constant on one chart would be a
+global constant root by analytic continuation of the determinant.
+Each root has a partial derivative nonzero almost everywhere on
+its chart. Here the null-set fact follows by stratifying the zeros
+of a nonzero analytic function by the first nonvanishing derivative,
+then using the implicit function theorem on a derivative one order
+lower. Use energy as a coordinate away from these exceptional sets.
+Fubini shows that the inverse image of every null energy set is
+null. Its spectral projection vanishes, proving absolute continuity.
+
+\subsection{Comparison down to zero momentum}
+Let $s$ be the common row and column sum of the real matrix $D$.
+Then $2\operatorname{Re}\langle v,(sI-D)v\rangle
+=\sum_{p,q}D_{pq}|v_p-v_q|^2$. Let $\mathcal E$ be the directed
+shared-link difference sum. Its coplanar part is at most half:
+at each link the folded minus coplanar undirected sum equals
+$|a+b-c-d|^2$ for opposite pairs $a,b$ and $c,d$.
+For a real equivariant matrix $M_0$ write
+$k(M_0)=\max_p\sum_q |(M_0)_{pq}|d(p,q)^2$.
+Average shortest paths uniformly and apply Cauchy--Schwarz along
+them. The total allocated step weight is at most $Nk(M_0)$.
+By symmetry each of $4N$ coplanar and $8N$ folded directed steps
+receives its class average. Consequently
+\[
+ \sum_{p,q}|(M_0)_{pq}|\,|v_p-v_q|^2\le k(M_0)\mathcal E/8.
+\]
+The leading term gives $r^2\mathcal E/84$. With $k_n$ the
+infinite-lattice squared-distance bounds including $R^n$, we find
+\[
+ \frac{21}{2r^2}\left[\sum_{n=4}^{12} k_n t^n+
+ \frac14\sum_{n=13}^{76}n^2 d_n t^n+\frac{77^2}4M't^{77}\right]
+ <0.995935\qquad(0<r\le0.1017).
+\]
+Indeed $78^2 t\le77^2$ for the far tail and both endpoint tests
+are increasing after division by $r^2$. Connectivity gives strict
+positivity on nonconstant vectors. Similarity to a self-adjoint
+matrix excludes a Jordan block. Thus $3-s$ is the simple minimum.
+For the scalar Taylor polynomial through twelve, the error is at most
+$\sum_{n=14}^{76}c_nt^n+(C-\sum_{n=1}^{76}c_n)t^{77}$,
+since $S,D$ agree on constants. This gives the enclosure in
+Theorem~\ref{main}. The corresponding tests at $0.1227$ and
+$0.1018$ exceed one. They do not locate a physical transition.
+
+\section{Checks and interpretation}
+\subsection{Finite-size error and low-order checks}
+In the scalar range the preceding argument also quantifies the
+approach to the infinite-volume minimum. Through $n<2L-2$ the
+scalar coefficient is unchanged by periodization and the row sum
+agrees in the $D$ and $S$ coordinates. Since both have the common
+scalar majorant $c_n$ on this vector,
+\[
+ |m_L(r)-m_\infty(r)|\le 2\sum_{n\ge2L-2} c_n t^n
+ \le \tfrac1{20}t^{2L-2}.
+\]
+This bound concerns the minimizing branch. Away from the scalar range
+the grid approximation need not have this rate. The first two
+nonzero displacement coefficients on the constant vector give
+\[
+ m_\infty(r)=3-\frac{71}{420}r^2
+ -\frac{12097402853}{63567504000}r^4+O(r^6).
+\]
+The leading term tests both the intermediate vacuum contribution
+and the twelve neighbors of a square. The fourth-order coefficient
+can be read both from the row sum of the tabulated
+position matrix and from the uniform response. For example the
+full comparison, using the terms through twelve and the bounded
+remainder, gives the following enclosures in electric units:
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+$r$&lower endpoint&upper endpoint\\\midrule
+$1/20$&2.9995761919678589&2.9995761929166861\\
+$2/25$&2.9989099130153331&2.9989107182027240\\
+$1/10$&2.9982795796866479&2.9983015239932879\\
+\bottomrule
+\end{tabular}
+\end{center}
+The cost of the long-wave comparison at $0.1017$ comes mainly
+from orders thirteen through seventy-six. Those orders contribute
+less than $0.959735$ to the normalized comparison, whereas the
+tabulated orders contribute less than $0.036200$ and the far tail
+less than $6\cdot10^{-9}$. Improving the precision of the final
+sum alone has little leverage on this test.
+
+\subsection{Reproducibility and scope}
+Run \texttt{python3 -BOS verify.py} in the manuscript directory.
+Then run \texttt{check\_tables.py} to compare the printed
+column bounds and scalar intervals against the archive and sum the
+vacuum ledger. Each connected set of $k$ distinct faces is rooted
+$k$ times, so its orbit contribution uses the rooted multiplicity
+divided by $k$.
+
+The checks start with finite word and column data. The scripts
+\texttt{refined.py} and \texttt{confirm.py} sum the majorants by
+different recursions with common input tables. The archive includes selected integration sources and the
+provenance of the finite inputs.
+A full geometric re-enumeration is a separate, longer computation
+documented in the repository. The gap above the band and the
+nonflatness test have different coupling ranges. We make no claim
+about the spectral type of the higher spectrum or a continuum limit.
+
+\paragraph{Computational assistance.}
+OpenAI Codex assisted with derivations, software, checks and preparation
+of the text. The supplied scripts distinguish algebraic verification
+from regeneration of input data.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\bibitem{KS}
+J. Kogut and L. Susskind,
+\href{https://doi.org/10.1103/PhysRevD.11.395}{Hamiltonian formulation of Wilson's lattice gauge theories},
+Phys. Rev. D \textbf{11} (1975), 395--408.
+
+\bibitem{Irving}
+A. C. Irving, T. E. Preece and C. J. Hamer,
+\href{https://doi.org/10.1016/0550-3213(86)90567-5}{Cluster expansion approach to non-abelian lattice gauge theory in $(3+1)$D (I). $\SU$},
+Nucl. Phys. B \textbf{270} (1986), 536--552.
+
+\bibitem{LSW}
+C. H. Llewellyn Smith and N. J. Watson,
+\href{https://doi.org/10.1016/0370-2693(93)90428-K}{The shifted coupled cluster method. A new approach to Hamiltonian lattice gauge theories},
+Phys. Lett. B \textbf{302} (1993), 463--471. \arxiv{hep-lat/9212025}.
+
+\bibitem{Wichmann}
+A. Wichmann, D. Sch\"utte, B. C. Metsch and V. Wethkamp,
+\href{https://doi.org/10.1103/PhysRevD.65.094511}{Coupled cluster method in Hamiltonian lattice field theory: $\SU$ glueballs},
+Phys. Rev. D \textbf{65} (2002), 094511. \arxiv{hep-lat/0112015}.
+
+\bibitem{DK}
+N. Datta and T. Kennedy, Expansions for one quasiparticle states in spin $1/2$ systems,
+J. Stat. Phys. \textbf{108} (2002), 373--399. \arxiv{cond-mat/0104199}.
+
+\bibitem{Baez}
+J. C. Baez, Spin network states in gauge theory,
+Adv. Math. \textbf{117} (1996), 253--272. \arxiv{gr-qc/9411007}.
+
+\bibitem{NSY}
+B. Nachtergaele, R. Sims and A. Young,
+\href{https://doi.org/10.1063/1.5095769}{Quasi-locality bounds for quantum lattice systems. Part I. Lieb--Robinson bounds, quasi-local maps, and spectral flow automorphisms},
+J. Math. Phys. \textbf{60} (2019), 061101. \arxiv{1810.02428}.
+
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,6 @@
+770 early margin x 10^12 in 1328377916 1328377917
+774s early margin x 10^12 in 76189305 76189306
+775 early margin x 10^12 in 5061895 5061896
+conditional 0.003 early margin x 10^12 in 630340074 630340075
+conditional 0.004 early margin x 10^12 in -658472222 -658472221
+conditional late, double, g/T 3/25000 3887/390625 4573/1562500

@@ -1,0 +1,3 @@
+vacuum ledger records 8365 orders 6
+marked column ceilings 21.097432 77.219154 266.648652 897.783794
+PASS row sizes, leading scalar coefficients and 4 gap enclosures

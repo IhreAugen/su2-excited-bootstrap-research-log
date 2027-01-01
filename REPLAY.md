@@ -1,5 +1,16 @@
 # 复跑说明
 
+## 论文 II 与 III
+
+在论文分支根目录运行。每个离线入口先验输入哈希，再在新目录重放。后两项短检查分别核对论文表格和小盒条件。固定提交及昂贵的原始数据生成入口见[低带目录](paper/02-low-bands/)和[热迹目录](paper/03-imaginary-time/)。
+
+```sh
+python3 -BOS paper/02-low-bands/verify.py
+python3 -BOS paper/03-imaginary-time/verify.py
+python3 -BOS paper/02-low-bands/check_tables.py
+python3 -BOS paper/03-imaginary-time/check_seed.py
+```
+
 [研究导读](docs/RESEARCH_GUIDE.md) · [主题索引](docs/TOPIC_INDEX.md) · [研究计划](RESEARCH_PLAN.md) · [结果](docs/RESULTS.md) · [本轮独立重放](logs/2026-12-10/reproduction_review.json)
 
 ## 第三篇的四向传播

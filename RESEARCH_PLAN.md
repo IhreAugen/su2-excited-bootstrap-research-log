@@ -1,12 +1,14 @@
 # SU(2) 激发谱 Bootstrap：研究计划与当前结果
 
-**论文分支更新于 2026-12-28** · [虚时间跨界](research/2026-12-26-boundary.md) · [免计数下界](research/2026-12-26-gap.md) · [12 月 25 日审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
+**论文分支更新于 2027-01-01** · [虚时间跨界](research/2026-12-26-boundary.md) · [免计数下界](research/2026-12-26-gap.md) · [12 月 25 日审查](research/2026-12-25-local-gap.md) · [12 月 24 日推导与公式](research/free-exploration/2026-12-24-collected/GITHUB_MATH.md) · [结果表](docs/RESULTS.md) · [证明状态](docs/PROOF_STATUS.md) · [历史](HISTORY.md) · [复现](REPLAY.md)
 
 本项目希望在原 SU(2) Hamiltonian 的无外荷物理空间中，用可检查的有限证书控制第一激发能，并把证书推广到任意充分大的周期体积及同一真空的无限格点表示。工作已形成完整的有限电窗口后端、两能级对偶接口和强耦合解析证明稿。当前优先研究均匀弱耦合的体积一致下界，继续保留真空矩上界的复算路线。
 
 ## 论文分支
 
-[第一篇](paper/01-uniform-physical-gap/)集中写全物理谱下界。手算、六阶计算及局域极限传递分开核验。新输出权把 $`2/9`$ 处的下界提高到 $`0.360`$，已核验到 $`r=0.22309`$。投递前需署名作者审阅与确认期刊声明。[第二篇](paper/02-low-bands/)的下一项工作是从几何面词独立重建位置核。[第三篇](paper/03-imaginary-time/PERIODIC.md)加入[真空能差和分层热尾](paper/03-imaginary-time/ENERGY.md)，体积一致隙至 0.66069。[半周期平移](paper/03-imaginary-time/HALF.md)进一步推至 0.69154，接着检验更高阶残差和多频率比较。后续研究保存在 [main](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/main)，以下保留分支创建时的研究背景。
+[第一篇](paper/01-uniform-physical-gap/)集中写全物理谱下界。手算、六阶计算及局域极限传递分开核验。新输出权把 $`2/9`$ 处的下界提高到 $`0.360`$，已核验到 $`r=0.22309`$。投递前需署名作者审阅与确认期刊声明。
+
+[第二篇](paper/02-low-bands/)已写成独立英文稿，下一项独立核查是从几何面词重建十二阶位置核。[第三篇](paper/03-imaginary-time/)已写成独立英文稿，完整热迹证书到 $`r=0.775`$。送审前仍需作者逐项核查上游积分和辅助压力证书。研究主线在 $`r=1`$ 的短盒输入与跨边界比较处保留断点，本轮只整理论文和复核既有证书。后续研究保存在 [main](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/main)，以下保留分支创建时的研究背景。
 
 ## 当前目标与验收标准
 

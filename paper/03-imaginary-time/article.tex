@@ -1,0 +1,1107 @@
+% !TEX TS-program = xelatex
+% The article and its embedded bibliography require no network connection.
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage{amsmath}
+\usepackage{amssymb,amsthm,booktabs,array,xcolor}
+\usepackage[left=28mm,right=28mm,top=27mm,bottom=27mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage{fancyhdr,hyperref}
+\definecolor{ink}{HTML}{102D42}
+\definecolor{accent}{HTML}{005864}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+pdftitle={From periodic heat traces to a uniform spectral gap for SU(2) lattice gauge theory},
+pdfsubject={Hamiltonian lattice gauge theory at fixed spacing},pdfauthor={}}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.6pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Periodic heat traces and a uniform gap}
+\fancyhead[R]{\small\color{ink}\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}{-2.1ex plus -.3ex minus -.2ex}{.95ex}{\large\bfseries\color{ink}}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}{-1.9ex plus -.3ex minus -.15ex}{.6ex}{\normalsize\bfseries\color{ink}}}
+\makeatother
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\inv}{\mathrm{inv}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\A}{\mathcal A}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\vnorm}[1]{\lVert #1\rVert_{\mathrm v}}
+\newcommand{\wnorm}[1]{\lVert #1\rVert_\theta}
+\newcommand{\te}{\widetilde E}
+\newcommand{\Da}{\mathcal D}
+\newcommand{\onehalf}{\tfrac12}
+\newcommand{\arxiv}[1]{\mbox{\href{https://arxiv.org/abs/#1}{arXiv:#1}}}
+% Use a scalable extension font also for script-sized operators.
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries\color{ink}From periodic heat traces to a uniform spectral gap for SU(2) lattice gauge theory\par}
+\medskip
+{\small Anonymous manuscript}
+\end{center}
+
+\begin{abstract}
+We derive a finite-volume criterion for a uniform spectral gap from
+the physical heat trace of a continuous-time lattice gauge theory.
+Positive transfer in four directions relates a change of spatial
+period to the concentration of a transfer spectrum. A half-period
+translation and two center twists constrain that concentration.
+Separate estimates at two imaginary times prevent errors in the
+vacuum energy from accumulating in the iteration. For the
+three-dimensional cubic $\SU$ model, a computer-assisted application
+gives a gap of at least $1/80$ through magnetic coupling $0.77$
+and $1/875$ through $0.775$, in electric units, on every torus
+of side at least three and in periodic vacuum limits. The argument
+uses all electric flux sectors and requires no identification or
+count of the low interacting bands.
+\end{abstract}
+
+\section{A gap from a trace}
+On a periodic rectangular lattice $X$ take one independent $\SU$
+variable per positively oriented link, with inverse on reversal.
+The Hilbert space is the vertex-gauge-invariant part of product
+Haar $L^2$. There are no external charges. Write
+\[
+ G_X=H_X^{\rm phys}/\kappa=h-rW,\qquad
+ h=-\tfrac14\sum_e\Delta_{S^3,e},\qquad
+ W=\sum_f W_f,\quad W_f=\tfrac12\Tr U_f .
+\]
+Here $U_f$ is the ordered plaquette product, counted once per
+geometric square. In a two-site direction the two positive links
+are distinct. A spin $j$ costs $j(j+1)$. The lattice spacing stays
+fixed throughout. Let $B_X=-\min G_X$ be the negative of the
+\emph{total} ground energy and let $m_L$ denote the gap above it
+on the periodic cube of side $L$. A bounded real potential and the
+strictly positive free heat kernel give a unique positive ground
+vector on the full product space. It is gauge invariant and even
+under every electric center symmetry. Positive-time traces are
+finite by compactness and comparison with the free heat trace.
+
+\begin{theorem}\label{thm}
+For every integer $L\ge3$ the following computer-assisted estimates
+hold, including all center-flux sectors. The same lower bounds apply
+on the vacuum complement in the physical GNS representation of any
+local limit of periodic vacua.
+\[
+\begin{array}{c|ccccc}
+0\le r\le R&0.68&0.7055&0.77&0.774&0.775\\\hline
+m_L\ge &75/1136&140/11099&1/80&1/150&1/875
+\end{array}
+\]
+\end{theorem}
+
+The thermal observable is $Z_X(v)=\Tr_{\rm phys} e^{-vG_X}$.
+Every excitation contributes positively. Bounding a single
+correlation would require information on its overlap with the
+lightest state. The price for using the trace is that the vacuum
+normalization must be known to high accuracy. For example, on
+$A=(2,3,3)$ and $B=(3,3,3)$ we will need upper bounds on
+$3B_A/2-B_B$ of order $10^{-3}$, even though the two terms are
+of order one. For the last interval, removing one correction in
+the short-box calculation changes the sign of all three relevant
+positivity tests.
+
+\paragraph{Context.}
+Our model is in the Hamiltonian formulation of \cite{KS}.
+Positive transfer matrices for Wilson lattice gauge theory were
+constructed by L\"uscher \cite{Luscher}. We give the needed
+anisotropic heat-kernel construction below. Strong-coupling methods
+in continuous time include \cite{Borgs}, and the cluster approach
+to the cubic Hamiltonian includes \cite{Irving}. In the lattice
+bootstrap, commutator positivity can exclude a proposed large gap,
+giving upper bounds \cite{GMR}. Here the task is to exclude
+arbitrarily low excitations. We combine transfer positivity with
+a quantitative iteration of changes of period and estimates of
+short-box traces. All auxiliary twists disappear from the final
+Hamiltonian.
+
+\section{Four positive transfer directions}
+Fix a unit $T>0$ of imaginary time. Use dimensionless $t>0$ and set
+\[
+ F_X(t)=\log Z_X(tT),\quad E_X=TB_X,\quad
+ H_X(t)=F_X(t)-tE_X,\quad \ell(x)=\log(1+e^{-x}).
+\]
+Thus $e^{H_X(t)}-1$ is the sum of positive-energy Boltzmann weights.
+In particular $H_X(t)\le\ell(gt)$ implies $Tm_X\ge g$.
+Also $H_X(u)\le\ell(y)$ implies $H_X(t)\le\ell(ty/u)$ for $t\ge u$,
+by raising the weights to a common power before summing.
+
+\subsection{Spatial transfer at fixed slicing}
+Use $N$ time slices of width $\tau=tT/N$, with symmetric potential
+factors around the free heat operator and the vertex Haar projection
+at every step. The projection commutes with the factors. In the
+resulting integral time links are Haar variables, temporal faces
+have the electric heat kernel and spatial faces have weight
+$\exp(\tau rW_f)$. Along any spatial axis a layer $A'$ consists of
+the two tangential link families and time links. Let $w$ be the
+product of within-layer weights. The layer operator has kernel
+\[
+ K(A',B')=\sqrt{w(A')w(B')}
+ \int\prod_{e=(v,v')} k_e\!\left(A'_e(g_vB'_eg_{v'}^{-1})^{-1}\right)
+ \prod_v\dd g_v .
+\]
+The $g_v$ are the normal links. Each $k_e$ is either the heat kernel
+or $\exp(\tau r\Tr U/2)$. Both have nonnegative character
+coefficients, by the free spectrum and the tensor powers of the
+fundamental representation, respectively. The product convolution
+is positive semidefinite and commutes with the orthogonal gauge
+projection inserted by the integral. Hence $K\ge0$. It is real,
+positivity improving and Hilbert--Schmidt. The sliced trace along a
+period $a\ge2$ is $\Tr K^a$ with $K$ independent of $a$.
+
+For fixed boxes the slicing converges: commute the gauge averages
+to the closing seam and use Riemann sums on free Brownian bridges.
+The magnetic factor is bounded by $\exp(tT r\,|\mathcal F_X|)$ and the
+positive-time free kernel is bounded. Here $\mathcal F_X$ is the set
+of spatial faces. This also works for fixed
+center insertions. We pass scalar inequalities to the limit using
+a common slicing for the boxes being compared. No limit of the
+spatial transfer operator is needed.
+
+\subsection{Defects and repeated powers}
+Include time in a box's volume $V$ in this paragraph. For nested
+boxes $X\le Y$ define
+$\mathcal D(X,Y)=(V_Y/V_X)F_X-F_Y$. For one elongation by a
+factor $p>1$ this is $-\log\sum_i\pi_i^p$, with $\pi_i$ the
+normalized transfer weights at the shorter period. In space this
+formula applies before the slicing limit. Thus $F_X/V_X$ decreases
+in each length, as does $B_X/|X|$ in space by taking time to
+infinity. Here $|X|$ denotes spatial volume. We have
+\begin{equation}\label{add}
+ \mathcal D(X,Z)=(V_Z/V_Y)\mathcal D(X,Y)+\mathcal D(Y,Z).
+\end{equation}
+
+\begin{lemma}\label{power}
+Let $B_p(w)=p\ell(w)-\ell(pw)$. If the defect for factor $p$ is
+less than $B_p(w)$, $w>0$, the next defect in the same direction
+for factor $q>1$ is at most $B_q(pw)$. In time the first test also
+gives $H_X\le\ell(w)$ at the shorter period.
+\end{lemma}
+\begin{proof}
+Write $c=\sum\pi_i^p>2^{1-p}$. Then $\pi_0=\max\pi_i>1/2$ since
+$c\le\pi_0^{p-1}$. Determine $u>1/2$ by $u^p+(1-u)^p=c$.
+Merging the tail shows $\pi_0\ge u\ge(1+e^{-w})^{-1}$.
+This proves the assertion in time. To minimize $\sum\pi_i^{pq}$
+at fixed $c$ and mass, take the largest entry $x$ and two others
+$y\ge z>0$. Decrease $z$ at speed one while conserving both sums.
+Writing $X=x^{p-1},Y=y^{p-1},Z=z^{p-1}$ gives
+$\dot x=-(Y-Z)/(X-Y)$, $\dot y=(X-Z)/(X-Y)$.
+The largest entry stays above $1/2$. Convexity of
+$v^{(pq-1)/(p-1)}$ makes the derivative of the objective nonpositive
+by comparison of its two consecutive secant slopes. Repeat to leave
+$u,1-u$. For a countable list merge a remote tail and pass to the
+limit in both moments. Dividing the minimum by $c^q$ and taking
+minus its logarithm gives the result, since $B_q$ decreases.
+Strict comparisons before the slicing limit suffice.
+\end{proof}
+
+\section{Propagation from two small boxes}\label{prop}
+We first describe an analytic sufficient criterion. Every numerical
+choice in it is a witness that can be checked after it has been
+chosen. The only model inputs at this stage are
+\begin{equation}\label{seed}
+ H_B(t)\le\ell(xt)\quad(t\ge1),\qquad
+ \tfrac32 F_A(t)-tE_B<ts\quad(t\ge2).
+\end{equation}
+A refinement uses a double twist on $A$ as well.
+Start at $X_0=B$. Increase one side at a time in rounds
+$(h,h,h)\to(b,h,h)\to(b,b,h)\to(b,b,b)$ up to permutations.
+For $a=k+1$, write $V_i=|X_i|$, $q_a=V_a/V_k$ and
+\[
+ K_a(t)=q_a F_k(t)-F_a(t),\quad \Delta_a=q_a E_k-E_a,\quad
+ H_a(t)=q_a H_k(t)+t\Delta_a-K_a(t).
+\]
+Both $K_a,\Delta_a$ are nonnegative. An upper bound on $K_a$ alone
+cannot give an upper bound on $\Delta_a$ by dropping $H_a$.
+
+\begin{lemma}[Two times]\label{times}
+Suppose $H_k(u)\le U$, $K_a(t)\le C$, $\lambda=t/u>1$.
+If $z,d_a>0$ satisfy
+\[
+ \lambda q_a U+C<B_\lambda(z),\qquad
+ C+\ell(\lambda z)<td_a,
+\]
+then $\Delta_a\le d_a$ and $H_a(v)\le q_aH_k(v)+vd_a$.
+\end{lemma}
+\begin{proof}
+The temporal defect of the new box is
+$q_a(\lambda H_k(u)-H_k(t))-\lambda K_a(u)+K_a(t)$,
+at most $\lambda q_a U+C$. Lemma~\ref{power} followed by cooling
+gives $H_a(t)\le\ell(\lambda z)$. Solve the displayed identity
+for $t\Delta_a$ using $H_k(t)\ge0$. Dropping $K_a(v)$ now gives
+the last assertion.
+\end{proof}
+
+\subsection{Producing the spatial input}
+Set $D_{j,i}=V_i\sum_{l=j+1}^i d_l/V_l$. For the axis of current
+length $h$, take a previous box $X_j$ with shortest side $a'<h$
+and longest side at most $h$. Rotate and enlarge it transversely
+to the current transverse periods, forming $Y$. Put $p=h/a'$.
+By density monotonicity $pF_Y(t)-F_k(t)\le(V_k/V_j)F_j(t)-F_k(t)$.
+For $j\le i\le k$ an upper bound is
+\begin{equation}\label{back}
+ (V_k/V_i)tD_{j,i}+
+ \id_{\{j<i\}}(V_k/V_j)H_j(t)+
+ \sum_{l=i+1}^k(V_k/V_l)K_l(t).
+\end{equation}
+Expand the prefix in vacuum energies, dropping the subtracted heat
+term only when $j<i$, and telescope the suffix. Alternatively take
+$a'=2$ and $t\ge2$. By \eqref{seed} the first two terms can be
+replaced by $(V_k/27)ts+(V_k/V_i)tD_{0,i}$.
+If the resulting bound $C'$ is below $B_p(w)$, the next cost
+is at most $B_{q_{k+1}}(pw)$. Sections~\ref{seams}--\ref{joint}
+sharpen this last comparison. Only estimates through $k$ have
+entered, so the use of Lemma~\ref{times} is inductive.
+
+\subsection{All intermediate lengths and the infinite tail}
+Between two cubes in a round starting at index $j$, bound the
+trace density from the smaller cube and the vacuum energy density
+from the larger. This gives, for $h\le L<b$,
+\[
+ H_{L^3}(t)\le(b-1)^3\left[H_j(t)/h^3+tD_{j,j+3}/b^3\right].
+\]
+Require this to be below $\ell(gt)$ at the chosen time for each
+nonfinal round. This comparison never assumes monotonicity of gaps.
+
+\begin{proposition}\label{doubling}
+For a final round from $h$ to $2h$ at time $t_*$ it suffices to check
+\[
+ w_0=16H_j(t_*)+2t_*D_{j,j+3}<1/512,\qquad
+ 72w_0<e^{-gt_*}.
+\]
+Then $Tm_L\ge g$ for every $L\ge h$.
+\end{proposition}
+\begin{proof}
+Double time and then each spatial length, cyclically. Let $S_i$
+be the defect over four consecutive doublings starting at step $i$.
+Then $S_0\le w_0$ by dropping the final heat term.
+The next single step costs at most
+$\psi(S_i)=-\log(1-(e^{S_i}-1)^2/2)$: reduce just that
+coordinate to its previous length and use density monotonicity.
+Indeed for normalized weights with purity $P=\sum\pi_l^2$ the
+new impurity is
+$2\sum_{l<m}\pi_l^2\pi_m^2/P^2\le(P^{-1}-1)^2/2$.
+For $s\le1/32$, $15\psi(s)\le8s^2$ by $e^s-1\le32s/31$
+and $-\log(1-v)\le v/(1-v)$. Hence
+$S_{i+1}\le2S_i+\psi(S_i)$, giving
+$\max_{0\le i<4}S_i\le9w_0$. By \eqref{add},
+$S_{i+4}\le\sum_{k=0}^3 2^{3-k}\psi(S_{i+k})$.
+Each update stays below the preceding maximum and each block of
+four reduces the maximum to at most eight times its square.
+Thus $S_{4n}\le(72w_0)^{2^n}/8$.
+
+For $2^n h\le L\le2^{n+1}h$, density monotonicity bounds the
+temporal doubling defect at time $2^nt_*$ by $S_{4n}$ (the
+volume ratio for the two endpoints is at most one relative to
+the larger spacetime box). The maximal normalized thermal weight
+is at least the purity. Therefore
+$e^{-2^n t_*Tm_L}\le e^{S_{4n}}-1\le(72w_0)^{2^n}$.
+\end{proof}
+
+\section{Seams and the cubic seed}\label{seams}
+On $A$ label the short direction $x$. Flip the signs of the $xy$
+faces based at $x=y=0$, or of the $xz$ faces based at $x=z=0$,
+or both. Let $j=0,1,2$ count these magnetic seams. The two single
+choices are equivalent. Use $B_j,Z_j$ for the resulting energies
+and traces, and $Z_j^+$ for the trace in the even eigenspace of the
+electric operation that negates all $x$ links crossing one fixed cut.
+This operation commutes with the Hamiltonian for every sign choice.
+
+Let $p=3/2$. The finite inputs at physical time $v$ are
+\begin{equation}\label{inputs}
+ p B_j-B_B\le\epsilon_j,\qquad
+ e^{-vB_j}Z_j(v)\le1+U(v),\qquad
+ e^{-vB_j}Z_j^+(v)\le1+U_+(v).
+\end{equation}
+With $w_j(v)=e^{v\epsilon_j/p}$ define
+\[
+ A_v=(1+U(v))w_0(v),\qquad
+ D_v=(1+U_+(v))(w_0(v)+2w_1(v)+w_2(v))/4 .
+\]
+
+\begin{lemma}\label{seedlemma}
+For $A_v/2\le D_v\le A_v$ one has
+$e^{H_B(v/T)}\le D_v^p+(A_v-D_v)^p$.
+Consequently \eqref{seed} follows from the first two tests below,
+where $0<u\le T$. The last also gives
+$p\log Z_2(tT)-tE_B<\gamma ts$ for $t\ge2$.
+\begin{align}
+ D_u^p+(A_u-D_u)^p&<1+e^{-xu/T},\label{early}\\
+ 2T\epsilon_0+pU(2T)&<2s,\qquad
+ 2T\epsilon_2+pU(2T)<2\gamma s .\label{late}
+\end{align}
+\end{lemma}
+\begin{proof}
+In the spatial transfer layer introduce three commuting involutions
+$J_y,J_z,J_t$ negating the links across a fixed seam in the named
+direction. Each preserves layer weights and commutes with $K$.
+Inserting $J_y,J_z$ in $\Tr K^2$ makes exactly the stated magnetic
+changes. $J_t$ replaces the temporal kernel at the crossing with
+$k_\tau(-U)$, which in temporal transfer inserts the short electric
+operation. Each of the eight glued integrals is nonnegative by
+pointwise positivity. Thus the Fourier projection on any character
+has trace at most the projection on the trivial character. The latter
+is the average of the four magnetically twisted positive-flux traces.
+
+For transfer eigenvalues $k_i$ put $x_i=k_i^2e^{-vB_B/p}$,
+including the largest. Their sum is bounded in the limit by $A_v$,
+each entry by $D_v$, and their $p$-power sum tends to $e^{H_B(v/T)}$.
+Concentrate mass up to the cap by convexity to get the asserted
+two-entry bound. One can first enlarge each upper bound by the
+same arbitrarily small amount and take finite partial sums.
+Cooling proves the early implication, and monotonicity of
+$\log Z_j(v)/v$ and $\log(1+U)\le U$ give the late implications.
+\end{proof}
+Without twists one may instead check
+$u\epsilon_0+pU(u)<\ell(xu/T)$ by spatial density monotonicity,
+and just the first late test.
+
+\subsection{A half-period translation}
+Use a general spatial step $a\to h=pa\to b=qh$, with
+$1<p\le2$, $q>1$. At time $t$ let $C$ bound $pF_a(t)-F_h(t)$,
+and let $U_0$ bound $H_h(t/2)$, possibly by cooling. Choose $N$
+divisible by four, and let $R_0$ translate time one slice on the
+layer. The half-translation trace $J=\Tr K^a R_0^{N/2}$ uses the
+same quotient lattice as a time trace with spatial shift $a$:
+\[
+ \langle(a,N/2),(0,N)\rangle_{\mathbb Z}
+ =\langle(2a,0),(a,N/2)\rangle_{\mathbb Z}.
+\]
+The change of period basis is unimodular. Let $Y$ be the ordinary
+trace at length $2a$ and half the time with the same slice width.
+The symmetric single-time-step operator is positive semidefinite.
+The spatial shift is a commuting involution. If the half-time
+traces in its eigenspaces are $y_\pm$, then
+\begin{equation}\label{shear}
+ 0<J\le Y,\qquad J^2+Y^2=2(y_+^2+y_-^2)\ge2\Tr K^{2a}.
+\end{equation}
+Positivity of $J$ follows also from its glued integral.
+
+Remove the simple top transfer eigenvalue, and now write
+$x_i=(k_i/k_0)^a$ for $i>0$, $M=\sum x_i$, $Z=\sum x_i^p$.
+Given $Z\le z$, one has
+\[
+ M\le m=e^{C/p}(1+z)^{1/p}-1,\qquad
+ Y/k_0^a\le E=e^{2U_0/p}(1+z)^{1/p}.
+\]
+The second inequality uses $2a\ge h$ and
+$2F_h(t/2)-F_h(t)\le2U_0$. As before arbitrarily small slack
+can be taken before the slicing limit. The odd time frequencies
+are paired by conjugation, since neither zero nor $N/2$ is odd.
+If their mass is $v$, then $J/k_0^a=1+M-2v$. Complete the mass
+to $m$ by adding equal totals to the two parities, preserving
+this difference. With $v$ now the completed odd mass,
+\[
+ \max(0,(1+m-E)/2)\le v\le
+ \min(m,(1+m-\sqrt{(2-E^2)_+})/2).
+\]
+Thus for any power $\sigma>1$ the largest possible sum is bounded
+by the larger endpoint value of $(m-v)^\sigma+2(v/2)^\sigma$.
+
+\subsection{Using both magnetic and temporal parities}\label{joint}
+On the first step $a=2,h=3,b=4$ with equal transverse sides,
+let $C=ts$. Use also the trace $J'$ with $J_yJ_z$ inserted in $J$.
+In the same period change, going twice around $(a,N/2)$ cancels
+the two center changes. They remain only on the new temporal seam
+as two commuting electric operations accompanying the shift.
+Consequently \eqref{shear} holds for $J'$ with the very same $Y$.
+The parities of $J_yJ_z$ and $R_0^{N/2}$ give groups
+$(++,+-,-+,--)$ with equal-weight multiplicities at least
+$(1,2,2,4)$. Indeed interchanging the transverse axes exchanges
+the two magnetic-odd characters independently of conjugation.
+
+Let $d_A,d_B$ denote the time-even minus time-odd mass in the two
+magnetic classes. Since the two normalized readings are
+$1+d_A\pm d_B$, for $m<1$ we have
+\[
+ |d_A|+|d_B|\le e=\min(m,1-\sqrt{(2-E^2)_+}).
+\]
+Here $E-1\le1-\sqrt{2-E^2}$ when $1\le E\le\sqrt2$.
+Add the missing mass equally to the two magnetic-odd time classes.
+Averaging the ordinary and doubly twisted traces bounds the
+magnetic-even mass plus one by
+$(1+m)(1+e^{-(1-\gamma)C/p})/2$. Hence the completed magnetic-odd
+mass $c$ is at least $\delta=(1+m)(1-e^{-(1-\gamma)C/p})/2$.
+
+For symmetric convex increasing objectives, concentrate each class
+onto one allowed equal-weight group. At fixed magnetic mass $a_0$
+the $n$ even and $2n$ odd entries are $(a_0+d)/(2n)$ and
+$(a_0-d)/(4n)$. Replacing $d$ by $|d|$ increases majorization:
+the first $n$ entries attain a larger maximum and the remaining
+$2n$ a smaller minimum. Increasing the nonnegative differences up
+to sum $e$ has the same property. With $v$ the magnetic-odd
+difference it suffices to take the vertices of
+\begin{align*}
+ &\delta\le c\le m,\qquad \max(0,c+e-m)\le v\le\min(c,e),\\
+ &X=\left((m-c+e-v)/2,\ (m-c-e+v)/4,\ (c+v)/4,\ (c-v)/8\right).
+\end{align*}
+Use multiplicities $(1,2,2,4)$ in evaluating sums.
+The earlier interval ending at $0.7055$ uses just $J$ and
+$\gamma=3/4$. There one keeps the preceding interval for the total
+time-odd mass $v$, imposes magnetic-odd mass at least $C/(8p)$ by
+$e^{C/p}-e^{3C/(4p)}\ge C/(4p)$, and takes vertices in the four
+nonnegative class masses of sum $m$. This is a relaxation of the
+joint restrictions.
+
+\paragraph{The objective for the next step.}
+From $C<B_p(w)$ initialize $z=e^{-pw}$ by Lemma~\ref{power}.
+Replace $z$ by the lesser of itself and the maximum $p$-power
+sum on the indicated vertices, eight times. Each update is valid
+on its own. Recompute the vertices for the final $z$.
+For the actual next cost use
+\[
+ f(x)=q\log(1+\sum_i x_i^p)-\log(1+\sum_i x_i^{pq}).
+\]
+The checks require $p-1-m^p>(pq-1)(1+m^p)^2m^{p(q-1)}$.
+Indeed the Hessian in direction $v$ is bounded below by
+\[
+ pq\left[\frac{p-1-m^p}{(1+m^p)^2}
+ -(pq-1)m^{p(q-1)}\right]\sum_i x_i^{p-2}v_i^2
+\]
+by Cauchy--Schwarz on the first logarithm and discarding the
+positive rank-one term of the second. Convexity extends to the
+boundary, and the coordinate derivative at zero is zero. Thus
+the same concentration and vertex rule applies to $f$. For
+countably many weights truncate in complete groups and restore
+the omitted masses by continuity. This gives a valid upper bound
+for $K_{k+1}(t)$ in Section~\ref{prop}.
+
+\section{Finite operator comparisons}\label{forms}
+We give the reduction behind the numerical input
+\eqref{inputs}. There are two distinct tasks. A trial on the
+larger box supplies a lower bound on $B_B$. A trial alone on
+the smaller box would bound $B_j$ in the wrong direction.
+
+\subsection{Reference pressure and comparison rows}
+Write $n_e=2j_e$, $q=4h=\sum_e n_e(n_e+2)$ on an electric
+label. We use the following auxiliary finite pressure certificates
+on $C_2=(2,2,2)$, quoted per plaquette:
+\[
+ (\lambda,b_*)=(1.035,0.0901013),\quad (1.06,0.09459),
+ \qquad -\min(h-\lambda W)_{C_2}\le24 b_* .
+\]
+The upstream certificates and their verification scope are
+listed in Appendix~\ref{files}. For any static signs $\eta$ on
+$A$, these imply
+\begin{equation}\label{signed}
+ \pm R W_\eta\preceq N_R(q)=\frac R\lambda(q/4+54 b_*) .
+\end{equation}
+To prove the implication first remove signs crossing a fixed
+spatial direction. In a sliced trace write $D_i$ for the positive
+within-layer multipliers and $K_0$ for the positive unsigned
+convolution with projection. Negating the appropriate target links
+at every time slice gives unitaries $U_i$ commuting with $K_0$.
+For period $l\ge2$, Schatten H\"older gives
+\[
+ 0<\Tr\prod_i D_i K_0 U_i
+ \le\prod_i\left[\Tr(K_0^{1/2}D_iK_0^{1/2})^l\right]^{1/l}.
+\]
+Each factor repeats one layer and has positive crossing couplings.
+Repeat on the remaining axes. This removes every sign. Shrink the
+periods to two by trace density monotonicity, take the time limit
+and rescale. This proof handles both signs in \eqref{signed}.
+
+Here is the finite comparison used for the diagonal supports.
+To prove $h-RW_\eta+cR^2\succeq S$ on a prescribed compression
+write $c=4.469$, $P=h+cR^2-S$. On low labels $q\le36$ choose
+$x_i>0$, $0\le y_i\le x_i$, $f_i=y_i/x_i$. On higher labels set
+$f=1$. Subtract the nonnegative $f(N_R-RW_\eta)f$. The remaining
+high block is diagonal $D=P-N_R$ and the mixed blocks involve
+only high labels reachable in one face multiplication. These have
+$q'\le62$. Indeed $q'\le q+4+2\sum_{e\in f}(n_e+1)$ and
+the sum is at most $2\sqrt{q+4}$. To reach 63 requires $q\ge35$
+and sum twelve. The four links cost at least 32. If all others
+are empty the corner constraints force the four labels to be
+two, giving $q=32$. Otherwise just one additional fundamental
+link is possible. The four squared values $(n_e+1)^2$ then sum
+to at most 37 and have even sum, so attain their minimum 36.
+Again all four labels are two. The extra link violates vertex
+parity, even when it is parallel to a face link.
+
+For normalized link matrices $\sqrt{a+1}D^{a/2}$ an output $a+s$,
+$s=\pm1$, costs a factor $\sqrt{(a+1)/(a+1+s)}$. At a corner with
+labels $a,b$ and changes $s,t'$, the squared corner factor in
+doubled resultant $l$ equals
+\[
+ \frac{2(a+1+s)(b+1+t')-st'[l(l+2)-a(a+2)-b(b+2)]}
+ {4(a+1)(b+1)}.
+\]
+Indeed the spin projection is
+$(a+1+s+2s\,\mathbf J_a\cdot\sigma)/(2(a+1))$.
+Contract the two new fundamental legs against the unnormalized
+singlet of squared norm two, using its Pauli pair expectation
+$-2\delta_{ij}$. Take the maximum over $l$ allowed by the input
+pair, the output pair and the other incident legs. Multiply the
+four square roots, the link factors and $1/2$. This bounds the
+whole block including intertwiner multiplicities. Enumeration uses
+$n_e\ge0$, even local sum and no leg larger than the sum of the
+others.
+
+Let $K_1,U$ bound the low-low and low-high block norms including
+$R$, and $z=x-y$. The row test on the low indices is
+\begin{equation}\label{row}
+ P_i x_i^2-(N_R)_i y_i^2-
+ \sum_k(K_1)_{ik}(x_ix_k-y_iy_k)-
+ z_i(UD^{-1}U^*z)_i>0 .
+\end{equation}
+Here $D$ must be positive on contacts and nonnegative elsewhere.
+Use the Schur complement on contacts, then
+$2ab\le(x_k/x_i)a^2+(x_i/x_k)b^2$ on low pairs. Symmetry
+orbits store common weights, with orbit multiplicity in the
+adjoint. The tested vectors need no symmetry. All further labels
+are controlled by the affine high diagonal. Finite electric sums
+are a form core. In particular no hard electric cutoff enters
+the Hamiltonian.
+
+For a constant lower bound $b_R$ at $R$, interpolation from
+$b_0$ at $r_0$ is valid when
+$b_0-b_R\ge c(R-r_0)^2$: the exact interpolation loss is
+$c(r-r_0)(R-r)$. For the neutral, constant-deleted support $S_R$
+the last three intervals use both $S_0=h$ and $S_{0.7}=1.1I$.
+From either anchor $b$,
+\[
+ h-rW_\eta+cr^2\ \succeq\
+ S_R+\frac{R-r}{R-b}\left[S_b-c(R-b)^2I-S_R\right].
+\]
+Average with weights proportional to $R$ and $R-0.7$.
+The checked condition is
+$2S_R\preceq h-cR^2I+(1.1-c(R-0.7)^2)I$.
+The same weights apply on every level. This preserves control of
+off-diagonal matrix elements.
+
+\subsection{Bounding the vacuum energy from both sides}
+Let $Q$ delete the constant in the neutral sector. For a proposed
+upper bound $b$ on $B_j$ put $F=h-rW_\eta+b$,
+$J=QFQ-S$, $0\preceq J\preceq D$, $L'=S-\beta D\succ0$,
+$\alpha=\beta/(1+\beta)$, with $S,D$ diagonal in $q$.
+For $v$ of constant coefficient one and $u=Qu$ define
+\[
+ \mathcal R(u)=F[v]+\alpha J[u]-\beta D[u]
+ -\|{L'}^{-1/2}(QFv+\beta Du)\|^2 .
+\]
+Here $F[v]=\langle v,Fv\rangle$ and similarly for other forms.
+If $\mathcal R(u)\ge0$, then $F\succeq0$ on the neutral sector:
+write $v+x$, $x=Qx$, use
+$J[x]+\beta J[x-u]-\alpha J[u]=(1+\beta)J[x-\alpha u]$
+and complete the square in $x$. Vectors with zero constant
+coefficient are covered by the support. Positivity of the
+neutral vacuum and uniqueness give $B_j\le b$.
+
+Generate finite columns $\psi_i$ by the formal equation with
+$\psi_0=1$, all higher constant coefficients zero,
+\[
+ h\psi_i=W_\eta\psi_{i-1}-\sum_{k=1}^i p_k\psi_{i-k},\qquad
+ p_i=\langle1,W_\eta\psi_{i-1}\rangle .
+\]
+Each step has finite spin support. Compute layer inner products
+$M_{ij}(q)=\langle\psi_i,P_q\psi_j\rangle$ with $P_q=\id_{4h=q}$.
+Source words with odd incidence on a link vanish in the scalar
+integrals by link reversal through the center. Signed embeddings
+carry the two parities of intersection with the specified magnetic
+seams. The recursion also gives
+\[
+ \langle P_q\psi_n,W_\eta\psi_j\rangle
+ =\tfrac q4 M_{n,j+1}(q)+\sum_{k=2}^{j+1}p_k M_{n,j+1-k}(q).
+\]
+Thus $n=8$ needs total degree seventeen, including $M_{8,9}$,
+without requiring convergence of perturbation theory.
+
+Take $v$ through column $n-1$ and $u$ through $n$. For
+$a_q=P_q\psi_n$ with $\mu_q=\|a_q\|^2>0$, $q>0$, set
+\[
+ A_q=\alpha L'_q\langle a_q,Ju\rangle
+ -\beta D_q\langle a_q,QFv+S_q u\rangle .
+\]
+In $\mathcal R(u+\sum t_q a_q)$ discard just the nonnegative
+$\alpha J[\sum t_q a_q]$. The remaining increment splits into
+$(2\operatorname{Re}\bar t_q A_q-\beta D_qS_q\mu_q|t_q|^2)/L'_q$.
+Optimizing gives the sufficient condition
+\begin{equation}\label{layer}
+ \mathcal R(u)+\sum_q\frac{|A_q|^2}{\beta D_q S_q L'_q\mu_q}\ge0 .
+\end{equation}
+On the cube a finite trial $d$ gives the required direction by
+$\langle d,(rW_B-h)d\rangle+(\epsilon_j-3b/2)\|d\|^2\ge0$
+with $\|d\|>0$. Independently a short-box Rayleigh quotient
+bounds $B_j$ from below for normalizing the heat trace.
+
+For example on $[0.774,0.775]$ use $b=\sum_{i\le17}p_ir^i$
+plus $10^{-9}$ times $182876,178906,175294$ respectively.
+The checks give $cr^2+0.0069\le b\le4.4855r^2$,
+$B_j\ge cr^2+0.00661$. Take $S=S_R+0.0069$,
+$D=h+4.4855R^2+N_R-S$, $\beta=0.043$.
+At the endpoint the values of $\mathcal R$ multiplied by $10^{12}$
+and rounded down are $-6763495,-5481191,-6985779$.
+Including the layer terms gives $112244,111423,112048$.
+The interval proof uses rational Bernstein coefficients throughout
+each segment, with the weights on the nonnegative squares rounded
+down. Pointwise samples would not establish the signs.
+
+\section{Bounding the excited trace}\label{heat}
+\subsection{Counting only as much as needed}
+In each flux sector delete $k$ free basis states. The $i$th
+eigenvalue of the compression is at most the $(i+k)$th original
+eigenvalue, by min--max. Thus each compression lower bound controls
+all original indices from its codimension onward (indices start
+at zero). Deleting different sets need not give nested spaces.
+On the last intervals the neutral $q=12$ block has 90 states.
+Deleting respectively zero, 18 transverse faces or 36 faces using
+the short direction, in addition to the constant, gives bounds
+for successive groups of $18,18,54$. The nine $q=6$ states lie
+in the odd short-flux sector. The same index argument applies
+separately to every sector. On the remaining indices we use the
+trace of the compression itself as an upper bound. This counts
+free dimensions and places no hypothesis on interacting bands.
+
+The free multiplicities at $q$, total label $j=\sum n_e$ and
+short flux $f_x$ are coefficients in
+\[
+ \int\prod_{e=(v,w)}
+ \left(\sum_{n\ge0} y^{n(n+2)}z^n
+ \epsilon^{n\,\id_{\{e\ {\rm crosses\ cut}\}}}
+ \chi_{n/2}(g_v)\chi_{n/2}(g_w)\right)\prod_v\dd g_v ,
+ \qquad \epsilon^2=1 .
+\]
+Here $\chi$ is indexed by spin. Multiply characters by the triangle
+rule and retain only the singlet at a vertex's last occurrence.
+The $q\le60$ table has 200 nonempty rows, 109 after forgetting
+the short flux. Vertex center conservation gives
+$q\equiv j\equiv f_y+f_z\pmod2$. Face multiplication preserves
+the three fluxes. On the last three segments we use the low-index
+bounds through $q=26$ and compress onto $q\ge27$ separately in
+the two parities, also retaining the short flux when needed.
+
+\subsection{A fourth moment for an electric vector}
+Take an interval $[a,R]$ from the last three segments. Let $P$
+denote the compression just specified, $U_b=PW_bP$,
+$U_0'=\sum_b\eta_b U_b$ and $H=h+cr^2-rU_0'$ there.
+Two lower bounds are $H\succeq mI$ from the rows and
+$H\succeq S$ with $s_q=q/4+cR^2-N_R(q)$ by \eqref{signed}
+and $2cR\lambda<27/4+54b_*$. We use these separately.
+For a unit vector $\varphi$ of fixed link labels put
+$d=q/4+cr^2$ and $v=\|U_0'\varphi\|^2$.
+
+Let $F(k)$ bound the number of full squares on at most $k$ occupied
+links. For $0\le k\le16$ the union enumeration gives
+\[
+ (0,0,0,0,1,1,2,2,2,3,4,4,6,6,7,8,10).
+\]
+Enumerate subsets of faces in increasing order, stopping when their
+union exceeds 16 links. This suffices since replacing a link set by
+the union of its full faces loses none. For larger $k$ take $F(k)=k$
+by incidence. Set $f=F(j)$, $f'=F(j+4)$, $V=(54+f)/4$.
+On an empty link the squared norm of a single magnetic multiplication
+is $1/4$ by Haar integration. On a fixed occupied link the two
+channels each cost at most $1/2$ in norm. Indeed multiplication by
+the character compresses $M\otimes I$ with a Clebsch--Gordan
+isometry. Its normalized Hilbert--Schmidt norm contracts by the
+partial trace of the range projection, a scalar by Schur's lemma.
+The half-trace contributes another factor $1/2$.
+Distinct faces have distinct center parities, so $v\le V$.
+
+For $e_l=n_l(n_l+2)$, the number of occupied links is at least
+$N_0=\max(1,(5j-q)/2)$ since $q-3j\ge2(j-N_{\rm occ})$.
+Put
+\[
+ g_0=\min(4q,12 f+4(q-3N_0)),\qquad
+ G_0=\min(4q,3q/4+5g_0/16+4f).
+\]
+Then $\|(h-q/4-3)U_0'\varphi\|^2\le G_0$.
+In fact the product rule gives on each face the projected sum
+$-\frac12\sum_{l\in b}\nabla_l W_b\cdot\nabla_l\varphi$.
+If one link is empty its integration gives squared norm $e_l/16$
+for each of at most three nonzero summands, by the spherical
+second moment. On full faces the channel multipliers
+$n_l/2,-(n_l+2)/2$ give $(e_l+2)/8$ per summand.
+Apply Cauchy--Schwarz on each face. The incidence sum of $e_l$
+on full faces is at most $g_0$ by charging three first per occupied
+incidence. The alternative $4q$ follows directly from
+$|\nabla_l W_b|\le1$ and four faces per link.
+
+The empty set, singles and unordered distinct pairs give
+$1+54+1431=1486$ distinct changes of link parity on this particular
+box, checked by exclusive sums of the four-link masks.
+After a first multiplication at most $f'-1$ other faces lack
+a guaranteed empty link, and each has a link outside the first.
+The two orders of each pair cost a factor two by Cauchy--Schwarz,
+giving a bound $v(52+f')/2$ on their total squared norm.
+For repeats let $D_0=\sum_b U_b^2$ and $\Pi$ project to the original
+label. Since $0\le\Pi D_0\Pi\le V\Pi$, the return costs at most
+$Vv$. Every other output has a changed link and hence at most
+four contributing repeats. For $v_b=\|U_b\varphi\|^2$ subtract at
+least $v_b^2$ for the return. A previously empty link now has label
+one, so the remaining individual bound is $v_b/2-v_b^2\le1/16$,
+or $v_b-v_b^2\le1/4$ on a full face. Together these estimates give,
+for $\alpha=3R^2V/5$ and $P_d(y)=(y-d)(y-d-3)-\alpha$,
+\begin{equation}\label{moment}
+ \|P_d(H)\varphi\|^2\le M=
+ R^2G_0+R^4[(54+3f)/4+V(52+f')/2]+(R^2V-\alpha)^2 .
+\end{equation}
+Indeed the single-face term is orthogonal to both other terms.
+The remaining coefficient of $r^2v$ is bounded above by
+$R^2(V+(52+f')/2)-2\alpha\ge0$. The finite electric vectors are
+in the domains of the displayed polynomials.
+
+\subsection{Turning the moment into a trace}
+For physical time $\tau\ge9$ take $\delta>0$ with $3\tau\delta\ge4$.
+Use one slope per eigenvector $w$ of $H$, of energy $\mu$:
+\[
+ \lambda_\mu=\frac{1}{\max(m+\delta-\mu,4/(3\tau))},\qquad
+ e^{-\tau\mu}\le\sum_\varphi|\langle\varphi,w\rangle|^2
+ [1+\lambda_\mu(\mu-s_q)]_+ e^{-\tau\mu}.
+\]
+This follows from $\langle S\rangle_w\le\mu$. Choosing different
+slopes for different $q$ inside this sum would invalidate the step.
+Set $s=s_q$, $z=\max(m,s)$, $D=q/4+ca^2-z$ and
+\[
+ A_s=\begin{cases}
+ (1+(m-s)/\delta)e^{-\tau m},&s<m,\\
+ \max\{(21/20)e^{-\tau s},[1+(m-s)/\delta]_+e^{-\tau m}\},&s\ge m .
+ \end{cases}
+\]
+For the rows $27\le q\le60$ we check $m-s\le1$, $D\ge5$,
+$(D-2)(D+1)-\alpha\ge8(2D-1)/9$. The contribution per basis
+vector after summing over $w$ is at most
+\begin{equation}\label{tangent}
+ A_s\left[\frac{M}{(D(D+3)-\alpha)^2}+10^{-6}\right].
+\end{equation}
+To verify this, before the slope saturates the scalar factor is
+$(m+\delta-s)_+ e^{-\tau\mu}/(m+\delta-\mu)$, with logarithmic
+derivative at most $-\tau/4$ where positive. After saturation use
+$[1+3v/4]_+e^{-v}\le3e^{1/3}/4<21/20$ below $z$ and the same
+derivative bound above $z$. Thus the factor is bounded by $A_s$
+below $z$ and by $A_s e^{-\tau(\mu-z)/4}$ above.
+For $0\le y=\mu-z\le2$, $u=d-z-y\ge D-2$ gives
+\[
+ -\partial_y\log P_d(z+y)^2
+ =2(2u+3)/(u(u+3)-\alpha)\le9/4\le\tau/4 .
+\]
+For $y<0$ the polynomial is larger than at $z$. For $y\ge2$ use
+$(1+3\tau(y+1)/4)e^{-\tau y}\le(85/4)e^{-18}<10^{-6}$.
+Now apply the spectral theorem and \eqref{moment}. The nonnegative
+sums may be interchanged.
+
+\subsection{No cutoff in the tail}
+For $q\ge61$ take $\alpha=0$ and $j\le q/3$. Bounding repeats
+outside the original label by $4V$ and distinct pairs by
+$V(56+j)/2$ gives
+$M\le4(0.8)^2 q+(0.8)^4(54+q/3)(182+q)/16$.
+Here $s_{61}\ge m+\delta$ and $D\ge13+(q-61)/6$, since
+\[
+ \frac{0.71}{1.06}(61/4+54\cdot0.09459)
+ -4.469(0.8^2-0.7055^2)>13 .
+\]
+Subtracting the displayed upper bound on $M$ from
+$(13+x/6)^2(16+x/6)^2/64$ gives positive coefficients in
+$x=q-61$. Hence the factor in brackets in \eqref{tangent}
+is at most $0.015626$ for the entire tail.
+
+For completeness let $a_j$ count multisets of unoriented cyclic
+nonbacktracking walks of total length $j$, including powers.
+These bound the dimension at total label $j$. Realize each
+link spin as symmetric fundamental slots. Vertex invariants are
+spanned by singlet pairings, and an immediate reversal pairs
+two slots in one symmetric power and vanishes. Following the
+pairings gives the stated walks, with slot permutations identified
+by symmetry. For the nonbacktracking matrix $N$ on 108 directed
+edges, decomposition into primitive cycles gives
+\[
+ \sum a_jz^j=\prod_{l\ge1}(1-z^l)^{-c_l}
+ =\prod_{m\ge1}\det(I-z^mN)^{-1/2},
+\]
+where $c_l$ counts individual unoriented walks modulo cyclic shift.
+Indeed each primitive unoriented orbit of length $l$ contributes
+$2l$ to $\Tr N^k$ for $l\mid k$. Reversal cannot fix a reduced
+cycle since a reflection would fix an oriented edge or force
+backtracking. Compute through 47. At $\rho=1/7$ the finite sum
+$\sum_{l<48} c_l\rho^l$ plus
+$108\cdot5^{47}\rho^{48}/(1-5\rho)$ is below $1/2$.
+Counting ordered lists instead bounds the series at $\rho$ by two.
+For $j\le20$ subtract the already counted dimensions and use
+$q\ge61$ or $62$ according to parity. For $j\ge21$ use $q\ge3j$.
+With $z=\exp[-3\tau(1-R/\lambda)/4]\le\rho$, the uncomputed
+series from 48 onward is at most $2(z/\rho)^{48}$ before the
+common exponential factor. For the even short-flux upper bound
+one may keep both fluxes in this tail.
+
+\section{Assembly of the estimates}\label{assembly}
+\subsection{Entering the final three intervals}
+For $[0,0.68]$ the unsigned pressure bound uses
+$\epsilon_0=0.00091649$. Here the heat compression starts at
+$q=35$. Write $d=q/4+54b_*$, $\lambda=1.035$, and apply
+Golden--Thompson in finite electric sections to the diagonal part
+$h+cr^2-r(h+54b_*)/\lambda$ and the positive remainder
+$(r/\lambda)K$, $K=P(h+54b_*-\lambda W)P$.
+For a fixed basis vector $\langle K\rangle=d$ and
+$\|(K-d)\varphi\|^2\le\lambda^2(54+3\lfloor q/3\rfloor)/4$
+by parity and integration of an empty link. Use
+\[
+ e^{-uy}\le(1-y/d)^2+e^{2-ud/2}\quad(y,u\ge0).
+\]
+For $ud>4$ and $y<d/2$ use $2\log(1-y/d)\ge-4y/d$.
+Else the second term suffices. Taking $u=\tau r/\lambda$ yields
+the multiplier $\lambda^2(54+3\lfloor q/3\rfloor)/(4d^2)+10^{-5}$
+on $e^{-\tau s_q}$ through 60. Indeed the exponential remainder
+gains at least $Rd/(2\lambda)-cR^2\ge2$ in energy for $R=0.68$
+and $\tau\ge8$. Use one above 60. Finite sections increase to
+a form core, so min--max and monotone convergence give the full
+trace bound. At $u=10.85,T=11.36,s=0.011$ the untwisted early
+and late tests have margins above $1.33\cdot10^{-6}$ and
+$0.00117$. The route gives $g=0.75$.
+
+On $[0.68,0.7055]$ the signed degree-seven certificate uses
+\[
+ 10^9(\epsilon_0,\epsilon_1,\epsilon_2)=(1312790,1117732,932629).
+\]
+The compression begins at $q=28$. In the fourth moment take
+$\alpha=0$, $j'=\lfloor q/3\rfloor$, $V'=(54+j')/4$ and
+$M=4qR^2+R^4({V'}^2+4V'+V'(56+j')/2)$. This is the coarser
+repeat estimate above. Use a constant slope $2\tau/3$ in the
+eigenvector comparison, with multiplier
+$(1+2\tau(m-s)/3)e^{-\tau m}$ below $m$ and
+$1.1e^{-\tau s}$ otherwise. The bound follows as in
+\eqref{tangent} using $[1+2v/3]_+e^{-v}\le2\sqrt e/3$,
+logarithmic derivative of the squared polynomial bounded below
+by $-1$ on $0\le y\le2$, and
+$(1+4\tau/3)e^{-2\tau}<1/500000$ for $\tau\ge8$.
+Use this last error instead of $10^{-6}$ and omit the moment
+gain above 60. For $U_+$ remove the nine odd short-flux indices.
+At $u=10.82,T=11.099,s=0.01470$ and $\gamma=3/4$, the three margins
+in \eqref{early}--\eqref{late}, multiplied by $10^{12}$ and
+rounded down, are $9155055,258668009,1347481887$. The route
+gives $g=0.14$.
+
+\subsection{The degree-eight certificates}
+Apply Sections~\ref{forms}--\ref{heat} separately on the three
+successive closed intervals below. Every printed input decimal
+denotes a rational. The $0.774$ row uses the support at that
+endpoint with a shorter interpolation interval.
+\begin{center}\small
+\begin{tabular}{ccrrrr}
+\toprule
+$[a,R]$&$10^9(\epsilon_0,\epsilon_1,\epsilon_2)$&$T$&$u$&$s$&$\gamma$\\
+\midrule
+$[.7055,.77]$&$(1126177,765163,405971)$&12.8&12.7&.01465&.46\\
+$[.77,.774]$&$(1185158,812322,441494)$&12.78&12.78&.01515&.4\\
+$[.774,.775]$&$(1199556,823532,449637)$&12.8044&12.8044&.01536&.376\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{crrrrr}
+\toprule
+$R$&$U(u)$&$U_+(u)$&early&late&double seam\\
+\midrule
+.770&4989657599&2458447484&1328377917&469803680&3085077280\\
+.774&5681405641&2812945378&76189306&7266746&835318586\\
+.775&5806407044&2883839492&5061895&718914&35964601\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second table scales all five quantities by $10^{12}$,
+rounding the two traces up and the three margins down from
+the internal bounds. Substituting the displayed trace ceilings in the
+early test can change its final printed digit. In particular even the late margin of
+the last row is positive. The same row uses $(m,\delta)$
+equal to $(1.489,0.30)$ on even and $(1.421,0.18)$ on odd
+levels. Counting both short fluxes in the estimate for $U_+$
+makes the early margin negative at fixed parameters.
+
+\begin{center}\small
+\begin{tabular}{crrrrr}
+\toprule
+$R$&$x$&$g$&$t_*$&steps, heat, space&$g/T$\\
+\midrule
+.770&4.215981000509&.16&533.307392&63, 198, 106&$1/80$\\
+.774&4.182170183189&.0852&1157.2385792&63, 209, 91&$1/150$\\
+.775&4.168298720465&.0146336&2876.6941184&63, 230, 90&$1/875$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The routes verify Lemma~\ref{times} for every elongation and
+cover all integer sides from three through 3005. For example the
+last route starts with sides $3,4,5,7,10,14,20$ and ends with
+$1470,2102,3006,6012$. Its first energy witness uses
+$u=1.0558694$, $t=2.7713486$, $z=4.041892470299$ and
+$d_1=0.00109926132514$ in dimensionless time. At $h=3006$
+each route verifies both strict tests of Proposition~\ref{doubling}.
+Taking the minimum of the bounds on all preceding intervals gives
+the finite-volume assertion of Theorem~\ref{thm}.
+
+\subsection{Passage to a periodic vacuum limit}\label{limit}
+The local algebra on finitely many links consists of all bounded
+operators on their tensor product. We take the norm closure of the
+union of its gauge-invariant parts as the physical algebra. Write
+$C_e=-\Delta_e/4$ and $N=3L^3$. The constant trial vector gives
+$\langle h\rangle\le rN$, so by symmetry $\langle C_e\rangle\le r$.
+On a fixed set $X$, the local vacuum density outside the finite-rank
+cut $\sum_{e\in X}C_e\le M$ has trace at most $\delta=|X|r/M$.
+The two off-diagonal corners have trace norms at most $\sqrt\delta$
+by factoring the density through its square root. Compression and a
+diagonal subsequence thus give convergence in trace norm on each
+fixed set.
+
+We detail the dynamical step because the electric energy is unbounded.
+With links as sites, only on-site terms are unbounded. The interactions
+have norm at most $r$, finite range and bounded incidence.
+The open-box dynamics converges on fixed local observables in norm,
+uniformly on compact time intervals, by \cite[Sec.~3]{NSY}.
+An admissible decay function is $e^{-\mu d}(1+d)^{-5}$ for line-graph
+distance $d$ and $\mu>0$ (split the convolution at half distance).
+The same commutator bounds hold uniformly on tori. Retain every link
+and delete just the wrapping plaquettes in a centered torus. For
+fixed local $A$, the change in its evolution up to time $t$ is at most
+\[
+ \sum_{p\ {\rm wrapping}}\int_0^{|t|}
+ \|[rW_p,\alpha_{\operatorname{sgn}(t)s}^{\rm open}(A)]\|\dd s
+ \le C_{A,t}L^2e^{-cL}.
+\]
+This follows by the bounded-perturbation Duhamel formula and the
+distance of the seam. The resulting dynamics preserves the physical
+algebra and any such limit state $\omega$. In its GNS representation
+$e^{itK}A\Omega=\alpha_t(A)\Omega$ is strongly continuous by local
+normality, strong continuity in each finite box and uniform approximation
+on compact time intervals.
+
+For local physical $A,B$, the matrix coefficients of $e^{itK_L}$
+between $A\Omega_L,B\Omega_L$ therefore converge to those of
+$e^{itK}$, with $K_L=G_L-\min G_L$. Integration against a Schwartz
+function gives convergence for smooth compactly supported spectral
+tests. Applying this to centered local vectors transfers every common
+open spectral exclusion on the vacuum complement to the limit,
+by density. In particular a uniform positive gap makes the cyclic
+vacuum simple there. This argument does not require uniqueness among
+all infinite-volume states.
+
+This proves the remaining assertion of Theorem~\ref{thm}.
+
+\section{What changes at unit coupling?}
+The following calculation separates requirements on the small
+boxes from the spatial iteration. Keep the last path and suppose
+at $r=1$ the three pressure errors are bounded by
+$(0.003,0.0012,0.0001)$ and that at $T=u=5$ one has
+$U\le0.020$, $U_+\le0.003$ for all seam choices. Cooling gives
+$U(10)\le0.020^2$. The early margin then exceeds $0.00063034$,
+and the two late margins are $0.00012$ and $0.00995072$.
+Under these hypotheses the same path would yield $0.00292672$.
+Replacing $0.003$ by $0.004$ already makes this particular early
+test fail. The script \texttt{check\_seed.py} verifies both comparisons with
+rational intervals. The required small-box hypotheses remain open.
+For orientation, the separately archived unit-coupling short-box
+estimates at time six give ceilings $0.287166$ and $0.241593$.
+They are upper bounds at a different time and do not exclude
+smaller true traces. Theorem~\ref{thm} makes no assertion at unit
+coupling or in a continuum limit.
+
+\appendix
+\section{Finite inputs and audit instructions}\label{files}
+The supplementary archive and the file \texttt{inputs.json}
+identify a fixed research revision and the byte digest of each
+input. Run \texttt{python3 -BOS verify.py} alongside them.
+The proof has the following computational dependencies.
+\begin{enumerate}
+\item The auxiliary pressure and anchor comparisons are imported
+finite lemmas. The source directories \texttt{cube2},
+\texttt{window52} and \texttt{lever} give their original witnesses.
+For the $1.06$ comparison, for instance, restrict to the invariant
+neutral sector of the unique positive vacuum on the two-cube.
+With $A=h-\lambda W+24b_*$ and $\phi=W1$, delete $1,\phi$
+by $Q$. This removes the single square orbit in this sector.
+A positive support $QAQ\ge QS(q)Q$ is checked by weighted rows,
+using the auxiliary six-link star bound as a starting support.
+For a mean-zero trial $u$ with $\langle\phi,u\rangle\ne0$ the
+remaining test is
+\[
+ A[u]-\lambda^2|\langle\phi,u\rangle|^2/(24b_*)>
+ \sum_{q>0}\|P_qQAu\|^2/S(q).
+\]
+This follows by completing squares first in the constant direction
+and then in $Q$. The reference support can be strengthened by
+retaining the positive factor in the polar decomposition of a
+block. In particular at four fundamental legs the three pairing
+projectors have pairwise trace overlap $1/4$. For coefficients
+$A_k,B_k$ of these projectors and their complements the least
+eigenvalue of their sum is
+$(\sum(A_k+B_k)-\sqrt{\sum d_k^2-\sum_{i<j}d_i d_j})/2$,
+$d_k=A_k-B_k$, by the two-dimensional trace and determinant.
+\item The offline calculation starts from archived connected
+integrals, compression data and auxiliary bounds. It tests
+\texttt{shear/rational.py}, the unsigned \texttt{variance} route,
+the signed \texttt{twist} route and \texttt{trace60/replay.py}
+with case \texttt{775}. This last routine checks the three linked
+segments in order, including the 17 operator tests per endpoint,
+polynomial signs, heat bounds and routes. Integer weights and
+trial coordinates are witnesses. Floating-point optimization is
+unnecessary for their verification.
+\item In each path the energy rows give $u,t,z,d_a$, the heat
+rows choose a previous time and a cooling bound, and the space
+rows specify the predecessor and split in \eqref{back}.
+The cover and tail rows select the final times. Scalar intervals
+use rational exponential series with geometric bounds on the
+remainder and the odd-power series for the inverse hyperbolic
+tangent for logarithms. The alternate ball-arithmetic verification
+shares the finite integrals. Enumeration from the original graph,
+the auxiliary pressure calculations and regeneration of all
+integrals are separate upstream computations. Their entry points
+and the negative controls accompany the source revision.
+\end{enumerate}
+
+\paragraph{Computational assistance.}
+OpenAI Codex assisted with derivations, code, checks and preparation
+of the manuscript. The archive records which stages use shared
+finite data.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\bibitem{KS}
+J. Kogut and L. Susskind,
+\href{https://doi.org/10.1103/PhysRevD.11.395}{Hamiltonian formulation of Wilson's lattice gauge theories},
+Phys. Rev. D \textbf{11} (1975), 395--408.
+
+\bibitem{Borgs}
+C. Borgs,
+\href{https://doi.org/10.1007/BF01225259}{Confinement, deconfinement and freezing in lattice Yang--Mills theories with continuous time},
+Commun. Math. Phys. \textbf{116} (1988), 309--342.
+
+\bibitem{Irving}
+A. C. Irving, T. E. Preece and C. J. Hamer,
+\href{https://doi.org/10.1016/0550-3213(86)90567-5}{Cluster expansion approach to non-abelian lattice gauge theory in $(3+1)$D (I). $\SU$},
+Nucl. Phys. B \textbf{270} (1986), 536--552.
+
+\bibitem{GMR}
+A. Guerrieri, A. Miscioscia and L. Rastelli,
+Hadron masses from the lattice bootstrap,
+preprint (2026). \arxiv{2612.35624}.
+
+\bibitem{NSY}
+B. Nachtergaele, R. Sims and A. Young,
+\href{https://doi.org/10.1063/1.5095769}{Quasi-locality bounds for quantum lattice systems. Part I. Lieb--Robinson bounds, quasi-local maps, and spectral flow automorphisms},
+J. Math. Phys. \textbf{60} (2019), 061101. \arxiv{1810.02428}.
+
+\bibitem{Luscher}
+M. L\"uscher,
+\href{https://doi.org/10.1007/BF01614090}{Construction of a selfadjoint,
+strictly positive transfer matrix for Euclidean lattice gauge theories},
+Commun. Math. Phys. \textbf{54} (1977), 283--292.
+
+\end{thebibliography}
+\end{document}

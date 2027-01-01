@@ -1,6 +1,6 @@
 # SU(2) excited-spectrum bootstrap research log
 
-**`papers` 论文分支**　[三篇分工](paper/README.md) · [第一篇独立英文稿](paper/01-uniform-physical-gap/article.pdf) · [源码与复算](paper/01-uniform-physical-gap/) · [第二篇低能带](paper/02-low-bands/) · [第三篇虚时间](paper/03-imaginary-time/) · [主线研究](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/main)
+**`papers` 论文分支**　[三篇导读与复算](paper/README.md) · [I　物理能隙](paper/01-uniform-physical-gap/article.pdf) · [II　三支低能带](paper/02-low-bands/article.pdf) · [III　周期热迹](paper/03-imaginary-time/article.pdf) · [主线研究](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/tree/main)
 
 **[论文初稿 PDF · 三维 SU(2) 哈密顿格点规范理论的物理谱隙](paper/no-band-counting-2026-12-27/manuscript.pdf)** · [源码、证明与复算](paper/no-band-counting-2026-12-27/README.md)
 
@@ -10,7 +10,7 @@
 
 **论文分支的结论**　$`L\ge6`$ 时，[第一篇](paper/01-uniform-physical-gap/)给出 $`0\le r\le1/5`$ 上 $`m_L\ge13/40`$ 的手算证明。计算辅助下，$`0\le r\le2/9`$ 上 $`m_L\ge0.360`$，$`0\le r\le0.22309`$ 上 $`m_L\ge0.159`$。下界传给周期真空局域极限的物理 GNS 表示。均匀 $`r=1`$ 的体积一致正隙与连续极限仍待证明。
 
-[第三篇的周期热迹分稿](paper/03-imaginary-time/PERIODIC.md)和[两盒输入](paper/03-imaginary-time/ENERGY.md)给出 $`L\ge3`$ 的全物理谱下界。到 $`r=0.62`$ 可手核传播，到 $`r=0.66069`$ 有 $`m_L\ge5/4026`$。[半周期平移](paper/03-imaginary-time/HALF.md)给出 $`0\le r\le0.69154`$ 时 $`m_L\ge2/1765`$。附[有理数复算](paper/03-imaginary-time/witness.py)与[固定版本的计算证书](https://github.com/IhreAugen/su2-excited-bootstrap-research-log/blob/998ba186a0918c241c713be4db223190fb3c199f/research/free-exploration/2026-12-28-periodic/lever/README.md)。
+[第二篇](paper/02-low-bands/)在 $`L\ge8`$、$`0\le r\le0.15`$ 上证明低能窗的三支完整性，进一步给出谱型和最低点排序。[第三篇](paper/03-imaginary-time/)不使用该计数，在 $`L\ge3`$ 上给出 $`r\le0.77`$ 时的下界 $`1/80`$ 和 $`r\le0.775`$ 时的下界 $`1/875`$，均从零耦合起算。两文含英文 PDF、LaTeX、离线复核包和固定版本的上游入口。
 
 ## 研究思路
 

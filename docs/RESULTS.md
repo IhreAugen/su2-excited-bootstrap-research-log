@@ -1,5 +1,9 @@
 # 结果、参数与计算完成度
 
+## 2027-01-01　第二、三篇独立英文稿
+
+[第二篇](../paper/02-low-bands/)在 $`L\ge8`$ 的完整物理空间中给出 $`r\le0.15`$ 的三支计数。极限谱段的纯绝对连续性限于 $`0\lt r\le0.1226`$，最低点定位限于 $`0\lt r\le0.1017`$。[第三篇](../paper/03-imaginary-time/)覆盖 $`L\ge3`$ 和相应的周期真空极限。取 $`R=0.77,0.774,0.775`$，区间 $`[0,R]`$ 的统一下界依次是 $`1/80,1/150,1/875`$。$`r=1`$ 的任意体积下界仍开放。
+
 [研究导读](RESEARCH_GUIDE.md) · [主题索引](TOPIC_INDEX.md) · [研究计划](../RESEARCH_PLAN.md) · [完整参数表](../results/finite_certificates.md) · [准确 JSON](../results/finite_certificates.json) · [证明状态](PROOF_STATUS.md)
 
 [第三篇的周期热迹证明](../paper/03-imaginary-time/PERIODIC.md)与[定理 3](../paper/03-imaginary-time/ENERGY.md)给 $`L\ge3,\ 0\le r\le0.66069`$ 时 $`m_L\ge5/4026`$，同一隙传给周期真空的物理 GNS 表示。[定理 4](../paper/03-imaginary-time/HALF.md)将范围扩大到 $`0\le r\le0.69154`$，下界 $`2/1765`$。手核传播与 $`r\le0.62`$ 的小盒证书合用得到 $`25\log5/2216`$。

@@ -1,0 +1,81 @@
+{
+  "paper": "II",
+  "commit": "0d7eb8f05fe191480937b45cf4ba23903cff9e7d",
+  "path": "2026-12-26-boundary/pole",
+  "checks": [
+    [
+      [
+        "audit.py"
+      ],
+      "audit.txt"
+    ],
+    [
+      [
+        "power_check.py"
+      ],
+      "power_check.txt"
+    ],
+    [
+      [
+        "refined.py"
+      ],
+      "refined.txt"
+    ],
+    [
+      [
+        "confirm.py"
+      ],
+      "confirm.txt"
+    ]
+  ],
+  "files": {
+    "LICENSE": "9a2f8b2b0fa42afefd32821df246fa9582bef6c7ec0a637c16c9d8d99d6273a9",
+    "research/free-exploration/2026-12-26-boundary/bulk/energy.csv": "b50b2b99b3ad514c235fbd13e69f913b33d34a92f771b60fb3c2fab9d1d10163",
+    "research/free-exploration/2026-12-26-boundary/bulk/fourteen/energy.csv": "ad8eea307768104768d79df62b54144ce7aac05c1b92552ad0fef44ee9a09e8c",
+    "research/free-exploration/2026-12-26-boundary/bulk/fourteen/words.csv": "5644be71b9e72a32205351d0b8e7fde092ab4afe3095d28e573f8c7d6c8aa3ba",
+    "research/free-exploration/2026-12-26-boundary/bulk/shapes.csv": "73f6d32af1414ffd281ffe5a4e4060f69865ebc86157053b83d8bdc703ea225b",
+    "research/free-exploration/2026-12-26-boundary/bulk/words.csv": "fb009d852077085375e6d108531da33df920ed93a1f00497faaa9c8c6a514ab9",
+    "research/free-exploration/2026-12-26-boundary/pole/BAND.md": "86c0424b51bad52787dead5f4f9b9f7829de9eafa5cbefd5a2919433d4ca642c",
+    "research/free-exploration/2026-12-26-boundary/pole/BOUND.md": "4fffee8f0a957c376566a8e09f5d264b78ad02ff9433e35bed01cb93ac28bf5d",
+    "research/free-exploration/2026-12-26-boundary/pole/CHECKS.md": "34e06b74fcb9464dd72ba32f191b2ac7720e620af25e3f13186ab33772352514",
+    "research/free-exploration/2026-12-26-boundary/pole/FREQUENCY.md": "7371b8387df2b6b99708e978d7e01a566e9b6b6a810e10f7184fd26251fee1e0",
+    "research/free-exploration/2026-12-26-boundary/pole/GRAPH.md": "f45495919f76267190f6caec102147995e5514049a0cec9d7b1be55f1f16392a",
+    "research/free-exploration/2026-12-26-boundary/pole/METHODS.md": "513860836c3776826dae19dd55d129a3b69adfca433856e8b3aa680e486364ac",
+    "research/free-exploration/2026-12-26-boundary/pole/POWERS.md": "374e934e78ee9c1d48ce0e869893691f7e8cee69b2f951fdc02cfba869e0a879",
+    "research/free-exploration/2026-12-26-boundary/pole/README.md": "b3c884d74dcb076c34850feccaf40e0313e0251bae3e49eee59bb8f83fd05050",
+    "research/free-exploration/2026-12-26-boundary/pole/RENEWAL.md": "69fa1bc18a1b5410cbb3e746e522817fc919e2b04621a5661bf3933a6412c7ff",
+    "research/free-exploration/2026-12-26-boundary/pole/RETURN.md": "1e03917fef0e66d4efc1367b37eabb092b2f42dd5bc095f7a89a48de18f86b8b",
+    "research/free-exploration/2026-12-26-boundary/pole/ROOTED.md": "461d5aebfaa8045fefa744a058f80c0ef3bec9d418916e0cbc89879893d79f20",
+    "research/free-exploration/2026-12-26-boundary/pole/SIX.md": "d67d0edda3cfdac8f16e9febd27a8fbe822b18e0282dc23a29ce66add10339b6",
+    "research/free-exploration/2026-12-26-boundary/pole/SPACE.md": "ec2ba5c4bdce745ceab52a63b9990ec46b6145af06a11d64d6bdf3ce3a67bc8d",
+    "research/free-exploration/2026-12-26-boundary/pole/audit.py": "f618f54ce6687529469cd1a243ad92d0138575c8eb56f6eafabaa475ee57221c",
+    "research/free-exploration/2026-12-26-boundary/pole/audit.txt": "452c426f382d7ad04d829ad47c9b07ed7ae03479723d52721b07c1e16d143df6",
+    "research/free-exploration/2026-12-26-boundary/pole/band.py": "bcedb930cd399e85720f1340f5f04589e0e79aae63d5a883fac2e8a528c46705",
+    "research/free-exploration/2026-12-26-boundary/pole/certificate.py": "6b45ff6a166ff094be10adf22f1d80a19d6cce26da10eb4c535a1ddd7bd30f2e",
+    "research/free-exploration/2026-12-26-boundary/pole/confirm.py": "0fb9129738efdae8d52865358408dc5a7b1da4e7cab5f47a4fb82ace56fe041e",
+    "research/free-exploration/2026-12-26-boundary/pole/confirm.txt": "2102ce9e094d3f37a51a1653eef393122f822595d720e0c4ca3984f3236449f4",
+    "research/free-exploration/2026-12-26-boundary/pole/next-endpoints.txt": "c0adff3bb73e40d8564d7d532949f3c14986f3c764bec7d239bbf8ddc76ad184",
+    "research/free-exploration/2026-12-26-boundary/pole/oneside.cpp": "b5ef191c1c216309f4988bced11fcf3de1debd50b689069e73351e49b3b1ca06",
+    "research/free-exploration/2026-12-26-boundary/pole/origin.dat.gz": "263335d5277a85898a5fa05ae6724a38fc5f65bcca6879c0cce5819823c597b1",
+    "research/free-exploration/2026-12-26-boundary/pole/paired.cpp": "7cc22400d668c59289a6875e9bab86f8d425b8f94069802073f18f5ace404f03",
+    "research/free-exploration/2026-12-26-boundary/pole/power.py": "92cc597db480e40e373622db72b5fc024bbe7a7a4ed233b7e77944c457c262fd",
+    "research/free-exploration/2026-12-26-boundary/pole/power.txt": "42e6b68a0ad2e946d14e5001fe0d369ee18006e30470a8d1fd01e3c51797841f",
+    "research/free-exploration/2026-12-26-boundary/pole/power_check.py": "d6c05320c204b10aae195fd3e1173510397d850763900a33f6a0b7158476109c",
+    "research/free-exploration/2026-12-26-boundary/pole/power_check.txt": "aa41e0c3876afcc6710bd8504d9a40c01a8db81763e3028dfe0b944c1368dbf6",
+    "research/free-exploration/2026-12-26-boundary/pole/principal.csv.gz": "1645b9ca5fe141e27e726185640459efe15242630ad001a87418690083ae3ef8",
+    "research/free-exploration/2026-12-26-boundary/pole/refined.py": "93f48a4345fd22def019c481d0e327fc1eb29dfe5dc49ee6346a1b02236cdf7f",
+    "research/free-exploration/2026-12-26-boundary/pole/refined.txt": "aff6c653cb42467eac40b3bb79c31008976e0ebd02b81641ddd6b9bee993a649",
+    "research/free-exploration/2026-12-26-boundary/pole/relabel.py": "67c03c362dae2046ebf442fbbf6341b6bc40558ede65b4a72432400ce9f8fae8",
+    "research/free-exploration/2026-12-26-boundary/pole/rooted.py": "d7e47380e3115ba582f48b1d1a65321c624a9a48a18b98fa44f4d6279d52714e",
+    "research/free-exploration/2026-12-26-boundary/pole/rooted.txt": "ff90aa902eb8f891158491dcf07e7222ade3f793f4357102b7112cabdafe6283",
+    "research/free-exploration/2026-12-26-boundary/pole/scalar.csv": "031cc349b545275717ad18ee995dc13cf21d474e1e694e37f6b6fd55368411dd",
+    "research/free-exploration/2026-12-26-boundary/pole/slices.cpp": "c874ec9b63158b581e7b51e422272860428eec33880c21c8f4581b140279b278",
+    "research/free-exploration/2026-12-26-boundary/pole/slices.txt": "1eaeb2f74b77d6b29c9ba7151ef26bda40270877ddf6819d0e3b853736da11fa",
+    "research/free-exploration/2026-12-26-boundary/pole/space.py": "e8bef66f0db5a7971563a10ee2ab10557bb5739d6b0539ffad79d15dd2dd36bd",
+    "research/free-exploration/2026-12-26-boundary/pole/spatial.csv": "7f6d511b7919fbd7b4f90b3ee86307f1dae016d83bd45bf9530155162f023072",
+    "research/free-exploration/2026-12-26-boundary/pole/spatial_norms.csv": "e460515e4565982dd051423d8a4565dbe9f83a48dbb328fbc4843774e07bbd32",
+    "research/free-exploration/2026-12-26-boundary/pole/sums.csv": "12c3101245457cf6eb0b4d75690876b17f9fd15fa991e7c164b9ecf094f0433c",
+    "research/free-exploration/2026-12-26-gap/DRIFT.md": "3ddf40d4f50053307295c693e7b145069b8d00125632b5ef447ce695ecfd3374",
+    "research/free-exploration/2026-12-26-gap/clusters.txt": "14507657db0a62e7ca56486357ed857167532178905feeebebf3f9a0f1559343"
+  }
+}

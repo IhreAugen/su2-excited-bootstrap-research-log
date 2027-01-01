@@ -1,4 +1,37 @@
-# 第二篇　从基本面到完整的三支低能带
+# 第二篇　基本面激发如何形成完整的三支低能带
+
+**[英文论文 PDF · 11 页](article.pdf) · [LaTeX](article.tex) · [离线计算包](supplement.zip) · [输入清单](inputs.json) · [重放记录](verification.txt) · [正文核对](check_tables.txt)**
+
+*Three low-energy bands of the SU(2) lattice gauge Hamiltonian in three space dimensions*
+
+取固定格距、无外荷、全部中心通量，有限周期立方格边长 $`L\ge8`$。第 2 至 3 节先从自由能量 3 的面空间构造不变子空间，再把任意低态在其补空间的分量压到零。第 4 至 6 节用两探针的位置系数和 Gram 矩阵处理无限体积极限、谱型和最低点。第 7 节列出有限尺寸误差与能隙包围。
+
+| 耦合 | 结论 |
+| --- | --- |
+| $`0\le r\le0.15`$ | $`(0,3.04]`$ 内每个有限动量恰有三态，周期真空极限的对应谱子空间有三个分量 |
+| $`0\lt r\le0.1226`$ | 极限中该谱段纯绝对连续 |
+| $`0\lt r\le0.1017`$ | 有限格最低激发是简单的零动量立方标量，极限谱底等于这支在零点的值 |
+
+在 $`r=0.1017`$，$`2.9982171035392855\le m_L\le2.9982454282774032`$。单一动量点本身在无限体积没有得到可归一化本征态。
+
+### 复算与版本
+
+在本目录使用 Python 3.11 或更新版本的标准库。已用 Python 3.13.8 在独立临时目录重放。保留 `article.tex`、`verify.py`、`inputs.json`、`supplement.zip` 和对应的核对程序，执行
+
+```sh
+python3 -BOS verify.py
+python3 -BOS check_tables.py | diff -u check_tables.txt -
+```
+
+`verify.py` 先校验压缩包的成员和 SHA-256，再解包到临时目录，从存档的有限输入重算并与原记录逐字节比较。可在含固定提交的 Git 仓库用 `python3 -BOS verify.py --build-from ../.. --archive /tmp/paper-II-rebuilt.zip` 从 Git 对象重建，目标路径须为新文件。重建不修改工作树。用 `tectonic article.tex` 或 XeLaTeX 编译正文。
+
+输入版本为 `0d7eb8f05fe191480937b45cf4ba23903cff9e7d`。本次逐项复算位置矩阵的 21 条卷积恒等式、十二步传播的不等式、两种全阶递推及四组正文区间。[表格核对](check_tables.py)另行汇总 8,365 行真空账本。两套递推共享有限输入。十四次插入中有两次标记，位移核到十二阶。全部几何词的重新枚举不在这次重放内，见[原始入口](../../research/free-exploration/2026-12-26-boundary/pole/README.md)、[定源列](../../research/free-exploration/2026-12-26-boundary/pole/ROOTED.md)和[失败参数](../../research/free-exploration/2026-12-26-boundary/pole/next-endpoints.txt)。
+
+下文保留原分稿，末节列出的是成稿前的核查安排。更高成本的几何独立重建仍待进行。
+
+---
+
+## 中文分稿存档　其原题为「第二篇　从基本面到完整的三支低能带」
 
 [三篇的分工](../README.md) · [原稿第 10 页](../no-band-counting-2026-12-27/manuscript.pdf) · [带计算总表](../../research/free-exploration/2026-12-26-boundary/pole/README.md)
 
